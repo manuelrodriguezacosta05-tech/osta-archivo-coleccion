@@ -20,7 +20,7 @@ def assign(names, c, f=None):
 
 
 assign('Brown Bess|P53 Enfield|SMLE Mk III|Sten MKII|Lanchester MkI', 'Reino Unido / Commonwealth')
-assign('M700|M1911A1|M1A1 Thompson|BAR|M1 Carbine|M1 Garand|M1D Garand|M3|M3A1|M24 SWS|M82A1M|M16A2|M16A4|M4 Carbine', 'Estados Unidos')
+assign('M700|M1911A1|M1A1 Thompson|BAR|BAR M1918A2|M1 Carbine|M1 Garand|M1D Garand|M3|M3A1|M24 SWS|M82A1M|M16A2|M16A4|M4 Carbine', 'Estados Unidos')
 assign('Walther PP|P38|P08|LP 08|MP38|MP40|MP41|MP41R|Karabiner 98 kurz|Gewehr 98|Gewehr 98M|StG44|MG42|MG3|G3A3|Mauser Standardmodell|HK416', 'Alemania')
 assign('TT|PM|APB|M1895|Fedorov|PPSh-41|Leningrad PPD40|PPS-43|DP-27|DPM|SVT-38|SVT-40|M1891|M91/30|M38|M44|PE Sniper|PEM Sniper|SKS|SVD|RPK|RPK-74|RPKS-74|AKM|AKMS|AK-74|AKS-74|AKS-74N|PKM|RPG-7V|RPG-7D', 'Rusia / URSS')
 assign('Berdan No.2|Berdan No.2 Cavalry', 'Rusia imperial', 'Berdan II')
@@ -50,7 +50,7 @@ for n in ['M16A2', 'M16A4', 'M4 Carbine', 'HK416']:
     family[n] = 'AR-15 / M16 / M4 y derivados'
 PISTOLS = {'Walther PP', 'P38', 'P08', 'LP 08', 'M1910', 'M1911A1', 'TT', 'PM', 'APB'}
 SMG = {'M1A1 Thompson', 'Sten MKII', 'Lanchester MkI', 'MP38', 'MP40', 'MP41', 'MP41R', 'PPSh-41', 'Leningrad PPD40', 'PPS-43', 'M3', 'M3A1'}
-MG = {'BAR', 'MG42', 'MG3', 'DP-27', 'DPM', 'RPK', 'RPK-74', 'RPKS-74', 'PKM', 'Zastava M84'}
+MG = {'BAR', 'BAR M1918A2', 'MG42', 'MG3', 'DP-27', 'DPM', 'RPK', 'RPK-74', 'RPKS-74', 'PKM', 'Zastava M84'}
 SHOTGUN = {'Frolovka', 'Shotgun Conversion Berdan No.2', 'TOZ-34', 'TOZ-123', 'IZh-43', 'MP-133', 'MP-153'}
 SNIPER = {'PE Sniper', 'PEM Sniper', 'M1D Garand', 'M24 SWS', 'M82A1M', 'SVD', 'PSL', 'M76'}
 LAUNCHERS = {'AT-4', 'Panzerfaust 30', 'Panzerfaust 30 Klein', 'RPG-7V', 'RPG-7D', 'Type 69'}

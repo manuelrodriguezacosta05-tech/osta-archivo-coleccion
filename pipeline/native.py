@@ -5,11 +5,12 @@ partida). Si la copia no existe en este PC, no se hace nada y las combinaciones
 nuevas quedan como duda. Port de collection-autosync/native.py.
 """
 import json
+import re
 import subprocess
 import time
 from pathlib import Path
 
-from config import NATIVE_RUNTIME, PIPE
+from config import NATIVE_RUNTIME, PIPE, game_manifest
 
 LUA = PIPE / 'native'
 
@@ -55,16 +56,48 @@ def _run(stage: Path, kind: str, expected, log):
         main.write_bytes(original)
 
 
-def resolve(stage: Path, items, classes, evaluations, log=print):
-    """Completa `classes` y `evaluations` in situ. Devuelve True si se ejecutó algo."""
+def refresh_runtime(log=print):
+    """Tras una actualización, copia la instalación nueva del juego al runtime aislado sin tocar su UE4SS."""
+    m = game_manifest()
+    hit = m and re.search(r'"installdir"\s+"([^"]+)"', m.read_text(encoding='utf-8', errors='replace'))
+    if not hit:
+        raise RuntimeError('no se encontró la instalación del juego')
+    game, root = m.parent / 'common' / hit.group(1), NATIVE_RUNTIME.parents[2]
+    log(f'Actualizando la copia aislada del juego desde {game}')
+    rc = subprocess.run(['robocopy', str(game), str(root), '/MIR', '/XD', 'ue4ss', '/XF', 'dwmapi.dll',
+                         '/R:2', '/W:2', '/NFL', '/NDL', '/NJH', '/NJS', '/NP'],
+                        capture_output=True, creationflags=subprocess.CREATE_NO_WINDOW).returncode
+    if rc >= 8:  # robocopy: 0-7 es éxito
+        raise RuntimeError(f'robocopy falló (código {rc})')
+
+
+def resolve(stage: Path, items, classes, evaluations, log=print, recheck=False):
+    """Completa `classes` y `evaluations` in situ. Devuelve True si se ejecutó algo.
+    recheck: tras una versión nueva del juego, vuelve a identificar todas las clases usadas y descarta
+    los montajes guardados de las que hayan cambiado de significado."""
     stage.mkdir(parents=True, exist_ok=True)
     ran = False
+    old = {}
+    if recheck:
+        used = {str(i) for r in items for i in [r['ID'], *r['AttachedParts']]}
+        old = {k: classes.pop(k) for k in list(classes) if k in used}
     ids = sorted({i for r in items for i in [r['ID'], *r['AttachedParts']] if str(i) not in classes})
     if ids:
         log(f'Comprobación nativa: {len(ids)} clases nuevas')
         (stage / 'ids.lua').write_text('return {' + ','.join(map(str, ids)) + '}', encoding='utf-8')
-        classes.update(_run(stage, 'classes', ids, log))
+        try:
+            classes.update(_run(stage, 'classes', ids, log))
+        except Exception:
+            classes.update(old)  # sin comprobación: se conserva el catálogo anterior
+            raise
         ran = True
+    changed = {k for k, c in old.items() if classes.get(k, {}).get('path') != c['path']}
+    for k, c in old.items():
+        classes.setdefault(k, c)
+    if changed:
+        log(f'Versión nueva: {len(changed)} clases cambiaron; se vuelven a comprobar sus montajes')
+        for key in [k for k in evaluations['results'] if changed & set(k.replace(':', ',').split(','))]:
+            del evaluations['results'][key]
     jobs = {}
     for r in items:
         c = classes.get(str(r['ID']))

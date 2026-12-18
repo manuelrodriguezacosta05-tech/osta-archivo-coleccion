@@ -1562,10 +1562,10 @@ M16A4 · AR-15 Carryhandle;missing;Estados Unidos;Armas y lanzadores;Afganistán
 M16A4 · TA31 Acog;incomplete;Estados Unidos;Armas y lanzadores;Afganistán;;Grip: A2 AR15 Pistol Grip
 M16A4 · Comp M2;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Grip: A2 AR15 Pistol Grip; Optic: Comp M2"
 M16A4 · Comp M4;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Grip: A2 AR15 Pistol Grip; Optic: Comp M4"
-M44 · M91/30 Bolt;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-693;
-M44 · M1891 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Bolt: M1891 Bolt
-M44 · M44 Stock;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-693;
-M44 · M38 Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Stock: M38 Stock
+M44 · M91/30 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M44; Stock: M44 Stock / M38 Stock"
+M44 · M1891 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M44; Stock: M44 Stock / M38 Stock; Bolt: M1891 Bolt"
+M44 · M44 Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M44; Stock: M44 Stock"
+M44 · M38 Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M44; Stock: M38 Stock"
 M4A1 · M4 RIS Handguard;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Grip: A2 AR15 Pistol Grip; Stock: M4 Stock / SOPMOD Stock BLK"
 M4A1 · M4 Polymer Handguard;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Grip: A2 AR15 Pistol Grip; Handguard: M4 Polymer Handguard; Stock: M4 Stock / SOPMOD Stock BLK"
 M4A1 · M4 M203 Handguard;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Grip: A2 AR15 Pistol Grip; Handguard: M4 M203 Handguard; Stock: M4 Stock / SOPMOD Stock BLK"

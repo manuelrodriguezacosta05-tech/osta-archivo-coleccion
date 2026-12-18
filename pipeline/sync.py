@@ -63,16 +63,18 @@ def read_saves(saves=SAVES, min_age=10, log=print):
     return items, hashes, dates
 
 
-def generate(items, dates, reason, base_inventory=None, base_raw=None, use_native=True, log=print, now=None):
+def generate(items, dates, reason, base_inventory=None, base_raw=None, use_native=True, log=print, now=None, recheck=False):
     """Devuelve (payload web, ficheros de datos a guardar)."""
     classes = load('classes.json')
     evaluations = load('assembly-evaluations.json')
     old = base_inventory if base_inventory is not None else load('inventory.json')['items']
     raw = {r['uid']: r for r in (base_raw if base_raw is not None else load('raw-items.json'))}
+    native_ok = False
     if use_native and native.available() and not game_running():
         stamp = datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%SZ')
         try:
-            native.resolve(WORK / 'native' / stamp, items, classes, evaluations, log=log)
+            native.resolve(WORK / 'native' / stamp, items, classes, evaluations, log=log, recheck=recheck)
+            native_ok = True
         except Exception as e:  # sin comprobación nativa: quedará como duda
             log(f'Aviso: la comprobación nativa falló ({e}); lo nuevo queda como duda.')
     rows, items, classes_all, doubts = build_inventory(items, classes, evaluations, old, raw,
@@ -82,6 +84,10 @@ def generate(items, dates, reason, base_inventory=None, base_raw=None, use_nativ
         p['refs'] = [r['ref'] for r in rows if r['name'] in p['names']]
     now = now or datetime.datetime.now().astimezone()
     meta = load('snapshot-meta.json')
+    if recheck and (native_ok or not native.available()):
+        # La versión nueva sólo se da por adoptada si sus clases se comprobaron (o no hay con qué comprobarlas).
+        meta['build'] = game_build()
+        log(f'Versión del juego {meta["build"]} adoptada.')
     meta.update(revision=now.strftime('%Y-%m-%d %H:%M') + ' · ' + reason,
                 snapshot_dates={k: v[:10] for k, v in dates.items()},
                 scope='Inventarios guardados de Estonia, Francia y Afganistán. Casa recomendada indica la propuesta de exposición; ubicación guardada indica dónde está el objeto.',

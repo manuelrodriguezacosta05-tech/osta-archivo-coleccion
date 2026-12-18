@@ -1502,5 +1502,21 @@
   "precision": "Orientativa",
   "source": "",
   "year": 1915
+ },
+ "BAR M1918A2": {
+  "date": "ca. 1938 · patrón M1918A2",
+  "date_note": "Nombre del juego desde la build 27512893; antes «BAR».",
+  "end": null,
+  "precision": "Familia",
+  "source": "bar",
+  "year": 1938
+ },
+ "Heer M35 Apfelgrün": {
+  "date": "1935 · casco base",
+  "date_note": "Fecha del casco M35; pintura, emblema o uso específico pueden ser posteriores.",
+  "end": 1935,
+  "precision": "Modelo base",
+  "source": "",
+  "year": 1935
  }
 }

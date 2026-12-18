@@ -72,36 +72,36 @@ class Lock:
         self.path.unlink(missing_ok=True)
 
 
-def build_alert(found, expected):
-    return {'tipo': 'Versión del juego', 'detalle': f'El juego se ha actualizado (build {found}; los datos se comprobaron con la '
-            f'build {expected}). La colección se muestra tal como estaba hasta revisar el catálogo nativo.'}
-
-
 def run_once(reason, do_sync, push, force, accept_build):
     if do_sync:
         align_with_remote()
     found, expected = sync.current_build_status()
     published = json.loads((DOCS / 'data.json').read_text(encoding='utf-8'))
-    if found and found != expected and not accept_build:
-        alert = build_alert(found, expected)
-        if published['meta'].get('alerts') != [alert]:
-            published['meta']['alerts'] = [alert]
-            sync.dump(DOCS / 'data.json', published, compact=True)
-            log('AVISO: ' + alert['detalle'])
-            return commit_and_push(f'Aviso: el juego cambió a la build {found}', push)
-        log('Build distinta pendiente de revisar; no se publica nada nuevo.')
-        return 'sin cambios'
+    # Una versión nueva del juego se adopta sola, sin congelar la web: con el juego cerrado se actualiza la
+    # copia aislada y se vuelven a identificar todas las piezas; lo que no cuadre queda como duda.
+    # Sólo hacia delante: si este PC aún tiene una versión anterior (Steam no actualizó), no se retrocede.
+    new_build = bool(found and expected and int(found) > int(expected))
+    if found and expected and int(found) < int(expected):
+        log(f'Este PC tiene la build {found}, anterior a la publicada ({expected}); actualiza Osta en Steam.')
+    if new_build:
+        log(f'El juego ha cambiado de la build {expected} a la {found}.')
+        if sync.native.available():
+            if sync.game_running():
+                log('Se adaptará a la versión nueva al cerrar el juego.')
+                return 'sin cambios'
+            sync.native.refresh_runtime(log=log)
+        force = True
     if accept_build and found and found != expected:
         meta = sync.load('snapshot-meta.json')
         meta['build'] = found
         sync.dump(DATA / 'snapshot-meta.json', meta)
-        log(f'Build {found} aceptada; lo que no cuadre quedará como duda.')
+        log(f'Build {found} aceptada a mano.')
     items, hashes, dates = sync.read_saves(log=log)
     previous_hashes = sync.load('save-hashes.json') if (DATA / 'save-hashes.json').exists() else {}
     if hashes == previous_hashes and not force:
         log(f'Sin cambios en los guardados ({reason}).')
         return 'sin cambios'
-    payload, files = sync.generate(items, dates, reason, log=log)
+    payload, files = sync.generate(items, dates, reason, log=log, recheck=new_build)
     if sync.publish_key(payload) == sync.publish_key(published) and not force:
         log(f'Los guardados cambiaron pero los datos de la colección son idénticos (hash {payload["meta"]["dataset_hash"]}); no se publica.')
         return 'sin cambios'
