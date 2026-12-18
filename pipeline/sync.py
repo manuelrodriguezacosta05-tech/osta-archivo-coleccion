@@ -95,7 +95,17 @@ def generate(items, dates, reason, base_inventory=None, base_raw=None, use_nativ
                 autosync={'trigger': 'Al abrir y al cerrar el juego', 'last_scan': now.isoformat(timespec='seconds')})
     files = {'inventory.json': {'items': rows}, 'raw-items.json': items, 'classes.json': classes,
              'assembly-evaluations.json': evaluations, 'photos.json': photos, 'snapshot-meta.json': meta}
-    payload = builder.build([dict(r) for r in rows], items, classes_all, load('universe.json'), photos, evaluations,
+    universe = load('universe.json')
+    # El catálogo completo del juego se vuelve a exportar una vez por versión (tarda unos minutos).
+    if native_ok and meta.get('build') and meta.get('catalogue_build') != meta['build']:
+        try:
+            universe = native.export_universe(WORK / 'native' / ('universe-' + meta['build']), log=log)
+            meta['catalogue_build'] = meta['build']
+            files['universe.json'] = universe
+            log(f'Catálogo del juego actualizado: {len(universe["items"])} objetos.')
+        except Exception as e:  # se reintenta en la próxima actualización
+            log(f'Aviso: no se pudo exportar el catálogo del juego ({e}); se conserva el anterior.')
+    payload = builder.build([dict(r) for r in rows], items, classes_all, universe, photos, evaluations,
                             load('plan-evaluations.json')['results'], load('plan-links.json'), meta)
     payload['meta']['doubts'] = doubts
     return payload, files
@@ -108,7 +118,7 @@ def publish_key(payload):
 
 def write_outputs(payload, files, hashes):
     for name, value in files.items():
-        dump(DATA / name, value)
+        dump(DATA / name, value, compact=name == 'universe.json')
     dump(DATA / 'save-hashes.json', hashes)
     dump(DOCS / 'data.json', payload, compact=True)
     builder.write_csv(payload, DOCS / 'objetivos-coleccion.csv')

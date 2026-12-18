@@ -10,7 +10,7 @@ import subprocess
 import time
 from pathlib import Path
 
-from config import NATIVE_RUNTIME, PIPE, game_manifest
+from config import NATIVE_RUNTIME, PIPE, RETOC, game_manifest
 
 LUA = PIPE / 'native'
 
@@ -25,7 +25,7 @@ def _run(stage: Path, kind: str, expected, log):
     original = main.read_bytes()
     (stage / (kind + '-main.before.lua')).write_bytes(original)
     source = (LUA / (kind + '.lua')).read_text(encoding='utf-8').replace('__BASE__', stage.as_posix() + '/')
-    out = stage / ('classes.json' if kind == 'classes' else 'evaluations.json')
+    out = stage / {'classes': 'classes.json', 'evaluate': 'evaluations.json', 'universe': 'universe.json'}[kind]
     proc = None
     try:
         main.write_text(source, encoding='utf-8')
@@ -33,10 +33,14 @@ def _run(stage: Path, kind: str, expected, log):
             proc = subprocess.Popen([str(NATIVE_RUNTIME / 'Osta-Win64-Shipping.exe'), '-nullrhi', '-nosound', '-unattended',
                                      '-windowed', '-ResX=640', '-ResY=360', '-UserDir=' + str(stage / 'native-profile')],
                                     cwd=NATIVE_RUNTIME, stdout=so, stderr=se, creationflags=subprocess.CREATE_NO_WINDOW)
-            deadline = time.monotonic() + 150
+            deadline = time.monotonic() + (900 if kind == 'universe' else 150)
             while time.monotonic() < deadline:
                 try:
                     v = json.loads(out.read_text(encoding='utf-8'))
+                    if kind == 'universe':
+                        if v['processed'] >= v['total']:
+                            return v
+                        continue
                     results = v if kind == 'classes' else v['results']
                     if all(str(k) in results for k in expected):
                         return v
@@ -120,3 +124,24 @@ def resolve(stage: Path, items, classes, evaluations, log=print, recheck=False):
             evaluations[k].update(checks[k])
         ran = True
     return ran
+
+
+def item_ids():
+    """Lista de objetos (/Game/Items) de la versión instalada, leída del índice de sus paquetes."""
+    utoc = NATIVE_RUNTIME.parents[2] / 'Osta/Content/Paks/Osta-Windows.utoc'
+    out = subprocess.run([str(RETOC), 'list', '--path', str(utoc)], capture_output=True, text=True,
+                         errors='replace', creationflags=subprocess.CREATE_NO_WINDOW, check=True).stdout
+    return sorted(set(re.findall(r'Osta/Content/Items/(\S+?)\.uasset', out)))
+
+
+def export_universe(stage: Path, log=print):
+    """Catálogo completo del juego (todos los objetos con sus piezas originales) desde la copia aislada."""
+    if not RETOC.exists():
+        raise RuntimeError(f'falta {RETOC}')
+    stage.mkdir(parents=True, exist_ok=True)
+    ids = item_ids()
+    if len(ids) < 500:  # salvaguarda: un índice raro no debe vaciar el catálogo
+        raise RuntimeError(f'sólo {len(ids)} objetos en el índice del juego')
+    log(f'Catálogo del juego: exportando {len(ids)} objetos')
+    (stage / 'catalogue.lua').write_text('return {\n' + ''.join(json.dumps(i) + ',\n' for i in ids) + '}\n', encoding='utf-8')
+    return _run(stage, 'universe', None, log)

@@ -24,6 +24,8 @@ HOMES = {
 # Opcional: si no existe, los montajes nuevos quedan como duda en vez de inventarse.
 NATIVE_RUNTIME = Path(os.environ.get('OSTA_NATIVE_RUNTIME') or
                       Path.home() / 'Documents/Codex/2026-08-15/iy/work/original-runtime/Osta/Binaries/Win64')
+# Lector de paquetes IoStore (retoc) para listar los objetos de una versión nueva del juego.
+RETOC = Path(os.environ.get('OSTA_RETOC') or Path.home() / 'Documents/Codex/2026-08-15/iy/work/tools/retoc/retoc.exe')
 
 
 def game_running():
