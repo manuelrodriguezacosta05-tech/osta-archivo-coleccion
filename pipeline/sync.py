@@ -6,6 +6,7 @@ import re
 import time
 
 import build as builder
+import guide
 import native
 from config import DATA, DOCS, HOMES, SAVES, WORK, game_build, game_running
 from inventory import build_inventory
@@ -122,6 +123,7 @@ def write_outputs(payload, files, hashes):
     dump(DATA / 'save-hashes.json', hashes)
     dump(DOCS / 'data.json', payload, compact=True)
     builder.write_csv(payload, DOCS / 'objetivos-coleccion.csv')
+    guide.write(payload, load('universe.json'))  # la pestaña Guía del menú del juego
     stamp_assets()
 
 
