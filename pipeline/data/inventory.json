@@ -36492,14 +36492,42 @@
       "health_label": "En buen estado"
     },
     {
-      "year": 1915,
-      "end": 1930,
-      "date": "ca. 1915-1930",
-      "precision": "Aproximada",
-      "date_note": "Conversión civil; la acción militar de origen puede ser anterior.",
+      "year": 1930,
+      "end": 1948,
+      "date": "ca. 1930-1948 · posguerra probable",
+      "precision": "Patrón probable por fotografía; no fecha de fabricación",
+      "date_note": "La mira delantera anular es del Mosin 1891/30, así que esta configuración es posterior a 1930; antes figuraba como ca. 1915-1930. Sin cargador saliente, con culata corta sin abrazadera y cerrojo aparentemente acodado, se parece a la R-32 de Tula (1945-1948).",
       "source": "",
-      "source_title": "",
-      "source_url": "",
+      "source_title": "Gunsa · escopeta R-32 de Tula sobre Mosin",
+      "source_url": "http://gunsa.ru/gladkostvolnyj-potomok-trexlinejki.html",
+      "identification": "Frolovka monotiro sobre Mosin 1891/30; configuración próxima a la R-32 (TOZ-32)",
+      "historical_origin": "URSS · conversión civil; fabricación del ejemplar sin confirmar",
+      "date_basis": "Desde el patrón Mosin 1891/30 hasta el final de la producción de la R-32 en Tula (1945-1948)",
+      "historical_status": "Frolovka confirmada por nombre y fotografía; variante R-32 solo probable",
+      "confirmed_details": "Escopeta de cerrojo sobre acción Mosin, sin cargador saliente, guardamanos corto sin abrazadera, cañón en gran parte descubierto, alza fija con muesca y mira delantera anular.",
+      "uncertain_details": "La R-32 del museo de Tula lleva mira cilíndrica y culata de nueva factura; esta conserva mira anular y ojales de portafusil militares, así que no es una R-32 exacta. Calibre, fábrica y marcajes no se ven.",
+      "historical_sources": [
+        {
+          "title": "Gunsa · escopeta R-32 de Tula sobre Mosin",
+          "url": "http://gunsa.ru/gladkostvolnyj-potomok-trexlinejki.html"
+        },
+        {
+          "title": "Wikipedia (ruso) · Frolovka",
+          "url": "https://ru.wikipedia.org/wiki/%D0%A4%D1%80%D0%BE%D0%BB%D0%BE%D0%B2%D0%BA%D0%B0_(%D1%80%D1%83%D0%B6%D1%8C%D1%91)"
+        },
+        {
+          "title": "Y. Maksimov · Frolovka, el arma olvidada",
+          "url": "https://maksimov.su/oruzie-i-boepripasi/gladkostvolnoe-oruzie/gladkostvolnoe-oruzie-sssr-i-rossii/45-frolovka-zabytoe-orujie.html"
+        }
+      ],
+      "photo_review": "Cuatro fotografías: ambos perfiles, receptor y mira, y expositor. Suficientes para retrasar la fecha; los marcajes del receptor confirmarían la fábrica y el año.",
+      "photo_representative_ref": "EE-669",
+      "photo_numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
       "ref": "EE-669",
       "name": "Frolovka",
       "class": "BlueprintGeneratedClass /Game/Items/Receivers/Mosins/Frolovka.Frolovka_C",
@@ -36527,20 +36555,48 @@
       "family": "Frolovka",
       "piece_type": "Escopeta",
       "display_role": "Exponer",
-      "era": "Primera Guerra Mundial / 1914-1918",
-      "classification_basis": "Modelo identificado en el juego",
+      "era": "Entreguerras / 1919-1938",
+      "classification_basis": "Nombre del juego + cuatro fotografías del usuario + comparación con la R-32 documentada",
       "health_group": "good",
       "health_label": "En buen estado"
     },
     {
-      "year": 1915,
-      "end": 1930,
-      "date": "ca. 1915-1930",
-      "precision": "Aproximada",
-      "date_note": "Conversión civil; la acción militar de origen puede ser anterior.",
+      "year": 1930,
+      "end": 1948,
+      "date": "ca. 1930-1948 · posguerra probable",
+      "precision": "Patrón probable por fotografía; no fecha de fabricación",
+      "date_note": "La mira delantera anular es del Mosin 1891/30, así que esta configuración es posterior a 1930; antes figuraba como ca. 1915-1930. Sin cargador saliente, con culata corta sin abrazadera y cerrojo aparentemente acodado, se parece a la R-32 de Tula (1945-1948).",
       "source": "",
-      "source_title": "",
-      "source_url": "",
+      "source_title": "Gunsa · escopeta R-32 de Tula sobre Mosin",
+      "source_url": "http://gunsa.ru/gladkostvolnyj-potomok-trexlinejki.html",
+      "identification": "Frolovka monotiro sobre Mosin 1891/30; configuración próxima a la R-32 (TOZ-32)",
+      "historical_origin": "URSS · conversión civil; fabricación del ejemplar sin confirmar",
+      "date_basis": "Desde el patrón Mosin 1891/30 hasta el final de la producción de la R-32 en Tula (1945-1948)",
+      "historical_status": "Frolovka confirmada por nombre y fotografía; variante R-32 solo probable",
+      "confirmed_details": "Escopeta de cerrojo sobre acción Mosin, sin cargador saliente, guardamanos corto sin abrazadera, cañón en gran parte descubierto, alza fija con muesca y mira delantera anular.",
+      "uncertain_details": "La R-32 del museo de Tula lleva mira cilíndrica y culata de nueva factura; esta conserva mira anular y ojales de portafusil militares, así que no es una R-32 exacta. Calibre, fábrica y marcajes no se ven.",
+      "historical_sources": [
+        {
+          "title": "Gunsa · escopeta R-32 de Tula sobre Mosin",
+          "url": "http://gunsa.ru/gladkostvolnyj-potomok-trexlinejki.html"
+        },
+        {
+          "title": "Wikipedia (ruso) · Frolovka",
+          "url": "https://ru.wikipedia.org/wiki/%D0%A4%D1%80%D0%BE%D0%BB%D0%BE%D0%B2%D0%BA%D0%B0_(%D1%80%D1%83%D0%B6%D1%8C%D1%91)"
+        },
+        {
+          "title": "Y. Maksimov · Frolovka, el arma olvidada",
+          "url": "https://maksimov.su/oruzie-i-boepripasi/gladkostvolnoe-oruzie/gladkostvolnoe-oruzie-sssr-i-rossii/45-frolovka-zabytoe-orujie.html"
+        }
+      ],
+      "photo_review": "Cuatro fotografías: ambos perfiles, receptor y mira, y expositor. Suficientes para retrasar la fecha; los marcajes del receptor confirmarían la fábrica y el año.",
+      "photo_representative_ref": "EE-669",
+      "photo_numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
       "ref": "EE-670",
       "name": "Frolovka",
       "class": "BlueprintGeneratedClass /Game/Items/Receivers/Mosins/Frolovka.Frolovka_C",
@@ -36568,20 +36624,48 @@
       "family": "Frolovka",
       "piece_type": "Escopeta",
       "display_role": "Proyecto · faltan piezas",
-      "era": "Primera Guerra Mundial / 1914-1918",
-      "classification_basis": "Modelo identificado en el juego",
+      "era": "Entreguerras / 1919-1938",
+      "classification_basis": "Nombre del juego + cuatro fotografías del usuario + comparación con la R-32 documentada",
       "health_group": "incomplete",
       "health_label": "Incompletos"
     },
     {
-      "year": 1915,
-      "end": 1930,
-      "date": "ca. 1915-1930",
-      "precision": "Aproximada",
-      "date_note": "Conversión civil; la acción militar de origen puede ser anterior.",
+      "year": 1930,
+      "end": 1948,
+      "date": "ca. 1930-1948 · posguerra probable",
+      "precision": "Patrón probable por fotografía; no fecha de fabricación",
+      "date_note": "La mira delantera anular es del Mosin 1891/30, así que esta configuración es posterior a 1930; antes figuraba como ca. 1915-1930. Sin cargador saliente, con culata corta sin abrazadera y cerrojo aparentemente acodado, se parece a la R-32 de Tula (1945-1948).",
       "source": "",
-      "source_title": "",
-      "source_url": "",
+      "source_title": "Gunsa · escopeta R-32 de Tula sobre Mosin",
+      "source_url": "http://gunsa.ru/gladkostvolnyj-potomok-trexlinejki.html",
+      "identification": "Frolovka monotiro sobre Mosin 1891/30; configuración próxima a la R-32 (TOZ-32)",
+      "historical_origin": "URSS · conversión civil; fabricación del ejemplar sin confirmar",
+      "date_basis": "Desde el patrón Mosin 1891/30 hasta el final de la producción de la R-32 en Tula (1945-1948)",
+      "historical_status": "Frolovka confirmada por nombre y fotografía; variante R-32 solo probable",
+      "confirmed_details": "Escopeta de cerrojo sobre acción Mosin, sin cargador saliente, guardamanos corto sin abrazadera, cañón en gran parte descubierto, alza fija con muesca y mira delantera anular.",
+      "uncertain_details": "La R-32 del museo de Tula lleva mira cilíndrica y culata de nueva factura; esta conserva mira anular y ojales de portafusil militares, así que no es una R-32 exacta. Calibre, fábrica y marcajes no se ven.",
+      "historical_sources": [
+        {
+          "title": "Gunsa · escopeta R-32 de Tula sobre Mosin",
+          "url": "http://gunsa.ru/gladkostvolnyj-potomok-trexlinejki.html"
+        },
+        {
+          "title": "Wikipedia (ruso) · Frolovka",
+          "url": "https://ru.wikipedia.org/wiki/%D0%A4%D1%80%D0%BE%D0%BB%D0%BE%D0%B2%D0%BA%D0%B0_(%D1%80%D1%83%D0%B6%D1%8C%D1%91)"
+        },
+        {
+          "title": "Y. Maksimov · Frolovka, el arma olvidada",
+          "url": "https://maksimov.su/oruzie-i-boepripasi/gladkostvolnoe-oruzie/gladkostvolnoe-oruzie-sssr-i-rossii/45-frolovka-zabytoe-orujie.html"
+        }
+      ],
+      "photo_review": "Cuatro fotografías: ambos perfiles, receptor y mira, y expositor. Suficientes para retrasar la fecha; los marcajes del receptor confirmarían la fábrica y el año.",
+      "photo_representative_ref": "EE-669",
+      "photo_numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
       "ref": "EE-671",
       "name": "Frolovka",
       "class": "BlueprintGeneratedClass /Game/Items/Receivers/Mosins/Frolovka.Frolovka_C",
@@ -36609,20 +36693,48 @@
       "family": "Frolovka",
       "piece_type": "Escopeta",
       "display_role": "Proyecto · faltan piezas",
-      "era": "Primera Guerra Mundial / 1914-1918",
-      "classification_basis": "Modelo identificado en el juego",
+      "era": "Entreguerras / 1919-1938",
+      "classification_basis": "Nombre del juego + cuatro fotografías del usuario + comparación con la R-32 documentada",
       "health_group": "incomplete",
       "health_label": "Incompletos"
     },
     {
-      "year": 1915,
-      "end": 1930,
-      "date": "ca. 1915-1930",
-      "precision": "Aproximada",
-      "date_note": "Conversión civil; la acción militar de origen puede ser anterior.",
+      "year": 1930,
+      "end": 1948,
+      "date": "ca. 1930-1948 · posguerra probable",
+      "precision": "Patrón probable por fotografía; no fecha de fabricación",
+      "date_note": "La mira delantera anular es del Mosin 1891/30, así que esta configuración es posterior a 1930; antes figuraba como ca. 1915-1930. Sin cargador saliente, con culata corta sin abrazadera y cerrojo aparentemente acodado, se parece a la R-32 de Tula (1945-1948).",
       "source": "",
-      "source_title": "",
-      "source_url": "",
+      "source_title": "Gunsa · escopeta R-32 de Tula sobre Mosin",
+      "source_url": "http://gunsa.ru/gladkostvolnyj-potomok-trexlinejki.html",
+      "identification": "Frolovka monotiro sobre Mosin 1891/30; configuración próxima a la R-32 (TOZ-32)",
+      "historical_origin": "URSS · conversión civil; fabricación del ejemplar sin confirmar",
+      "date_basis": "Desde el patrón Mosin 1891/30 hasta el final de la producción de la R-32 en Tula (1945-1948)",
+      "historical_status": "Frolovka confirmada por nombre y fotografía; variante R-32 solo probable",
+      "confirmed_details": "Escopeta de cerrojo sobre acción Mosin, sin cargador saliente, guardamanos corto sin abrazadera, cañón en gran parte descubierto, alza fija con muesca y mira delantera anular.",
+      "uncertain_details": "La R-32 del museo de Tula lleva mira cilíndrica y culata de nueva factura; esta conserva mira anular y ojales de portafusil militares, así que no es una R-32 exacta. Calibre, fábrica y marcajes no se ven.",
+      "historical_sources": [
+        {
+          "title": "Gunsa · escopeta R-32 de Tula sobre Mosin",
+          "url": "http://gunsa.ru/gladkostvolnyj-potomok-trexlinejki.html"
+        },
+        {
+          "title": "Wikipedia (ruso) · Frolovka",
+          "url": "https://ru.wikipedia.org/wiki/%D0%A4%D1%80%D0%BE%D0%BB%D0%BE%D0%B2%D0%BA%D0%B0_(%D1%80%D1%83%D0%B6%D1%8C%D1%91)"
+        },
+        {
+          "title": "Y. Maksimov · Frolovka, el arma olvidada",
+          "url": "https://maksimov.su/oruzie-i-boepripasi/gladkostvolnoe-oruzie/gladkostvolnoe-oruzie-sssr-i-rossii/45-frolovka-zabytoe-orujie.html"
+        }
+      ],
+      "photo_review": "Cuatro fotografías: ambos perfiles, receptor y mira, y expositor. Suficientes para retrasar la fecha; los marcajes del receptor confirmarían la fábrica y el año.",
+      "photo_representative_ref": "EE-669",
+      "photo_numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
       "ref": "EE-674",
       "name": "Frolovka",
       "class": "BlueprintGeneratedClass /Game/Items/Receivers/Mosins/Frolovka.Frolovka_C",
@@ -36650,20 +36762,48 @@
       "family": "Frolovka",
       "piece_type": "Escopeta",
       "display_role": "Proyecto · faltan piezas",
-      "era": "Primera Guerra Mundial / 1914-1918",
-      "classification_basis": "Modelo identificado en el juego",
+      "era": "Entreguerras / 1919-1938",
+      "classification_basis": "Nombre del juego + cuatro fotografías del usuario + comparación con la R-32 documentada",
       "health_group": "incomplete",
       "health_label": "Incompletos"
     },
     {
-      "year": 1915,
-      "end": 1930,
-      "date": "ca. 1915-1930",
-      "precision": "Aproximada",
-      "date_note": "Conversión civil; la acción militar de origen puede ser anterior.",
+      "year": 1930,
+      "end": 1948,
+      "date": "ca. 1930-1948 · posguerra probable",
+      "precision": "Patrón probable por fotografía; no fecha de fabricación",
+      "date_note": "La mira delantera anular es del Mosin 1891/30, así que esta configuración es posterior a 1930; antes figuraba como ca. 1915-1930. Sin cargador saliente, con culata corta sin abrazadera y cerrojo aparentemente acodado, se parece a la R-32 de Tula (1945-1948).",
       "source": "",
-      "source_title": "",
-      "source_url": "",
+      "source_title": "Gunsa · escopeta R-32 de Tula sobre Mosin",
+      "source_url": "http://gunsa.ru/gladkostvolnyj-potomok-trexlinejki.html",
+      "identification": "Frolovka monotiro sobre Mosin 1891/30; configuración próxima a la R-32 (TOZ-32)",
+      "historical_origin": "URSS · conversión civil; fabricación del ejemplar sin confirmar",
+      "date_basis": "Desde el patrón Mosin 1891/30 hasta el final de la producción de la R-32 en Tula (1945-1948)",
+      "historical_status": "Frolovka confirmada por nombre y fotografía; variante R-32 solo probable",
+      "confirmed_details": "Escopeta de cerrojo sobre acción Mosin, sin cargador saliente, guardamanos corto sin abrazadera, cañón en gran parte descubierto, alza fija con muesca y mira delantera anular.",
+      "uncertain_details": "La R-32 del museo de Tula lleva mira cilíndrica y culata de nueva factura; esta conserva mira anular y ojales de portafusil militares, así que no es una R-32 exacta. Calibre, fábrica y marcajes no se ven.",
+      "historical_sources": [
+        {
+          "title": "Gunsa · escopeta R-32 de Tula sobre Mosin",
+          "url": "http://gunsa.ru/gladkostvolnyj-potomok-trexlinejki.html"
+        },
+        {
+          "title": "Wikipedia (ruso) · Frolovka",
+          "url": "https://ru.wikipedia.org/wiki/%D0%A4%D1%80%D0%BE%D0%BB%D0%BE%D0%B2%D0%BA%D0%B0_(%D1%80%D1%83%D0%B6%D1%8C%D1%91)"
+        },
+        {
+          "title": "Y. Maksimov · Frolovka, el arma olvidada",
+          "url": "https://maksimov.su/oruzie-i-boepripasi/gladkostvolnoe-oruzie/gladkostvolnoe-oruzie-sssr-i-rossii/45-frolovka-zabytoe-orujie.html"
+        }
+      ],
+      "photo_review": "Cuatro fotografías: ambos perfiles, receptor y mira, y expositor. Suficientes para retrasar la fecha; los marcajes del receptor confirmarían la fábrica y el año.",
+      "photo_representative_ref": "EE-669",
+      "photo_numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
       "ref": "EE-675",
       "name": "Frolovka",
       "class": "BlueprintGeneratedClass /Game/Items/Receivers/Mosins/Frolovka.Frolovka_C",
@@ -36691,20 +36831,48 @@
       "family": "Frolovka",
       "piece_type": "Escopeta",
       "display_role": "Proyecto · faltan piezas",
-      "era": "Primera Guerra Mundial / 1914-1918",
-      "classification_basis": "Modelo identificado en el juego",
+      "era": "Entreguerras / 1919-1938",
+      "classification_basis": "Nombre del juego + cuatro fotografías del usuario + comparación con la R-32 documentada",
       "health_group": "incomplete",
       "health_label": "Incompletos"
     },
     {
-      "year": 1915,
-      "end": 1930,
-      "date": "ca. 1915-1930",
-      "precision": "Aproximada",
-      "date_note": "Conversión civil; la acción militar de origen puede ser anterior.",
+      "year": 1930,
+      "end": 1948,
+      "date": "ca. 1930-1948 · posguerra probable",
+      "precision": "Patrón probable por fotografía; no fecha de fabricación",
+      "date_note": "La mira delantera anular es del Mosin 1891/30, así que esta configuración es posterior a 1930; antes figuraba como ca. 1915-1930. Sin cargador saliente, con culata corta sin abrazadera y cerrojo aparentemente acodado, se parece a la R-32 de Tula (1945-1948).",
       "source": "",
-      "source_title": "",
-      "source_url": "",
+      "source_title": "Gunsa · escopeta R-32 de Tula sobre Mosin",
+      "source_url": "http://gunsa.ru/gladkostvolnyj-potomok-trexlinejki.html",
+      "identification": "Frolovka monotiro sobre Mosin 1891/30; configuración próxima a la R-32 (TOZ-32)",
+      "historical_origin": "URSS · conversión civil; fabricación del ejemplar sin confirmar",
+      "date_basis": "Desde el patrón Mosin 1891/30 hasta el final de la producción de la R-32 en Tula (1945-1948)",
+      "historical_status": "Frolovka confirmada por nombre y fotografía; variante R-32 solo probable",
+      "confirmed_details": "Escopeta de cerrojo sobre acción Mosin, sin cargador saliente, guardamanos corto sin abrazadera, cañón en gran parte descubierto, alza fija con muesca y mira delantera anular.",
+      "uncertain_details": "La R-32 del museo de Tula lleva mira cilíndrica y culata de nueva factura; esta conserva mira anular y ojales de portafusil militares, así que no es una R-32 exacta. Calibre, fábrica y marcajes no se ven.",
+      "historical_sources": [
+        {
+          "title": "Gunsa · escopeta R-32 de Tula sobre Mosin",
+          "url": "http://gunsa.ru/gladkostvolnyj-potomok-trexlinejki.html"
+        },
+        {
+          "title": "Wikipedia (ruso) · Frolovka",
+          "url": "https://ru.wikipedia.org/wiki/%D0%A4%D1%80%D0%BE%D0%BB%D0%BE%D0%B2%D0%BA%D0%B0_(%D1%80%D1%83%D0%B6%D1%8C%D1%91)"
+        },
+        {
+          "title": "Y. Maksimov · Frolovka, el arma olvidada",
+          "url": "https://maksimov.su/oruzie-i-boepripasi/gladkostvolnoe-oruzie/gladkostvolnoe-oruzie-sssr-i-rossii/45-frolovka-zabytoe-orujie.html"
+        }
+      ],
+      "photo_review": "Cuatro fotografías: ambos perfiles, receptor y mira, y expositor. Suficientes para retrasar la fecha; los marcajes del receptor confirmarían la fábrica y el año.",
+      "photo_representative_ref": "EE-669",
+      "photo_numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
       "ref": "EE-676",
       "name": "Frolovka",
       "class": "BlueprintGeneratedClass /Game/Items/Receivers/Mosins/Frolovka.Frolovka_C",
@@ -36732,20 +36900,48 @@
       "family": "Frolovka",
       "piece_type": "Escopeta",
       "display_role": "Proyecto · faltan piezas",
-      "era": "Primera Guerra Mundial / 1914-1918",
-      "classification_basis": "Modelo identificado en el juego",
+      "era": "Entreguerras / 1919-1938",
+      "classification_basis": "Nombre del juego + cuatro fotografías del usuario + comparación con la R-32 documentada",
       "health_group": "incomplete",
       "health_label": "Incompletos"
     },
     {
-      "year": 1915,
-      "end": 1930,
-      "date": "ca. 1915-1930",
-      "precision": "Aproximada",
-      "date_note": "Conversión civil; la acción militar de origen puede ser anterior.",
+      "year": 1930,
+      "end": 1948,
+      "date": "ca. 1930-1948 · posguerra probable",
+      "precision": "Patrón probable por fotografía; no fecha de fabricación",
+      "date_note": "La mira delantera anular es del Mosin 1891/30, así que esta configuración es posterior a 1930; antes figuraba como ca. 1915-1930. Sin cargador saliente, con culata corta sin abrazadera y cerrojo aparentemente acodado, se parece a la R-32 de Tula (1945-1948).",
       "source": "",
-      "source_title": "",
-      "source_url": "",
+      "source_title": "Gunsa · escopeta R-32 de Tula sobre Mosin",
+      "source_url": "http://gunsa.ru/gladkostvolnyj-potomok-trexlinejki.html",
+      "identification": "Frolovka monotiro sobre Mosin 1891/30; configuración próxima a la R-32 (TOZ-32)",
+      "historical_origin": "URSS · conversión civil; fabricación del ejemplar sin confirmar",
+      "date_basis": "Desde el patrón Mosin 1891/30 hasta el final de la producción de la R-32 en Tula (1945-1948)",
+      "historical_status": "Frolovka confirmada por nombre y fotografía; variante R-32 solo probable",
+      "confirmed_details": "Escopeta de cerrojo sobre acción Mosin, sin cargador saliente, guardamanos corto sin abrazadera, cañón en gran parte descubierto, alza fija con muesca y mira delantera anular.",
+      "uncertain_details": "La R-32 del museo de Tula lleva mira cilíndrica y culata de nueva factura; esta conserva mira anular y ojales de portafusil militares, así que no es una R-32 exacta. Calibre, fábrica y marcajes no se ven.",
+      "historical_sources": [
+        {
+          "title": "Gunsa · escopeta R-32 de Tula sobre Mosin",
+          "url": "http://gunsa.ru/gladkostvolnyj-potomok-trexlinejki.html"
+        },
+        {
+          "title": "Wikipedia (ruso) · Frolovka",
+          "url": "https://ru.wikipedia.org/wiki/%D0%A4%D1%80%D0%BE%D0%BB%D0%BE%D0%B2%D0%BA%D0%B0_(%D1%80%D1%83%D0%B6%D1%8C%D1%91)"
+        },
+        {
+          "title": "Y. Maksimov · Frolovka, el arma olvidada",
+          "url": "https://maksimov.su/oruzie-i-boepripasi/gladkostvolnoe-oruzie/gladkostvolnoe-oruzie-sssr-i-rossii/45-frolovka-zabytoe-orujie.html"
+        }
+      ],
+      "photo_review": "Cuatro fotografías: ambos perfiles, receptor y mira, y expositor. Suficientes para retrasar la fecha; los marcajes del receptor confirmarían la fábrica y el año.",
+      "photo_representative_ref": "EE-669",
+      "photo_numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
       "ref": "EE-1267",
       "name": "Frolovka",
       "class": "BlueprintGeneratedClass /Game/Items/Receivers/Mosins/Frolovka.Frolovka_C",
@@ -36773,8 +36969,8 @@
       "family": "Frolovka",
       "piece_type": "Escopeta",
       "display_role": "Proyecto · faltan piezas",
-      "era": "Primera Guerra Mundial / 1914-1918",
-      "classification_basis": "Modelo identificado en el juego",
+      "era": "Entreguerras / 1919-1938",
+      "classification_basis": "Nombre del juego + cuatro fotografías del usuario + comparación con la R-32 documentada",
       "health_group": "incomplete",
       "health_label": "Incompletos"
     },

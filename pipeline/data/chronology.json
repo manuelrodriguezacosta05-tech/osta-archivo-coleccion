@@ -216,12 +216,12 @@
   "year": 1926
  },
  "Frolovka": {
-  "date": "ca. 1915-1930",
-  "date_note": "Conversión civil; la acción militar de origen puede ser anterior.",
-  "end": 1930,
+  "date": "ca. 1930-1948 · posguerra probable",
+  "date_note": "La mira delantera anular es del Mosin 1891/30, así que esta configuración es posterior a 1930; antes figuraba como ca. 1915-1930. Sin cargador saliente, con culata corta sin abrazadera y cerrojo aparentemente acodado, se parece a la R-32 de Tula (1945-1948).",
+  "end": 1948,
   "precision": "Aproximada",
-  "source": "",
-  "year": 1915
+  "source": "http://gunsa.ru/gladkostvolnyj-potomok-trexlinejki.html",
+  "year": 1930
  },
  "G3A3": {
   "date": "ca. 1964",
