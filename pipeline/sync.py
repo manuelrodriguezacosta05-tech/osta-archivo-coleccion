@@ -8,6 +8,7 @@ import time
 import build as builder
 import guide
 import native
+import series
 from config import DATA, DOCS, HOMES, SAVES, WORK, game_build, game_running
 from inventory import build_inventory
 from read_save import parse_items
@@ -109,6 +110,7 @@ def generate(items, dates, reason, base_inventory=None, base_raw=None, use_nativ
     payload = builder.build([dict(r) for r in rows], items, classes_all, universe, photos, evaluations,
                             load('plan-evaluations.json')['results'], load('plan-links.json'), meta)
     payload['meta']['doubts'] = doubts
+    payload['series'] = series.build(payload['catalogue'])
     return payload, files
 
 

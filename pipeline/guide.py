@@ -5,6 +5,7 @@ El mod sólo muestra texto; todo se decide aquí. Se comprueba solo:  python -X 
 import collections
 import json
 
+import series
 from config import DATA, DOCS
 
 FILE = 'guia-juego.lua'
@@ -70,6 +71,25 @@ def shopping(rows, universe):
         for p in paths:
             need[p][f"{r['name']} ({r['origin']})", left[r['ref']] - 1] += 1
     return {p: [[name, rest, n] for (name, rest), n in sorted(v.items(), key=lambda x: (x[0][1], -x[1], x[0][0]))] for p, v in need.items()}
+
+
+def sets(s):
+    """Las series para el juego: la lista, en qué serie está cada objeto, las medallas y el rango."""
+    rows, where = [], {}
+    for x in sorted(s['sets'], key=lambda x: (x['to_next'] == 0, x['to_next'], x['title'].casefold())):  # la medalla más cercana, primero
+        count = f"{x['title']} · {x['good']} de {x['total']}"
+        repair = [m['name'] for m in x['models'] if m['state'] == 'repair']
+        lack = [m['name'] for m in x['models'] if m['state'] == 'missing']
+        text = [f"{x['to_next']} más para {series.MEDALS[next(n for n in (1, 2, 3) if series.level(x['good'] + x['to_next'], x['total']) == n)].lower()}"] if x['to_next'] else ['Serie completa']
+        text += ['Por arreglar: ' + some(repair, 2)] if repair else []
+        text += ['Te falta: ' + some(lack, 3)] if lack else []
+        rows.append([series.MEDALS[x['medal']], count, '. '.join(text)])
+        for m in x['models']:
+            if m['state'] != 'good':
+                where.setdefault(m['id'], count)
+    later = s['next']
+    return {'series': rows, 'enserie': where, 'medallas': {x['title']: x['medal'] for x in s['sets']},
+            'rango': [s['level'], s['rank'], s['points'], f"{plural(later['points'] - s['points'], 'punto', 'puntos')} para {later['rank']}" if later else 'Rango máximo']}
 
 
 def spawnable(universe):
@@ -175,7 +195,7 @@ def build(payload, universe):
     for path, item in items.items():
         own = by_path.get(path, [])
         item += [len(own) + mounted_path[path], sum(r['health_group'] == 'good' for r in own), int(path not in everyday)]
-    return {'rev': payload['meta']['revision'], 'objetos': spawnable(universe), 'mapas': universe.get('maps', []), 'comprar': shopping(rows, universe), 'items': items, 'piezas': dict(parts), **lists}
+    return {'rev': payload['meta']['revision'], 'objetos': spawnable(universe), 'mapas': universe.get('maps', []), 'comprar': shopping(rows, universe), 'items': items, 'piezas': dict(parts), **lists, **sets(payload['series'])}
 
 
 def write(payload, universe, path=DATA / FILE):
@@ -200,6 +220,7 @@ if __name__ == '__main__':
     mag = {**gun('m', ''), 'class': 'X /C'}
     assert shopping([gun('1', 'Cargador'), gun('2', 'Cargador; Culata'), mag], u) == {'/K': [['2 (Estonia)', 1, 1]], '/C': [['2 (Estonia)', 1, 1]]}
     assert shopping([gun('1', 'Cargador')], u) == {'/C': [['1 (Estonia)', 0, 1]]}
+    assert len(g['series']) == len(g['medallas']) == len(series.SERIES) and g['rango'][2] == sum(g['medallas'].values())
     print({k: len(v) for k, v in g.items() if k != 'rev'}, (DATA / FILE).stat().st_size, 'bytes')
     for k in ('montar', 'falta', 'mover'):
         print(k, dict(collections.Counter(x[0] for x in g[k])), g[k][:3], g[k][-2:])

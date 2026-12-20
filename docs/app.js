@@ -6,7 +6,7 @@ const N = s => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerC
 const num = n => Number(n || 0).toLocaleString('es-ES');
 const cmp = (a, b) => String(a ?? '').localeCompare(String(b ?? ''), 'es', {numeric: true});
 
-const VIEWS = {overview: 'Vista general', collection: 'Mi colección', buildable: 'Puedes montar', missing: 'Me falta',
+const VIEWS = {overview: 'Vista general', collection: 'Mi colección', buildable: 'Puedes montar', missing: 'Me falta', series: 'Series y medallas',
   catalogue: 'Catálogo del juego', workshop: 'Pendientes', photos: 'Fotos y dudas', updates: 'Datos y actualizaciones'};
 const STATES = {complete: 'Ya completo', buildable: 'Puedes montarlo', repair: 'Pendiente de reparar', incomplete: 'Incompleto', missing: 'Por conseguir'};
 const STATE_TAG = {complete: '', buildable: 'blue', repair: 'red', incomplete: 'amber', missing: 'gray'};
@@ -72,7 +72,7 @@ const originals = () => D.variants.filter(v => v.original_option !== false);
 function buildableCount() { return originals().filter(v => v.state === 'buildable').length; }
 function navCounts() {
   return {good: D.meta.good_count, buildable: buildableCount(), missing: originals().filter(v => v.state !== 'complete').length,
-    catalogue: D.meta.catalogue_count, workshop: D.meta.repair_count + D.meta.incomplete_count, doubts: D.meta.photos_pending + doubts().length};
+    series: D.series.sets.filter(s => s.medal).length, catalogue: D.meta.catalogue_count, workshop: D.meta.repair_count + D.meta.incomplete_count, doubts: D.meta.photos_pending + doubts().length};
 }
 
 function render() {
@@ -84,7 +84,7 @@ function render() {
   const c = navCounts(), max = Math.max(D.meta.inventory_count, ...Object.values(c));
   for (const [k, n] of Object.entries(c)) { $('nav-' + k).textContent = num(n); $('ext-' + k).style.setProperty('--w', (100 * n / max).toFixed(2) + '%'); }
   $('alerts').innerHTML = (D.meta.alerts || []).map(a => '<div class="callout alert"><b>' + E(a.tipo) + '.</b> ' + E(a.detalle) + '</div>').join('');
-  if (view === 'overview') renderOverview(); else if (view === 'photos') renderPhotos(); else if (view === 'updates') renderUpdates(); else renderList();
+  if (view === 'overview') renderOverview(); else if (view === 'photos') renderPhotos(); else if (view === 'updates') renderUpdates(); else if (view === 'series') renderSeries(); else renderList();
 }
 
 /* ---------- Vista general: el plano de las tres casas ---------- */
@@ -313,6 +313,33 @@ function openDetail(kind, key) {
   $('detail-dialog').scrollTop = 0;
 }
 
+/* ---------- Series: la vitrina de medallas ---------- */
+const MEDALS = [['', 'Sin medalla'], ['bronze', 'Bronce'], ['silver', 'Plata'], ['gold', 'Oro']];
+const SET_STATE = {good: ['En buen estado', 'complete'], repair: ['La tienes, falta arreglarla o completarla', 'incomplete'], missing: ['No la tienes', 'missing']};
+const nextMedal = s => s.to_next ? (s.to_next === 1 ? 'Falta 1' : 'Faltan ' + s.to_next) + ' para ' + MEDALS[s.good + s.to_next >= s.total ? 3 : (s.good + s.to_next) * 4 >= s.total * 3 ? 2 : 1][1].toLowerCase() : 'Serie completa';
+function medal(s) {
+  const [cls, name] = MEDALS[s.medal];
+  return '<button class="medal ' + cls + '" data-set="' + E(s.title) + '"><svg viewBox="0 0 80 100" aria-hidden="true"><path class="ribbon" d="M24 2h32v30L40 42 24 32z"/><path class="stripe" d="M36 2h8v37.5L40 42l-4-2.5z"/><circle class="rim" cx="40" cy="66" r="31"/><circle class="face" cx="40" cy="66" r="25"/></svg>' +
+    '<b aria-hidden="true">' + s.good + '<i>/' + s.total + '</i></b><strong>' + E(s.title) + '</strong><small><span class="sr">' + name + ', ' + s.good + ' de ' + s.total + '. </span>' + E(nextMedal(s)) + '</small></button>';
+}
+function renderSeries() {
+  const s = D.series, groups = [...new Set(s.sets.map(x => x.group))], n = m => s.sets.filter(x => x.medal === m).length;
+  const close = s.sets.filter(x => x.to_next === 1).length;
+  $('main').innerHTML = heading('Series y medallas', 'Bronce con la mitad de la serie, plata con tres cuartos y oro con todas. Sólo cuentan los objetos enteros y sin daño.') +
+    '<section class="rank"><div><h2>' + E(s.rank) + '</h2><p>' + num(s.points) + ' puntos: ' + n(3) + ' de oro, ' + n(2) + ' de plata y ' + n(1) + ' de bronce' + (close ? '. Tienes ' + close + (close === 1 ? ' medalla' : ' medallas') + ' a una sola pieza.' : '.') + '</p></div>' +
+    (s.next ? '<div class="rank-next"><progress max="' + (s.next.points - s.from) + '" value="' + (s.points - s.from) + '" aria-label="Progreso hasta ' + E(s.next.rank) + '"></progress><span>' + num(s.next.points - s.points) + ' puntos para ' + E(s.next.rank) + '</span></div>' : '') + '</section>' +
+    groups.map(g => { const sets = s.sets.filter(x => x.group === g).sort((a, b) => b.medal - a.medal || b.good / b.total - a.good / a.total);
+      return '<section class="case"><header><h2>' + E(g) + '</h2><span>' + sets.filter(x => x.medal).length + ' de ' + sets.length + ' con medalla</span></header><div class="shelves">' + sets.map(medal).join('') + '</div></section>'; }).join('') +
+    '<p class="note">La medalla sigue a la colección: si vendes o rompes una pieza, la serie baja. Oro vale 3 puntos, plata 2 y bronce 1. En el juego, el rango sube la exigencia de los retos.</p>';
+}
+function openSet(title) {
+  const s = D.series.sets.find(x => x.title === title); if (!s) return;
+  $('detail-content').innerHTML = '<div class="sheet-head"><h2 id="detail-title">' + E(s.title) + '</h2><div class="sheet-tags">' + tag(s.good + ' de ' + s.total) + tag(MEDALS[s.medal][1], 'gray') + tag(nextMedal(s), 'gray') + '</div></div>' +
+    ['missing', 'repair', 'good'].map(k => { const ms = s.models.filter(m => m.state === k); return ms.length ? '<h3>' + SET_STATE[k][0] + ' · ' + ms.length + '</h3><div class="set-models">' + ms.map(m => '<button class="opt ' + SET_STATE[k][1] + '" data-detail="catalogue" data-key="' + E(m.id) + '">' + (k === 'good' ? ICON.check : '') + E(m.name) + '</button>').join('') + '</div>' : ''; }).join('');
+  if (!$('detail-dialog').open) $('detail-dialog').showModal();
+  $('detail-dialog').scrollTop = 0;
+}
+
 /* ---------- Fotos y dudas ---------- */
 function renderPhotos() {
   const pending = D.photos.filter(p => !p.reviewed).sort((a, b) => a.priority - b.priority || cmp(a.id, b.id));
@@ -357,11 +384,12 @@ function exportRows() {
 }
 
 document.addEventListener('click', e => {
-  const t = e.target.closest('[data-go],[data-room],[data-query],[data-workshop],[data-detail]'); if (!t) return;
+  const t = e.target.closest('[data-go],[data-room],[data-query],[data-workshop],[data-detail],[data-set]'); if (!t) return;
   if (t.dataset.go) navigate(t.dataset.go);
   else if (t.dataset.room) { navigate('collection'); filters.house = t.dataset.room; filters.section = t.dataset.section; filters.exhibit = true; renderList(); }
   else if (t.dataset.query) { if ($('detail-dialog').open) $('detail-dialog').close(); navigate(t.dataset.target, t.dataset.query); if (t.dataset.completed) { filters.completed = true; renderList(); } }
   else if (t.dataset.workshop) { workshop = t.dataset.workshop; if (view === 'workshop') { page = 1; renderList(); } else navigate('workshop'); }
+  else if (t.dataset.set) openSet(t.dataset.set);
   else if (t.dataset.detail) openDetail(t.dataset.detail, t.dataset.key);
 });
 $('nav').addEventListener('click', e => { const a = e.target.closest('[data-view]'); if (a) { e.preventDefault(); navigate(a.dataset.view); } });
