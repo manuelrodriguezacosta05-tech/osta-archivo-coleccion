@@ -61,8 +61,8 @@ Book Parent;complete;Por confirmar;Biblioteca;Por asignar;EE-1134;
 Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1109, EE-1110, EE-1111, EE-1112, EE-1113, EE-1114, EE-1115, EE-1116, FR-175, FR-176;
 Display Case;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1088, EE-1089, FR-170;
 Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1100, EE-1101, AF-190, AF-191, FR-52, FR-53, FR-54;
-Crate Parent;missing;Por confirmar;Cajas y vitrinas;Por asignar;;Base: Crate Parent
-Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1091, EE-1092, EE-1093, EE-1094, AF-188, AF-189, FR-63, FR-64, FR-65, FR-172, FR-173;
+Crate Parent;complete;Por confirmar;Cajas y vitrinas;Estonia;EE-1688;
+Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1091, EE-1092, EE-1093, EE-1094, EE-1689, EE-1690, AF-188, AF-189, FR-63, FR-64, FR-65, FR-172, FR-173;
 PSH-77 Box;missing;URSS / Rusia;Cajas y vitrinas;Estonia;;Base: PSH-77 Box
 RGD-2 Grenade Box;missing;URSS / Rusia;Cajas y vitrinas;Estonia;;Base: RGD-2 Grenade Box
 Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1084, EE-1085, EE-1086, EE-1087, AF-187, FR-168;
@@ -162,7 +162,7 @@ Item Rack Parent;missing;Por confirmar;Mobiliario;Por asignar;;Base: Item Rack P
 6B6-2 · 6B6-3R visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: 6B6-2; Visor: 6B6-3R visor"
 6B6-2 · 6B6-3R Painted Visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: 6B6-2; Visor: 6B6-3R Painted Visor"
 6B6-2 · Altyn R1 visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: 6B6-2; Visor: Altyn R1 visor"
-6B6-2 · Altyn R2M visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: 6B6-2; Visor: Altyn R2M visor"
+6B6-2 · Altyn R2M visor;missing;Por confirmar;Cascos y protección;Por asignar;;Base: 6B6-2
 6B6-2 · Altyn R2 visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: 6B6-2; Visor: Altyn R2 visor"
 6B6-2 · Altyn R2 yellow visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: 6B6-2; Visor: Altyn R2 yellow visor"
 6B6-2 · Garant PSH-77 Visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: 6B6-2; Visor: Garant PSH-77 Visor"
@@ -188,7 +188,7 @@ Item Rack Parent;missing;Por confirmar;Mobiliario;Por asignar;;Base: Item Rack P
 6B6-2 Black · 6B6-3R visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: 6B6-2 Black; Visor: 6B6-3R visor"
 6B6-2 Black · 6B6-3R Painted Visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: 6B6-2 Black; Visor: 6B6-3R Painted Visor"
 6B6-2 Black · Altyn R1 visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: 6B6-2 Black; Visor: Altyn R1 visor"
-6B6-2 Black · Altyn R2M visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: 6B6-2 Black; Visor: Altyn R2M visor"
+6B6-2 Black · Altyn R2M visor;missing;Por confirmar;Cascos y protección;Por asignar;;Base: 6B6-2 Black
 6B6-2 Black · Altyn R2 visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: 6B6-2 Black; Visor: Altyn R2 visor"
 6B6-2 Black · Altyn R2 yellow visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: 6B6-2 Black; Visor: Altyn R2 yellow visor"
 6B6-2 Black · Garant PSH-77 Visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: 6B6-2 Black; Visor: Garant PSH-77 Visor"
@@ -210,7 +210,7 @@ Item Rack Parent;missing;Por confirmar;Mobiliario;Por asignar;;Base: Item Rack P
 Altyn · Altyn R1 visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: Altyn; Visor: Altyn R1 visor"
 Altyn · Altyn R2 visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: Altyn; Visor: Altyn R2 visor"
 Altyn · Altyn R2 yellow visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: Altyn; Visor: Altyn R2 yellow visor"
-Altyn · Altyn R2M visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: Altyn; Visor: Altyn R2M visor"
+Altyn · Altyn R2M visor;missing;Por confirmar;Cascos y protección;Por asignar;;Base: Altyn
 Altyn · 6B6-3R visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: Altyn; Visor: 6B6-3R visor"
 Altyn · 6B6-3R Painted Visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: Altyn; Visor: 6B6-3R Painted Visor"
 Altyn · Garant PSH-77 Visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: Altyn; Visor: Garant PSH-77 Visor"
@@ -254,7 +254,7 @@ Garant PSH-77 · PSH-77 Glass Visor [PSH77GlassVisor];missing;URSS / Rusia;Casco
 Garant PSH-77 · 6B6-3R visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: Garant PSH-77; Visor: 6B6-3R visor"
 Garant PSH-77 · 6B6-3R Painted Visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: Garant PSH-77; Visor: 6B6-3R Painted Visor"
 Garant PSH-77 · Altyn R1 visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: Garant PSH-77; Visor: Altyn R1 visor"
-Garant PSH-77 · Altyn R2M visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: Garant PSH-77; Visor: Altyn R2M visor"
+Garant PSH-77 · Altyn R2M visor;missing;URSS / Rusia;Cascos y protección;Estonia;;Base: Garant PSH-77
 Garant PSH-77 · Altyn R2 visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: Garant PSH-77; Visor: Altyn R2 visor"
 Garant PSH-77 · Altyn R2 yellow visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: Garant PSH-77; Visor: Altyn R2 yellow visor"
 Garant PSH-77 · K6-3MY visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: Garant PSH-77; Visor: K6-3MY visor"
@@ -278,7 +278,7 @@ K6-3 · K6-3 visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base
 K6-3 · 6B6-3R visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: K6-3; Visor: 6B6-3R visor"
 K6-3 · 6B6-3R Painted Visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: K6-3; Visor: 6B6-3R Painted Visor"
 K6-3 · Altyn R1 visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: K6-3; Visor: Altyn R1 visor"
-K6-3 · Altyn R2M visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: K6-3; Visor: Altyn R2M visor"
+K6-3 · Altyn R2M visor;missing;Por confirmar;Cascos y protección;Por asignar;;Base: K6-3
 K6-3 · Altyn R2 visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: K6-3; Visor: Altyn R2 visor"
 K6-3 · Altyn R2 yellow visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: K6-3; Visor: Altyn R2 yellow visor"
 K6-3 · Garant PSH-77 Visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: K6-3; Visor: Garant PSH-77 Visor"
@@ -303,7 +303,7 @@ K6-3 Black · K6-3MY visor;missing;Por confirmar;Cascos y protección;Por asigna
 K6-3 Black · 6B6-3R visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: K6-3 Black; Visor: 6B6-3R visor"
 K6-3 Black · 6B6-3R Painted Visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: K6-3 Black; Visor: 6B6-3R Painted Visor"
 K6-3 Black · Altyn R1 visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: K6-3 Black; Visor: Altyn R1 visor"
-K6-3 Black · Altyn R2M visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: K6-3 Black; Visor: Altyn R2M visor"
+K6-3 Black · Altyn R2M visor;missing;Por confirmar;Cascos y protección;Por asignar;;Base: K6-3 Black
 K6-3 Black · Altyn R2 visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: K6-3 Black; Visor: Altyn R2 visor"
 K6-3 Black · Altyn R2 yellow visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: K6-3 Black; Visor: Altyn R2 yellow visor"
 K6-3 Black · Garant PSH-77 Visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: K6-3 Black; Visor: Garant PSH-77 Visor"
@@ -326,7 +326,7 @@ K6-3 Painted · 6B6-3R Painted Visor;missing;Por confirmar;Cascos y protección;
 K6-3 Painted · K6-3 Painted Visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: K6-3 Painted; Visor: K6-3 Painted Visor"
 K6-3 Painted · 6B6-3R visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: K6-3 Painted; Visor: 6B6-3R visor"
 K6-3 Painted · Altyn R1 visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: K6-3 Painted; Visor: Altyn R1 visor"
-K6-3 Painted · Altyn R2M visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: K6-3 Painted; Visor: Altyn R2M visor"
+K6-3 Painted · Altyn R2M visor;missing;Por confirmar;Cascos y protección;Por asignar;;Base: K6-3 Painted
 K6-3 Painted · Altyn R2 visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: K6-3 Painted; Visor: Altyn R2 visor"
 K6-3 Painted · Altyn R2 yellow visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: K6-3 Painted; Visor: Altyn R2 yellow visor"
 K6-3 Painted · Garant PSH-77 Visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: K6-3 Painted; Visor: Garant PSH-77 Visor"
@@ -429,7 +429,7 @@ PASGT;complete;Estados Unidos;Cascos y protección;Afganistán;AF-74;
 Norwegian PSH-77 · 6B6-3R visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: Norwegian PSH-77; Part1: 6B6-3R visor"
 Norwegian PSH-77 · 6B6-3R Painted Visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: Norwegian PSH-77; Part1: 6B6-3R Painted Visor"
 Norwegian PSH-77 · Altyn R1 visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: Norwegian PSH-77; Part1: Altyn R1 visor"
-Norwegian PSH-77 · Altyn R2M visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: Norwegian PSH-77; Part1: Altyn R2M visor"
+Norwegian PSH-77 · Altyn R2M visor;missing;URSS / Rusia;Cascos y protección;Estonia;;Base: Norwegian PSH-77
 Norwegian PSH-77 · Altyn R2 visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: Norwegian PSH-77; Part1: Altyn R2 visor"
 Norwegian PSH-77 · Altyn R2 yellow visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: Norwegian PSH-77; Part1: Altyn R2 yellow visor"
 Norwegian PSH-77 · Garant PSH-77 Visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: Norwegian PSH-77; Part1: Garant PSH-77 Visor"
@@ -464,7 +464,7 @@ Rys-T · K6-3MY visor;missing;Por confirmar;Cascos y protección;Por asignar;;"B
 Rys-T · 6B6-3R visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: Rys-T; Visor: 6B6-3R visor"
 Rys-T · 6B6-3R Painted Visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: Rys-T; Visor: 6B6-3R Painted Visor"
 Rys-T · Altyn R1 visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: Rys-T; Visor: Altyn R1 visor"
-Rys-T · Altyn R2M visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: Rys-T; Visor: Altyn R2M visor"
+Rys-T · Altyn R2M visor;missing;Por confirmar;Cascos y protección;Por asignar;;Base: Rys-T
 Rys-T · Altyn R2 visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: Rys-T; Visor: Altyn R2 visor"
 Rys-T · Altyn R2 yellow visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: Rys-T; Visor: Altyn R2 yellow visor"
 Rys-T · Garant PSH-77 Visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: Rys-T; Visor: Garant PSH-77 Visor"
@@ -562,7 +562,7 @@ Soviet TIG PSH-77 · PSH-77 long nose visor;missing;URSS / Rusia;Cascos y protec
 Soviet TIG PSH-77 · 6B6-3R visor;missing;URSS / Rusia;Cascos y protección;Estonia;;Visor: 6B6-3R visor
 Soviet TIG PSH-77 · 6B6-3R Painted Visor;missing;URSS / Rusia;Cascos y protección;Estonia;;Visor: 6B6-3R Painted Visor
 Soviet TIG PSH-77 · Altyn R1 visor;missing;URSS / Rusia;Cascos y protección;Estonia;;Visor: Altyn R1 visor
-Soviet TIG PSH-77 · Altyn R2M visor;complete;URSS / Rusia;Cascos y protección;Estonia;EE-640;
+Soviet TIG PSH-77 · Altyn R2M visor;incomplete;URSS / Rusia;Cascos y protección;Estonia;;Revisión de montaje: Hay un requisito adicional sin confirmar
 Soviet TIG PSH-77 · Altyn R2 visor;missing;URSS / Rusia;Cascos y protección;Estonia;;Visor: Altyn R2 visor
 Soviet TIG PSH-77 · Altyn R2 yellow visor;missing;URSS / Rusia;Cascos y protección;Estonia;;Visor: Altyn R2 yellow visor
 Soviet TIG PSH-77 · Garant PSH-77 Visor;missing;URSS / Rusia;Cascos y protección;Estonia;;Visor: Garant PSH-77 Visor
@@ -585,7 +585,7 @@ Swedish PSH-77 · Swedish PSH-77 Visor;missing;URSS / Rusia;Cascos y protección
 Swedish PSH-77 · 6B6-3R visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: Swedish PSH-77; Visor: 6B6-3R visor"
 Swedish PSH-77 · 6B6-3R Painted Visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: Swedish PSH-77; Visor: 6B6-3R Painted Visor"
 Swedish PSH-77 · Altyn R1 visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: Swedish PSH-77; Visor: Altyn R1 visor"
-Swedish PSH-77 · Altyn R2M visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: Swedish PSH-77; Visor: Altyn R2M visor"
+Swedish PSH-77 · Altyn R2M visor;missing;URSS / Rusia;Cascos y protección;Estonia;;Base: Swedish PSH-77
 Swedish PSH-77 · Altyn R2 visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: Swedish PSH-77; Visor: Altyn R2 visor"
 Swedish PSH-77 · Altyn R2 yellow visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: Swedish PSH-77; Visor: Altyn R2 yellow visor"
 Swedish PSH-77 · Garant PSH-77 Visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: Swedish PSH-77; Visor: Garant PSH-77 Visor"
@@ -618,7 +618,7 @@ TIG PSH-77 · PSH-77 Glassless Visor;missing;URSS / Rusia;Cascos y protección;E
 TIG PSH-77 · 6B6-3R visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: TIG PSH-77; Visor: 6B6-3R visor"
 TIG PSH-77 · 6B6-3R Painted Visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: TIG PSH-77; Visor: 6B6-3R Painted Visor"
 TIG PSH-77 · Altyn R1 visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: TIG PSH-77; Visor: Altyn R1 visor"
-TIG PSH-77 · Altyn R2M visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: TIG PSH-77; Visor: Altyn R2M visor"
+TIG PSH-77 · Altyn R2M visor;missing;URSS / Rusia;Cascos y protección;Estonia;;Base: TIG PSH-77
 TIG PSH-77 · Altyn R2 visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: TIG PSH-77; Visor: Altyn R2 visor"
 TIG PSH-77 · Altyn R2 yellow visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: TIG PSH-77; Visor: Altyn R2 yellow visor"
 TIG PSH-77 · Garant PSH-77 Visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: TIG PSH-77; Visor: Garant PSH-77 Visor"
@@ -636,7 +636,7 @@ Yugoslav PSH-77 · Yugoslav PSH-77 visor;missing;URSS / Rusia;Cascos y protecci�
 Yugoslav PSH-77 · 6B6-3R visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: Yugoslav PSH-77; Visor: 6B6-3R visor"
 Yugoslav PSH-77 · 6B6-3R Painted Visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: Yugoslav PSH-77; Visor: 6B6-3R Painted Visor"
 Yugoslav PSH-77 · Altyn R1 visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: Yugoslav PSH-77; Visor: Altyn R1 visor"
-Yugoslav PSH-77 · Altyn R2M visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: Yugoslav PSH-77; Visor: Altyn R2M visor"
+Yugoslav PSH-77 · Altyn R2M visor;missing;URSS / Rusia;Cascos y protección;Estonia;;Base: Yugoslav PSH-77
 Yugoslav PSH-77 · Altyn R2 visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: Yugoslav PSH-77; Visor: Altyn R2 visor"
 Yugoslav PSH-77 · Altyn R2 yellow visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: Yugoslav PSH-77; Visor: Altyn R2 yellow visor"
 Yugoslav PSH-77 · Garant PSH-77 Visor;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: Yugoslav PSH-77; Visor: Garant PSH-77 Visor"
@@ -837,7 +837,7 @@ M1910 Canteen;complete;Estados Unidos;Equipo y objetos de colección;Francia;EE-
 WW2 Iron Cross;complete;Alemania;Equipo y objetos de colección;Francia;EE-441;
 Iron Cross 2nd Class;missing;Alemania;Equipo y objetos de colección;Francia;;Base: Iron Cross 2nd Class
 M1942 Canteen;complete;Estados Unidos;Equipo y objetos de colección;Francia;EE-25;
-War Merit Cross 1st Class;complete;Alemania;Equipo y objetos de colección;Francia;EE-440;
+War Merit Cross 1st Class;complete;Alemania;Equipo y objetos de colección;Estonia;EE-440;
 War Merit Cross 2nd Class;missing;Alemania;Equipo y objetos de colección;Francia;;Base: War Merit Cross 2nd Class
 War Merit Cross Swordless 1st Class;missing;Alemania;Equipo y objetos de colección;Francia;;Base: War Merit Cross Swordless 1st Class
 War Merit Cross Swordless 2nd Class;missing;Alemania;Equipo y objetos de colección;Francia;;Base: War Merit Cross Swordless 2nd Class
@@ -1380,7 +1380,7 @@ Brown Bess Carbine;missing;Reino Unido / Commonwealth;Armas y lanzadores;Francia
 C90 CR;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: C90 CR
 CG M4;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: CG M4; Optic: CG M4 Red Dot"
 Chauchat · Chauchat Stock;missing;Francia;Armas y lanzadores;Francia;;"Base: Chauchat; Bipod: Chauchat Bipod; Foregrip: Chauchat Foregrip; PistolGrip: Chauchat Grips"
-DP-27 · DP-27 Stock;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-791;
+DP-27 · DP-27 Stock;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-791, EE-794;
 DPM;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-810;
 DShK-38;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: DShK-38
 DShKM;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: DShKM
@@ -1478,9 +1478,9 @@ Karabiner 98A · Gewehr 98 Bolt;missing;Alemania;Armas y lanzadores;Francia;;"Ba
 Karabiner 98A · Karabiner 98A Stock;missing;Alemania;Armas y lanzadores;Francia;;Base: Karabiner 98A
 Karabiner 98A · Kar98K bayonet;missing;Alemania;Armas y lanzadores;Francia;;Base: Karabiner 98A
 Karabiner 98A · G98 bayonet;missing;Alemania;Armas y lanzadores;Francia;;"Base: Karabiner 98A; Bayonet: G98 bayonet"
-Karabiner 98 kurz · Karabiner 98 Magazine;complete;Alemania;Armas y lanzadores;Francia;EE-697;
-Karabiner 98 kurz · Gewehr 98 Magazine;buildable;Alemania;Armas y lanzadores;Francia;;
-Karabiner 98 kurz · Karabiner 98 Kurz Stock;complete;Alemania;Armas y lanzadores;Francia;EE-697;
+Karabiner 98 kurz · Karabiner 98 Magazine;complete;Alemania;Armas y lanzadores;Francia;EE-702, EE-697;
+Karabiner 98 kurz · Gewehr 98 Magazine;incomplete;Alemania;Armas y lanzadores;Francia;;Revisión de montaje: Hay un requisito adicional sin confirmar
+Karabiner 98 kurz · Karabiner 98 Kurz Stock;complete;Alemania;Armas y lanzadores;Francia;EE-702, EE-697;
 Karabiner 98 kurz · Kar98K bayonet;complete;Alemania;Armas y lanzadores;Francia;EE-697;
 Karabiner 98 kurz · G98 bayonet;missing;Alemania;Armas y lanzadores;Francia;;Bayonet: G98 bayonet
 Karabiner 98 kurz · Kar98K Dress bayonet;buildable;Alemania;Armas y lanzadores;Francia;;
@@ -1592,9 +1592,9 @@ M1 Thompson · M1 Thompson 30rd Magazine;missing;Estados Unidos;Armas y lanzador
 M24 SWS · M24 Stock;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Optic: M3A Scope; Stock: M24 Stock"
 M3A1;complete;Estados Unidos;Armas y lanzadores;Francia;EE-1073;
 M3;complete;Estados Unidos;Armas y lanzadores;Francia;EE-1082;
-M44 · M91/30 Bolt;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-693;
+M44 · M91/30 Bolt;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-693, EE-694;
 M44 · M1891 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Bolt: M1891 Bolt
-M44 · M44 Stock;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-693;
+M44 · M44 Stock;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-693, EE-694, EE-1319;
 M44 · M38 Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Stock: M38 Stock
 M48 Sniper · Karabiner 98 Magazine;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: M48 Sniper
 M48 Sniper · Gewehr 98 Magazine;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: M48 Sniper
@@ -1631,7 +1631,7 @@ MG34/41 · MG34 Bakelite Stock;missing;Alemania;Armas y lanzadores;Francia;;"Bas
 MG34/41 · MG34 Wood Stock;missing;Alemania;Armas y lanzadores;Francia;;"Base: MG34/41; Bipod: MG34 Bipod; Grip: MG34 Pistol Grip; Stock: MG34 Wood Stock"
 MG34 Panzerlauf · MG34 Bakelite Stock;missing;Alemania;Armas y lanzadores;Francia;;"Base: MG34 Panzerlauf; Grip: MG34 Pistol Grip; Stock: MG34 Bakelite Stock"
 MG34 Panzerlauf · MG34 Wood Stock;missing;Alemania;Armas y lanzadores;Francia;;"Base: MG34 Panzerlauf; Grip: MG34 Pistol Grip; Stock: MG34 Wood Stock"
-MG42 · MG42 Wood Stock;complete;Alemania;Armas y lanzadores;Estonia;EE-909, EE-910;
+MG42 · MG42 Wood Stock;complete;Alemania;Armas y lanzadores;Estonia;EE-909, EE-918, EE-910;
 MG42 · MG42 Stock;incomplete;Alemania;Armas y lanzadores;Estonia;;Revisión de montaje: Hay un requisito adicional sin confirmar
 MG-M1 · MG-M1 Stock;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MG-M1; Barrel: MG-M1 Barrel; Stock: MG-M1 Stock; Bolt: PK Bolt; Bipod: PK Bipod"
 MG-M1 · PK Dust Cover;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MG-M1; Barrel: MG-M1 Barrel; Stock: MG-M1 Stock; DustCover: PK Dust Cover; Bolt: PK Bolt; Bipod: PK Bipod"
@@ -1705,17 +1705,17 @@ M1935 · M91/30 Bolt;missing;Por confirmar;Armas y lanzadores;Estonia;;"Stock: M
 M1935 · M1891 Bolt;missing;Por confirmar;Armas y lanzadores;Estonia;;"Stock: M1935 Stock; Bolt: M1891 Bolt"
 M1935 · M1935 Stock;missing;Por confirmar;Armas y lanzadores;Estonia;;"Stock: M1935 Stock; Bolt: M91/30 Bolt / M1891 Bolt"
 M/27 Mosin · M/27 Mosin Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/27 Mosin; Magazine: Pieza requerida · opción exacta por confirmar; Stock: M/27 Mosin Stock; Bolt: M1891 Bolt / M91/30 Bolt"
-M/27 Mosin · M91/30 Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/27 Mosin; Magazine: Pieza requerida · opción exacta por confirmar; Stock: M91/30 Stock; Bolt: M1891 Bolt / M91/30 Bolt"
-M/27 Mosin · M1891 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/27 Mosin; Magazine: Pieza requerida · opción exacta por confirmar; Stock: M/27 Mosin Stock / M91/30 Stock; Bolt: M1891 Bolt"
-M/27 Mosin · M91/30 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/27 Mosin; Magazine: Pieza requerida · opción exacta por confirmar; Stock: M/27 Mosin Stock / M91/30 Stock; Bolt: M91/30 Bolt"
+M/27 Mosin · M91/30 Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/27 Mosin; Magazine: Pieza requerida · opción exacta por confirmar; Bolt: M1891 Bolt / M91/30 Bolt"
+M/27 Mosin · M1891 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/27 Mosin; Magazine: Pieza requerida · opción exacta por confirmar; Bolt: M1891 Bolt"
+M/27 Mosin · M91/30 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/27 Mosin; Magazine: Pieza requerida · opción exacta por confirmar; Bolt: M91/30 Bolt"
 M38 · M91/30 Bolt;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-923;
 M38 · M1891 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Bolt: M1891 Bolt
 M38 · M38 Stock;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-923;
 M38 · M44 Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Stock: M44 Stock
 M/39 Mosin · M/27 Mosin Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/39 Mosin; Magazine: Pieza requerida · opción exacta por confirmar; Stock: M/27 Mosin Stock; Bolt: M1891 Bolt / M91/30 Bolt"
-M/39 Mosin · M91/30 Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/39 Mosin; Magazine: Pieza requerida · opción exacta por confirmar; Stock: M91/30 Stock; Bolt: M1891 Bolt / M91/30 Bolt"
-M/39 Mosin · M1891 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/39 Mosin; Magazine: Pieza requerida · opción exacta por confirmar; Stock: M/27 Mosin Stock / M91/30 Stock; Bolt: M1891 Bolt"
-M/39 Mosin · M91/30 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/39 Mosin; Magazine: Pieza requerida · opción exacta por confirmar; Stock: M/27 Mosin Stock / M91/30 Stock; Bolt: M91/30 Bolt"
+M/39 Mosin · M91/30 Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/39 Mosin; Magazine: Pieza requerida · opción exacta por confirmar; Bolt: M1891 Bolt / M91/30 Bolt"
+M/39 Mosin · M1891 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/39 Mosin; Magazine: Pieza requerida · opción exacta por confirmar; Bolt: M1891 Bolt"
+M/39 Mosin · M91/30 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/39 Mosin; Magazine: Pieza requerida · opción exacta por confirmar; Bolt: M91/30 Bolt"
 M1891 · Mosin Magazine;complete;Rusia imperial;Armas y lanzadores;Estonia;EE-947;
 M1891 · Mosin Sling Swivel Magazine;missing;Rusia imperial;Armas y lanzadores;Estonia;;Magazine: Mosin Sling Swivel Magazine
 M1891 · M1891 Bolt;complete;Rusia imperial;Armas y lanzadores;Estonia;EE-947;
@@ -1729,12 +1729,12 @@ M91/30 · M91/30 Stock;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-818;
 M91/30 · M91/30 Bayonet;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-818;
 M91/30 · Blokadnik Bayonet;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
 M91/30 · Bramit Mosin Suppressor;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Muzzle: Bramit Mosin Suppressor
-M91/30 Hex Receiver · M91/30 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M91/30 Hex Receiver; Stock: M91/30 Stock; Bolt: M91/30 Bolt"
-M91/30 Hex Receiver · M1891 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M91/30 Hex Receiver; Stock: M91/30 Stock; Bolt: M1891 Bolt"
-M91/30 Hex Receiver · M91/30 Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M91/30 Hex Receiver; Stock: M91/30 Stock; Bolt: M91/30 Bolt / M1891 Bolt"
-M91/30 Hex Receiver · M91/30 Bayonet;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M91/30 Hex Receiver; Stock: M91/30 Stock; Bolt: M91/30 Bolt / M1891 Bolt; Muzzle: M91/30 Bayonet"
-M91/30 Hex Receiver · Blokadnik Bayonet;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M91/30 Hex Receiver; Stock: M91/30 Stock; Bolt: M91/30 Bolt / M1891 Bolt"
-M91/30 Hex Receiver · Bramit Mosin Suppressor;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M91/30 Hex Receiver; Stock: M91/30 Stock; Bolt: M91/30 Bolt / M1891 Bolt; Muzzle: Bramit Mosin Suppressor"
+M91/30 Hex Receiver · M91/30 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M91/30 Hex Receiver; Bolt: M91/30 Bolt"
+M91/30 Hex Receiver · M1891 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M91/30 Hex Receiver; Bolt: M1891 Bolt"
+M91/30 Hex Receiver · M91/30 Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M91/30 Hex Receiver; Bolt: M91/30 Bolt / M1891 Bolt"
+M91/30 Hex Receiver · M91/30 Bayonet;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M91/30 Hex Receiver; Bolt: M91/30 Bolt / M1891 Bolt"
+M91/30 Hex Receiver · Blokadnik Bayonet;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M91/30 Hex Receiver; Bolt: M91/30 Bolt / M1891 Bolt"
+M91/30 Hex Receiver · Bramit Mosin Suppressor;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M91/30 Hex Receiver; Bolt: M91/30 Bolt / M1891 Bolt; Muzzle: Bramit Mosin Suppressor"
 M1891 Obrez · M1891 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 Obrez; Bolt: M1891 Bolt"
 M1891 Obrez · M91/30 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 Obrez; Bolt: M91/30 Bolt"
 M1891 Obrez · Frolovka Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: M1891 Obrez
@@ -1745,11 +1745,11 @@ PEM Sniper · M91/30 Bayonet;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE
 PEM Sniper · Blokadnik Bayonet;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
 PEM Sniper · Bramit Mosin Suppressor;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Muzzle: Bramit Mosin Suppressor
 PE Sniper · M91/30 Stock;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-922;
-PE Sniper · M91/30 Bayonet;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Muzzle: M91/30 Bayonet
+PE Sniper · M91/30 Bayonet;incomplete;URSS / Rusia;Armas y lanzadores;Estonia;;Revisión de montaje: Hay un requisito adicional sin confirmar
 PE Sniper · Blokadnik Bayonet;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
 PE Sniper · Bramit Mosin Suppressor;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Muzzle: Bramit Mosin Suppressor
 PU43 Sniper · PU-43 Sniper Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: PU43 Sniper
-PU43 Sniper · M91/30 Bayonet;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: PU43 Sniper; Muzzle: M91/30 Bayonet"
+PU43 Sniper · M91/30 Bayonet;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: PU43 Sniper
 PU43 Sniper · Blokadnik Bayonet;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: PU43 Sniper
 PU43 Sniper · Bramit Mosin Suppressor;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: PU43 Sniper; Muzzle: Bramit Mosin Suppressor"
 RMN-50 · M91/30 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RMN-50; Bolt: M91/30 Bolt"
@@ -1760,7 +1760,7 @@ Sako Hunting Mosin · Frolovka Bolt;incomplete;Finlandia;Armas y lanzadores;Esto
 Sako Hunting Mosin · Sako Hunting Mosin Stock;complete;Finlandia;Armas y lanzadores;Estonia;EE-1;
 Nock Gun;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: Nock Gun
 P08;complete;Alemania;Armas y lanzadores;Francia;EE-211;
-P38;complete;Alemania;Armas y lanzadores;Francia;EE-85;
+P38;complete;Alemania;Armas y lanzadores;Francia;EE-93, EE-85;
 PA md.86 · PA md. 86 Handguard;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PA md.86; Handguard: PA md. 86 Handguard; Stock: Romanian AK Wire Stock"
 PA md.86 · Romanian AK Wire Stock;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PA md.86; Handguard: PA md. 86 Handguard; Stock: Romanian AK Wire Stock"
 PA md.86 · AK Pistol Grip;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PA md.86; Handguard: PA md. 86 Handguard; Stock: Romanian AK Wire Stock"
@@ -1803,7 +1803,7 @@ PPD-40 · PPD-40 Handguard;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Bas
 PPD-40 · Vladivostok PPD-40 Handguard;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: PPD-40; Bolt: PPD-40 Bolt"
 PPD-40 · PPD-40 Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: PPD-40; Bolt: PPD-40 Bolt"
 PPS-42 · PPS stock;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PPS-42; Stock: PPS stock"
-PPS-43 · PPS stock;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-320;
+PPS-43 · PPS stock;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-320, EE-1672;
 PPSh-41 · PPSh-41 Upper Receiver;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-293;
 PPSh-41 · PPSh-41 Early Upper Receiver;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
 PPSh-41 · PPSh-41 Magazine;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
@@ -1978,9 +1978,9 @@ Prototype Suppressed PPD-40 · PPD-40 Stock;missing;URSS / Rusia;Armas y lanzado
 Prototype Suppressed PPSh-41 · PPSh-41 Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Prototype Suppressed PPSh-41; Magazine: Subsonic 7,62x25 Drum Magazine"
 TOZ-123 · TOZ-123 handguard;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-678;
 TOZ-123 · TOZ-123 Stock;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-678;
-TOZ-34 · TOZ-34 Stock;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-771;
+TOZ-34 · TOZ-34 Stock;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-771, EE-1685;
 TT · TT Late Slide;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-503;
-TT · TT Early Slide;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-502;
+TT · TT Early Slide;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-502, EE-1662;
 Tankgewehr · Tankgewehr Stock;missing;Alemania;Armas y lanzadores;Francia;;"Base: Tankgewehr; Bolt: Tankgewehr Bolt"
 Tankgewehr Kurz · Tankgewehr Stock;missing;Alemania;Armas y lanzadores;Francia;;"Base: Tankgewehr Kurz; Bolt: Tankgewehr Bolt"
 Tigr · SVD Polymer Handguard;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: Tigr
@@ -2160,9 +2160,9 @@ Wall Mountable Parent;missing;Por confirmar;Mobiliario;Por asignar;;Base: Wall M
 12.5kg PUW Bomb;complete;Alemania;Munición y accesorios;Francia;EE-188;
 Soviet 12 Gauge Box;missing;URSS / Rusia;Munición y accesorios;Estonia;;Base: Soviet 12 Gauge Box
 12cm Mortar Shell;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-483, FR-239;
-1kg German Satchel Charge;complete;Alemania;Munición y accesorios;Francia;EE-9;
+1kg German Satchel Charge;complete;Alemania;Munición y accesorios;Estonia;EE-1617, EE-9;
 20rnd 7.62x39 Box;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: 20rnd 7.62x39 Box
-20x99mmR ShVAK Cartridge;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-315;
+20x99mmR ShVAK Cartridge;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-315, EE-1632, EE-1633;
 25x194mmR French Hotchkiss Cartridge;complete;Francia;Munición y accesorios;Francia;EE-1080;
 25x218 SR UBR-132 Round;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: 25x218 SR UBR-132 Round
 25x218 SR ORZ-132 Round;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: 25x218 SR ORZ-132 Round
@@ -2199,12 +2199,12 @@ Soviet 12 Gauge Box;missing;URSS / Rusia;Munición y accesorios;Estonia;;Base: S
 7.62x54mmR Target Ammo Can;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: 7.62x54mmR Target Ammo Can
 7.62x54mmR PS 7N1 Can;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: 7.62x54mmR PS 7N1 Can
 82mm Mortar Shell;complete;Por confirmar;Munición y accesorios;Estonia;EE-501;
-8cm Mortar Shell;complete;Por confirmar;Munición y accesorios;Por asignar;EE-409;
+8cm Mortar Shell;complete;Por confirmar;Munición y accesorios;Por asignar;EE-409, EE-1639;
 9x39mm Can;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: 9x39mm Can
 AB-23;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: AB-23
 6.5mm Arisaka Box;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: 6.5mm Arisaka Box
 84mm HE;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: 84mm HE
-10.5cm Casing · 10.5cm Shell;complete;Por confirmar;Munición y accesorios;Por asignar;EE-402;
+10.5cm Casing · 10.5cm Shell;complete;Por confirmar;Munición y accesorios;Por asignar;EE-402, EE-1636, EE-1638;
 10.5cm Casing · 10.5cm SKC 32M Shell;complete;Por confirmar;Munición y accesorios;Por asignar;EE-401;
 105mm Howitzer Casing · 105mm HE Howitzer Shell;repair;Por confirmar;Munición y accesorios;Francia;;Proyectil: 105mm HE Howitzer Shell
 122mm Casing · 122mm Shell;complete;Por confirmar;Munición y accesorios;Estonia;EE-347, AF-60, AF-61, AF-62;
@@ -2234,7 +2234,7 @@ Kugelhandgranate;complete;Alemania;Munición y accesorios;Francia;EE-427;
 8mm Lebel Box;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: 8mm Lebel Box
 M04 Smoke;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: M04 Smoke
 M17 Eierhandgranate;complete;Alemania;Munición y accesorios;Francia;EE-479;
-M24 Grenade;missing;Estados Unidos;Munición y accesorios;Francia;;Base: M24 Grenade
+M24 Grenade;repair;Estados Unidos;Munición y accesorios;Estonia;;Base: M24 Grenade
 Bundled M24 Grenade;complete;Alemania;Munición y accesorios;Francia;EE-413;
 M39 Eihandgranate;complete;Alemania;Munición y accesorios;Francia;EE-442, FR-30;
 M43 Grenade;complete;Por confirmar;Munición y accesorios;Por asignar;EE-406, EE-407;
@@ -2247,11 +2247,11 @@ M75;complete;Yugoslavia / Serbia;Munición y accesorios;Estonia;EE-633;
 M7A1 Practice Rocket;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: M7A1 Practice Rocket
 M84 Stun Grenade;missing;Yugoslavia / Serbia;Munición y accesorios;Estonia;;Base: M84 Stun Grenade
 M9A1 Rifle Grenade;complete;Estados Unidos;Munición y accesorios;Francia;EE-168;
-MG-42 Ammo Can Gray;complete;Alemania;Munición y accesorios;Francia;EE-485;
+MG-42 Ammo Can Gray;complete;Alemania;Munición y accesorios;Estonia;EE-485;
 MG-42 Ammo Can Green;complete;Alemania;Munición y accesorios;Francia;EE-472;
 MG-42 Ammo Can Medical;complete;Alemania;Munición y accesorios;Francia;EE-475;
 MG-42 Ammo Can Yellowish;missing;Alemania;Munición y accesorios;Francia;;Base: MG-42 Ammo Can Yellowish
-30mm MK108;complete;Alemania;Munición y accesorios;Francia;EE-22, FR-187;
+30mm MK108;complete;Alemania;Munición y accesorios;Estonia;EE-1618, EE-22, FR-187;
 MK1 Grenade;complete;Por confirmar;Munición y accesorios;Por asignar;EE-29;
 MK2 Grenade;complete;Estados Unidos;Munición y accesorios;Francia;EE-43;
 MK3A1 Grenade;complete;Estados Unidos;Munición y accesorios;Francia;EE-38;
@@ -2259,7 +2259,7 @@ MK3A2 Grenade;complete;Estados Unidos;Munición y accesorios;Francia;EE-47;
 MKIII Bomb;complete;Por confirmar;Munición y accesorios;Por asignar;EE-24;
 7.92x57mm Clip;complete;Compatibilidad compartida;Munición y accesorios;Francia;EE-461;
 British Mark II Naval Mine;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: British Mark II Naval Mine
-7.62x54mmR Clip;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-537;
+7.62x54mmR Clip;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-537, EE-1652;
 7.62×38mmR Box;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: 7.62×38mmR Box
 Nebelwerfer Rocket;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Nebelwerfer Rocket
 No.68 Anti-Tank Rifle Grenade;complete;Reino Unido / Commonwealth;Munición y accesorios;Francia;EE-169;
@@ -2275,19 +2275,19 @@ PTAB 2.5 Bomb;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: PT
 14.5x114mm API;complete;Por confirmar;Munición y accesorios;Estonia;EE-323;
 PTRS-41 Clip;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: PTRS-41 Clip
 RDG-2;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-636;
-RG-42;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-304;
+RG-42;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-304, EE-1625, EE-1626, EE-1628;
 RG-60TB;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: RG-60TB
-RGD-33;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-297;
+RGD-33;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-297, EE-1621;
 RGD-5;missing;URSS / Rusia;Munición y accesorios;Estonia;;Base: RGD-5
 RGN;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-120;
 ROP-30;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-556, EE-557;
 ROP-40;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-634;
-RPG-40;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-303;
-RPG-43;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-643;
+RPG-40;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-303, EE-1624;
+RPG-43;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-643, EE-1655, EE-1656;
 Romanian 7.62x39mm Can;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Romanian 7.62x39mm Can
 Russian M1914 Grenade;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-245;
 SD15 Bomb;repair;Alemania;Munición y accesorios;Francia;;Base: SD15 Bomb
-SD70;complete;Alemania;Munición y accesorios;Francia;EE-23;
+SD70;complete;Alemania;Munición y accesorios;Estonia;EE-23;
 SKS Clip;missing;URSS / Rusia;Munición y accesorios;Estonia;;Base: SKS Clip
 S-Mine;complete;Alemania;Munición y accesorios;Francia;EE-478;
 German 7.62x51 Box;missing;Alemania;Munición y accesorios;Francia;;Base: German 7.62x51 Box
