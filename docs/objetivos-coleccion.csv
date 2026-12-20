@@ -61,8 +61,8 @@ Book Parent;complete;Por confirmar;Biblioteca;Por asignar;EE-1134;
 Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1109, EE-1110, EE-1111, EE-1112, EE-1113, EE-1114, EE-1115, EE-1116, EE-1702, EE-1703, EE-1704, FR-175, FR-176;
 Display Case;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1088, EE-1089, FR-170;
 Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1100, EE-1101, AF-190, AF-191, FR-52, FR-53, FR-54;
-Crate Parent;missing;Por confirmar;Cajas y vitrinas;Por asignar;;Base: Crate Parent
-Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1091, EE-1092, EE-1093, EE-1094, AF-188, AF-189, FR-63, FR-64, FR-65, FR-172, FR-173;
+Crate Parent;complete;Por confirmar;Cajas y vitrinas;Estonia;EE-1799, EE-1800;
+Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1091, EE-1092, EE-1093, EE-1094, EE-1801, EE-1802, EE-1803, AF-188, AF-189, FR-63, FR-64, FR-65, FR-172, FR-173;
 PSH-77 Box;missing;URSS / Rusia;Cajas y vitrinas;Estonia;;Base: PSH-77 Box
 RGD-2 Grenade Box;missing;URSS / Rusia;Cajas y vitrinas;Estonia;;Base: RGD-2 Grenade Box
 Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1084, EE-1085, EE-1086, EE-1087, EE-1700, EE-1701, AF-187, FR-168;
@@ -354,20 +354,20 @@ LShZ-1 Green;missing;Por confirmar;Cascos y protección;Por asignar;;Base: LShZ-
 LShZ-1 Black;missing;Por confirmar;Cascos y protección;Por asignar;;Base: LShZ-1 Black
 Luftschutz Adrian · Adrian Liner;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: Luftschutz Adrian; Liner: Adrian Liner"
 French M15 Adrian · Adrian Liner;missing;Francia;Cascos y protección;Francia;;"Base: French M15 Adrian; Liner: Adrian Liner"
-M16/M17 · M17 Liner;incomplete;Alemania;Cascos y protección;Francia;;Revisión de montaje: Hay un requisito adicional sin confirmar
+M16/M17 · M17 Liner;missing;Alemania;Cascos y protección;Francia;;Liner: M17 Liner
 M16/M17 · M16 Liner;complete;Alemania;Cascos y protección;Francia;EE-1033;
 M16/M17 · Stirnpanzer;missing;Alemania;Cascos y protección;Francia;;Browplate: Stirnpanzer
-Afghan M16/M17 · M17 Liner;missing;Estados Unidos;Cascos y protección;Francia;;Base: Afghan M16/M17
+Afghan M16/M17 · M17 Liner;missing;Estados Unidos;Cascos y protección;Francia;;"Base: Afghan M16/M17; Liner: M17 Liner"
 Afghan M16/M17 · M16 Liner;missing;Estados Unidos;Cascos y protección;Francia;;"Base: Afghan M16/M17; Liner: M16 Liner"
-Afghan M16/M17 · Stirnpanzer;missing;Estados Unidos;Cascos y protección;Francia;;"Base: Afghan M16/M17; Browplate: Stirnpanzer"
-M16/M17 · M17 Liner;incomplete;Alemania;Cascos y protección;Francia;;Revisión de montaje: Hay un requisito adicional sin confirmar
+Afghan M16/M17 · Stirnpanzer;missing;Estados Unidos;Cascos y protección;Francia;;"Base: Afghan M16/M17; Liner: M17 Liner / M16 Liner; Browplate: Stirnpanzer"
+M16/M17 · M17 Liner;missing;Alemania;Cascos y protección;Francia;;Liner: M17 Liner
 M16/M17 · M16 Liner;complete;Alemania;Cascos y protección;Francia;EE-993;
 M16/M17 · Stirnpanzer;missing;Alemania;Cascos y protección;Francia;;Browplate: Stirnpanzer
 M18 · M17 Liner;complete;Alemania;Cascos y protección;Francia;EE-1010;
 M18 · M16 Liner;missing;Alemania;Cascos y protección;Francia;;Liner: M16 Liner
 M18 · Stirnpanzer;missing;Alemania;Cascos y protección;Francia;;Browplate: Stirnpanzer
-M18 Earcut · M17 Liner;complete;Alemania;Cascos y protección;Francia;EE-996;
-M18 Earcut · M16 Liner;missing;Alemania;Cascos y protección;Francia;;Liner: M16 Liner
+M18 Earcut · M17 Liner;complete;Alemania;Cascos y protección;Estonia;EE-1415, EE-996;
+M18 Earcut · M16 Liner;missing;Alemania;Cascos y protección;Estonia;;Liner: M16 Liner
 M18 · M17 Liner;complete;Alemania;Cascos y protección;Francia;EE-1043;
 M18 · M16 Liner;missing;Alemania;Cascos y protección;Francia;;Liner: M16 Liner
 M18 · Stirnpanzer;missing;Alemania;Cascos y protección;Francia;;Browplate: Stirnpanzer
@@ -389,7 +389,7 @@ Mediterranean Camo M35 · M35 Liner;missing;Por confirmar;Cascos y protección;P
 Normandy Camo M35 · M35 Liner;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: Normandy Camo M35; Liner: M35 Liner"
 Polizei M35 · M35 Liner;missing;Alemania;Cascos y protección;Francia;;"Base: Polizei M35; Liner: M35 Liner"
 Polizei M35 Apfelgrun · M35 Liner;missing;Alemania;Cascos y protección;Francia;;"Base: Polizei M35 Apfelgrun; Liner: M35 Liner"
-SS M35 · M35 Liner;missing;Por confirmar;Cascos y protección;Estonia;;Liner: M35 Liner
+SS M35 · M35 Liner;complete;Por confirmar;Cascos y protección;Estonia;EE-1414;
 SS M35 Apfelgrun · M35 Liner;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: SS M35 Apfelgrun; Liner: M35 Liner"
 Sand Camo Heer M35 · M35 Liner;missing;Alemania;Cascos y protección;Francia;;"Base: Sand Camo Heer M35; Liner: M35 Liner"
 2-Tone Camo M35 · M35 Liner;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: 2-Tone Camo M35; Liner: M35 Liner"
@@ -553,7 +553,7 @@ STSh-81 · Sfera Khaki Cover;missing;Por confirmar;Cascos y protección;Por asig
 STSh-81 · Sfera VSR-93 Cover;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: STSh-81; Cover: Sfera VSR-93 Cover"
 STSh-81 · Sfera Berezka Cover;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: STSh-81; Cover: Sfera Berezka Cover"
 Sauerland M35 · M35 Liner;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: Sauerland M35; Liner: M35 Liner"
-Snow Camo French M15 Adrian · Adrian Liner;missing;Francia;Cascos y protección;Francia;;"Base: Snow Camo French M15 Adrian; Liner: Adrian Liner"
+Snow Camo French M15 Adrian · Adrian Liner;missing;Francia;Cascos y protección;Estonia;;"Base: Snow Camo French M15 Adrian; Liner: Adrian Liner"
 Sokol-2S · Sokol-2S Visor;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: Sokol-2S; Visor: Sokol-2S Visor"
 Soviet Adrian · Adrian Liner;missing;Por confirmar;Cascos y protección;Estonia;;Liner: Adrian Liner
 Soviet TIG PSH-77 · Soviet PSH-77 Narrow Visor;missing;URSS / Rusia;Cascos y protección;Estonia;;Visor: Soviet PSH-77 Narrow Visor
@@ -833,7 +833,7 @@ Heer Dining Plate;missing;Alemania;Equipo y objetos de colección;Francia;;Base:
 WW1 Iron Cross;complete;Alemania;Equipo y objetos de colección;Francia;EE-426;
 WW1 Iron Cross 2nd Class;missing;Alemania;Equipo y objetos de colección;Francia;;Base: WW1 Iron Cross 2nd Class
 WW1 Iron Cross 2nd Class Non-Combatant;missing;Alemania;Equipo y objetos de colección;Francia;;Base: WW1 Iron Cross 2nd Class Non-Combatant
-M1910 Canteen;complete;Estados Unidos;Equipo y objetos de colección;Francia;EE-50;
+M1910 Canteen;complete;Estados Unidos;Equipo y objetos de colección;Estonia;EE-50;
 WW2 Iron Cross;complete;Alemania;Equipo y objetos de colección;Francia;EE-441;
 Iron Cross 2nd Class;missing;Alemania;Equipo y objetos de colección;Francia;;Base: Iron Cross 2nd Class
 M1942 Canteen;complete;Estados Unidos;Equipo y objetos de colección;Francia;EE-25;
@@ -1396,7 +1396,7 @@ Early MKb 42(H) · StG44 Stock;missing;Por confirmar;Armas y lanzadores;Por asig
 Early MKb 42(H) · Kar98K bayonet;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Early MKb 42(H); Handguard: StG44 Handguard; Stock: StG44 Stock"
 Early MKb 42(H) · G98 bayonet;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Early MKb 42(H); Bayonet: G98 bayonet; Handguard: StG44 Handguard; Stock: StG44 Stock"
 Early MKb 42(H) · StG44 Handguard;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Early MKb 42(H); Handguard: StG44 Handguard; Stock: StG44 Stock"
-Early MP40;missing;Alemania;Armas y lanzadores;Francia;;"Base: Early MP40; Bolt: MP40 Bolt"
+Early MP40;missing;Alemania;Armas y lanzadores;Francia;;"Base: Early MP40; Bolt: MP40 Bolt; Magazine: MP40 Magazine"
 Early SKS · Early SKS stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Early SKS; Bayonet: Early SKS Spike Bayonet; Bolt: SKS Bolt; DustCover: SKS dust cover; GasTube: SKS gas tube; Stock: Early SKS stock"
 FIM92 Stinger;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: FIM92 Stinger
 FM-AK47-11 · Smooth AK dust cover;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: FM-AK47-11; Handguard: Polymer RPK Handguards / Plum RPK Handguards; Stock: AK Polymer Stock / AK-74 plum stock"
@@ -1569,14 +1569,14 @@ M1 Carbine · M1 Carbine Stock;complete;Estados Unidos;Armas y lanzadores;Franci
 M1 Carbine · M1A1 Carbine Stock;complete;Estados Unidos;Armas y lanzadores;Francia;EE-779;
 M1 Carbine · M1 Carbine Magazine [M1CarbineMagazine];complete;Estados Unidos;Armas y lanzadores;Francia;EE-779, EE-778;
 M1 Carbine · M1 Carbine Magazine [M2CarbineMagazine];missing;Estados Unidos;Armas y lanzadores;Francia;;Magazine: M1 Carbine Magazine
-M1D Garand · M1 Garand Stock;missing;Estados Unidos;Armas y lanzadores;Francia;;Stock: M1 Garand Stock
-M1D Garand · M1D Garand Flashhider;missing;Estados Unidos;Armas y lanzadores;Francia;;"Bayonet: M1D Garand Flashhider; Stock: M1 Garand Stock"
-M1D Garand · M1905 Bayonet;missing;Estados Unidos;Armas y lanzadores;Francia;;"Bayonet: M1905 Bayonet; Stock: M1 Garand Stock"
-M1D Garand · M1905E1 Chisel Point Bayonet;missing;Estados Unidos;Armas y lanzadores;Francia;;"Bayonet: M1905E1 Chisel Point Bayonet; Stock: M1 Garand Stock"
-M1D Garand · M1905E1 Spear Point Bayonet;missing;Estados Unidos;Armas y lanzadores;Francia;;"Bayonet: M1905E1 Spear Point Bayonet; Stock: M1 Garand Stock"
-M1D Garand · M1 Plastic Grips Bayonet;missing;Estados Unidos;Armas y lanzadores;Francia;;"Bayonet: M1 Plastic Grips Bayonet; Stock: M1 Garand Stock"
-M1D Garand · M1 Wood Grips Bayonet;missing;Estados Unidos;Armas y lanzadores;Francia;;Stock: M1 Garand Stock
-M1D Garand · M1905 Chromed Parade Bayonet;missing;Estados Unidos;Armas y lanzadores;Francia;;"Bayonet: M1905 Chromed Parade Bayonet; Stock: M1 Garand Stock"
+M1D Garand · M1 Garand Stock;repair;Estados Unidos;Armas y lanzadores;Estonia;;Stock: M1 Garand Stock
+M1D Garand · M1D Garand Flashhider;missing;Estados Unidos;Armas y lanzadores;Estonia;;"Bayonet: M1D Garand Flashhider; Stock: M1 Garand Stock"
+M1D Garand · M1905 Bayonet;missing;Estados Unidos;Armas y lanzadores;Estonia;;"Bayonet: M1905 Bayonet; Stock: M1 Garand Stock"
+M1D Garand · M1905E1 Chisel Point Bayonet;missing;Estados Unidos;Armas y lanzadores;Estonia;;"Bayonet: M1905E1 Chisel Point Bayonet; Stock: M1 Garand Stock"
+M1D Garand · M1905E1 Spear Point Bayonet;missing;Estados Unidos;Armas y lanzadores;Estonia;;"Bayonet: M1905E1 Spear Point Bayonet; Stock: M1 Garand Stock"
+M1D Garand · M1 Plastic Grips Bayonet;missing;Estados Unidos;Armas y lanzadores;Estonia;;"Bayonet: M1 Plastic Grips Bayonet; Stock: M1 Garand Stock"
+M1D Garand · M1 Wood Grips Bayonet;missing;Estados Unidos;Armas y lanzadores;Estonia;;Stock: M1 Garand Stock
+M1D Garand · M1905 Chromed Parade Bayonet;missing;Estados Unidos;Armas y lanzadores;Estonia;;"Bayonet: M1905 Chromed Parade Bayonet; Stock: M1 Garand Stock"
 M1 Garand · M1 Garand Stock;complete;Estados Unidos;Armas y lanzadores;Francia;EE-851;
 M1 Garand · M1 Garand Handguard;complete;Estados Unidos;Armas y lanzadores;Francia;EE-851;
 M1 Garand · M1 Plastic Grips Bayonet;missing;Estados Unidos;Armas y lanzadores;Francia;;Bayonet: M1 Plastic Grips Bayonet
@@ -1591,19 +1591,19 @@ M1 Thompson · M1 Thompson 20rd Magazine;missing;Estados Unidos;Armas y lanzador
 M1 Thompson · M1 Thompson 30rd Magazine;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M1 Thompson; Handguard: M1 Thompson Handguard; Magazine: M1 Thompson 30rd Magazine; PistolGrip: Thompson Pistol Grip"
 M24 SWS · M24 Stock;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Optic: M3A Scope; Stock: M24 Stock"
 M3A1;complete;Estados Unidos;Armas y lanzadores;Francia;EE-1073;
-M3;complete;Estados Unidos;Armas y lanzadores;Francia;EE-1082;
-M44 · M91/30 Bolt;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-693;
+M3;complete;Estados Unidos;Armas y lanzadores;Estonia;EE-1082;
+M44 · M91/30 Bolt;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-693, EE-694;
 M44 · M1891 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Bolt: M1891 Bolt
-M44 · M44 Stock;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-693;
+M44 · M44 Stock;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-693, EE-694;
 M44 · M38 Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Stock: M38 Stock
 M48 Sniper · Karabiner 98 Magazine;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: M48 Sniper
 M48 Sniper · Gewehr 98 Magazine;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: M48 Sniper
 M48 Sniper · Mauser Unblued Bolt;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: M48 Sniper
 M48 Sniper · Karabiner 98 Kurz Bolt;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: M48 Sniper
 M48 Sniper · M48 Mauser Stock;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: M48 Sniper
-M690 · M690 Stock;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: M690; Bolt: M690 Bolt; Magazine: M690 Magazine; Stock: M690 Stock; TriggerGuard: M690 Trigger Guard"
-M690 · Diavari 3-12x56;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: M690; Bolt: M690 Bolt; Magazine: M690 Magazine; Optic: Diavari 3-12x56; Stock: M690 Stock; TriggerGuard: M690 Trigger Guard"
-M690 · Varipoint 3-12x56;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: M690; Bolt: M690 Bolt; Magazine: M690 Magazine; Optic: Varipoint 3-12x56; Stock: M690 Stock; TriggerGuard: M690 Trigger Guard"
+M690 · M690 Stock;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: M690; Bolt: M690 Bolt; Magazine: M690 Magazine; TriggerGuard: M690 Trigger Guard"
+M690 · Diavari 3-12x56;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: M690; Bolt: M690 Bolt; Magazine: M690 Magazine; Optic: Diavari 3-12x56; TriggerGuard: M690 Trigger Guard"
+M690 · Varipoint 3-12x56;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: M690; Bolt: M690 Bolt; Magazine: M690 Magazine; Optic: Varipoint 3-12x56; TriggerGuard: M690 Trigger Guard"
 M700 · M700 Stock [M700Stock];complete;Estados Unidos;Armas y lanzadores;Francia;EE-2;
 M700 · M700 Stock [M700PolymerStock];missing;Estados Unidos;Armas y lanzadores;Francia;;Stock: M700 Stock
 M72A4 LAW;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: M72A4 LAW
@@ -1648,7 +1648,7 @@ MP-153 · MP-133/153 Wood Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;
 MP-153 · MP-133/153 Polymer Stock;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-992;
 MP-153 · MP-133/153 Wood Pistol Grip;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Stock: MP-133/153 Wood Pistol Grip
 MP-153 · MP-133/153 Polymer Pistol Grip;incomplete;URSS / Rusia;Armas y lanzadores;Estonia;;Revisión de montaje: Hay un requisito adicional sin confirmar
-MP-3008 · MP40 Magazine;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MP-3008; Muzzle: Sten Barrel; Bolt: Sten Bolt; Stock: MP-3008 Stock"
+MP-3008 · MP40 Magazine;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MP-3008; Muzzle: Sten Barrel; Bolt: Sten Bolt; Magazine: MP40 Magazine; Stock: MP-3008 Stock"
 MP-3008 · Sten Magazine;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MP-3008; Muzzle: Sten Barrel; Bolt: Sten Bolt; Stock: MP-3008 Stock"
 MP-3008 · MP-3008 Stock;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MP-3008; Muzzle: Sten Barrel; Bolt: Sten Bolt; Stock: MP-3008 Stock"
 MP38;complete;Alemania;Armas y lanzadores;Francia;EE-152;
@@ -1759,7 +1759,7 @@ Sako Hunting Mosin · Mosin Custom Plastic Knob Bolt;complete;Finlandia;Armas y 
 Sako Hunting Mosin · Frolovka Bolt;incomplete;Finlandia;Armas y lanzadores;Estonia;;Revisión de montaje: Hay un requisito adicional sin confirmar
 Sako Hunting Mosin · Sako Hunting Mosin Stock;complete;Finlandia;Armas y lanzadores;Estonia;EE-1;
 Nock Gun;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: Nock Gun
-P08;complete;Alemania;Armas y lanzadores;Francia;EE-211;
+P08;complete;Alemania;Armas y lanzadores;Estonia;EE-211;
 P38;complete;Alemania;Armas y lanzadores;Francia;EE-85;
 PA md.86 · PA md. 86 Handguard;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PA md.86; Handguard: PA md. 86 Handguard; Stock: Romanian AK Wire Stock; PistolGrip: AK Pistol Grip / AK Plum Pistol Grip"
 PA md.86 · Romanian AK Wire Stock;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PA md.86; Handguard: PA md. 86 Handguard; Stock: Romanian AK Wire Stock; PistolGrip: AK Pistol Grip / AK Plum Pistol Grip"
@@ -1978,7 +1978,7 @@ Prototype Suppressed PPD-40 · PPD-40 Stock;missing;URSS / Rusia;Armas y lanzado
 Prototype Suppressed PPSh-41 · PPSh-41 Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Prototype Suppressed PPSh-41; Magazine: Subsonic 7,62x25 Drum Magazine"
 TOZ-123 · TOZ-123 handguard;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-678;
 TOZ-123 · TOZ-123 Stock;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-678;
-TOZ-34 · TOZ-34 Stock;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-771;
+TOZ-34 · TOZ-34 Stock;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-771, EE-1793;
 TT · TT Late Slide;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-503;
 TT · TT Early Slide;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-502;
 Tankgewehr · Tankgewehr Stock;missing;Alemania;Armas y lanzadores;Francia;;"Base: Tankgewehr; Bolt: Tankgewehr Bolt"
@@ -1990,9 +1990,9 @@ Tigr · SVD Stock;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: Ti
 Tigr · SVD Magazine;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: Tigr
 Tigr · SVD 5rnd Magazine;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Tigr; Magazine: SVD 5rnd Magazine"
 Tigr · SVD 3rnd Magazine;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Tigr; Magazine: SVD 3rnd Magazine"
-T3 · T3 Stock;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: T3; Bolt: T3 Bolt; Magazine: T3 Magazine; Stock: T3 Stock; TriggerGuard: T3 Trigger Guard"
-T3 · Diavari 3-12x56;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: T3; Bolt: T3 Bolt; Magazine: T3 Magazine; Optic: Diavari 3-12x56; Stock: T3 Stock; TriggerGuard: T3 Trigger Guard"
-T3 · Varipoint 3-12x56;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: T3; Bolt: T3 Bolt; Magazine: T3 Magazine; Optic: Varipoint 3-12x56; Stock: T3 Stock; TriggerGuard: T3 Trigger Guard"
+T3 · T3 Stock;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: T3; Bolt: T3 Bolt; Stock: T3 Stock; TriggerGuard: T3 Trigger Guard"
+T3 · Diavari 3-12x56;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: T3; Bolt: T3 Bolt; Optic: Diavari 3-12x56; Stock: T3 Stock; TriggerGuard: T3 Trigger Guard"
+T3 · Varipoint 3-12x56;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: T3; Bolt: T3 Bolt; Optic: Varipoint 3-12x56; Stock: T3 Stock; TriggerGuard: T3 Trigger Guard"
 Type 1 AK · AK handguard;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Type 1 AK; Stock: Type 1 AK Stock; PistolGrip: Type 1 AK Pistol Grip"
 Type 1 AK · Type 1 AK Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Type 1 AK; Stock: Type 1 AK Stock; PistolGrip: Type 1 AK Pistol Grip"
 Type 1 AK · Early AK dust cover;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Type 1 AK; Stock: Type 1 AK Stock; PistolGrip: Type 1 AK Pistol Grip"
@@ -2133,9 +2133,9 @@ Beyond Repair Tool Parent;missing;Por confirmar;Herramientas;Por asignar;;Base: 
 Box Tool;complete;Por confirmar;Herramientas;Por asignar;EE-381;
 Flashlight;complete;Por confirmar;Herramientas;Por asignar;EE-379;
 IMP-1;missing;Por confirmar;Herramientas;Por asignar;;Base: IMP-1
-Linseed Oil;complete;Por confirmar;Herramientas;Por asignar;EE-1256, EE-1257, EE-1616, AF-257, FR-66;
+Linseed Oil;complete;Por confirmar;Herramientas;Por asignar;EE-1256, EE-1257, EE-1616, EE-1815, AF-257, FR-66;
 Metal Detector Parent;missing;Por confirmar;Herramientas;Por asignar;;Base: Metal Detector Parent
-Metal Restore Tool Parent;complete;Por confirmar;Herramientas;Por asignar;EE-1254;
+Metal Restore Tool Parent;complete;Por confirmar;Herramientas;Por asignar;EE-1254, EE-1813, EE-1814;
 Metal Detector Parent;missing;Por confirmar;Herramientas;Por asignar;;Base: Metal Detector Parent
 Penetrating Oil;complete;Por confirmar;Herramientas;Afganistán;AF-253;
 Metal Restore Tool Parent;complete;Por confirmar;Herramientas;Por asignar;EE-1252, EE-1253;
@@ -2144,7 +2144,7 @@ Pocket Flashlight;missing;Por confirmar;Herramientas;Por asignar;;Base: Pocket F
 Rust Activator;missing;Por confirmar;Herramientas;Por asignar;;Base: Rust Activator
 Shovel;missing;Por confirmar;Herramientas;Por asignar;;Base: Shovel
 MPL-50;complete;Por confirmar;Herramientas;Por asignar;EE-1245;
-Shovel;missing;Por confirmar;Herramientas;Por asignar;;Base: Shovel
+Shovel;complete;Por confirmar;Herramientas;Estonia;EE-1810, EE-1811, EE-1812;
 Shovel;missing;Por confirmar;Herramientas;Por asignar;;Base: Shovel
 Shovel;missing;Por confirmar;Herramientas;Por asignar;;Base: Shovel
 Shovel;missing;Por confirmar;Herramientas;Por asignar;;Base: Shovel
@@ -2158,11 +2158,11 @@ Wall Mountable Parent;missing;Por confirmar;Mobiliario;Por asignar;;Base: Wall M
 9x39 Box;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: 9x39 Box
 10cm Mortar Shell;complete;Por confirmar;Munición y accesorios;Por asignar;EE-476;
 12.5kg PUW Bomb;complete;Alemania;Munición y accesorios;Francia;EE-188;
-Soviet 12 Gauge Box;missing;URSS / Rusia;Munición y accesorios;Estonia;;Base: Soviet 12 Gauge Box
+Soviet 12 Gauge Box;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-1712;
 12cm Mortar Shell;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-483, FR-239;
 1kg German Satchel Charge;complete;Alemania;Munición y accesorios;Francia;EE-9;
 20rnd 7.62x39 Box;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: 20rnd 7.62x39 Box
-20x99mmR ShVAK Cartridge;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-315;
+20x99mmR ShVAK Cartridge;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-315, EE-1721;
 25x194mmR French Hotchkiss Cartridge;complete;Francia;Munición y accesorios;Francia;EE-1080;
 25x218 SR UBR-132 Round;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: 25x218 SR UBR-132 Round
 25x218 SR ORZ-132 Round;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: 25x218 SR ORZ-132 Round
@@ -2192,10 +2192,10 @@ Soviet 12 Gauge Box;missing;URSS / Rusia;Munición y accesorios;Estonia;;Base: S
 7.5mm Box;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: 7.5mm Box
 7.62x25mm Can;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: 7.62x25mm Can
 7.62x39mm Can;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: 7.62x39mm Can
-7.62x54mmR Box;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: 7.62x54mmR Box
+7.62x54mmR Box;complete;Por confirmar;Munición y accesorios;Estonia;EE-1718;
 7.62x54mmR Can;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: 7.62x54mmR Can
 7.62x54mmR Target Ammo Can;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: 7.62x54mmR Target Ammo Can
-7.62x54mmR Target Ammo Box;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-176;
+7.62x54mmR Target Ammo Box;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-176, EE-1719;
 7.62x54mmR Target Ammo Can;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: 7.62x54mmR Target Ammo Can
 7.62x54mmR PS 7N1 Can;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: 7.62x54mmR PS 7N1 Can
 82mm Mortar Shell;complete;Por confirmar;Munición y accesorios;Estonia;EE-501;
@@ -2225,7 +2225,7 @@ DShK Ammo Box;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-637, EE-15
 Soviet F1;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-496;
 Ceramic F1;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Ceramic F1
 Koveshnikov Fuze F1 ;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-349;
-F1 Training Grenade;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: F1 Training Grenade
+F1 Training Grenade;complete;Por confirmar;Munición y accesorios;Estonia;EE-1723;
 French F1 Grenade;complete;Francia;Munición y accesorios;Francia;EE-285;
 Russian Maxim Ammo Box;missing;URSS / Rusia;Munición y accesorios;Estonia;;Base: Russian Maxim Ammo Box
 Kar98K Rifle Grenade;complete;Alemania;Munición y accesorios;Francia;EE-400;
@@ -2238,7 +2238,7 @@ M24 Grenade;repair;Estados Unidos;Munición y accesorios;Estonia;;Base: M24 Gren
 Bundled M24 Grenade;complete;Alemania;Munición y accesorios;Francia;EE-413;
 M39 Eihandgranate;complete;Alemania;Munición y accesorios;Francia;EE-442, FR-30;
 M43 Grenade;complete;Por confirmar;Munición y accesorios;Por asignar;EE-406, EE-407;
-M43 81mm;complete;Estados Unidos;Munición y accesorios;Francia;EE-45;
+M43 81mm;complete;Estados Unidos;Munición y accesorios;Estonia;EE-45;
 M49A2 60mm;complete;Estados Unidos;Munición y accesorios;Francia;EE-34;
 M56 81mm;complete;Por confirmar;Munición y accesorios;Por asignar;EE-48;
 M67;complete;Estados Unidos;Munición y accesorios;Afganistán;AF-4;
@@ -2254,7 +2254,7 @@ MG-42 Ammo Can Yellowish;missing;Alemania;Munición y accesorios;Francia;;Base: 
 30mm MK108;complete;Alemania;Munición y accesorios;Francia;EE-22, FR-187;
 MK1 Grenade;complete;Por confirmar;Munición y accesorios;Por asignar;EE-29;
 MK2 Grenade;complete;Estados Unidos;Munición y accesorios;Francia;EE-43;
-MK3A1 Grenade;complete;Estados Unidos;Munición y accesorios;Francia;EE-38;
+MK3A1 Grenade;complete;Estados Unidos;Munición y accesorios;Estonia;EE-38;
 MK3A2 Grenade;complete;Estados Unidos;Munición y accesorios;Francia;EE-47;
 MKIII Bomb;complete;Por confirmar;Munición y accesorios;Por asignar;EE-24;
 7.92x57mm Clip;complete;Compatibilidad compartida;Munición y accesorios;Francia;EE-461;

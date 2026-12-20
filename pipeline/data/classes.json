@@ -11383,5 +11383,80 @@
     "id": 517,
     "path": "BlueprintGeneratedClass /Game/Items/Misc/PottedWhitePeony.PottedWhitePeony_C",
     "name": "Peony"
+  },
+  "45": {
+    "path": "BlueprintGeneratedClass /Game/Items/Tools/Shovels/PlasticHandleShovel.PlasticHandleShovel_C",
+    "id": 45,
+    "name": "Shovel",
+    "slot": "None",
+    "natural": {},
+    "types": [
+      "0",
+      "3"
+    ],
+    "is_part": false
+  },
+  "890": {
+    "path": "BlueprintGeneratedClass /Game/Items/UXO/F1Training.F1Training_C",
+    "id": 890,
+    "name": "F1 Training Grenade",
+    "slot": "None",
+    "natural": {},
+    "types": [
+      "0",
+      "4",
+      "6"
+    ],
+    "is_part": false
+  },
+  "1589": {
+    "path": "BlueprintGeneratedClass /Game/Items/Parts/TikkaT3Magazine.TikkaT3Magazine_C",
+    "id": 1589,
+    "name": "T3 Magazine",
+    "slot": "Magazine",
+    "natural": {},
+    "types": [
+      "0",
+      "2",
+      "4"
+    ],
+    "is_part": true
+  },
+  "1180": {
+    "path": "BlueprintGeneratedClass /Game/Items/UXO/12GaugeHuntingBox.12GaugeHuntingBox_C",
+    "id": 1180,
+    "name": "Soviet 12 Gauge Box",
+    "slot": "None",
+    "natural": {},
+    "types": [
+      "0",
+      "4"
+    ],
+    "is_part": false
+  },
+  "1595": {
+    "path": "BlueprintGeneratedClass /Game/Items/Parts/M690Stock.M690Stock_C",
+    "id": 1595,
+    "name": "M690 Stock",
+    "slot": "Stock",
+    "natural": {},
+    "types": [
+      "0",
+      "2"
+    ],
+    "is_part": true
+  },
+  "714": {
+    "path": "BlueprintGeneratedClass /Game/Items/UXO/762x54AmmoBox.762x54AmmoBox_C",
+    "id": 714,
+    "name": "7.62x54mmR Box",
+    "slot": "None",
+    "natural": {},
+    "types": [
+      "0",
+      "4",
+      "6"
+    ],
+    "is_part": false
   }
 }

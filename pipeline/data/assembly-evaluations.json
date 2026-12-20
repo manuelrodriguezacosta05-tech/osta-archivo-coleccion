@@ -18322,6 +18322,223 @@
         "BlueprintGeneratedClass /Game/Items/Parts/M44Stock.M44Stock_C",
         "BlueprintGeneratedClass /Game/Items/Parts/M9130Bolt.M9130Bolt_C"
       ]
+    },
+    "402:252": {
+      "original_check": true,
+      "IsOrginal": true,
+      "missing_native": {},
+      "rejected": {},
+      "slots": [
+        {
+          "tags": [
+            "Part",
+            "Part1",
+            "Required"
+          ],
+          "has_mesh": true,
+          "name": "Liner"
+        }
+      ],
+      "key": "402:252",
+      "original_error": "nil",
+      "complete": true,
+      "attached": [
+        "BlueprintGeneratedClass /Game/Items/Parts/M35Liner.M35Liner_C"
+      ]
+    },
+    "95:230,245": {
+      "original_check": true,
+      "IsOrginal": true,
+      "missing_native": {},
+      "rejected": {},
+      "slots": [
+        {
+          "tags": [
+            "Part1",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true,
+          "name": "Magazine"
+        },
+        {
+          "tags": [
+            "Part2",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true,
+          "name": "Stock"
+        },
+        {
+          "tags": [
+            "Part3",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": false,
+          "name": "Bolt"
+        },
+        {
+          "tags": [
+            "Part4",
+            "Part"
+          ],
+          "has_mesh": false,
+          "name": "Muzzle"
+        }
+      ],
+      "key": "95:230,245",
+      "original_error": "nil",
+      "complete": false,
+      "attached": [
+        "BlueprintGeneratedClass /Game/Items/Parts/M9130Stock.M9130Stock_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/MosinMagazine.MosinMagazine_C"
+      ]
+    },
+    "714:": {
+      "original_check": true,
+      "IsOrginal": true,
+      "missing_native": {},
+      "rejected": {},
+      "slots": {},
+      "key": "714:",
+      "original_error": "nil",
+      "complete": true,
+      "attached": {}
+    },
+    "890:": {
+      "original_check": true,
+      "IsOrginal": true,
+      "missing_native": {},
+      "rejected": {},
+      "slots": {},
+      "key": "890:",
+      "original_error": "nil",
+      "complete": true,
+      "attached": {}
+    },
+    "64:138,183": {
+      "original_check": true,
+      "IsOrginal": true,
+      "missing_native": {},
+      "rejected": {},
+      "slots": [
+        {
+          "tags": [
+            "Handguard",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": false,
+          "name": "Handguard"
+        },
+        {
+          "tags": [
+            "Stock",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true,
+          "name": "Stock"
+        },
+        {
+          "tags": [
+            "AKRail",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true,
+          "name": "Scope"
+        },
+        {
+          "tags": [
+            "Magazine",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": false,
+          "name": "Magazine"
+        },
+        {
+          "tags": [
+            "Bayonet",
+            "Part"
+          ],
+          "has_mesh": false,
+          "name": "Bayonet"
+        }
+      ],
+      "key": "64:138,183",
+      "original_error": "nil",
+      "complete": false,
+      "attached": [
+        "BlueprintGeneratedClass /Game/Items/Parts/SVDStock.SVDStock_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/PSO1.PSO1_C"
+      ]
+    },
+    "1180:": {
+      "original_check": true,
+      "IsOrginal": true,
+      "missing_native": {},
+      "rejected": {},
+      "slots": {},
+      "key": "1180:",
+      "original_error": "nil",
+      "complete": true,
+      "attached": {}
+    },
+    "97:230,248,249": {
+      "original_check": true,
+      "IsOrginal": true,
+      "missing_native": {},
+      "rejected": {},
+      "slots": [
+        {
+          "tags": [
+            "Part1",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true,
+          "name": "Magazine"
+        },
+        {
+          "tags": [
+            "Part2",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true,
+          "name": "Stock"
+        },
+        {
+          "tags": [
+            "Part3",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": false,
+          "name": "Bolt"
+        },
+        {
+          "tags": [
+            "Part4",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true,
+          "name": "Bayonet"
+        }
+      ],
+      "key": "97:230,248,249",
+      "original_error": "nil",
+      "complete": false,
+      "attached": [
+        "BlueprintGeneratedClass /Game/Items/Parts/M44Bayonet.M44Bayonet_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/M44Stock.M44Stock_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/MosinMagazine.MosinMagazine_C"
+      ]
     }
   },
   "templates": {
@@ -18595,83 +18812,83 @@
       ]
     },
     "97": {
+      "path": "BlueprintGeneratedClass /Game/Items/Receivers/M44.M44_C",
       "natural": [
         {
-          "name": "Mosin Magazine",
-          "slot": "Part1",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/MosinMagazine.MosinMagazine_C",
           "weight": 1000,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/MosinMagazine.MosinMagazine_C"
+          "slot": "Part1",
+          "name": "Mosin Magazine"
         },
         {
-          "name": "M1891 Bolt",
-          "slot": "Part3",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/M91Bolt.M91Bolt_C",
           "weight": 5,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/M91Bolt.M91Bolt_C"
-        },
-        {
-          "name": "M44 Stock",
-          "slot": "Part2",
-          "weight": 500,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/M44Stock.M44Stock_C"
-        },
-        {
-          "name": "M91/30 Bolt",
           "slot": "Part3",
-          "weight": 700,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/M9130Bolt.M9130Bolt_C"
+          "name": "M1891 Bolt"
         },
         {
-          "name": "M44 Bayonet",
-          "slot": "Part4",
-          "weight": 650,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/M44Bayonet.M44Bayonet_C"
-        },
-        {
-          "name": "M38 Stock",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/M44Stock.M44Stock_C",
+          "weight": 500,
           "slot": "Part2",
+          "name": "M44 Stock"
+        },
+        {
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/M9130Bolt.M9130Bolt_C",
+          "weight": 700,
+          "slot": "Part3",
+          "name": "M91/30 Bolt"
+        },
+        {
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/M44Bayonet.M44Bayonet_C",
+          "weight": 650,
+          "slot": "Part4",
+          "name": "M44 Bayonet"
+        },
+        {
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/M38Stock.M38Stock_C",
           "weight": 0,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/M38Stock.M38Stock_C"
+          "slot": "Part2",
+          "name": "M38 Stock"
         }
       ],
       "slots": [
         {
-          "name": "Magazine",
-          "has_mesh": false,
           "tags": [
             "Part1",
             "Part",
             "Required"
-          ]
+          ],
+          "has_mesh": true,
+          "name": "Magazine"
         },
         {
-          "name": "Stock",
-          "has_mesh": true,
           "tags": [
             "Part2",
             "Part",
             "Required"
-          ]
+          ],
+          "has_mesh": true,
+          "name": "Stock"
         },
         {
-          "name": "Bolt",
-          "has_mesh": true,
           "tags": [
             "Part3",
             "Part",
             "Required"
-          ]
+          ],
+          "has_mesh": false,
+          "name": "Bolt"
         },
         {
-          "name": "Bayonet",
-          "has_mesh": true,
           "tags": [
             "Part4",
             "Part",
             "Required"
-          ]
+          ],
+          "has_mesh": true,
+          "name": "Bayonet"
         }
-      ],
-      "path": "BlueprintGeneratedClass /Game/Items/Receivers/M44.M44_C"
+      ]
     },
     "87": {
       "slots": [
@@ -23220,101 +23437,101 @@
       ]
     },
     "64": {
+      "path": "BlueprintGeneratedClass /Game/Items/Receivers/SVD.SVD_C",
+      "natural": [
+        {
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/SVDHandguard.SVDHandguard_C",
+          "weight": 300,
+          "slot": "Handguard",
+          "name": "SVD Handguard"
+        },
+        {
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/SVDStock.SVDStock_C",
+          "weight": 300,
+          "slot": "Stock",
+          "name": "SVD Stock"
+        },
+        {
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/SVDMagazine.SVDMagazine_C",
+          "weight": 30,
+          "slot": "Magazine",
+          "name": "SVD Magazine"
+        },
+        {
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/PSO1.PSO1_C",
+          "weight": 50,
+          "slot": "AKRail",
+          "name": "PSO-1 scope"
+        },
+        {
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/BakeliteSVDMagazine.BakeliteSVDMagazine_C",
+          "weight": 1,
+          "slot": "Magazine",
+          "name": "Bakelite SVD Magazine"
+        },
+        {
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/6h4Bayonet.6h4Bayonet_C",
+          "weight": 3,
+          "slot": "Bayonet",
+          "name": "6H4 Bayonet"
+        },
+        {
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/SVDPolymerHandguard.SVDPolymerHandguard_C",
+          "weight": 0,
+          "slot": "Handguard",
+          "name": "SVD Polymer Handguard"
+        },
+        {
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/SVDPolymerStock.SVDPolymerStock_C",
+          "weight": 0,
+          "slot": "Stock",
+          "name": "SVD Polymer Stock"
+        }
+      ],
       "slots": [
         {
-          "has_mesh": false,
-          "name": "Handguard",
           "tags": [
             "Handguard",
             "Part",
             "Required"
-          ]
+          ],
+          "has_mesh": false,
+          "name": "Handguard"
         },
         {
-          "has_mesh": true,
-          "name": "Stock",
           "tags": [
             "Stock",
             "Part",
             "Required"
-          ]
+          ],
+          "has_mesh": true,
+          "name": "Stock"
         },
         {
-          "has_mesh": false,
-          "name": "Scope",
           "tags": [
             "AKRail",
             "Part",
             "Required"
-          ]
+          ],
+          "has_mesh": true,
+          "name": "Scope"
         },
         {
-          "has_mesh": true,
-          "name": "Magazine",
           "tags": [
             "Magazine",
             "Part",
             "Required"
-          ]
+          ],
+          "has_mesh": false,
+          "name": "Magazine"
         },
         {
-          "has_mesh": false,
-          "name": "Bayonet",
           "tags": [
             "Bayonet",
             "Part"
-          ]
-        }
-      ],
-      "path": "BlueprintGeneratedClass /Game/Items/Receivers/SVD.SVD_C",
-      "natural": [
-        {
-          "slot": "Handguard",
-          "name": "SVD Handguard",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/SVDHandguard.SVDHandguard_C",
-          "weight": 300
-        },
-        {
-          "slot": "Stock",
-          "name": "SVD Stock",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/SVDStock.SVDStock_C",
-          "weight": 300
-        },
-        {
-          "slot": "Magazine",
-          "name": "SVD Magazine",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/SVDMagazine.SVDMagazine_C",
-          "weight": 30
-        },
-        {
-          "slot": "AKRail",
-          "name": "PSO-1 scope",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/PSO1.PSO1_C",
-          "weight": 50
-        },
-        {
-          "slot": "Magazine",
-          "name": "Bakelite SVD Magazine",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/BakeliteSVDMagazine.BakeliteSVDMagazine_C",
-          "weight": 1
-        },
-        {
-          "slot": "Bayonet",
-          "name": "6H4 Bayonet",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/6h4Bayonet.6h4Bayonet_C",
-          "weight": 3
-        },
-        {
-          "slot": "Handguard",
-          "name": "SVD Polymer Handguard",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/SVDPolymerHandguard.SVDPolymerHandguard_C",
-          "weight": 0
-        },
-        {
-          "slot": "Stock",
-          "name": "SVD Polymer Stock",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/SVDPolymerStock.SVDPolymerStock_C",
-          "weight": 0
+          ],
+          "has_mesh": false,
+          "name": "Bayonet"
         }
       ]
     },
@@ -23948,86 +24165,86 @@
       ]
     },
     "95": {
+      "path": "BlueprintGeneratedClass /Game/Items/Receivers/Mosins/M9130.M9130_C",
       "natural": [
         {
-          "name": "Mosin Magazine",
           "path": "BlueprintGeneratedClass /Game/Items/Parts/MosinMagazine.MosinMagazine_C",
           "weight": 1000,
-          "slot": "Part1"
+          "slot": "Part1",
+          "name": "Mosin Magazine"
         },
         {
-          "name": "M91/30 Bolt",
           "path": "BlueprintGeneratedClass /Game/Items/Parts/M9130Bolt.M9130Bolt_C",
           "weight": 700,
-          "slot": "Part3"
+          "slot": "Part3",
+          "name": "M91/30 Bolt"
         },
         {
-          "name": "M91/30 Stock",
           "path": "BlueprintGeneratedClass /Game/Items/Parts/M9130Stock.M9130Stock_C",
           "weight": 500,
-          "slot": "Part2"
+          "slot": "Part2",
+          "name": "M91/30 Stock"
         },
         {
-          "name": "M91/30 Bayonet",
           "path": "BlueprintGeneratedClass /Game/Items/Parts/M9130Bayonet.M9130Bayonet_C",
           "weight": 400,
-          "slot": "Part4"
+          "slot": "Part4",
+          "name": "M91/30 Bayonet"
         },
         {
-          "name": "Blokadnik Bayonet",
           "path": "BlueprintGeneratedClass /Game/Items/Parts/BlokadnikK98Bayonet.BlokadnikK98Bayonet_C",
           "weight": 100,
-          "slot": "Part4"
+          "slot": "Part4",
+          "name": "Blokadnik Bayonet"
         },
         {
-          "name": "M1891 Bolt",
           "path": "BlueprintGeneratedClass /Game/Items/Parts/M91Bolt.M91Bolt_C",
           "weight": 50,
-          "slot": "Part3"
+          "slot": "Part3",
+          "name": "M1891 Bolt"
         },
         {
-          "name": "Bramit Mosin Suppressor",
           "path": "BlueprintGeneratedClass /Game/Items/Parts/BramitDevice.BramitDevice_C",
           "weight": 5,
-          "slot": "Part4"
+          "slot": "Part4",
+          "name": "Bramit Mosin Suppressor"
         }
       ],
-      "path": "BlueprintGeneratedClass /Game/Items/Receivers/Mosins/M9130.M9130_C",
       "slots": [
         {
-          "name": "Magazine",
           "tags": [
             "Part1",
             "Part",
             "Required"
           ],
-          "has_mesh": false
+          "has_mesh": true,
+          "name": "Magazine"
         },
         {
-          "name": "Stock",
           "tags": [
             "Part2",
             "Part",
             "Required"
           ],
-          "has_mesh": true
+          "has_mesh": true,
+          "name": "Stock"
         },
         {
-          "name": "Bolt",
           "tags": [
             "Part3",
             "Part",
             "Required"
           ],
-          "has_mesh": false
+          "has_mesh": false,
+          "name": "Bolt"
         },
         {
-          "name": "Muzzle",
           "tags": [
             "Part4",
             "Part"
           ],
-          "has_mesh": false
+          "has_mesh": false,
+          "name": "Muzzle"
         }
       ]
     },
@@ -28076,26 +28293,26 @@
       ]
     },
     "402": {
+      "path": "BlueprintGeneratedClass /Game/Items/Helmets/M35SS.M35SS_C",
       "natural": [
         {
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/M35Liner.M35Liner_C",
           "weight": 0,
-          "name": "M35 Liner",
           "slot": "Part1",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/M35Liner.M35Liner_C"
+          "name": "M35 Liner"
         }
       ],
       "slots": [
         {
-          "name": "Liner",
           "tags": [
             "Part",
             "Part1",
             "Required"
           ],
-          "has_mesh": false
+          "has_mesh": true,
+          "name": "Liner"
         }
-      ],
-      "path": "BlueprintGeneratedClass /Game/Items/Helmets/M35SS.M35SS_C"
+      ]
     },
     "19": {
       "slots": {},
@@ -28271,6 +28488,21 @@
       "natural": {},
       "slots": {},
       "path": "BlueprintGeneratedClass /Game/Items/Misc/PottedWhitePeony.PottedWhitePeony_C"
+    },
+    "1180": {
+      "path": "BlueprintGeneratedClass /Game/Items/UXO/12GaugeHuntingBox.12GaugeHuntingBox_C",
+      "natural": {},
+      "slots": {}
+    },
+    "714": {
+      "path": "BlueprintGeneratedClass /Game/Items/UXO/762x54AmmoBox.762x54AmmoBox_C",
+      "natural": {},
+      "slots": {}
+    },
+    "890": {
+      "path": "BlueprintGeneratedClass /Game/Items/UXO/F1Training.F1Training_C",
+      "natural": {},
+      "slots": {}
     }
   }
 }
