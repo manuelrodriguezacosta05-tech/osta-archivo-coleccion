@@ -247,7 +247,6 @@
     ],
     "refs": [
       "EE-409",
-      "EE-1639",
       "EE-473",
       "EE-476",
       "EE-501",
@@ -300,15 +299,12 @@
     ],
     "refs": [
       "EE-258",
-      "EE-1368",
       "EE-324",
       "EE-347",
       "EE-348",
       "EE-401",
       "EE-402",
-      "EE-1636",
       "EE-1637",
-      "EE-1638",
       "EE-457",
       "EE-458",
       "EE-1644",
@@ -346,8 +342,6 @@
     ],
     "refs": [
       "EE-315",
-      "EE-1632",
-      "EE-1633",
       "EE-323"
     ],
     "why": "El calibre/sistema ya figura en el guardado. La duda es el proyectil y acabado concretos, y si la textura aporta marcajes. Ya revisado en esta tanda: 30mm MK108, 37x149mmR French Cartridge, 37x94mmR French Cartridge, 25x194mmR French Hotchkiss Cartridge. Pendientes: 14.5x114mm API, 20x99mmR ShVAK Cartridge.",

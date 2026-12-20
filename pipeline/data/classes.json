@@ -11303,5 +11303,85 @@
     "natural": {},
     "path": "BlueprintGeneratedClass /Game/Items/Parts/AKWoodPistolGrip.AKWoodPistolGrip_C",
     "name": "AK Wood Pistol Grip"
+  },
+  "1619": {
+    "is_part": false,
+    "natural": [
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/UXO/BR365KShell.BR365KShell_C",
+        "weight": 45
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/UXO/BR365PShell.BR365PShell_C",
+        "weight": 10
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/UXO/BR365Shell.BR365Shell_C",
+        "weight": 45
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/UXO/O365KShell.O365KShell_C",
+        "weight": 150
+      }
+    ],
+    "types": [
+      "0",
+      "4",
+      "6"
+    ],
+    "slot": "None",
+    "id": 1619,
+    "path": "BlueprintGeneratedClass /Game/Items/UXO/Casings/85x629mmCasing.85x629mmCasing_C",
+    "name": "85x629mmR Casing"
+  },
+  "1618": {
+    "is_part": true,
+    "natural": {},
+    "types": [
+      "0",
+      "4",
+      "6"
+    ],
+    "slot": "Shell",
+    "id": 1618,
+    "path": "BlueprintGeneratedClass /Game/Items/UXO/O365KShell.O365KShell_C",
+    "name": "O-365K Shell"
+  },
+  "1615": {
+    "is_part": true,
+    "natural": {},
+    "types": [
+      "0",
+      "4",
+      "6"
+    ],
+    "slot": "Shell",
+    "id": 1615,
+    "path": "BlueprintGeneratedClass /Game/Items/UXO/BR365KShell.BR365KShell_C",
+    "name": "BR-365K Shell"
+  },
+  "1616": {
+    "is_part": true,
+    "natural": {},
+    "types": [
+      "0",
+      "4",
+      "6"
+    ],
+    "slot": "Shell",
+    "id": 1616,
+    "path": "BlueprintGeneratedClass /Game/Items/UXO/BR365PShell.BR365PShell_C",
+    "name": "BR-365P Shell"
+  },
+  "517": {
+    "is_part": false,
+    "natural": {},
+    "types": [
+      "0"
+    ],
+    "slot": "None",
+    "id": 517,
+    "path": "BlueprintGeneratedClass /Game/Items/Misc/PottedWhitePeony.PottedWhitePeony_C",
+    "name": "Peony"
   }
 }
