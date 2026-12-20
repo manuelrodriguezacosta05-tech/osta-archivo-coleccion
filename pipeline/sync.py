@@ -6,6 +6,7 @@ import re
 import time
 
 import build as builder
+import diario
 import guide
 import native
 import series
@@ -111,12 +112,19 @@ def generate(items, dates, reason, base_inventory=None, base_raw=None, use_nativ
                             load('plan-evaluations.json')['results'], load('plan-links.json'), meta)
     payload['meta']['doubts'] = doubts
     payload['series'] = series.build(payload['catalogue'])
+    files['diario.json'] = visits()
+    payload['diario'] = diario.web(files['diario.json'], payload['catalogue'], universe)
     return payload, files
+
+
+def visits():
+    """Las salidas a excavar publicadas más las que haya apuntado el mod en este PC."""
+    return diario.merged(load('diario.json') if diario.FILE.exists() else [])
 
 
 def publish_key(payload):
     m = payload.get('meta', {})
-    return json.dumps([m.get('dataset_hash'), m.get('doubts', []), m.get('alerts', [])], ensure_ascii=False, sort_keys=True)
+    return json.dumps([m.get('dataset_hash'), m.get('doubts', []), m.get('alerts', []), payload.get('diario', [])], ensure_ascii=False, sort_keys=True)
 
 
 def write_outputs(payload, files, hashes):

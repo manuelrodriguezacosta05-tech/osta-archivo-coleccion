@@ -99,7 +99,7 @@ def run_once(reason, do_sync, push, force, accept_build):
         log(f'Build {found} aceptada a mano.')
     items, hashes, dates = sync.read_saves(log=log)
     previous_hashes = sync.load('save-hashes.json') if (DATA / 'save-hashes.json').exists() else {}
-    if hashes == previous_hashes and not force:
+    if hashes == previous_hashes and not force and sync.visits() == sync.load('diario.json'):
         log(f'Sin cambios en los guardados ({reason}).')
         return 'sin cambios'
     payload, files = sync.generate(items, dates, reason, log=log, recheck=new_build)

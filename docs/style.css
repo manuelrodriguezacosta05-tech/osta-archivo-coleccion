@@ -306,3 +306,20 @@ dialog::backdrop{background:rgba(15,29,22,.55)}
 .medal:focus-visible{outline-color:#8fb2d6;outline-offset:-4px}
 .set-models{display:flex;flex-wrap:wrap;gap:6px}
 @media (max-width:620px){.rank{grid-template-columns:minmax(0,1fr);gap:14px}.shelves{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* ---------- Diario de excavación ---------- */
+.outing{border-top:1px solid var(--seam)}
+.outing summary{display:grid;grid-template-columns:84px minmax(0,1fr) minmax(150px,auto);gap:20px;align-items:center;padding:16px 8px;cursor:pointer;list-style:none}
+.outing summary::-webkit-details-marker{display:none}
+.outing summary:hover{background:var(--panel)}.outing summary:hover h3{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.outing time{font:600 14px/1.2 var(--sign);color:var(--muted)}
+.outing time b{display:block;font:700 34px/1 var(--sign);color:var(--ink)}
+.outing h3{margin:0;font:700 22px/1.15 var(--sign)}
+.outing h3 small{font:500 15px var(--sign);color:var(--muted)}
+.outing summary p{margin:2px 0 0;color:var(--muted)}
+.page-heading+.outing{border-top:0}
+.outing .marks{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:8px}.outing .more{font-size:14px;margin-left:4px}.outing[open] .more{display:none}
+.outing .best{text-align:right;font-size:14px}.outing .best b{display:block;font:600 17px/1.25 var(--sign);color:var(--ink)}
+.haul{padding:2px 8px 20px 112px}.haul p{margin:0 0 10px}.haul .note{margin:12px 0 0}
+.records{overflow-x:auto}.records th,.records td{white-space:nowrap}
+@media (max-width:620px){.outing summary{grid-template-columns:62px minmax(0,1fr);gap:6px 14px;padding:14px 0}.outing .best{grid-column:2;text-align:left}.haul{padding:2px 0 18px}}

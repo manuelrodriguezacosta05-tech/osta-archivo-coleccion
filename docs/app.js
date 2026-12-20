@@ -6,7 +6,7 @@ const N = s => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerC
 const num = n => Number(n || 0).toLocaleString('es-ES');
 const cmp = (a, b) => String(a ?? '').localeCompare(String(b ?? ''), 'es', {numeric: true});
 
-const VIEWS = {overview: 'Vista general', collection: 'Mi colección', buildable: 'Puedes montar', missing: 'Me falta', series: 'Series y medallas',
+const VIEWS = {overview: 'Vista general', collection: 'Mi colección', buildable: 'Puedes montar', missing: 'Me falta', series: 'Series y medallas', diary: 'Diario de excavación',
   catalogue: 'Catálogo del juego', workshop: 'Pendientes', photos: 'Fotos y dudas', updates: 'Datos y actualizaciones'};
 const STATES = {complete: 'Ya completo', buildable: 'Puedes montarlo', repair: 'Pendiente de reparar', incomplete: 'Incompleto', missing: 'Por conseguir'};
 const STATE_TAG = {complete: '', buildable: 'blue', repair: 'red', incomplete: 'amber', missing: 'gray'};
@@ -72,7 +72,7 @@ const originals = () => D.variants.filter(v => v.original_option !== false);
 function buildableCount() { return originals().filter(v => v.state === 'buildable').length; }
 function navCounts() {
   return {good: D.meta.good_count, buildable: buildableCount(), missing: originals().filter(v => v.state !== 'complete').length,
-    series: D.series.sets.filter(s => s.medal).length, catalogue: D.meta.catalogue_count, workshop: D.meta.repair_count + D.meta.incomplete_count, doubts: D.meta.photos_pending + doubts().length};
+    series: D.series.sets.filter(s => s.medal).length, diary: D.diario.length, catalogue: D.meta.catalogue_count, workshop: D.meta.repair_count + D.meta.incomplete_count, doubts: D.meta.photos_pending + doubts().length};
 }
 
 function render() {
@@ -84,7 +84,7 @@ function render() {
   const c = navCounts(), max = Math.max(D.meta.inventory_count, ...Object.values(c));
   for (const [k, n] of Object.entries(c)) { $('nav-' + k).textContent = num(n); $('ext-' + k).style.setProperty('--w', (100 * n / max).toFixed(2) + '%'); }
   $('alerts').innerHTML = (D.meta.alerts || []).map(a => '<div class="callout alert"><b>' + E(a.tipo) + '.</b> ' + E(a.detalle) + '</div>').join('');
-  if (view === 'overview') renderOverview(); else if (view === 'photos') renderPhotos(); else if (view === 'updates') renderUpdates(); else if (view === 'series') renderSeries(); else renderList();
+  if (view === 'overview') renderOverview(); else if (view === 'photos') renderPhotos(); else if (view === 'updates') renderUpdates(); else if (view === 'series') renderSeries(); else if (view === 'diary') renderDiary(); else renderList();
 }
 
 /* ---------- Vista general: el plano de las tres casas ---------- */
@@ -338,6 +338,32 @@ function openSet(title) {
     ['missing', 'repair', 'good'].map(k => { const ms = s.models.filter(m => m.state === k); return ms.length ? '<h3>' + SET_STATE[k][0] + ' · ' + ms.length + '</h3><div class="set-models">' + ms.map(m => '<button class="opt ' + SET_STATE[k][1] + '" data-detail="catalogue" data-key="' + E(m.id) + '">' + (k === 'good' ? ICON.check : '') + E(m.name) + '</button>').join('') + '</div>' : ''; }).join('');
   if (!$('detail-dialog').open) $('detail-dialog').showModal();
   $('detail-dialog').scrollTop = 0;
+}
+
+/* ---------- Diario de excavación ---------- */
+const euros = c => (c / 100).toLocaleString('es-ES', {style: 'currency', currency: 'EUR', maximumFractionDigits: c < 1000 ? 2 : 0, useGrouping: 'always'});
+const plural = (n, one, many) => num(n) + ' ' + (n === 1 ? one : many);
+function outing(v) {
+  const d = new Date(v.id * 1000), best = v.items[0], fresh = v.items.filter(i => i.new).length;
+  const marks = (v.record ? stamp('Récord en ' + v.map, 'green') : '') + (fresh ? tag(plural(fresh, 'nuevo', 'nuevos')) : '') + (v.retos.length ? tag(plural(v.retos.length, 'reto', 'retos'), 'blue') : '') +
+    (v.letter ? v.letter.ok ? tag('Carta resuelta', 'amber') : tag('Carta sin resolver', 'gray') : '');
+  const chip = i => { const c = 'opt ' + (i.broken ? 'repair' : i.new ? 'complete' : 'missing'), t = E(i.name) + ' <i>' + euros(i.price) + '</i>';
+    return i.id ? '<button class="' + c + '" data-detail="catalogue" data-key="' + E(i.id) + '">' + t + '</button>' : '<span class="' + c + '">' + t + '</span>'; };
+  return '<details class="outing"><summary><time datetime="' + d.toISOString() + '"><b>' + d.getDate() + '</b>' + E(d.toLocaleDateString('es-ES', {month: 'short', year: 'numeric'})) + '</time>' +
+    '<div><h3>' + E(v.map) + ' <small>' + E(v.country) + '</small></h3><p>' + plural(v.items.length, 'objeto', 'objetos') + ' en ' + v.minutes + ' min, por valor de ' + euros(v.value) + '</p><div class="marks">' + marks + '<span class="link more">Ver lo que sacaste</span></div></div>' +
+    '<p class="best">Lo más valioso<b>' + E(best.name) + '</b>' + euros(best.price) + '</p></summary><div class="haul">' +
+    (v.letter ? '<p>' + (v.letter.ok ? 'La carta antigua hablaba de <b>' + E(v.letter.name) + '</b>, y la encontraste.' : 'La carta antigua hablaba de <b>' + E(v.letter.name) + '</b>. Se quedó enterrada.') + '</p>' : '') +
+    (v.retos.length ? '<p>Retos cumplidos: ' + v.retos.map(E).join(' · ') + '.</p>' : '') +
+    '<div class="set-models">' + v.items.map(chip).join('') + '</div><p class="note">Verde: no lo tenías ese día. Rojo: irreparable. De ' + num(v.total) + ' enterrados.</p></div></details>';
+}
+function renderDiary() {
+  const vs = D.diario, head = heading('Diario de excavación', 'Cada salida queda apuntada con lo que desenterraste, aunque luego lo vendieras o lo dejaras allí.');
+  if (!vs.length) { $('main').innerHTML = head + '<div class="empty"><h2>Aún no hay ninguna salida apuntada</h2><p>Ve a excavar con el mod instalado. Al cerrar Osta, la visita aparecerá aquí.</p></div>'; return; }
+  const maps = [...new Set(vs.map(v => v.map))].map(m => { const x = vs.filter(v => v.map === m); return {m, n: x.length, dug: x.reduce((t, v) => t + v.items.length, 0), best: Math.max(...x.map(v => v.items.length)), value: Math.max(...x.map(v => v.value)), top: x.flatMap(v => v.items).sort((a, b) => b.price - a.price)[0]}; }).sort((a, b) => b.n - a.n || cmp(a.m, b.m));
+  $('main').innerHTML = head + vs.map(outing).join('') +
+    '<div class="section-heading"><h2>Tus marcas por mapa</h2></div><div class="records"><table><thead><tr><th>Mapa</th><th>Salidas</th><th>Desenterrados</th><th>Más en una visita</th><th>Mayor valor</th><th>Mejor pieza</th></tr></thead><tbody>' +
+    maps.map(r => '<tr><td><b>' + E(r.m) + '</b></td><td>' + num(r.n) + '</td><td>' + num(r.dug) + '</td><td>' + num(r.best) + '</td><td>' + euros(r.value) + '</td><td>' + E(r.top.name) + ' · ' + euros(r.top.price) + '</td></tr>').join('') + '</tbody></table></div>' +
+    '<p class="note">Los precios son los que el juego daba a cada pieza tal y como estaba enterrada.</p>';
 }
 
 /* ---------- Fotos y dudas ---------- */
