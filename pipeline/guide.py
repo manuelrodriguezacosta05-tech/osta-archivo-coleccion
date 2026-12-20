@@ -28,6 +28,8 @@ def lua(v):
         return '{' + ',\n'.join(map(lua, v)) + '}'
     if isinstance(v, str):  # los saltos y comillas de JSON valen en Lua; los demás controles no aparecen en los datos
         return json.dumps(v, ensure_ascii=False)
+    if isinstance(v, int):
+        return str(v)
     raise TypeError(type(v))
 
 
@@ -117,7 +119,17 @@ def build(payload, universe):
     for key, rows_ in lists.items():
         unique = {tuple(x): x for x in rows_}.values()  # el juego repite nombre en variantes del mismo objeto
         lists[key] = sorted(unique, key=lambda x: (LAST.index(x[0]) if x[0] in LAST else -1, x[0], x[1].casefold()))
-    return {'rev': payload['meta']['revision'], 'items': items, **lists}
+    # Para cada pieza: cuántas hay sueltas en cada casa, cuántas rotas y en qué objetos van montadas.
+    parts = collections.defaultdict(lambda: {'casa': collections.Counter(), 'rota': collections.Counter(), 'en': []})
+    for path in fits:
+        for r in by_path.get(path, []):
+            parts[path]['rota' if r['damaged'] else 'casa'][r['origin']] += 1
+    for r in rows:
+        for p in r['mounted']:
+            parts[p['path'].split(' ', 1)[-1]]['en'].append(f"{r['name']} ({r['origin']})")
+    for v in parts.values():
+        v['en'] = some(v['en'], 2)
+    return {'rev': payload['meta']['revision'], 'items': items, 'piezas': dict(parts), **lists}
 
 
 def write(payload, universe, path=DATA / FILE):
@@ -132,6 +144,7 @@ if __name__ == '__main__':
     assert len(g['montar']) == len({v['title'] for v in payload['variants'] if v['state'] == 'buildable'})
     assert {x[1] for x in g['falta'] if x[2] == 'No tienes ninguno'} == {c['name'] for c in payload['catalogue'] if c['owned'] == 0 and not c['name'].endswith(' Parent')}
     assert all(r['class'].split(' ', 1)[1] in g['items'] for r in payload['inventory'])
+    assert sum(sum(v['casa'].values()) + sum(v['rota'].values()) for v in g['piezas'].values()) == sum(r['class'].split(' ', 1)[1] in g['piezas'] for r in payload['inventory'])
     assert not any(ord(ch) < 32 and ch != '\n' for n, t in g['items'].values() for ch in n + t)
     print({k: len(v) for k, v in g.items() if k != 'rev'}, (DATA / FILE).stat().st_size, 'bytes')
     for k in ('montar', 'falta', 'mover'):
