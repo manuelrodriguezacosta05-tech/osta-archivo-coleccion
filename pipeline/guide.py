@@ -72,6 +72,13 @@ def shopping(rows, universe):
     return {p: [[name, rest, n] for (name, rest), n in sorted(v.items(), key=lambda x: (x[0][1], -x[1], x[0][0]))] for p, v in need.items()}
 
 
+def spawnable(universe):
+    """Todos los objetos de la versión actual, para el generador del menú. Los de 'errors' existen, pero el
+    exportador no pudo leer sus datos."""
+    return sorted({i['asset'] for i in universe['items']} |
+                  {e['asset'] if isinstance(e, dict) else e for e in universe.get('errors', [])})
+
+
 def build(payload, universe):
     rows, catalogue, variants = payload['inventory'], payload['catalogue'], payload['variants']
     by_ref = {r['ref']: r for r in rows}
@@ -168,7 +175,7 @@ def build(payload, universe):
     for path, item in items.items():
         own = by_path.get(path, [])
         item += [len(own) + mounted_path[path], sum(r['health_group'] == 'good' for r in own), int(path not in everyday)]
-    return {'rev': payload['meta']['revision'], 'comprar': shopping(rows, universe), 'items': items, 'piezas': dict(parts), **lists}
+    return {'rev': payload['meta']['revision'], 'objetos': spawnable(universe), 'comprar': shopping(rows, universe), 'items': items, 'piezas': dict(parts), **lists}
 
 
 def write(payload, universe, path=DATA / FILE):
@@ -185,6 +192,7 @@ if __name__ == '__main__':
     assert all(r['class'].split(' ', 1)[1] in g['items'] for r in payload['inventory'])
     assert sum(sum(v['casa'].values()) + sum(v['rota'].values()) for v in g['piezas'].values()) == sum(r['class'].split(' ', 1)[1] in g['piezas'] for r in payload['inventory'])
     assert not any(ord(ch) < 32 and ch != '\n' for n, t, *_ in g['items'].values() for ch in n + t)
+    assert len(g['objetos']) > 1500 and 'Receivers/PPS43' in g['objetos'] and 'Food/Caviar' in g['objetos']
     # Caso conocido: dos armas sin cargador y uno suelto -> sólo hace falta para una; la otra pieza no se alcanza.
     u = {'items': [{'path': 'X /A', 'natural': [{'name': 'Cargador', 'path': 'X /C'}, {'name': 'Culata', 'path': 'X /K'}]}]}
     gun = lambda ref, missing: {'ref': ref, 'name': ref, 'origin': 'Estonia', 'class': 'X /A', 'damaged': False, 'missing': missing}
