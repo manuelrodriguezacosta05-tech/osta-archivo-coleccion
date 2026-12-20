@@ -33,6 +33,10 @@ arranca al iniciar sesión.
 4. Si los dos PC publican a la vez, el segundo push se rechaza, se descarta lo local y se
    regenera sobre la versión remota.
 
+Copias de las partidas: `%USERPROFILE%\OstaPartidas\`, una carpeta por fecha, las 20 últimas distintas
+(`pipeline/partidas.py`). No se suben a GitHub. Para restaurar: cerrar Osta y copiar los `.sav` a
+`%LOCALAPPDATA%\Osta\Saved\SaveGames`.
+
 Registros: `%USERPROFILE%\OstaArchivo\.work\logs\` (`vigilante.log`, `actualizador.log`).
 
 ## Reglas de los datos

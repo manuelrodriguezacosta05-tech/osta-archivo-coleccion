@@ -18,6 +18,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from config import DATA, DOCS, REPO, WORK  # noqa: E402
+import partidas  # noqa: E402
 import sync  # noqa: E402
 
 LOG = WORK / 'logs' / 'actualizador.log'
@@ -139,6 +140,13 @@ def main():
     ap.add_argument('--force', action='store_true')
     ap.add_argument('--accept-build', action='store_true')
     a = ap.parse_args()
+    try:  # lo primero, para que haya copia aunque no haya internet; si falla, la web se actualiza igual
+        with Lock(WORK / 'partidas.lock'):
+            copy = partidas.backup()
+        if copy:
+            log(f'Copia de las partidas guardada en {copy}')
+    except Exception as e:
+        log(f'AVISO: no se pudo copiar las partidas: {e!r}')
     if a.sync:
         # Primero se alinea el clon y luego se relanza este script, para ejecutar siempre
         # el código recién descargado (el ya importado podría ser el de la versión anterior).
