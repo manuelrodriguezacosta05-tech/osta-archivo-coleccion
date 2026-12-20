@@ -39,6 +39,39 @@ def place(row):
     return f'Exponer: {row["display_house"]} · {row["section"]}'
 
 
+def shopping(rows, universe):
+    """Pieza -> objetos míos a los que aún les hace falta, descontando las sueltas que ya tengo.
+
+    Cada entrada es [nombre (casa), cuántas piezas más le faltarían después, cuántos objetos iguales]."""
+    natural = {n['path'].split(' ', 1)[-1]: n['natural'] for n in universe['items']}
+    by_name = collections.defaultdict(set)
+    for n in universe['items']:
+        by_name[n.get('name', '').strip()].add(n['path'].split(' ', 1)[-1])
+    spare = collections.Counter(r['class'].split(' ', 1)[1] for r in rows if not r['damaged'])
+    slots = []
+    for r in rows:
+        if r['damaged'] or not r['missing']:
+            continue
+        parts = natural.get(r['class'].split(' ', 1)[1], [])
+        for slot in r['missing'].split('; '):
+            names = {x.strip() for x in slot.split(' / ')}
+            paths = {p['path'].split(' ', 1)[-1] for p in parts if p['name'].strip() in names}
+            slots.append((r, sorted(paths or set().union(*(by_name[x] for x in names)))))
+    open_ = []
+    for r, paths in sorted(slots, key=lambda x: (len(x[1]) or 99, x[0]['ref'])):  # los que menos alternativas tienen eligen antes
+        mine = next((p for p in paths if spare[p]), None)
+        if mine:
+            spare[mine] -= 1
+        else:
+            open_.append((r, paths))
+    left = collections.Counter(r['ref'] for r, _ in open_)
+    need = collections.defaultdict(collections.Counter)
+    for r, paths in open_:
+        for p in paths:
+            need[p][f"{r['name']} ({r['origin']})", left[r['ref']] - 1] += 1
+    return {p: [[name, rest, n] for (name, rest), n in sorted(v.items(), key=lambda x: (x[0][1], -x[1], x[0][0]))] for p, v in need.items()}
+
+
 def build(payload, universe):
     rows, catalogue, variants = payload['inventory'], payload['catalogue'], payload['variants']
     by_ref = {r['ref']: r for r in rows}
@@ -129,7 +162,13 @@ def build(payload, universe):
             parts[p['path'].split(' ', 1)[-1]]['en'].append(f"{r['name']} ({r['origin']})")
     for v in parts.values():
         v['en'] = some(v['en'], 2)
-    return {'rev': payload['meta']['revision'], 'items': items, 'piezas': dict(parts), **lists}
+    # Para el aviso de compra: cuántos tengo (sueltos y montados), cuántos en buen estado y si es pieza de colección.
+    mounted_path = collections.Counter(p['path'].split(' ', 1)[-1] for r in rows for p in r['mounted'])
+    everyday = {c['id'] for c in catalogue if c['category'] in LAST}
+    for path, item in items.items():
+        own = by_path.get(path, [])
+        item += [len(own) + mounted_path[path], sum(r['health_group'] == 'good' for r in own), int(path not in everyday)]
+    return {'rev': payload['meta']['revision'], 'comprar': shopping(rows, universe), 'items': items, 'piezas': dict(parts), **lists}
 
 
 def write(payload, universe, path=DATA / FILE):
@@ -145,10 +184,16 @@ if __name__ == '__main__':
     assert {x[1] for x in g['falta'] if x[2] == 'No tienes ninguno'} == {c['name'] for c in payload['catalogue'] if c['owned'] == 0 and not c['name'].endswith(' Parent')}
     assert all(r['class'].split(' ', 1)[1] in g['items'] for r in payload['inventory'])
     assert sum(sum(v['casa'].values()) + sum(v['rota'].values()) for v in g['piezas'].values()) == sum(r['class'].split(' ', 1)[1] in g['piezas'] for r in payload['inventory'])
-    assert not any(ord(ch) < 32 and ch != '\n' for n, t in g['items'].values() for ch in n + t)
+    assert not any(ord(ch) < 32 and ch != '\n' for n, t, *_ in g['items'].values() for ch in n + t)
+    # Caso conocido: dos armas sin cargador y uno suelto -> sólo hace falta para una; la otra pieza no se alcanza.
+    u = {'items': [{'path': 'X /A', 'natural': [{'name': 'Cargador', 'path': 'X /C'}, {'name': 'Culata', 'path': 'X /K'}]}]}
+    gun = lambda ref, missing: {'ref': ref, 'name': ref, 'origin': 'Estonia', 'class': 'X /A', 'damaged': False, 'missing': missing}
+    mag = {**gun('m', ''), 'class': 'X /C'}
+    assert shopping([gun('1', 'Cargador'), gun('2', 'Cargador; Culata'), mag], u) == {'/K': [['2 (Estonia)', 1, 1]], '/C': [['2 (Estonia)', 1, 1]]}
+    assert shopping([gun('1', 'Cargador')], u) == {'/C': [['1 (Estonia)', 0, 1]]}
     print({k: len(v) for k, v in g.items() if k != 'rev'}, (DATA / FILE).stat().st_size, 'bytes')
     for k in ('montar', 'falta', 'mover'):
         print(k, dict(collections.Counter(x[0] for x in g[k])), g[k][:3], g[k][-2:])
-    for p, (n, t) in g['items'].items():
+    for p, (n, t, *_) in g['items'].items():
         if n in ('Frolovka', 'Frolovka Bolt', '6B2', 'BAR M1918A2'):
             print('##', n, '\n' + t)
