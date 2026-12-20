@@ -124,7 +124,7 @@ def build(payload, universe):
         elif lack:
             missing.append([c['category'], c['name'], 'Te falta: ' + some(lack)])
 
-    for path in set(by_path) | set(fits):
+    for path in sorted(set(by_path) | set(fits)):
         if path in items:
             continue
         own = by_path.get(path, [])
@@ -175,7 +175,7 @@ def build(payload, universe):
     for path, item in items.items():
         own = by_path.get(path, [])
         item += [len(own) + mounted_path[path], sum(r['health_group'] == 'good' for r in own), int(path not in everyday)]
-    return {'rev': payload['meta']['revision'], 'objetos': spawnable(universe), 'comprar': shopping(rows, universe), 'items': items, 'piezas': dict(parts), **lists}
+    return {'rev': payload['meta']['revision'], 'objetos': spawnable(universe), 'mapas': universe.get('maps', []), 'comprar': shopping(rows, universe), 'items': items, 'piezas': dict(parts), **lists}
 
 
 def write(payload, universe, path=DATA / FILE):
@@ -193,6 +193,7 @@ if __name__ == '__main__':
     assert sum(sum(v['casa'].values()) + sum(v['rota'].values()) for v in g['piezas'].values()) == sum(r['class'].split(' ', 1)[1] in g['piezas'] for r in payload['inventory'])
     assert not any(ord(ch) < 32 and ch != '\n' for n, t, *_ in g['items'].values() for ch in n + t)
     assert len(g['objetos']) > 1500 and 'Receivers/PPS43' in g['objetos'] and 'Food/Caviar' in g['objetos']
+    assert {'Pine', 'Birch', 'Aspen', 'Ardennes', 'Livno', 'Khost', 'Sangin'} <= set(g['mapas']) and 'Home' not in g['mapas']
     # Caso conocido: dos armas sin cargador y uno suelto -> sólo hace falta para una; la otra pieza no se alcanza.
     u = {'items': [{'path': 'X /A', 'natural': [{'name': 'Cargador', 'path': 'X /C'}, {'name': 'Culata', 'path': 'X /K'}]}]}
     gun = lambda ref, missing: {'ref': ref, 'name': ref, 'origin': 'Estonia', 'class': 'X /A', 'damaged': False, 'missing': missing}

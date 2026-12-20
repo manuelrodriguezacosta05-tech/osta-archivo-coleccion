@@ -134,6 +134,17 @@ def item_ids():
     return sorted(set(re.findall(r'Osta/Content/Items/(\S+?)\.uasset', out)))
 
 
+def dig_maps():
+    """Mapas con objetos enterrados: los que llevan dentro el generador BuriedItemSpawner. No hace falta cargarlos."""
+    utoc = str(NATIVE_RUNTIME.parents[2] / 'Osta/Content/Paks/Osta-Windows.utoc')
+
+    def retoc(*args):
+        return subprocess.run([str(RETOC), *args], capture_output=True, check=True,
+                              creationflags=subprocess.CREATE_NO_WINDOW).stdout
+    maps = re.findall(r'(\S+)\s+ExportBundleData\s+\S*/Osta/Content/Maps/(\w+)\.umap', retoc('list', '--path', utoc).decode(errors='replace'))
+    return sorted(name for chunk, name in maps if b'BuriedItemSpawner' in retoc('get', utoc, chunk))
+
+
 def export_universe(stage: Path, log=print):
     """Catálogo completo del juego (todos los objetos con sus piezas originales) desde la copia aislada."""
     if not RETOC.exists():
@@ -144,4 +155,9 @@ def export_universe(stage: Path, log=print):
         raise RuntimeError(f'sólo {len(ids)} objetos en el índice del juego')
     log(f'Catálogo del juego: exportando {len(ids)} objetos')
     (stage / 'catalogue.lua').write_text('return {\n' + ''.join(json.dumps(i) + ',\n' for i in ids) + '}\n', encoding='utf-8')
-    return _run(stage, 'universe', None, log)
+    universe = _run(stage, 'universe', None, log)
+    try:
+        universe['maps'] = dig_maps()
+    except Exception as e:  # el contador del menú los descubre igualmente al visitarlos
+        log(f'Aviso: no se pudo leer la lista de mapas ({e}).')
+    return universe
