@@ -323,3 +323,10 @@ dialog::backdrop{background:rgba(15,29,22,.55)}
 .haul{padding:2px 8px 20px 112px}.haul p{margin:0 0 10px}.haul .note{margin:12px 0 0}
 .records{overflow-x:auto}.records th,.records td{white-space:nowrap}
 @media (max-width:620px){.outing summary{grid-template-columns:62px minmax(0,1fr);gap:6px 14px;padding:14px 0}.outing .best{grid-column:2;text-align:left}.haul{padding:2px 0 18px}}
+.stories{display:grid;gap:0}
+.story{display:grid;grid-template-columns:minmax(180px,260px) minmax(0,65ch);gap:4px 28px;padding:20px 8px;border-top:1px solid var(--seam)}
+.story h3{margin:0;font:700 22px/1.15 var(--sign);text-wrap:balance}
+.story ol{margin:0;padding-left:22px;grid-row:span 2}.story li{margin-bottom:12px}.story li::marker{font:700 16px var(--sign);color:var(--muted)}
+.story p{margin:0}.story small{color:var(--muted);font-size:13.5px}
+.story .end{grid-column:2;font-weight:600}
+@media (max-width:620px){.story{grid-template-columns:minmax(0,1fr);padding:16px 0}.story .end{grid-column:1}}

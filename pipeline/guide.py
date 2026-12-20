@@ -5,6 +5,8 @@ El mod sólo muestra texto; todo se decide aquí. Se comprueba solo:  python -X 
 import collections
 import json
 
+import diario
+import expediciones
 import series
 from config import DATA, DOCS
 
@@ -90,6 +92,11 @@ def sets(s):
     later = s['next']
     return {'series': rows, 'enserie': where, 'medallas': {x['title']: x['medal'] for x in s['sets']},
             'rango': [s['level'], s['rank'], s['points'], f"{plural(later['points'] - s['points'], 'punto', 'puntos')} para {later['rank']}" if later else 'Rango máximo']}
+
+
+def stories(universe):
+    done = expediciones.finished(json.loads(diario.FILE.read_text(encoding='utf-8'))) if diario.FILE.exists() else []
+    return {'expediciones': expediciones.build(universe, done)}
 
 
 def spawnable(universe):
@@ -195,7 +202,8 @@ def build(payload, universe):
     for path, item in items.items():
         own = by_path.get(path, [])
         item += [len(own) + mounted_path[path], sum(r['health_group'] == 'good' for r in own), int(path not in everyday)]
-    return {'rev': payload['meta']['revision'], 'objetos': spawnable(universe), 'mapas': universe.get('maps', []), 'comprar': shopping(rows, universe), 'items': items, 'piezas': dict(parts), **lists, **sets(payload['series'])}
+    return {'rev': payload['meta']['revision'], 'objetos': spawnable(universe), 'mapas': universe.get('maps', []), 'comprar': shopping(rows, universe), 'items': items, 'piezas': dict(parts), **lists, **sets(payload['series']),
+            'regiones': diario.COUNTRY, **stories(universe)}
 
 
 def write(payload, universe, path=DATA / FILE):
@@ -220,6 +228,7 @@ if __name__ == '__main__':
     mag = {**gun('m', ''), 'class': 'X /C'}
     assert shopping([gun('1', 'Cargador'), gun('2', 'Cargador; Culata'), mag], u) == {'/K': [['2 (Estonia)', 1, 1]], '/C': [['2 (Estonia)', 1, 1]]}
     assert shopping([gun('1', 'Cargador')], u) == {'/C': [['1 (Estonia)', 0, 1]]}
+    assert all(c[0] for s in g['expediciones'] for c in s['caps'][:2])
     assert len(g['series']) == len(g['medallas']) == len(series.SERIES) and g['rango'][2] == sum(g['medallas'].values())
     print({k: len(v) for k, v in g.items() if k != 'rev'}, (DATA / FILE).stat().st_size, 'bytes')
     for k in ('montar', 'falta', 'mover'):

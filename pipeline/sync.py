@@ -7,6 +7,7 @@ import time
 
 import build as builder
 import diario
+import expediciones
 import guide
 import native
 import series
@@ -114,6 +115,7 @@ def generate(items, dates, reason, base_inventory=None, base_raw=None, use_nativ
     payload['series'] = series.build(payload['catalogue'])
     files['diario.json'] = visits()
     payload['diario'] = diario.web(files['diario.json'], payload['catalogue'], universe)
+    payload['expediciones'] = expediciones.web(files['diario.json'])
     return payload, files
 
 
@@ -124,7 +126,7 @@ def visits():
 
 def publish_key(payload):
     m = payload.get('meta', {})
-    return json.dumps([m.get('dataset_hash'), m.get('doubts', []), m.get('alerts', []), payload.get('diario', [])], ensure_ascii=False, sort_keys=True)
+    return json.dumps([m.get('dataset_hash'), m.get('doubts', []), m.get('alerts', []), payload.get('diario', []), payload.get('expediciones')], ensure_ascii=False, sort_keys=True)
 
 
 def write_outputs(payload, files, hashes):

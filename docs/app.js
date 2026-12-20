@@ -343,10 +343,15 @@ function openSet(title) {
 /* ---------- Diario de excavación ---------- */
 const euros = c => (c / 100).toLocaleString('es-ES', {style: 'currency', currency: 'EUR', maximumFractionDigits: c < 1000 ? 2 : 0, useGrouping: 'always'});
 const plural = (n, one, many) => num(n) + ' ' + (n === 1 ? one : many);
+const chapterOf = v => D.expediciones.stories.flatMap(s => s.chapters.filter(c => c.visit === v.id).map(c => s.title + ', capítulo ' + c.n)).join(' · ');
+function story(s) {
+  return '<article class="story"><h3>' + E(s.title) + '</h3><ol>' + s.chapters.map(c => '<li value="' + c.n + '"><p>' + E(c.text) + '</p><small>' + E(c.piece) + ', en ' + E(c.map) + ' el ' + E(fmtDate(new Date(c.visit * 1000).toISOString())) + '</small></li>').join('') + '</ol>' +
+    '<p class="end">' + (s.end ? E(s.end) : 'La historia sigue. El próximo capítulo te espera excavando.') + '</p></article>';
+}
 function outing(v) {
   const d = new Date(v.id * 1000), best = v.items[0], fresh = v.items.filter(i => i.new).length;
   const marks = (v.record ? stamp('Récord en ' + v.map, 'green') : '') + (fresh ? tag(plural(fresh, 'nuevo', 'nuevos')) : '') + (v.retos.length ? tag(plural(v.retos.length, 'reto', 'retos'), 'blue') : '') +
-    (v.letter ? v.letter.ok ? tag('Carta resuelta', 'amber') : tag('Carta sin resolver', 'gray') : '');
+    (chapterOf(v) ? tag(chapterOf(v), 'amber') : '') + (v.letter ? v.letter.ok ? tag('Carta resuelta', 'amber') : tag('Carta sin resolver', 'gray') : '');
   const chip = i => { const c = 'opt ' + (i.broken ? 'repair' : i.new ? 'complete' : 'missing'), t = E(i.name) + ' <i>' + euros(i.price) + '</i>';
     return i.id ? '<button class="' + c + '" data-detail="catalogue" data-key="' + E(i.id) + '">' + t + '</button>' : '<span class="' + c + '">' + t + '</span>'; };
   return '<details class="outing"><summary><time datetime="' + d.toISOString() + '"><b>' + d.getDate() + '</b>' + E(d.toLocaleDateString('es-ES', {month: 'short', year: 'numeric'})) + '</time>' +
@@ -361,6 +366,7 @@ function renderDiary() {
   if (!vs.length) { $('main').innerHTML = head + '<div class="empty"><h2>Aún no hay ninguna salida apuntada</h2><p>Ve a excavar con el mod instalado. Al cerrar Osta, la visita aparecerá aquí.</p></div>'; return; }
   const maps = [...new Set(vs.map(v => v.map))].map(m => { const x = vs.filter(v => v.map === m); return {m, n: x.length, dug: x.reduce((t, v) => t + v.items.length, 0), best: Math.max(...x.map(v => v.items.length)), value: Math.max(...x.map(v => v.value)), top: x.flatMap(v => v.items).sort((a, b) => b.price - a.price)[0]}; }).sort((a, b) => b.n - a.n || cmp(a.m, b.m));
   $('main').innerHTML = head + vs.map(outing).join('') +
+    (D.expediciones.stories.length ? '<div class="section-heading"><h2>Expediciones</h2><span class="note">' + D.expediciones.done + ' de ' + D.expediciones.total + ' completadas. Son historias inventadas y ninguna se repite.</span></div><div class="stories">' + D.expediciones.stories.map(story).join('') + '</div>' : '') +
     '<div class="section-heading"><h2>Tus marcas por mapa</h2></div><div class="records"><table><thead><tr><th>Mapa</th><th>Salidas</th><th>Desenterrados</th><th>Más en una visita</th><th>Mayor valor</th><th>Mejor pieza</th></tr></thead><tbody>' +
     maps.map(r => '<tr><td><b>' + E(r.m) + '</b></td><td>' + num(r.n) + '</td><td>' + num(r.dug) + '</td><td>' + num(r.best) + '</td><td>' + euros(r.value) + '</td><td>' + E(r.top.name) + ' · ' + euros(r.top.price) + '</td></tr>').join('') + '</tbody></table></div>' +
     '<p class="note">Los precios son los que el juego daba a cada pieza tal y como estaba enterrada.</p>';

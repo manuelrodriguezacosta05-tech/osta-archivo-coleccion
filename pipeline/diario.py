@@ -27,7 +27,7 @@ def read(path):
             at, vid, kind, *a = line.split('\t')
             at, vid = int(at), int(vid)
             if kind == 'visita':
-                visits[vid] = {'id': vid, 'map': a[0], 'total': int(a[1]), 'end': at, 'items': [], 'retos': [], 'letter': None}
+                visits[vid] = {'id': vid, 'map': a[0], 'total': int(a[1]), 'end': at, 'items': [], 'retos': [], 'letter': None, 'exp': None}
             elif vid in visits:
                 v = visits[vid]
                 if kind == 'objeto':
@@ -36,6 +36,8 @@ def read(path):
                     v['retos'].append(a[0])
                 elif kind == 'carta':
                     v['letter'] = [int(a[0]), a[1]]
+                elif kind == 'expedicion':
+                    v['exp'] = [a[0], int(a[1]), a[2]]  # historia, capítulo, pieza
                 v['end'] = max(v['end'], at)
         except (ValueError, IndexError):
             continue
@@ -49,7 +51,7 @@ def merged(old, path=None):
 
 
 def web(visits, catalogue, universe):
-    names = {i['asset']: i['name'] for i in universe['items']}
+    names = {i['path'].split(' ', 1)[-1]: i['name'] for i in universe['items']}
     names.update({c['id']: c['name'] for c in catalogue})
     known = {c['id'] for c in catalogue}
     best = {}
