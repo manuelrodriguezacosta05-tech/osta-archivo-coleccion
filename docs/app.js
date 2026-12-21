@@ -44,7 +44,7 @@ const PAGE_SIZE = 30;
 let D = null, view = 'overview', page = 1, rows = [], workshop = 'repair', filters = baseFilters();
 let byRef = new Map();
 
-function baseFilters() { return {q: '', house: '', nation: '', category: '', section: '', state: '', sort: 'year', original: true, exhibit: false, completed: false}; }
+function baseFilters() { return {q: '', house: '', origin: '', nation: '', category: '', section: '', state: '', sort: 'year', original: true, exhibit: false, completed: false}; }
 const tag = (s, c = '') => '<span class="tag ' + c + '">' + E(s) + '</span>';
 const stamp = (s, c = '') => '<span class="stamp ' + c + '">' + E(s) + '</span>';
 const badge = s => s === 'repair' ? stamp(STATES[s]) : tag(STATES[s] || s, STATE_TAG[s]);
@@ -63,7 +63,7 @@ function closeNav() { document.body.classList.remove('nav-open'); $('menu').setA
 
 function navigate(v, query) {
   view = VIEWS[v] ? v : 'overview'; filters = baseFilters(); if (query) filters.q = query; page = 1;
-  history.replaceState(null, '', '#' + view); closeNav(); render(); window.scrollTo({top: 0}); $('main').focus({preventScroll: true});
+  if (location.hash !== '#' + view) history.pushState(null, '', '#' + view); closeNav(); render(); window.scrollTo({top: 0}); $('main').focus({preventScroll: true});
 }
 function heading(title, subtitle, actions = '') {
   return '<div class="page-heading"><div><h1>' + E(title) + '</h1><p class="subtitle">' + E(subtitle) + '</p></div>' + actions + '</div>';
@@ -162,8 +162,9 @@ function renderList() {
     catalogue: ['Catálogo del juego', num(D.meta.catalogue_count) + ' modelos y objetos confirmados en la instalación analizada. Distingue lo que posees de lo que aún no aparece en tus guardados.'],
     workshop: ['Pendientes', 'Objetos fuera de la lista principal, separados según necesiten reparación o piezas para terminar su montaje.']}[view];
   const data = dataForView();
-  let f = '<div class="filters"><label class="search">Buscar objeto, pieza o referencia<input id="filter-q" type="search" value="' + E(filters.q) + '" placeholder="M1 Carbine, SSh-36, M17 Liner, EE-778…" autocomplete="off"></label>' +
-    selectFilter(data, 'house', 'Casa', r => r.display_house, 'Todas') + selectFilter(data, 'nation', 'País / nación', r => r.nation) +
+  let f = '<div class="filters"><label class="search">Buscar objeto, pieza o referencia<input id="filter-q" type="search" value="' + E(filters.q) + '" placeholder="M1 Carbine, SSh-36, Interior M17, EE-778…" autocomplete="off"></label>' +
+    selectFilter(data, 'house', 'Casa recomendada', r => r.display_house, 'Todas') +
+    (view === 'collection' || view === 'workshop' ? selectFilter(data, 'origin', 'Ubicación guardada', r => r.origin, 'Todas') : '') + selectFilter(data, 'nation', 'País / nación', r => r.nation) +
     selectFilter(data, 'category', 'Categoría', fieldCategory) + selectFilter(data, 'section', 'Sección', r => r.section, 'Todas');
   f += isObjectives() ? selectFilter(data, 'state', 'Estado', r => STATES[r.state])
     : '<label>Ordenar<select id="filter-sort">' + [['year', 'Año del modelo'], ['name', 'Nombre · A–Z'], ['house', 'Casa y sección'], ['nation', 'País / nación']].map(([v, l]) => '<option value="' + v + '"' + (filters.sort === v ? ' selected' : '') + '>' + l + '</option>').join('') + '</select></label>';
@@ -173,13 +174,13 @@ function renderList() {
     : view === 'collection' ? '<label class="check"><input id="exhibit" type="checkbox"' + (filters.exhibit ? ' checked' : '') + '> Sólo selección para exposición</label>' : '';
   $('main').innerHTML = heading(texts[0], texts[1], '<button class="btn" id="export">' + ICON.down + 'Exportar esta lista</button>') +
     (view === 'workshop' ? '<div class="chips"><button class="chip ' + (workshop === 'repair' ? 'active' : '') + '" data-workshop="repair">Irrecuperables / pendientes de reparar · ' + num(D.meta.repair_count) + '</button><button class="chip ' + (workshop === 'incomplete' ? 'active' : '') + '" data-workshop="incomplete">Incompletos · ' + num(D.meta.incomplete_count) + '</button></div><p class="note">Si está dañado e incompleto, aparece sólo en pendientes de reparar. La ficha conserva todos sus faltantes.</p>' : '') +
-    (view === 'missing' ? '<div class="callout"><b>Una fila por modelo.</b> Cada pieza (cargador, culata, cerrojo…) muestra sus opciones: <span class="opt complete">' + ICON.check + 'ya la tienes montada</span> <span class="opt buildable">puedes montarla</span> <span class="opt missing">te falta</span>. Pulsa una opción para ver la ficha. Por defecto, sólo piezas originales del juego.</div>'
+    (view === 'missing' ? '<div class="callout"><b>Una fila por modelo. El CSV incluye una fila por objetivo.</b> Cada pieza (cargador, culata, cerrojo…) muestra sus opciones: <span class="opt complete">' + ICON.check + 'ya la tienes montada</span> <span class="opt buildable">puedes montarla</span> <span class="opt missing">te falta</span>. Pulsa una opción para ver la ficha. Por defecto, sólo piezas originales del juego.</div>'
       : isObjectives() ? '<div class="callout"><b>Objetivos de montaje.</b> Se comprueba cada opción dentro de un conjunto completo. Por defecto se muestran las piezas originales del juego; los montajes compatibles no originales se pueden incluir aparte.</div>' : '') +
     f + '<div class="filter-extras"><span id="result-count" aria-live="polite"></span><div>' + extras + '<button class="btn" id="reset-filters">Limpiar filtros</button></div></div>' +
     '<div class="table-wrap"><table><thead id="table-head"></thead><tbody id="table-body"></tbody></table></div>' +
     '<div class="pager"><span id="page-info"></span><div><button class="btn" id="prev">Anterior</button><button class="btn" id="next">Siguiente</button></div></div>' +
     (isObjectives() ? '<p class="note">«Puedes montarlo» usa repuestos sueltos sin daño y no desmonta otras armas. Los repuestos no se reservan entre objetivos: varios pueden necesitar la misma pieza.</p>' : '');
-  for (const id of ['q', 'house', 'nation', 'category', 'section', 'state', 'sort']) {
+  for (const id of ['q', 'house', 'origin', 'nation', 'category', 'section', 'state', 'sort']) {
     const el = $('filter-' + id); if (el) el.addEventListener(id === 'q' ? 'input' : 'change', e => { filters[id] = e.target.value; page = 1; applyFilters(); });
   }
   const bind = (id, fn) => { if ($(id)) $(id).onchange = e => { fn(e.target.checked); page = 1; applyFilters(); }; };
@@ -191,12 +192,12 @@ function renderList() {
   applyFilters();
 }
 function searchable(r) {
-  return N([r.name, r.title, r.ref, r.family, r.identification, r.target?.name, ...(r.mounted || []).map(p => p.name),
-    ...(r.refs || []), ...(r.base_refs || []), ...(r.plan ? r.plan.missing.flatMap(g => g.options.map(o => o.name)) : [])].join(' '));
+  return N([r.en, r.name, r.title, r.ref, r.family, r.identification, r.target?.name, r.target?.en, ...(r.mounted || []).flatMap(p => [p.name, p.en]),
+    ...(r.refs || []), ...(r.base_refs || []), ...(r.plan ? r.plan.missing.flatMap(g => g.options.flatMap(o => [o.name, o.en])) : [])].join(' '));
 }
 function applyFilters() {
   const f = filters, q = N(f.q);
-  rows = dataForView().filter(r => (!f.house || r.display_house === f.house) && (!f.nation || r.nation === f.nation) &&
+  rows = dataForView().filter(r => (!f.house || r.display_house === f.house) && (!f.origin || r.origin === f.origin) && (!f.nation || r.nation === f.nation) &&
     (!f.category || fieldCategory(r) === f.category) && (!f.section || r.section === f.section) && (!f.state || STATES[r.state] === f.state) &&
     (!isObjectives() || !f.original || r.original_option !== false) && (view !== 'collection' || !f.exhibit || r.display_selected) &&
     (!q || searchable(r).includes(q)));
@@ -206,7 +207,7 @@ function applyFilters() {
   drawRows();
 }
 function variantHint(r) {
-  const parts = r.mounted || [], interesting = parts.filter(p => /stock|liner|visor|handguard/i.test(p.name) || (/\/UXO\/Casings\//.test(r.class || '') && p.slot === 'Shell'));
+  const parts = r.mounted || [], interesting = parts.filter(p => /stock|liner|visor|handguard/i.test(p.en || p.name) || (/\/UXO\/Casings\//.test(r.class || '') && p.slot === 'Shell'));
   if (interesting.length) return interesting.map(p => p.name).join(' · ');
   if (r.complete === false && /Helmets\//.test(r.class) && !parts.length) return 'Sin interior / piezas montadas';
   return r.piece_type;
@@ -357,18 +358,28 @@ function outing(v) {
     (chapterOf(v) ? tag(chapterOf(v), 'amber') : '') + (v.letter ? v.letter.ok ? tag('Carta resuelta', 'amber') : tag('Carta sin resolver', 'gray') : '');
   const chip = i => { const c = 'opt ' + (i.broken ? 'repair' : i.new ? 'complete' : 'missing'), t = E(i.name) + ' <i>' + euros(i.price) + '</i>';
     return i.id ? '<button class="' + c + '" data-detail="catalogue" data-key="' + E(i.id) + '">' + t + '</button>' : '<span class="' + c + '">' + t + '</span>'; };
-  return '<details class="outing"><summary><time datetime="' + d.toISOString() + '"><b>' + d.getDate() + '</b>' + E(d.toLocaleDateString('es-ES', {month: 'short', year: 'numeric'})) + '</time>' +
+  return '<details class="outing" id="salida-' + v.id + '"><summary><time datetime="' + d.toISOString() + '"><b>' + d.getDate() + '</b>' + E(d.toLocaleDateString('es-ES', {month: 'short', year: 'numeric'})) + '</time>' +
     '<div><h3>' + E(v.map) + ' <small>' + E(v.country) + '</small></h3><p>' + plural(v.items.length, 'objeto', 'objetos') + ' en ' + v.minutes + ' min, por valor de ' + euros(v.value) + '</p><div class="marks">' + marks + '<span class="link more">Ver lo que sacaste</span></div></div>' +
     '<p class="best">Lo más valioso<b>' + E(best.name) + '</b>' + euros(best.price) + '</p></summary><div class="haul">' +
     (v.letter ? '<p>' + (v.letter.ok ? 'La carta antigua hablaba de <b>' + E(v.letter.name) + '</b>, y la encontraste.' : 'La carta antigua hablaba de <b>' + E(v.letter.name) + '</b>. Se quedó enterrada.') + '</p>' : '') +
     (v.retos.length ? '<p>Retos cumplidos: ' + v.retos.map(E).join(' · ') + '.</p>' : '') +
     '<div class="set-models">' + v.items.map(chip).join('') + '</div><p class="note">Verde: no lo tenías ese día. Rojo: irreparable. De ' + num(v.total) + ' enterrados.</p></div></details>';
 }
+// Un hueco por día de juego: qué mapa pisaste y lo mejor que salió.
+function calendar(vs) {
+  const last = Math.max(...vs.map(v => v.dia || 1)), cells = [];
+  for (let d = 1; d <= last; d++) {
+    const x = vs.filter(v => (v.dia || 1) === d), best = x.flatMap(v => v.items).sort((a, b) => b.price - a.price)[0];
+    cells.push(best ? '<li><button data-dia="' + x[x.length - 1].id + '"><b>Día ' + d + '</b><span>' + E([...new Set(x.map(v => v.map))].join(', ')) + '</span><strong>' + E(best.name) + '</strong><small>' + euros(best.price) + ' · ' + plural(x.reduce((t, v) => t + v.items.length, 0), 'objeto', 'objetos') + '</small></button></li>'
+      : '<li class="rest"><b>Día ' + d + '</b><span>Sin excavar</span></li>');
+  }
+  return '<section class="calendar"><h2>Días jugados</h2><ol>' + cells.join('') + '</ol></section>';
+}
 function renderDiary() {
   const vs = D.diario, head = heading('Diario de excavación', 'Cada salida queda apuntada con lo que desenterraste, aunque luego lo vendieras o lo dejaras allí.');
   if (!vs.length) { $('main').innerHTML = head + '<div class="empty"><h2>Aún no hay ninguna salida apuntada</h2><p>Ve a excavar con el mod instalado. Al cerrar Osta, la visita aparecerá aquí.</p></div>'; return; }
   const maps = [...new Set(vs.map(v => v.map))].map(m => { const x = vs.filter(v => v.map === m); return {m, n: x.length, dug: x.reduce((t, v) => t + v.items.length, 0), best: Math.max(...x.map(v => v.items.length)), value: Math.max(...x.map(v => v.value)), top: x.flatMap(v => v.items).sort((a, b) => b.price - a.price)[0]}; }).sort((a, b) => b.n - a.n || cmp(a.m, b.m));
-  $('main').innerHTML = head + vs.map(outing).join('') +
+  $('main').innerHTML = head + calendar(vs) + '<div class="section-heading"><h2>Salidas</h2></div>' + vs.map(outing).join('') +
     (D.expediciones.stories.length ? '<div class="section-heading"><h2>Expediciones</h2><span class="note">' + D.expediciones.done + ' de ' + D.expediciones.total + ' completadas. Son historias inventadas y ninguna se repite.</span></div><div class="stories">' + D.expediciones.stories.map(story).join('') + '</div>' : '') +
     '<div class="section-heading"><h2>Tus marcas por mapa</h2></div><div class="records"><table><thead><tr><th>Mapa</th><th>Salidas</th><th>Desenterrados</th><th>Más en una visita</th><th>Mayor valor</th><th>Mejor pieza</th></tr></thead><tbody>' +
     maps.map(r => '<tr><td><b>' + E(r.m) + '</b></td><td>' + num(r.n) + '</td><td>' + num(r.dug) + '</td><td>' + num(r.best) + '</td><td>' + euros(r.value) + '</td><td>' + E(r.top.name) + ' · ' + euros(r.top.price) + '</td></tr>').join('') + '</tbody></table></div>' +
@@ -412,18 +423,19 @@ function download(name, text, type) {
 }
 function exportRows() {
   const cell = s => '"' + String(s ?? '').replace(/"/g, '""') + '"';
-  const header = ['Objeto / objetivo', 'Referencia', 'País / nación', 'Casa recomendada', 'Sección', 'Estado', 'Piezas / faltantes'];
-  const data = [header, ...rows.map(r => [r.title || r.name, r.ref || (r.refs || []).join(', '), r.nation, r.display_house, r.section,
+  const header = ['Objeto / objetivo', 'Referencia', 'País / nación', 'Casa recomendada', 'Ubicación guardada', 'Sección', 'Estado', 'Piezas / faltantes'];
+  const data = [header, ...rows.map(r => [r.title || r.name, r.ref || (r.refs || []).join(', '), r.nation, r.display_house, r.origin || '', r.section,
     r.state ? STATES[r.state] : r.health_label || (r.good + ' en buen estado'), r.plan ? r.plan.missing.map(gapText).join('; ') : (r.mounted || []).map(p => p.name).join('; ')])];
   download('osta-' + view + '.csv', '﻿' + data.map(l => l.map(cell).join(';')).join('\r\n'), 'text/csv;charset=utf-8');
 }
 
 document.addEventListener('click', e => {
-  const t = e.target.closest('[data-go],[data-room],[data-query],[data-workshop],[data-detail],[data-set]'); if (!t) return;
+  const t = e.target.closest('[data-go],[data-room],[data-query],[data-workshop],[data-detail],[data-set],[data-dia]'); if (!t) return;
   if (t.dataset.go) navigate(t.dataset.go);
   else if (t.dataset.room) { navigate('collection'); filters.house = t.dataset.room; filters.section = t.dataset.section; filters.exhibit = true; renderList(); }
   else if (t.dataset.query) { if ($('detail-dialog').open) $('detail-dialog').close(); navigate(t.dataset.target, t.dataset.query); if (t.dataset.completed) { filters.completed = true; renderList(); } }
   else if (t.dataset.workshop) { workshop = t.dataset.workshop; if (view === 'workshop') { page = 1; renderList(); } else navigate('workshop'); }
+  else if (t.dataset.dia) { const o = $('salida-' + t.dataset.dia); o.open = true; o.scrollIntoView({block: 'start'}); o.firstElementChild.focus({preventScroll: true}); }
   else if (t.dataset.set) openSet(t.dataset.set);
   else if (t.dataset.detail) openDetail(t.dataset.detail, t.dataset.key);
 });
@@ -432,7 +444,29 @@ $('menu').onclick = () => { const open = document.body.classList.toggle('nav-ope
 $('scrim').onclick = closeNav;
 $('close-dialog').onclick = () => $('detail-dialog').close();
 $('detail-dialog').addEventListener('click', e => { if (e.target === $('detail-dialog')) { const b = e.target.getBoundingClientRect(); if (e.clientX < b.left || e.clientX > b.right || e.clientY < b.top || e.clientY > b.bottom) e.target.close(); } });
-window.addEventListener('hashchange', () => { const v = location.hash.slice(1); if (D && VIEWS[v] && v !== view) navigate(v); });
+window.addEventListener('hashchange', () => { const v = location.hash.slice(1) || 'overview'; if (D && Object.hasOwn(VIEWS, v) && v !== view) { view = v; filters = baseFilters(); page = 1; closeNav(); render(); } });
+
+/* Los datos llegan con los nombres del juego; aquí se leen en español y el original queda en «en» para poder buscarlo. */
+const SPOKEN = new Set(['name', 'title', 'family', 'parts', 'missing', 'correction', 'names', 'piece', 'mounted_names', 'map', 'detalle']);
+function translate(data) {
+  const names = new Map(Object.entries(data.nombres || {})), unnamed = data.sin_nombre || {};
+  const say = s => names.get(s) ?? s.split(/( · | \/ |; |, | → |: | \()/).map(x => names.get(x) ?? x).join('');
+  const walk = o => {
+    const own = !Array.isArray(o) && unnamed[String(o.id || o.class || '').split('|')[0].split(' ').pop()], en = [];
+    for (const [k, v] of Object.entries(o)) {
+      if (k === 'historical_sources') continue; // títulos de documentos: se citan tal cual
+      if (typeof v === 'string') {
+        if (!SPOKEN.has(k)) continue;
+        const s = own && / ?Parent$/.test(v) ? own : say(v);
+        if (s !== v) { o[k] = s; en.push(v); }
+      } else if (Array.isArray(v) && typeof v[0] === 'string') { if (SPOKEN.has(k)) o[k] = v.map(say); }
+      else if (v && typeof v === 'object') walk(v);
+    }
+    if (en.length) o.en = en.join(' ');
+  };
+  for (const k of ['inventory', 'catalogue', 'variants', 'photos', 'series', 'diario', 'expediciones']) walk(data[k]);
+  walk({doubts: data.meta.doubts || [], alerts: data.meta.alerts || []});
+}
 
 let loading = false;
 async function loadData(manual = false) {
@@ -441,10 +475,14 @@ async function loadData(manual = false) {
     const res = await fetch('data.json?t=' + Date.now(), {cache: 'no-store'});
     if (!res.ok) throw Error(res.status);
     const next = await res.json();
-    if (!Array.isArray(next.inventory) || !Array.isArray(next.variants)) throw Error('Formato inválido');
-    const old = D; D = next; allByModel = null; byRef = new Map(D.inventory.map(r => [r.ref, r]));
-    if (!old) { const v = location.hash.slice(1); view = VIEWS[v] ? v : 'overview'; render(); }
-    else if (old.meta.revision !== D.meta.revision || old.meta.dataset_hash !== D.meta.dataset_hash) { render(); toast('Nueva revisión cargada: ' + D.meta.revision); }
+    if (!next.meta?.dataset_hash || !next.meta.revision ||
+        !['inventory', 'catalogue', 'photos', 'diario', 'variants'].every(k => Array.isArray(next[k])) ||
+        !Array.isArray(next.series?.sets) || !Array.isArray(next.expediciones?.stories)) throw Error('Formato inválido');
+    const refs = new Map(next.inventory.map(r => [r.ref, r]));
+    if (refs.size !== next.inventory.length || refs.has(undefined) || next.meta.inventory_count !== refs.size) throw Error('Inventario incompleto');
+    translate(next); const old = D; D = next; allByModel = null; byRef = refs;
+    if (!old) { const v = location.hash.slice(1); view = Object.hasOwn(VIEWS, v) ? v : 'overview'; render(); }
+    else if (old.meta.revision !== D.meta.revision || old.meta.dataset_hash !== D.meta.dataset_hash || JSON.stringify([old.diario,old.series,old.expediciones,old.meta.doubts,old.meta.alerts]) !== JSON.stringify([D.diario,D.series,D.expediciones,D.meta.doubts,D.meta.alerts])) { render(); toast('Nueva revisión cargada: ' + D.meta.revision); }
     else if (manual) toast('Ya tienes la última revisión publicada');
   } catch (err) {
     if (!D) $('main').innerHTML = '<div class="empty"><h1>No se pudo abrir el archivo</h1><p>Vuelve a intentarlo con el botón Actualizar.</p></div>';

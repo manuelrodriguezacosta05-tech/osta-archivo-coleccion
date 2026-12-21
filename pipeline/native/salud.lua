@@ -18,7 +18,15 @@ local function panels()
 end
 local dig
 local steps={
- [7]=function() go('Home') end,
+ [7]=function()
+    UI.Set('casa','placas',true)
+    UI.Set('lamparas','serie',true)
+    UI.Set('maps','tiempo',true)
+    UI.Set('maps','hojas',true)
+    for _,k in ipairs({'noche','reloj','luciernagas'}) do UI.Set('maps',k,true) end
+    UI.Set('casa','idioma',true)
+    go('Home')
+ end,
  [19]=function()
     try('entrar en casa',function() assert(map()=='Home',map()) end)
     try('leer los datos de la colección',function() assert(Datos.get(),'sin datos') end)
@@ -34,8 +42,14 @@ local steps={
     try('dinero y necesidades',function() local g=H.GetGameInstance();assert(tonumber(g.Satiation) and tonumber(g.Hydration),'han cambiado') end)
     try('abrir F8',UI.Open)
  end,
- [32]=function() -- unos segundos despues, para que le de tiempo a colocarlas
-    try('placas de las armas expuestas',function() local P=require('placas');assert(P.armas==0 or P.puestas>0,'hay '..P.armas..' armas expuestas y ninguna placa') end)
+ [52]=function() -- unos segundos despues, para que le de tiempo a colocarlas
+    try('placas de las armas expuestas',function() local P=require('placas');assert(P.armas==0 or P.puestas==P.armas or P.puestas>0 and next(P.sin_sitio)~=nil,'hay '..P.armas..' armas expuestas y ninguna placa') end)
+    try('reloj del día',function() local r=require('reloj');assert(r.reloj(),'no está en la pared');assert(r.texto():find('^Día %d+ · '),r.texto()) end)
+    try('juego en español',function()
+        local list,n,mal=Datos.get().nombres,0,nil
+        for _,a in ipairs(FindAllOf('ItemParent_C') or {}) do if a:IsValid() then
+            local es=list[a:GetClass():GetFullName():match(' (.+)$')];if es then n=n+1;if a.ItemName:ToString()~=es then mal=a.ItemName:ToString() end end end end
+        assert(n>20 and not mal,'sin traducir: '..tostring(mal));assert(require('idioma').textos>50 and not require('idioma').fallo,'los menús siguen en inglés') end)
     try('menú F8',function() assert(UI.IsOpen(),'no se abre');UI.Toggle() end)
     try('carteles del mercado',function()
         local k=StaticFindObject('/Game/StaticInteractables/RandomQuestPoster.RandomQuestPoster_C')
@@ -45,19 +59,23 @@ local steps={
         assert(H.GetPlayer():Reflection():GetProperty('LookedAtObject'):IsValid(),'ya no se sabe qué miras') end)
     try('acostarse',function() local b=FindFirstOf('Bed_C');b:Interacted(b.RootMesh) end)
  end,
- [34]=function() try('confirmar que duermes',function() FindFirstOf('ConfirmSleep_C')['BndEvt__ConfirmQuitToMenu_YesButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature'](FindFirstOf('ConfirmSleep_C')) end) end,
- [45]=function()
+ [54]=function() try('confirmar que duermes',function() FindFirstOf('ConfirmSleep_C')['BndEvt__ConfirmQuitToMenu_YesButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature'](FindFirstOf('ConfirmSleep_C')) end) end,
+ [65]=function()
     try('resumen del día al dormir',function() assert(require('dia').noches==1,'no se entera de que has dormido');assert(require('visitas').spec,'sin libro de visitas') end)
-    local ok,L=pcall(require,'lamparas');if ok and map()=='Home' then try('lámparas de casa',function() assert(L.n()>0,'no salen') end) end
-    dig=(Datos.get() and Datos.get().mapas or {'Birch'})[1];go(dig) end,
- [58]=function()
+    try('lámparas de casa',function()
+        local L=require('lamparas')
+        assert(map()=='Home' and L.n()==5+#(L.propias.Home or {}),'faltan lámparas de serie o propias')
+    end)
+    dig='Ardennes';go(dig) end,
+ [81]=function()
     try('entrar en '..dig,function() assert(map()==dig,map()) end)
     try('contador del mapa',function() local c=Maps.state();assert(Maps.hud_spec() and c and c.items and #c.items>20,'no cuenta lo enterrado') end)
     try('objetos enterrados',function() assert(#(FindAllOf('BuriedItemSpawner_C') or {})>0,'no encuentro el generador') end)
-    try('panel en el mapa',panels);require('tiempo').forzar='amanecer'
+    try('panel en el mapa',panels);require('tiempo').forzar={h=7.5,clima='claro'}
  end,
- [60]=function() try('tiempo del mapa',function() assert(require('tiempo').ahora=='amanecer','no cambia') end)
-    local ok,J=pcall(require,'hojas');if ok then try('hojas en el aire',function() assert(J.n()>0,'no salen') end) end;w('FIN') end,
+ [85]=function() try('tiempo del mapa',function() assert(require('tiempo').ahora=='amanecer','no cambia: '..tostring(require('tiempo').ahora)) end)
+    try('hojas en el aire',function() assert(require('hojas').n()==50,'no aparecen las 50 hojas') end);require('tiempo').forzar={h=23,clima='claro'} end,
+ [90]=function() try('luciérnagas de noche',function() assert(require('luciernagas').n()>0,'no salen') end);w('FIN') end,
 }
 local n=0
 OstaSalud=function() n=n+1;if steps[n] then local ok,e=pcall(steps[n]);if not ok then w('FALLO paso '..n..': '..tostring(e)) end end end -- global: que Lua no la recoja

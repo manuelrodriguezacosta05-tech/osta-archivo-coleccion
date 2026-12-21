@@ -160,6 +160,31 @@ STORIES = [
 ]
 
 
+# Solo empiezan de noche (reloj.lua del mod); los capítulos siguientes, a cualquier hora.
+STORIES += [
+    ('faro', 'Estonia', 'La farolera del bosque',
+     (r'Junk/FuelCanister', 'Liisi encendía cada noche un farol entre los abedules, para quien se hubiera perdido. Aquí guardaba el aceite.'),
+     (r'Junk/Lock', 'Le prohibieron encender luces. Cerró el farol con candado de día y lo abrió, igual que siempre, de noche.'),
+     'Una noche siguió su luz alguien que venía huyendo. Antes de irse dejó en la tierra todo lo que pesaba.',
+     'Dicen que algunas noches se ve un farol entre los árboles. Los niños del pueblo saben quién lo enciende.'),
+    ('panadero', 'Francia', 'El panadero de madrugada',
+     (r'Tools/Toolbox', 'Marcel amasaba a oscuras para que nadie viera el humo. En esta caja llevaba el pan de casa en casa.'),
+     (r'Jewelry/SilverRing', 'Una vecina quiso pagarle un mes de pan con su anillo. Marcel lo enterró y le dijo que lo había vendido.'),
+     'Una madrugada se cruzó con otro que tampoco quería que le vieran. Partieron una barra y cada uno dejó algo.',
+     'La vecina encontró el anillo dentro de una barra, el día de la fiesta. Marcel dijo que no sabía nada.'),
+    ('luna', 'Balcanes', 'La apuesta de la luna llena',
+     (r'Junk/Sickle', 'Jure apostó que segaría un prado entero a la luz de la luna. Perdió la hoz antes de llegar a la mitad.'),
+     (r'Junk/TinCan', 'Su hermana Ana le llevaba café en una lata y movía las estacas para que el prado fuera más pequeño.'),
+     'Entre la hierba alta apareció algo que no era de ninguno. Lo enterraron juntos y nadie volvió a hablar de ello.',
+     'Jure ganó la apuesta. Tardó veinte años en contar las estacas.'),
+    ('estrellas', 'Afganistán', 'El que contaba estrellas',
+     (r'Junk/SovietBinoculars', 'Farid compró unos prismáticos en el bazar. Todos miraban la carretera con ellos; él miraba hacia arriba.'),
+     (r'Junk/Horseshoe', 'Clavó una herradura en el suelo para apuntar siempre al mismo sitio. Llevaba contadas cuatro mil.'),
+     'Alguien se sentó a su lado sin decir palabra y contó con él hasta el amanecer. Al irse, no quiso llevarse esto.',
+     'Farid da clase de astronomía en Kabul. El primer día siempre pregunta quién ha dormido y quién ha mirado.'),
+]
+NIGHT = {'faro', 'panadero', 'luna', 'estrellas'}
+
 # Lo que responde la familia si le mandas la pieza final.
 THANKS = {
     'violin': 'Soy la nieta de Aino. El violín apareció en 1960 y aún suena. Ahora ya sabemos qué quiso dejar atrás el abuelo.',
@@ -189,6 +214,10 @@ THANKS = {
     'teteria': 'Karim guardó sitio en la puerta para lo que faltaba. Ya está ocupado. El té, cuando quiera.',
     'bisabuelo': 'Hemos rellenado el tercer marco. Ahora los niños preguntan, y hay que contar otra vez lo de la comida.',
     'cajon': 'No sabemos quién escribió la nota, pero la familia del cajón le da las gracias. La letra, sí, se parece a la suya.',
+    'faro': 'La abuela Liisi guardaba el farol en la cocina. Esta noche lo hemos encendido en la ventana, por si usted se pierde.',
+    'panadero': 'Seguimos amasando de madrugada, ahora con la luz encendida. Le hemos guardado una barra. Mire bien dentro.',
+    'luna': 'Jure y Ana se siguen riendo. Hemos vuelto a medir el prado y, efectivamente, falta un trozo.',
+    'estrellas': 'Mi padre va por once mil. Dice que la de esta noche se la apunta a usted.',
     'pala': 'El hombre de la pala era mi tío. Decía que alguien vendría detrás. Silbaba porque estaba seguro.',
 }
 
@@ -230,7 +259,6 @@ SCENES = [
 ]
 NOT_IN = {'ruedas': ['Francia'], 'musico': ['Francia', 'Afganistán'], 'radio': ['Francia'], 'caja': ['Francia'],
           'cazador': ['Afganistán'], 'lenador': ['Afganistán']}  # donde no pintarían nada
-NAMES = {f"/Game/Items/{a}.{a.split('/')[-1]}_C": n for a, n in [('Junk/Axe', 'Hacha'), ('Junk/LargeSawblade', 'Disco de sierra'), ('Tools/Toolbox', 'Caja de herramientas')]}  # sin nombre en el juego
 BEARINGS = ['hacia donde apunta la aguja de una brújula', 'entre la aguja de la brújula y el amanecer', 'hacia donde sale el sol', 'entre el amanecer y el mediodía',
             'hacia donde está el sol al mediodía', 'entre el mediodía y el ocaso', 'hacia donde se pone el sol', 'entre el ocaso y la aguja de la brújula']
 COUNTS = [[5, 'dedos tiene una mano'], [6, 'caras tiene un dado'], [7, 'días tiene la semana'], [8, 'patas tiene una araña']]
@@ -240,7 +268,7 @@ def build(universe, done=()):
     """Para el juego: cada historia con las rutas de sus objetos en la versión actual."""
     def find(pattern):
         return [i['path'].split(' ', 1)[-1] for i in universe['items'] if re.fullmatch(pattern, i['asset'])]
-    return [{'id': i, **({'region': region} if region else {}), 'titulo': title, 'caps': [[find(p), text] for p, text in (a, b)] + [[[], last]], 'fin': end, 'gracias': THANKS[i]}
+    return [{'id': i, **({'region': region} if region else {}), **({'noche': True} if i in NIGHT else {}), 'titulo': title, 'caps': [[find(p), text] for p, text in (a, b)] + [[[], last]], 'fin': end, 'gracias': THANKS[i]}
             for i, region, title, a, b, last, end in STORIES if i not in done]
 
 
@@ -263,7 +291,7 @@ def web(visits):
     """Solo lo ya descubierto: los capítulos por encontrar no se publican."""
     found = {}
     for v in sorted(visits, key=lambda v: v['id']):
-        if v.get('exp'):
+        if v.get('exp') and v['exp'][1] in (1, 2, 3):
             found.setdefault(v['exp'][0], {}).setdefault(v['exp'][1], (v['id'], v['map'], v['exp'][2]))
     out, given = [], gifts(visits)
     for i, region, title, a, b, last, end in STORIES:
@@ -282,6 +310,7 @@ if __name__ == '__main__':
     dear = {'Junk/RedBottle', 'Junk/VodkaBottleSmall', 'Junk/Mallet', 'Junk/BearSkull', 'Misc/SovietTQ', 'Misc/Hats/Panamka', 'Misc/Cello', 'Jewelry/DiamondRing', 'Junk/MammothSkull', 'Junk/MammothTusk', 'Jewelry/AfghanGoldBracelet'}
     assert not any(re.fullmatch(p, x) for s in STORIES for p, _ in s[3:5] for x in dear), 'objeto sin metal (el detector no lo oye) o que vale más de 600 €'
     assert {s[1] for s in STORIES} == set(COUNTRY.values()) | {None}
+    assert NIGHT <= {s[0] for s in STORIES} and sum(bool(s.get('noche')) for s in g) == len(NIGHT)
     empty = [(s['id'], n) for s in g for n in (0, 1) if not s['caps'][n][0]]
     assert not empty, f'objetos que ya no existen en el juego: {empty}'
     v = [{'id': 9, 'map': 'Pine', 'exp': ['violin', 3, 'SSh-36']}, {'id': 5, 'map': 'Birch', 'exp': ['violin', 1, 'Violin']}, {'id': 7, 'map': 'Pine', 'exp': ['oso', 1, 'Bear']}]

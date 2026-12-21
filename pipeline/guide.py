@@ -7,6 +7,7 @@ import json
 
 import diario
 import expediciones
+import idioma
 import placas
 import series
 from config import DATA, DOCS
@@ -108,6 +109,8 @@ def spawnable(universe):
 
 
 def build(payload, universe):
+    english, source, names, named = payload['catalogue'], universe, idioma.nombres(universe), idioma.rutas(universe)  # las placas y las rutas se deciden con los nombres del juego
+    payload, universe = idioma.traducir(payload, names), idioma.traducir(universe, names)
     rows, catalogue, variants = payload['inventory'], payload['catalogue'], payload['variants']
     by_ref = {r['ref']: r for r in rows}
     by_path = collections.defaultdict(list)
@@ -143,7 +146,7 @@ def build(payload, universe):
             lines.append('Puedes montarle: ' + some(can))
         if own and lack:
             lines.append('Opciones que te faltan: ' + some(lack))
-        items[c['id']] = [expediciones.NAMES.get(c['id'], c['name']), '\n'.join(lines)]
+        items[c['id']] = [named.get(c['id'], c['name']), '\n'.join(lines)]
 
         if c['name'].endswith(' Parent'):  # plantilla interna del juego, no un objeto
             continue
@@ -156,7 +159,7 @@ def build(payload, universe):
         if path in items:
             continue
         own = by_path.get(path, [])
-        name = own[0]['name'] if own else next((n['name'] for n in universe['items'] if n['path'].split(' ', 1)[-1] == path), path.split('.')[-1][:-2])
+        name = named.get(path) or (own[0]['name'] if own else next((n['name'] for n in universe['items'] if n['path'].split(' ', 1)[-1] == path), path.split('.')[-1][:-2]))
         lines = [f'Tienes {plural(len(own), "suelto", "sueltos")}' if own else 'No tienes ninguno suelto']
         if mounted[name]:
             lines[0] += f' y {plural(mounted[name], "montado", "montados")}'
@@ -207,20 +210,28 @@ def build(payload, universe):
                  {h: [sum(r['health_group'] == k for r in own if r['origin'] == h) for k in ('good', 'incomplete', 'repair')]
                   for h in {r['origin'] for r in own}}]
     return {'rev': payload['meta']['revision'], 'objetos': spawnable(universe), 'mapas': universe.get('maps', []), 'comprar': shopping(rows, universe), 'items': items, 'piezas': dict(parts), **lists, **sets(payload['series']),
-            'regiones': diario.COUNTRY, 'placas': placas.build(catalogue, universe, expediciones.NAMES), 'fechas': placas.years(universe), **stories(universe), **expediciones.scenes()}
+            'regiones': diario.COUNTRY, 'nombres': named, 'placas': placas.build(english, source, {c['id']: c['name'] for c in catalogue} | named), 'fechas': placas.years(universe), **stories(universe), **expediciones.scenes()}
 
 
 def write(payload, universe, path=DATA / FILE):
     guide = build(payload, universe)
-    path.write_text(f'-- {guide["rev"]}\nreturn {lua(guide)}\n', encoding='utf-8', newline='\n')
+    import hashlib
+    body = lua(guide)
+    digest = hashlib.sha256(body.encode()).hexdigest()[:16]
+    tmp = path.with_suffix('.lua.tmp')
+    tmp.write_text(f'-- {guide["rev"]} {digest}\nreturn {body}\n', encoding='utf-8', newline='\n')
+    tmp.replace(path)
     return guide
 
 
 if __name__ == '__main__':
     payload = json.loads((DOCS / 'data.json').read_text(encoding='utf-8'))
-    g = write(payload, json.loads((DATA / 'universe.json').read_text(encoding='utf-8')))
+    universe = json.loads((DATA / 'universe.json').read_text(encoding='utf-8'))
+    es = idioma.nombres(universe)
+    g = write(payload, universe)
+    assert g['nombres'] and all(p in g['items'] and g['items'][p][0] == n for p, n in g['nombres'].items() if p in g['items'])
     assert len(g['montar']) == len({v['title'] for v in payload['variants'] if v['state'] == 'buildable'})
-    assert {x[1] for x in g['falta'] if x[2] == 'No tienes ninguno'} == {c['name'] for c in payload['catalogue'] if c['owned'] == 0 and not c['name'].endswith(' Parent')}
+    assert {x[1] for x in g['falta'] if x[2] == 'No tienes ninguno'} == {es.get(c['name'], c['name']) for c in payload['catalogue'] if c['owned'] == 0 and not c['name'].endswith(' Parent')}
     assert all(r['class'].split(' ', 1)[1] in g['items'] for r in payload['inventory'])
     assert sum(sum(v['casa'].values()) + sum(v['rota'].values()) for v in g['piezas'].values()) == sum(r['class'].split(' ', 1)[1] in g['piezas'] for r in payload['inventory'])
     assert not any(ord(ch) < 32 and ch != '\n' for n, t, *_ in g['items'].values() for ch in n + t)

@@ -38,7 +38,7 @@ def dataset_hash(inventory, variants, photos, catalogue):
     return hashlib.sha256(blob).hexdigest()[:20]
 
 
-def build(inventory, raw_items, classes, universe, photos, assemblies, plan_checks, plan_links, snapshot_meta):
+def build(inventory, raw_items, classes, universe, photos, assemblies, plan_checks, plan_links, snapshot_meta, proposals=None):
     raw = {r['uid']: r for r in raw_items}
     by_path = {pathkey(c['path']): c for c in classes.values()}
     by_root = collections.defaultdict(list)
@@ -181,8 +181,12 @@ def build(inventory, raw_items, classes, universe, photos, assemblies, plan_chec
                     planned_ids = [i for i in planned_ids if classes[str(i)]['slot'] != slot]
                     planned_ids.append(cid)
                 check_key = str(saved['ID']) + ':' + ','.join(map(str, sorted(planned_ids)))
+                if proposals is not None:
+                    proposals[vid] = check_key
                 audit = plan_checks.get(check_key) if plan_links.get(vid) == check_key else None
-                verified = bool(audit and audit['complete'])
+                verified = bool(audit and audit['complete'] and not audit.get('rejected'))
+                if verified and target and 'attached' in audit:
+                    verified = target['path'].split(' ')[-1] in {p.split(' ')[-1] for p in audit['attached']}
                 if not verified:
                     state = 'incomplete' if owned else 'missing'
                     if not plan['missing']:
@@ -197,7 +201,7 @@ def build(inventory, raw_items, classes, universe, photos, assemblies, plan_chec
                 if representative:
                     variants[-1].update({k: representative.get(k, '') for k in METADATA_FIELDS})
         if artillery_case:
-            catalogue[-1]['family'] = n['name'].replace(' Casing', '') + ' · variantes de proyectil'
+            catalogue[-1]['family'] = n['name'] + ' · variantes de proyectil'
             if len(natural['Shell']) > 1:
                 catalogue[-1].update({'date': 'Depende del proyectil montado', 'year': None})
 

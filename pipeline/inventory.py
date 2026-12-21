@@ -156,6 +156,7 @@ def build_inventory(items, classes, ev, old, raw, reviews, chronology):
         pos = r.get('Transform', {}).get('Translation', [0, 0, 0])
         row.update(zip(('x', 'y', 'z'), pos))
         row = rules.classify(row)
+        row['house'] = row['display_house']
         if model_source:
             for k in ('family', 'national_family', 'classification_basis'):
                 row[k] = model_source[k]

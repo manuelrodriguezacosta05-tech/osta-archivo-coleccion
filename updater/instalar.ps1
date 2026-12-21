@@ -57,7 +57,11 @@ gh auth setup-git | Out-Null
 
 Step "Repositorio en $Dest"
 if (Test-Path (Join-Path $Dest '.git')) {
-    git -C $Dest fetch --quiet origin; git -C $Dest reset --quiet --hard origin/main
+    if (git -C $Dest status --porcelain) { throw 'Hay cambios locales. Se conservan sin modificar.' }
+    git -C $Dest fetch --quiet origin
+    if ($LASTEXITCODE -ne 0) { throw 'No se pudo comprobar el repositorio' }
+    git -C $Dest merge --quiet --ff-only origin/main
+    if ($LASTEXITCODE -ne 0) { throw 'El clon necesita revision' }
 } else {
     if (Test-Path $Dest) { throw "$Dest existe y no es un clon del repositorio. Borralo o define OSTA_ARCHIVO_DIR." }
     git clone --quiet "https://github.com/$Repo.git" $Dest
@@ -88,7 +92,7 @@ $settings = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoi
 $principal = New-ScheduledTaskPrincipal -UserId "$env:USERDOMAIN\$env:USERNAME" -LogonType Interactive -RunLevel Limited
 Register-ScheduledTask -TaskName $TaskName -Action $action -Trigger $trigger -Settings $settings -Principal $principal `
     -Description 'Publica la web de la coleccion de Osta al abrir y cerrar el juego.' -Force | Out-Null
-Get-CimInstance Win32_Process -Filter "Name='powershell.exe'" | Where-Object { $_.CommandLine -like '*vigilante.ps1*' } |
+Get-CimInstance Win32_Process -Filter "Name='powershell.exe'" | Where-Object { $_.CommandLine -and $_.CommandLine.TrimEnd([char]34).EndsWith($script, [StringComparison]::OrdinalIgnoreCase) } |
     ForEach-Object { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }
 Start-ScheduledTask -TaskName $TaskName
 Write-Host "Tarea '$TaskName' registrada y en marcha."
@@ -96,7 +100,8 @@ Write-Host "Tarea '$TaskName' registrada y en marcha."
 Step 'Primera lectura (sin publicar)'
 $env:PYTHONIOENCODING = 'utf-8'
 & $py -X utf8 (Join-Path $Dest 'pipeline\update.py') --no-push --force --reason 'prueba de instalacion'
-git -C $Dest checkout --quiet -- . 2>$null
+if ($LASTEXITCODE -ne 0) { throw 'Fallo la primera lectura. Revisa los registros.' }
+git -C $Dest checkout --quiet -- docs/data.json docs/index.html docs/objetivos-coleccion.csv pipeline/data
 Write-Host "`nListo. La web se publicara sola al abrir y al cerrar Osta:" -ForegroundColor Green
 Write-Host "  https://manuelrodriguezacosta05-tech.github.io/osta-archivo-coleccion/"
 Write-Host "Registros: $work\logs"

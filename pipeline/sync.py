@@ -9,6 +9,7 @@ import build as builder
 import diario
 import expediciones
 import guide
+import idioma
 import native
 import series
 from config import DATA, DOCS, HOMES, SAVES, WORK, game_build, game_running
@@ -88,11 +89,15 @@ def generate(items, dates, reason, base_inventory=None, base_raw=None, use_nativ
         p['refs'] = [r['ref'] for r in rows if r['name'] in p['names']]
     now = now or datetime.datetime.now().astimezone()
     meta = load('snapshot-meta.json')
-    if recheck and (native_ok or not native.available()):
-        # La versión nueva sólo se da por adoptada si sus clases se comprobaron (o no hay con qué comprobarlas).
+    if recheck and not native_ok:
+        log('La versión nueva aún no se ha podido verificar: se publica con lo ya comprobado y se reintentará.')
+        recheck = False
+    if recheck:
+        # Las clases de la versión nueva ya están comprobadas.
         meta['build'] = game_build()
         log(f'Versión del juego {meta["build"]} adoptada.')
-    meta.update(revision=now.strftime('%Y-%m-%d %H:%M') + ' · ' + reason,
+    meta.update(revision=now.strftime('%Y-%m-%d %H:%M:%S') + ' · ' + reason,
+                snapshot_times=dates,
                 snapshot_dates={k: v[:10] for k, v in dates.items()},
                 scope='Inventarios guardados de Estonia, Francia y Afganistán. Casa recomendada indica la propuesta de exposición; ubicación guardada indica dónde está el objeto.',
                 update_method='Se actualiza sola al abrir y al cerrar Osta en cualquiera de los dos ordenadores: lee las partidas guardadas y publica una revisión nueva si los datos cambian. No necesita ChatGPT ni Claude. Los cambios sin guardar todavía no aparecen.',
@@ -109,13 +114,42 @@ def generate(items, dates, reason, base_inventory=None, base_raw=None, use_nativ
             log(f'Catálogo del juego actualizado: {len(universe["items"])} objetos.')
         except Exception as e:  # se reintenta en la próxima actualización
             log(f'Aviso: no se pudo exportar el catálogo del juego ({e}); se conserva el anterior.')
-    payload = builder.build([dict(r) for r in rows], items, classes_all, universe, photos, evaluations,
-                            load('plan-evaluations.json')['results'], load('plan-links.json'), meta)
+    checks = load('plan-evaluations.json')
+    links = load('plan-links.json')
+    proposals = {}
+    if recheck or (native_ok and checks.get('build') != meta.get('build')):
+        checks, links = {'results': {}, 'templates': {}}, {}
+
+    def calculate():
+        return builder.build([dict(r) for r in rows], items, classes_all, universe, photos,
+                             evaluations, checks['results'], links, meta, proposals)
+
+    payload = calculate()
+    pending = {key for vid, key in proposals.items()
+               if key not in checks['results'] or links.get(vid) != key}
+    if pending and native_ok:
+        log(f'Comprobando {len(pending)} propuestas de montaje en el juego')
+        try:
+            verified = native.verify_plans(WORK / 'native' / stamp / 'plans', pending)
+        except Exception as e:  # la colección se publica igual, con los montajes ya comprobados
+            log(f'Aviso: no se completó la validación de montajes ({e}); se reintentará.')
+            checks, links, native_ok, recheck = load('plan-evaluations.json'), load('plan-links.json'), False, False
+        else:
+            checks['results'].update(verified)
+            links.update(proposals)
+            checks['build'] = meta.get('build')
+        payload = calculate()
+    if recheck or (pending and native_ok):
+        files['plan-evaluations.json'] = checks
+        files['plan-links.json'] = links
+    meta['plans_pending'] = bool(pending and not native_ok)
     payload['meta']['doubts'] = doubts
     files['diario.json'] = visits()
     payload['series'] = series.build(payload['catalogue'], len(expediciones.gifts(files['diario.json'])))
     payload['diario'] = diario.web(files['diario.json'], payload['catalogue'], universe)
     payload['expediciones'] = expediciones.web(files['diario.json'])
+    payload['nombres'] = idioma.nombres(universe) | idioma.MAPAS  # la web traduce al cargar
+    payload['sin_nombre'] = idioma.sin_nombre()
     return payload, files
 
 
@@ -126,7 +160,7 @@ def visits():
 
 def publish_key(payload):
     m = payload.get('meta', {})
-    return json.dumps([m.get('dataset_hash'), m.get('doubts', []), m.get('alerts', []), payload.get('diario', []), payload.get('expediciones')], ensure_ascii=False, sort_keys=True)
+    return json.dumps([m.get('dataset_hash'), m.get('doubts', []), m.get('alerts', []), payload.get('series'), payload.get('diario', []), payload.get('expediciones'), payload.get('nombres')], ensure_ascii=False, sort_keys=True)
 
 
 def write_outputs(payload, files, hashes):
@@ -134,7 +168,7 @@ def write_outputs(payload, files, hashes):
         dump(DATA / name, value, compact=name == 'universe.json')
     dump(DATA / 'save-hashes.json', hashes)
     dump(DOCS / 'data.json', payload, compact=True)
-    builder.write_csv(payload, DOCS / 'objetivos-coleccion.csv')
+    builder.write_csv(idioma.traducir(payload, payload['nombres']), DOCS / 'objetivos-coleccion.csv')
     guide.write(payload, load('universe.json'))  # la pestaña Guía del menú del juego
     stamp_assets()
 

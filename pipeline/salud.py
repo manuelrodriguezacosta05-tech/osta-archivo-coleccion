@@ -32,9 +32,15 @@ def installed():
 
 def fingerprint(mods):
     h = hashlib.sha256()
-    for p in sorted(mods.rglob('*.lua')):
-        if p.parent.name == 'Scripts' or 'shared' in p.relative_to(mods).parts:
-            h.update(p.relative_to(mods).as_posix().encode() + p.read_bytes())
+    paths = [p for p in mods.rglob('*') if p.is_file() and
+             (p.suffix == '.lua' and p.name != 'mapas-visitas.lua' or
+              p.name in ('enabled.txt', 'mods.txt', 'mods.json'))]
+    paths += [mods.parent / 'UE4SS.dll', mods.parent / 'UE4SS-settings.ini',
+              mods.parent.parent / 'dwmapi.dll', native.LUA / 'salud.lua', Path(__file__)]
+    for p in sorted(paths):
+        if p.is_file():
+            name = p.relative_to(mods).as_posix() if p.is_relative_to(mods) else p.name
+            h.update(name.encode() + p.read_bytes())
     return h.hexdigest()[:16]
 
 
@@ -43,19 +49,21 @@ def log_errors(text):
     out = []
     for line in text.splitlines():
         hit = re.search(r'\[Lua\] (?:\[Osta\w+\] )?(.*(?:\.lua:\d+:|[Ee]rror|no disponible).*)', line)
+        if not hit:
+            hit = re.search(r'(Error loading script.*|\[Osta\w+\] (?:Ajustes|Tiempo|Rendimiento|Mapas|Escenas|Retos|Expediciones|Placas|Hojas|Lamparas|Diario|Idioma|Reloj|Luciernagas|Carteles|Panel): .*)', line)
         if hit and 'Entra en una partida' not in line and hit.group(1) not in out:
             out.append(hit.group(1))
     return out
 
 
-def run(game, stage, seconds=90):
+def run(game, stage, seconds=150):
     """Una pasada. Devuelve la lista de fallos (vacía si todo va bien)."""
     mods, old = NATIVE_RUNTIME / 'ue4ss/Mods', NATIVE_RUNTIME / 'ue4ss/Mods.antes'
     if old.exists():  # una pasada anterior se cortó a medias
         shutil.rmtree(mods, ignore_errors=True)
         old.rename(mods)
     shutil.rmtree(stage, ignore_errors=True)
-    shutil.copytree(SAVES, stage / 'perfil/Saved/SaveGames')
+    shutil.copytree(SAVES, stage / 'perfil/Saved/SaveGames', ignore=shutil.ignore_patterns('BackupSaves'))
     out, trace = stage / 'resultado.txt', NATIVE_RUNTIME / 'ue4ss/UE4SS.log'
     mods.rename(old)
     proc = None
@@ -78,7 +86,14 @@ def run(game, stage, seconds=90):
         if not text.endswith('FIN\n'):
             faults.insert(0, 'los mods no arrancan' if not text else
                           ('el juego se cierra' if proc.poll() is not None else 'el juego se queda parado') + ' después de: ' + text.splitlines()[-1])
-        return faults + log_errors(trace.read_text(encoding='utf-8', errors='replace') if trace.exists() else '')
+        if not trace.exists():
+            faults.append('No se generó el registro de UE4SS')
+        else:
+            report = trace.read_text(encoding='utf-8', errors='replace')
+            faults += log_errors(report)
+            if '[OstaIdentify] Cargado.' not in report:
+                faults.append('El identificador no arrancó')
+        return faults
     finally:
         if proc is not None and proc.poll() is None:
             proc.terminate()
@@ -104,21 +119,39 @@ def notify(title, text):
 
 def check(log=print, force=False):
     game = installed()
+    if game and game.resolve() == NATIVE_RUNTIME.resolve():
+        raise RuntimeError('La copia de prueba no puede ser el juego instalado')
     if not game or not (game / 'ue4ss/Mods/OstaCheatMenu').exists() or not native.available():
         return None
     now = {'build': game_build(), 'mods': fingerprint(game / 'ue4ss/Mods')}
     last = json.loads(STATE.read_text(encoding='utf-8')) if STATE.exists() else {}
     if not force and all(last.get(k) == v for k, v in now.items()):
         return None
-    if game_running() and not force:
+    if game_running():
         log('Los mods se probarán con esta versión al cerrar el juego.')
         return None
-    if (game / EXE).stat().st_size != (NATIVE_RUNTIME / EXE).stat().st_size:
+    def runtime_signature(root):
+        targets = [root / EXE, *sorted((root / '../../Content/Paks').glob('*'))]
+        result = []
+        for p in targets:
+            if p.is_file():
+                with p.open('rb') as f:
+                    digest = hashlib.sha256()
+                    for block in iter(lambda: f.read(1024 * 1024), b''):
+                        digest.update(block)
+                    result.append((p.name, digest.hexdigest()))
+        return result
+    if runtime_signature(game) != runtime_signature(NATIVE_RUNTIME):
         native.refresh_runtime(log=log)
+        if runtime_signature(game) != runtime_signature(NATIVE_RUNTIME):
+            raise RuntimeError('El motor de prueba difiere de Steam')
     faults = run(game, WORK / 'native/salud')
+    now['primer_intento'] = list(faults)
     if faults:  # un fallo suelto puede ser casualidad: sólo cuenta si se repite
         log('Prueba de los mods, primer intento: ' + ' · '.join(faults))
         faults = run(game, WORK / 'native/salud')
+        if not faults:
+            log('Segundo intento correcto: queda apuntado, pero no cuenta como fallo.')
     STATE.write_text(json.dumps({**now, 'fallos': faults, 'manifiesto': str(game_manifest())}, ensure_ascii=False), encoding='utf-8')
     (WORK / 'salud.lua').write_text('return {build=%s,fallos={%s}}\n' % (json.dumps(now['build']), ','.join(json.dumps(x, ensure_ascii=False) for x in faults)), encoding='utf-8')
     log(f'Mods probados con la build {now["build"]}: ' + (' · '.join(faults) or 'todo bien'))

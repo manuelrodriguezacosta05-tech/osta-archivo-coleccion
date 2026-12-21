@@ -5,6 +5,7 @@ partida). Si la copia no existe en este PC, no se hace nada y las combinaciones
 nuevas quedan como duda. Port de collection-autosync/native.py.
 """
 import json
+import os
 import re
 import subprocess
 import time
@@ -32,7 +33,8 @@ def _run(stage: Path, kind: str, expected, log):
         with (stage / (kind + '-stdout.log')).open('w') as so, (stage / (kind + '-stderr.log')).open('w') as se:
             proc = subprocess.Popen([str(NATIVE_RUNTIME / 'Osta-Win64-Shipping.exe'), '-nullrhi', '-nosound', '-unattended',
                                      '-windowed', '-ResX=640', '-ResY=360', '-UserDir=' + str(stage / 'native-profile')],
-                                    cwd=NATIVE_RUNTIME, stdout=so, stderr=se, creationflags=subprocess.CREATE_NO_WINDOW)
+                                    cwd=NATIVE_RUNTIME, stdout=so, stderr=se, env=dict(os.environ, OSTA_SIN_TRADUCIR='1'),  # el catálogo se lee con los nombres del juego
+                                    creationflags=subprocess.CREATE_NO_WINDOW)
             deadline = time.monotonic() + (900 if kind == 'universe' else 150)
             while time.monotonic() < deadline:
                 try:
@@ -40,6 +42,9 @@ def _run(stage: Path, kind: str, expected, log):
                     if kind == 'universe':
                         if v['processed'] >= v['total']:
                             return v
+                        if proc.poll() is not None:
+                            raise RuntimeError('Exportación interrumpida')
+                        time.sleep(.4)
                         continue
                     results = v if kind == 'classes' else v['results']
                     if all(str(k) in results for k in expected):
@@ -67,6 +72,8 @@ def refresh_runtime(log=print):
     if not hit:
         raise RuntimeError('no se encontró la instalación del juego')
     game, root = m.parent / 'common' / hit.group(1), NATIVE_RUNTIME.parents[2]
+    if root.resolve() == game.resolve() or root.resolve() in game.resolve().parents or game.resolve() in root.resolve().parents or not available():
+        raise RuntimeError('El destino no es una copia independiente de Osta')
     log(f'Actualizando la copia aislada del juego desde {game}')
     rc = subprocess.run(['robocopy', str(game), str(root), '/MIR', '/XD', 'ue4ss', '/XF', 'dwmapi.dll',
                          '/R:2', '/W:2', '/NFL', '/NDL', '/NJH', '/NJS', '/NP'],
@@ -124,6 +131,20 @@ def resolve(stage: Path, items, classes, evaluations, log=print, recheck=False):
             evaluations[k].update(checks[k])
         ran = True
     return ran
+
+
+def verify_plans(stage, keys):
+    """Prueba el montaje por la API del juego sin imponer el resultado."""
+    stage.mkdir(parents=True, exist_ok=True)
+    jobs = []
+    for key in sorted(keys):
+        base, _, parts = key.partition(':')
+        part_ids = ','.join(str(int(x)) for x in parts.split(',') if x)
+        jobs.append('{strict=true,key=' + json.dumps(key) + ',ID=' + str(int(base)) +
+                    ',parts={' + part_ids + '}},')
+    (stage / 'jobs.lua').write_text('return {\n' + '\n'.join(jobs) + '\n}', encoding='utf-8')
+    (stage / 'evaluations.json').unlink(missing_ok=True)
+    return _run(stage, 'evaluate', keys, print)['results']
 
 
 def item_ids():

@@ -35,7 +35,7 @@ local function evaluate(job)
  -- Reproduce the saved class array directly, including already mounted parts
  -- which the current attachment compatibility filter may refuse to add anew.
  local saved={};for _,id in ipairs(job.parts)do saved[#saved+1]=cls(id)end
- item.AttachedParts=saved
+ if not job.strict then item.AttachedParts=saved end
  item:SetPartsVisible()
  for _,c in ipairs(arr(item.AttachedParts))do r.attached[#r.attached+1]=c:GetFullName()end
  for _,c in ipairs(arr(item:K2_GetComponentsByClass(StaticFindObject('/Script/Engine.StaticMeshComponent'))))do

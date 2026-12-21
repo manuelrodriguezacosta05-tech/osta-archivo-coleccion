@@ -37,12 +37,24 @@ function Get-UntestedBuild {
     } catch { }
 }
 
-$exe = 'Osta-Win64-Shipping'
+function Test-OstaRunning {
+    $games = @(Get-Process -Name 'Osta-Win64-Shipping' -ErrorAction SilentlyContinue)
+    if (!$games.Count) { return $false }
+    try {
+        $state = Get-Content (Join-Path $Work 'salud.json') -Raw -Encoding utf8 -ErrorAction Stop | ConvertFrom-Json
+        $acf = Get-Content -LiteralPath $state.manifiesto -Raw -ErrorAction Stop
+        if ($acf -match '"installdir"\s+"([^"]+)"') {
+            $expected = Join-Path (Split-Path $state.manifiesto) "common\$($Matches[1])\Osta\Binaries\Win64\Osta-Win64-Shipping.exe"
+            return [bool]($games | Where-Object { $_.Path -eq $expected })
+        }
+    } catch { }
+    return [bool]($games | Where-Object { $_.Path -like '*\steamapps\common\*\Osta\Binaries\Win64\Osta-Win64-Shipping.exe' })
+}
 $tried = $null
-$was = [bool](Get-Process -Name $exe -ErrorAction SilentlyContinue)
+$was = Test-OstaRunning
 Write-Log "Vigilante iniciado. Juego abierto ahora: $was"
 while ($true) {
-    $running = [bool](Get-Process -Name $exe -ErrorAction SilentlyContinue)
+    $running = Test-OstaRunning
     if ($running -and -not $was) {
         Write-Log 'Osta se ha abierto.'
         Start-Sleep -Seconds 20          # Steam ya sincronizó la nube antes de lanzar el juego

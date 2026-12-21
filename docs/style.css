@@ -317,7 +317,16 @@ dialog::backdrop{background:rgba(15,29,22,.55)}
 .outing h3{margin:0;font:700 22px/1.15 var(--sign)}
 .outing h3 small{font:500 15px var(--sign);color:var(--muted)}
 .outing summary p{margin:2px 0 0;color:var(--muted)}
-.page-heading+.outing{border-top:0}
+.section-heading+.outing{border-top:0}
+.calendar h2{margin:0 0 10px;font:700 22px/1.15 var(--sign)}
+.calendar ol{list-style:none;margin:0 0 28px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:1px;padding:1px}
+.calendar li{background:var(--panel-2);box-shadow:0 0 0 1px var(--seam);display:grid}.calendar li>button{all:unset;box-sizing:border-box;cursor:pointer}
+.calendar li>button,.calendar .rest{display:flex;flex-direction:column;gap:2px;min-height:118px;padding:10px 12px}
+.calendar li>button:hover{background:var(--panel)}.calendar li>button:hover strong{text-decoration:underline;text-underline-offset:3px}
+.calendar li>button:focus-visible{outline:2px solid var(--fr);outline-offset:-3px}
+.calendar b{font:700 20px/1.1 var(--sign)}.calendar span,.calendar small{font-size:13.5px;color:var(--muted)}
+.calendar strong{margin-top:auto;font:600 15.5px/1.2 var(--sign);overflow-wrap:anywhere}
+.calendar .rest{background:var(--ground)}.calendar .rest b{color:var(--faint)}
 .outing .marks{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:8px}.outing .more{font-size:14px;margin-left:4px}.outing[open] .more{display:none}
 .outing .best{text-align:right;font-size:14px}.outing .best b{display:block;font:600 17px/1.25 var(--sign);color:var(--ink)}
 .haul{padding:2px 8px 20px 112px}.haul p{margin:0 0 10px}.haul .note{margin:12px 0 0}
