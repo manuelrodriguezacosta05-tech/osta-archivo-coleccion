@@ -1,0 +1,48 @@
+-- Prueba de los mods en la copia aislada: entra en casa y en un mapa de excavacion con una copia de la partida.
+-- Cada linea del resultado es BIEN o FALLO; lo que los mods escriben en su registro lo revisa salud.py.
+local UI,Guide,Ops,Panel=...
+local H=require('UEHelpers');local Maps=require('mapas')
+local Piezas,Datos,Analisis=require('OstaUI.piezas'),require('OstaUI.datos'),require('OstaUI.analisis')
+local file='__OUT__'
+local function w(s) local f=io.open(file,'a');f:write(s..'\n');f:close() end
+local function try(name,fn)
+    local ok,e=pcall(fn);w((ok and 'BIEN ' or 'FALLO ')..name..(ok and '' or ': '..tostring(e):gsub('\n',' ')))
+end
+local function map() return H.GetWorld():GetFName():ToString() end
+local function go(name) H.GetGameInstance().CurrentSave=1
+    StaticFindObject('/Script/Engine.Default__KismetSystemLibrary'):ExecuteConsoleCommand(H.GetWorld(),'open '..name,nil) end
+local function panels()
+    local old=Panel.view
+    for i,v in ipairs(Panel.views) do Panel.view=i;local s=Panel.spec(Ops);assert(s and s.title,'vista '..v.title) end
+    Panel.view=old
+end
+local dig
+local steps={
+ [7]=function() go('Home') end,
+ [19]=function()
+    try('entrar en casa',function() assert(map()=='Home',map()) end)
+    try('leer los datos de la colección',function() assert(Datos.get(),'sin datos') end)
+    try('contar lo que hay en casa',function()
+        local n=0;for path in pairs(Datos.get().items) do local c=Piezas.count(path);if c and c.casas[1] and c.here then n=n+1 end end
+        assert(n>20,'solo '..n..' clases') end)
+    try('reconocer objetos',function()
+        local n=0;for _,a in ipairs(FindAllOf('ItemParent_C') or {}) do
+            if n<25 and a:IsValid() and a.IsPart~=true and not a:IsA('/Game/Items/CrateParent.CrateParent_C') then
+                local d=Analisis.describe(a);assert(d and d.name,'objeto sin nombre');Piezas.spec(d,a);n=n+1 end end
+        assert(n>5,'solo '..n..' objetos') end)
+    try('panel de la guía',panels)
+    try('dinero y necesidades',function() local g=H.GetGameInstance();assert(tonumber(g.Satiation) and tonumber(g.Hydration),'han cambiado') end)
+    try('abrir F8',UI.Open)
+ end,
+ [22]=function() try('menú F8',function() assert(UI.IsOpen(),'no se abre');UI.Toggle() end);dig=(Datos.get() and Datos.get().mapas or {'Birch'})[1];go(dig) end,
+ [35]=function()
+    try('entrar en '..dig,function() assert(map()==dig,map()) end)
+    try('contador del mapa',function() local c=Maps.state();assert(Maps.hud_spec() and c and c.items and #c.items>20,'no cuenta lo enterrado') end)
+    try('objetos enterrados',function() assert(#(FindAllOf('BuriedItemSpawner_C') or {})>0,'no encuentro el generador') end)
+    try('panel en el mapa',panels)
+ end,
+ [37]=function() w('FIN') end,
+}
+local n=0
+OstaSalud=function() n=n+1;if steps[n] then local ok,e=pcall(steps[n]);if not ok then w('FALLO paso '..n..': '..tostring(e)) end end end -- global: que Lua no la recoja
+LoopInGameThreadWithDelay(1000,OstaSalud)

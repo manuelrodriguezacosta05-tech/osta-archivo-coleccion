@@ -28,7 +28,17 @@ function Invoke-Update($reason) {
     Write-Log "Fin de la actualización (código $($p.ExitCode)). Detalle en logs\actualizador.log"
 }
 
+# Steam ha terminado de instalar una versión con la que los mods no se han probado (los datos los deja pipeline/salud.py).
+function Get-UntestedBuild {
+    try {
+        $last = Get-Content (Join-Path $Work 'salud.json') -Raw -Encoding utf8 -ErrorAction Stop | ConvertFrom-Json
+        $acf = Get-Content $last.manifiesto -Raw -ErrorAction Stop
+        if ($acf -match '"StateFlags"\s+"4"' -and $acf -match '"buildid"\s+"(\d+)"' -and $Matches[1] -ne $last.build) { return $Matches[1] }
+    } catch { }
+}
+
 $exe = 'Osta-Win64-Shipping'
+$tried = $null
 $was = [bool](Get-Process -Name $exe -ErrorAction SilentlyContinue)
 Write-Log "Vigilante iniciado. Juego abierto ahora: $was"
 while ($true) {
@@ -41,6 +51,13 @@ while ($true) {
         Write-Log 'Osta se ha cerrado.'
         Start-Sleep -Seconds 25          # deja terminar el guardado y la subida a Steam Cloud
         Invoke-Update 'al cerrar el juego'
+    } elseif (-not $running) {
+        $build = Get-UntestedBuild
+        if ($build -and $build -ne $tried) {
+            $tried = $build              # un solo intento por versión; al cerrar el juego se vuelve a probar
+            Write-Log "Versión nueva del juego: $build"
+            Invoke-Update 'versión nueva del juego'
+        }
     }
     $was = $running
     Start-Sleep -Seconds 5

@@ -19,6 +19,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from config import DATA, DOCS, REPO, WORK  # noqa: E402
 import partidas  # noqa: E402
+import salud  # noqa: E402
 import sync  # noqa: E402
 
 LOG = WORK / 'logs' / 'actualizador.log'
@@ -159,21 +160,30 @@ def main():
         return subprocess.run([sys.executable, '-X', 'utf8', str(Path(__file__).resolve()), *argv],
                               creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0)).returncode
     with Lock(WORK / 'update.lock'):
-        for attempt in (1, 2, 3):
-            try:
-                result = run_once(a.reason, a.sync, not a.no_push, a.force, a.accept_build)
-                return 0 if result else 1
-            except PushConflict as e:
-                # El otro PC publicó a la vez: se descarta lo local y se regenera sobre lo último.
-                log(f'Push rechazado ({e}); reintentando sobre la versión remota.')
-                align_with_remote()
-                a.sync = True
-            except sync.SyncError as e:
-                log('No se publica: ' + str(e))
-                return 2
-            except Exception as e:
-                log('ERROR: ' + repr(e))
-                return 3
+        code = publish(a)
+        try:
+            salud.check(log=log)
+        except Exception as e:
+            log(f'AVISO: no se pudieron probar los mods: {e!r}')
+    return code
+
+
+def publish(a):
+    for attempt in (1, 2, 3):
+        try:
+            result = run_once(a.reason, a.sync, not a.no_push, a.force, a.accept_build)
+            return 0 if result else 1
+        except PushConflict as e:
+            # El otro PC publicó a la vez: se descarta lo local y se regenera sobre lo último.
+            log(f'Push rechazado ({e}); reintentando sobre la versión remota.')
+            align_with_remote()
+            a.sync = True
+        except sync.SyncError as e:
+            log('No se publica: ' + str(e))
+            return 2
+        except Exception as e:
+            log('ERROR: ' + repr(e))
+            return 3
     return 4
 
 
