@@ -201,7 +201,10 @@ def build(payload, universe):
     everyday = {c['id'] for c in catalogue if c['category'] in LAST}
     for path, item in items.items():
         own = by_path.get(path, [])
-        item += [len(own) + mounted_path[path], sum(r['health_group'] == 'good' for r in own), int(path not in everyday)]
+        item += [len(own) + mounted_path[path], sum(r['health_group'] == 'good' for r in own), int(path not in everyday),
+                 # Por casa: en buen estado, incompletos y rotos. El juego cuenta en vivo la casa donde estás y suma las demás.
+                 {h: [sum(r['health_group'] == k for r in own if r['origin'] == h) for k in ('good', 'incomplete', 'repair')]
+                  for h in {r['origin'] for r in own}}]
     return {'rev': payload['meta']['revision'], 'objetos': spawnable(universe), 'mapas': universe.get('maps', []), 'comprar': shopping(rows, universe), 'items': items, 'piezas': dict(parts), **lists, **sets(payload['series']),
             'regiones': diario.COUNTRY, **stories(universe), **expediciones.scenes()}
 
