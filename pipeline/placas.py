@@ -67,7 +67,7 @@ PLAIN = {'Cargador', 'Cerrojo', 'Tapa', 'Empuñadura', 'Corredera', 'Cajón', 'C
 TYPES = [(r'/Helmets/|/Misc/(?!.*DeathCap).*(?:Cap(?:Obr|Butan|Berezka|VSR|_C)|Hat_C|Pilotka|Panamka)', 'casco'), (r'/Misc/.*(?:Cross|Medal)', 'medalla'), (r'/Armor/', 'chaleco')]
 # País y año de creación de condecoraciones y chalecos conocidos: el catálogo los tiene sin contrastar.
 USSR, DE, US = 'URSS / Rusia', 'Alemania', 'Estados Unidos'
-FACTS = {'M35SS': (DE, '1935 (modelo)'), 'WW1IronCross': (DE, 1914), 'WW1IronCrossRibboned': (DE, 1914), 'WW1IronCrossRibbonedNonCombat': (DE, 1914), 'GrandCrossIronCross': (DE, 1914),
+FACTS = {'WW1IronCross': (DE, 1914), 'WW1IronCrossRibboned': (DE, 1914), 'WW1IronCrossRibbonedNonCombat': (DE, 1914), 'GrandCrossIronCross': (DE, 1914),
          'WW2IronCross': (DE, 1939), 'WW2IronCrossRibboned': (DE, 1939), 'IronCrossKnightsCross': (DE, 1939), 'WarMeritMedal': (DE, 1940),
          **{f'{d}YearFaithfulServiceCross': (DE, 1938) for d in (25, 40, 50)}, **{f'WarMerit{x}': (DE, 1939) for x in ('Cross', 'CrossRibboned', 'CrossSwordless', 'CrossSwordlessRibboned')},
          'SovietCourageMedal': (USSR, 1938), 'LeningradMedal': (USSR, 1942), 'MoscowMedal': (USSR, 1944), 'PartisanMedal1st': (USSR, 1943), 'PartisanMedal2nd': (USSR, 1943),
@@ -151,6 +151,8 @@ def build(catalogue, universe, names={}):
         facts = [] if nation == 'Por confirmar' else [nation.replace(' / Commonwealth', '').replace(' / región', '')]
         if not c['date'].startswith('Sin fech'):
             facts.append(BASE.get(c['name']) if kind == 'casco' and c['name'] in BASE else c['date'].split(' · ')[0])
+        if kind == 'casco' and re.search(r'\bM35\b', c['name']) and not last_year(facts):
+            facts = [facts[0] if facts else DE, '1935 (modelo)']  # el casco base es alemán; la decoración puede ser posterior
         if kind:
             facts = list(map(str, FACTS.get(c['id'].split('.')[-1][:-2]) or facts))
         slots = collections.defaultdict(dict)
@@ -188,6 +190,7 @@ if __name__ == '__main__':
     assert last_year('Alemania · década de 1930') == 1939 and last_year('URSS') is None
     assert g['/Game/Items/Receivers/MP38.MP38_C'][2]['/Game/Items/Parts/MP40Lower.MP40Lower_C'][1] == 'Armazón de MP40'
     assert g['/Game/Items/Helmets/M35SS.M35SS_C'][1] == 'Alemania · 1935 (modelo)'
+    assert all(last_year(v[1]) == 1935 for v in g.values() if v[3:] == ['casco'] and re.search(r'\bM35\b', v[0]))
     assert len(g) > 150 and all(len(v[1]) < 48 for v in g.values())
     seen = collections.defaultdict(set)
     for name, _, marks, *_ in g.values():
