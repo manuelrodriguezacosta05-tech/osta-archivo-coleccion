@@ -51,6 +51,7 @@ SERIES = [
 ]
 GROUPS = {'Receivers': 'Armas', 'Helmets': 'Cascos y protección', 'Armor': 'Cascos y protección',
           'Misc': 'Uniforme y condecoraciones', 'UXO': 'Granadas y munición'}
+GIFTS = 'Devuelto a casa'  # piezas de expediciones mandadas a la familia: bronce con 1, plata con 5 y oro con 12; además, un punto cada una
 MEDALS = ['Sin medalla', 'Bronce', 'Plata', 'Oro']  # la mitad, tres cuartos y la serie entera
 RANKS = [(0, 'Aficionado'), (20, 'Coleccionista'), (45, 'Experto'), (80, 'Conservador jefe')]  # puntos: 1, 2 y 3 por medalla
 
@@ -68,7 +69,7 @@ def rank(points):
     return max(i for i, (n, _) in enumerate(RANKS) if points >= n)
 
 
-def build(catalogue):
+def build(catalogue, gifts=0):
     out = []
     for title, pattern in SERIES:
         models = [c for c in catalogue if re.fullmatch(pattern, c['asset']) and not c['name'].endswith(' Parent')]
@@ -81,11 +82,13 @@ def build(catalogue):
             {'id': m['id'], 'name': m['name'] if names.count(m['name']) == 1 else f"{m['name']} ({m['asset'].split('/')[-1]})",
              'state': 'good' if m['good'] else 'repair' if m['owned'] else 'missing'}
             for m in sorted(models, key=lambda m: m['name'].casefold())]})
-    points = sum(s['medal'] for s in out)
+    medal = sum(gifts >= n for n in (1, 5, 12))
+    points = sum(s['medal'] for s in out) + medal + gifts
     i = rank(points)
     later = RANKS[i + 1] if i + 1 < len(RANKS) else None
     return {'points': points, 'level': i, 'rank': RANKS[i][1], 'from': RANKS[i][0],
-            'next': later and {'rank': later[1], 'points': later[0]}, 'sets': out}
+            'next': later and {'rank': later[1], 'points': later[0]}, 'sets': out,
+            'gifts': {'title': GIFTS, 'n': gifts, 'medal': medal, 'to_next': next((n - gifts for n in (1, 5, 12) if gifts < n), 0)}}
 
 
 if __name__ == '__main__':
@@ -95,6 +98,7 @@ if __name__ == '__main__':
     assert [level(n, 8) for n in (0, 3, 4, 5, 6, 7, 8)] == [0, 0, 1, 1, 2, 2, 3] and [level(n, 3) for n in range(4)] == [0, 0, 1, 3]
     assert [to_next(n, 8) for n in (0, 4, 6, 8)] == [4, 2, 2, 0] and to_next(2, 3) == 1
     assert [rank(n) for n in (0, 19, 20, 45, 79, 80, 117)] == [0, 0, 1, 2, 2, 3, 3]
+    assert [(g['points'], g['gifts']['medal'], g['gifts']['to_next']) for g in (build([], n) for n in (0, 1, 5, 12))] == [(0, 0, 1), (2, 1, 4), (7, 2, 7), (15, 3, 0)]
     print(r['points'], 'puntos ·', r['rank'])
     for s in r['sets']:
         print(f"{MEDALS[s['medal']]:12} {s['good']:>2}/{s['total']:<2} {s['title']}")

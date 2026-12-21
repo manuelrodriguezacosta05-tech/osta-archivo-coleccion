@@ -160,17 +160,103 @@ STORIES = [
 ]
 
 
+# Lo que responde la familia si le mandas la pieza final.
+THANKS = {
+    'violin': 'Soy la nieta de Aino. El violín apareció en 1960 y aún suena. Ahora ya sabemos qué quiso dejar atrás el abuelo.',
+    'herrero': 'Mi bisabuelo Mihkel nunca dijo qué había en aquel bulto. Hemos encendido la fragua para celebrarlo.',
+    'oso': 'Lo sabíamos. Todo el pueblo lo sabía. Pero gracias por traer la prueba: la hemos colgado encima de la barra.',
+    'maestra': 'Aquel alumno era mi padre. Leida guardó su secreto toda la vida. Yo también lo guardaré, pero en casa.',
+    'volga': 'El abuelo Endel se habría puesto rojo. No nos pregunte por el volante, por favor.',
+    'vigia': '«Sin novedad», nos decía Arvo cada noche. Hoy, por fin, hay novedad. Gracias de toda la familia.',
+    'grivna': 'Oskar lo dejó escrito: que nadie lo buscara. Menos mal que usted no lee cuadernos ajenos.',
+    'lenador': 'Vivimos donde estaba el claro. Los abedules ya son altos. Venga a verlos cuando quiera.',
+    'juguetero': 'Mi padre pilotó cuarenta años y nunca supo que el abuelo Rein guardaba esto. Lo pondré junto al avioncito.',
+    'vodka': 'La lechería sigue abierta. Le mandamos las gracias y un consejo: no huela los bidones viejos.',
+    'mamut': 'En el museo no saben dónde ponerlo. Hilja habría dicho que en un cajón, y con llave.',
+    'violonchelo': 'El tercer músico era mi abuelo. Esta noche tocaremos con cuatro sillas y ninguna vacía.',
+    'ohio': '«Querido desconocido: la abuela Ruth ha leído su carta dos veces. Luego ha pedido que se la leamos otra».',
+    'posada': 'La posada es ahora una panadería. Tiene café pagado para siempre. Odette lo habría querido así.',
+    'tunel': 'Cada noviembre íbamos con Émile a brindar con la tierra. Este año brindaremos con usted.',
+    'carpintero': 'Dormí en una de sus cunas, la de la pala tallada. Nunca nadie nos explicó el dibujo. Hasta hoy.',
+    'paracaidista': 'Thomas murió en su cama, muy mayor, y roncando. Gracias por devolvernos el final de la historia.',
+    'pastor': 'Hemos contado las ovejas al recibirlo. Cien. No nos pregunte cómo.',
+    'mecanico': 'Mi madre Dragica no lo quiso en el taller y yo tampoco. Pero en el salón queda precioso.',
+    'hermanos': 'Escribimos los primos, los de las dos puertas. Lo hemos puesto en la mesa, justo en el medio.',
+    'novia': 'Los abuelos se reían siempre al hablar de aquella noche. Ahora entendemos por qué él llegó sin aliento.',
+    'radista': 'Papá aún tiene la radio encendida por las noches. Le he dicho que habían encontrado algo suyo y ha llorado.',
+    'zarmina': 'La higuera ha dado fruto este año. Mi abuela decía que la suerte vuelve si uno la entierra bien.',
+    'enfermero': 'Soy el médico de la historia. No sabía con qué había querido pagar mi padre. Gracias por contármelo.',
+    'teteria': 'Karim guardó sitio en la puerta para lo que faltaba. Ya está ocupado. El té, cuando quiera.',
+    'bisabuelo': 'Hemos rellenado el tercer marco. Ahora los niños preguntan, y hay que contar otra vez lo de la comida.',
+    'cajon': 'No sabemos quién escribió la nota, pero la familia del cajón le da las gracias. La letra, sí, se parece a la suya.',
+    'pala': 'El hombre de la pala era mi tío. Decía que alguien vendría detrás. Silbaba porque estaba seguro.',
+}
+
+# Escenas que hacen de referencia: decorado del propio juego. Cada pieza es
+# (malla de /Game/Meshes, x, y en cm, apoyada en la pieza nº (0 = suelo), hundida en cm, inclinación, giro, vuelco).
+# Dos adivinanzas por escena. Una escena cuya malla desaparezca del juego se salta sola.
+SCENES = [
+    ('excavacion', [('DirtPile', 0, 0, 0, 10, 0, 0, 0), ('DirtPile', 26, 12, 0, 16, 0, 100, 0), ('DirtPile', -22, 16, 0, 18, 0, 220, 0),
+                    ('Shovel', 62, 25, 0, 18, -80, 200, 0), ('WoodMarkingPost', -75, 30, 0, 12, 0, 0, 0)],
+     ('Alguien abrió la tierra antes que tú y se fue sin terminar. Su herramienta aún hace guardia de pie.',
+      'Es más grande cuanto más le quitas a la tierra. A su lado espera de pie quien lo hizo crecer.')),
+    ('ruedas', [('Scrap/VolgaTire', 0, 0, 0, 3, 0, 0, 0), ('Scrap/VolgaTire', 3, -2, 1, 1, 0, 40, 0), ('Scrap/VolgaTire', -2, 3, 2, 1, 0, 80, 0), ('Scrap_SteeringWheel', 70, 10, 0, 1, 0, 15, 0)],
+     ('Dieron mil vueltas juntas y ahora duermen una encima de otra, sin coche que las despierte.',
+      'Tres hermanas redondas y negras. Corrían siempre a la vez y nunca se alcanzaron, hasta que pararon aquí.')),
+    ('lenador', [('LargeUnpaintedCrate_LargeUnpaintedCrate', 0, 0, 0, 4, 0, 0, 0), ('LargeUnpaintedCrate_LargeUnpaintedCrateLid', 0, 0, 1, 0, 0, 0, 0), ('Junk/Hammers_Axe', 10, 0, 2, 0, 80, 30, 0), ('Junk/Hammers_LargeSawblade', -12, 5, 2, 0, 0, 0, 0)],
+     ('Tiene un solo diente y come madera. Hoy descansa sobre lo que mordió, junto a un sol de acero.',
+      'Los árboles callan cuando pasa. Lo dejaron sobre una caja, con un disco lleno de dientes por compañero.')),
+    ('merienda', [('Junk/WoodFruitCrate', 0, 0, 0, 2, 0, 0, 0), ('Junk/WhitePotWithStand', 0, 0, 1, 11, 0, 20, 0), ('Scrap_TinCanOpened', 45, 20, 0, 1, 0, 0, 0), ('Scrap_TinCan', 52, -8, 0, 1, 0, 0, 0), ('Scrap_TinCanDeformed', -48, 15, 0, 1, 0, 70, 0)],
+     ('Una mesa sin patas, una comida sin invitados y latas que alguien dejó a medias.',
+      'Blanca y elegante, preside una cena a la que no vino nadie. Los platos eran de hojalata.')),
+    ('bidones', [('Junk/FuelCanister', 0, 0, 0, 2, 0, 0, 0), ('Junk/FuelCanister', 6, 32, 0, 2, 0, 12, 0), ('Junk/FuelCanister', -58, 22, 0, 1, 0, 60, 90)],
+     ('Tres gemelos de barriga hueca bebían para que otros corrieran. Uno ya se ha tumbado.',
+      'Bebían donde los coches y nunca se emborrachaban. Dos siguen en pie; el tercero, no.')),
+    ('musico', [('UAZChair', 0, 0, 0, 2, 0, 0, 0), ('Junk/Violin', 55, 0, 0, 1, 0, 35, 0)],
+     ('Un asiento sin público y, a sus pies, cuatro cuerdas que no atan a nadie.',
+      'Canta si lo acarician y calla si lo dejan. Alguien se levantó de su asiento y lo dejó.')),
+    ('cazador', [('Junk/WoodFruitCrate', 0, 0, 0, 2, 0, 0, 0), ('Junk/WoodFruitCrate', 3, 1, 1, 0, 0, 20, 0), ('Natural/DeerSkull', 0, 0, 2, 1, 0, 90, 0)],
+     ('Llevaba un bosque en la frente. Ahora mira sin ojos desde su pedestal.',
+      'Fue rey, y la corona le creció sola. Hoy su trono es de madera y ya no parpadea.')),
+    ('radio', [('SovietAmmoCrate_SovietAmmoCrate', 0, 0, 0, 3, 0, 0, 0), ('SovietAmmoCrate_SovietAmmoCrateLid', 0, 0, 1, 0, 0, 0, 0), ('Okean209', 0, 0, 2, 0, 0, 90, 0)],
+     ('Hablaba todos los idiomas sin tener boca. Se quedó muda encima de una caja.',
+      'Traía voces de muy lejos y nunca se movió de su sitio. Ya no le queda nada que contar.')),
+    ('sacos', [('Junk/TrashBag', 0, 0, 0, 3, 0, 0, 0), ('Junk/TrashBag', 48, 14, 0, 3, 0, 110, 0), ('Junk/TrashBag', 12, 50, 0, 3, 0, 230, 0)],
+     ('Lo que nadie quiso, atado por el cuello y en buena compañía: son tres.',
+      'Cuanto más comen, menos valen. Tres negros y gordos esperan a un camión que no viene.')),
+    ('caja', [('SovietAmmoCrate_SovietAmmoCrate', 0, 0, 0, 4, 0, 0, 0), ('SovietAmmoCrate_SovietAmmoCrateLid', 0, 62, 0, 2, 0, 8, 0)],
+     ('Guardaba truenos en fila. Hoy está abierta y solo guarda lluvia.',
+      'Perdió el sombrero y se quedó con la boca abierta. Dentro ya no hay nada que haga ruido.')),
+]
+NOT_IN = {'ruedas': ['Francia'], 'musico': ['Francia', 'Afganistán'], 'radio': ['Francia'], 'caja': ['Francia'],
+          'cazador': ['Afganistán'], 'lenador': ['Afganistán']}  # donde no pintarían nada
+NAMES = {f"/Game/Items/{a}.{a.split('/')[-1]}_C": n for a, n in [('Junk/Axe', 'Hacha'), ('Junk/LargeSawblade', 'Disco de sierra'), ('Tools/Toolbox', 'Caja de herramientas')]}  # sin nombre en el juego
+BEARINGS = ['hacia donde apunta la aguja de una brújula', 'entre la aguja de la brújula y el amanecer', 'hacia donde sale el sol', 'entre el amanecer y el mediodía',
+            'hacia donde está el sol al mediodía', 'entre el mediodía y el ocaso', 'hacia donde se pone el sol', 'entre el ocaso y la aguja de la brújula']
+COUNTS = [[5, 'dedos tiene una mano'], [6, 'caras tiene un dado'], [7, 'días tiene la semana'], [8, 'patas tiene una araña']]
+
+
 def build(universe, done=()):
     """Para el juego: cada historia con las rutas de sus objetos en la versión actual."""
     def find(pattern):
         return [i['path'].split(' ', 1)[-1] for i in universe['items'] if re.fullmatch(pattern, i['asset'])]
-    return [{'id': i, **({'region': region} if region else {}), 'titulo': title, 'caps': [[find(p), text] for p, text in (a, b)] + [[[], last]], 'fin': end}
+    return [{'id': i, **({'region': region} if region else {}), 'titulo': title, 'caps': [[find(p), text] for p, text in (a, b)] + [[[], last]], 'fin': end, 'gracias': THANKS[i]}
             for i, region, title, a, b, last, end in STORIES if i not in done]
+
+
+def scenes():
+    return {'escenas': [{'id': i, 'piezas': [['/Game/Meshes/' + p[0], *p[1:]] for p in parts], 'pistas': list(clues), 'no': NOT_IN.get(i, [])} for i, parts, clues in SCENES],
+            'rumbos': BEARINGS, 'cuentas': COUNTS}
 
 
 def finished(visits):
     """Las que ya se terminaron en cualquiera de los ordenadores: no vuelven a salir."""
     return sorted({v['exp'][0] for v in visits if v.get('exp') and v['exp'][1] == 3})
+
+
+def gifts(visits):
+    """Piezas mandadas a la familia: historia -> céntimos que dieron (0: solo las gracias)."""
+    return {v['gift'][0]: v['gift'][1] for v in visits if v.get('gift')}
 
 
 def web(visits):
@@ -179,11 +265,12 @@ def web(visits):
     for v in sorted(visits, key=lambda v: v['id']):
         if v.get('exp'):
             found.setdefault(v['exp'][0], {}).setdefault(v['exp'][1], (v['id'], v['map'], v['exp'][2]))
-    out = []
+    out, given = [], gifts(visits)
     for i, region, title, a, b, last, end in STORIES:
         if i in found:
             caps = [{'n': n, 'text': (a[1], b[1], last)[n - 1], 'visit': x[0], 'map': x[1], 'piece': x[2]} for n, x in sorted(found[i].items())]
-            out.append({'title': title, 'chapters': caps, 'end': end if 3 in found[i] else None})
+            out.append({'title': title, 'chapters': caps, 'end': end if 3 in found[i] else None,
+                        'thanks': [THANKS[i], given[i]] if i in given else None})
     return {'done': sum(bool(x['end']) for x in out), 'total': len(STORIES), 'stories': sorted(out, key=lambda x: -x['chapters'][-1]['visit'])}
 
 
@@ -200,5 +287,9 @@ if __name__ == '__main__':
     v = [{'id': 9, 'map': 'Pine', 'exp': ['violin', 3, 'SSh-36']}, {'id': 5, 'map': 'Birch', 'exp': ['violin', 1, 'Violin']}, {'id': 7, 'map': 'Pine', 'exp': ['oso', 1, 'Bear']}]
     w = web(v)
     assert w['done'] == 1 and [len(s['chapters']) for s in w['stories']] == [2, 1] and w['stories'][1]['end'] is None
+    assert set(THANKS) == {s[0] for s in STORIES} and max(map(len, THANKS.values())) <= 135
+    assert len({c for s in SCENES for c in s[2]}) == 2 * len(SCENES) and len(BEARINGS) == 8 and all(0 <= p[3] <= n for s in SCENES for n, p in enumerate(s[1]))
+    v[0]['gift'] = ['violin', 9000]
+    assert web(v)['stories'][0]['thanks'][1] == 9000 and web(v)['stories'][1]['thanks'] is None
     assert finished(v) == ['violin'] and 'violin' not in {s['id'] for s in build({'items': []}, finished(v))}
     print(len(g), 'historias ·', {r: sum(s.get('region') == r for s in g) for r in {s.get('region') for s in g}})

@@ -90,7 +90,7 @@ def sets(s):
             if m['state'] != 'good':
                 where.setdefault(m['id'], count)
     later = s['next']
-    return {'series': rows, 'enserie': where, 'medallas': {x['title']: x['medal'] for x in s['sets']},
+    return {'series': rows, 'enserie': where, 'medallas': {x['title']: x['medal'] for x in s['sets']} | {series.GIFTS: s['gifts']['medal']},
             'rango': [s['level'], s['rank'], s['points'], f"{plural(later['points'] - s['points'], 'punto', 'puntos')} para {later['rank']}" if later else 'Rango máximo']}
 
 
@@ -142,7 +142,7 @@ def build(payload, universe):
             lines.append('Puedes montarle: ' + some(can))
         if own and lack:
             lines.append('Opciones que te faltan: ' + some(lack))
-        items[c['id']] = [c['name'], '\n'.join(lines)]
+        items[c['id']] = [expediciones.NAMES.get(c['id'], c['name']), '\n'.join(lines)]
 
         if c['name'].endswith(' Parent'):  # plantilla interna del juego, no un objeto
             continue
@@ -203,7 +203,7 @@ def build(payload, universe):
         own = by_path.get(path, [])
         item += [len(own) + mounted_path[path], sum(r['health_group'] == 'good' for r in own), int(path not in everyday)]
     return {'rev': payload['meta']['revision'], 'objetos': spawnable(universe), 'mapas': universe.get('maps', []), 'comprar': shopping(rows, universe), 'items': items, 'piezas': dict(parts), **lists, **sets(payload['series']),
-            'regiones': diario.COUNTRY, **stories(universe)}
+            'regiones': diario.COUNTRY, **stories(universe), **expediciones.scenes()}
 
 
 def write(payload, universe, path=DATA / FILE):
@@ -229,7 +229,8 @@ if __name__ == '__main__':
     assert shopping([gun('1', 'Cargador'), gun('2', 'Cargador; Culata'), mag], u) == {'/K': [['2 (Estonia)', 1, 1]], '/C': [['2 (Estonia)', 1, 1]]}
     assert shopping([gun('1', 'Cargador')], u) == {'/C': [['1 (Estonia)', 0, 1]]}
     assert all(c[0] for s in g['expediciones'] for c in s['caps'][:2])
-    assert len(g['series']) == len(g['medallas']) == len(series.SERIES) and g['rango'][2] == sum(g['medallas'].values())
+    assert not any('Parent' in g['items'][p][0] for s in g['expediciones'] for c in s['caps'] for p in c[0] if p in g['items'])
+    assert len(g['series']) == len(g['medallas']) - 1 == len(series.SERIES) and g['rango'][2] == sum(g['medallas'].values()) + payload['series']['gifts']['n']
     print({k: len(v) for k, v in g.items() if k != 'rev'}, (DATA / FILE).stat().st_size, 'bytes')
     for k in ('montar', 'falta', 'mover'):
         print(k, dict(collections.Counter(x[0] for x in g[k])), g[k][:3], g[k][-2:])

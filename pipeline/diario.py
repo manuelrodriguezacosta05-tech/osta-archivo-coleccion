@@ -27,7 +27,7 @@ def read(path):
             at, vid, kind, *a = line.split('\t')
             at, vid = int(at), int(vid)
             if kind == 'visita':
-                visits[vid] = {'id': vid, 'map': a[0], 'total': int(a[1]), 'end': at, 'items': [], 'retos': [], 'letter': None, 'exp': None}
+                visits[vid] = {'id': vid, 'map': a[0], 'total': int(a[1]), 'end': at, 'items': [], 'retos': [], 'letter': None, 'exp': None, 'gift': None}
             elif vid in visits:
                 v = visits[vid]
                 if kind == 'objeto':
@@ -38,6 +38,9 @@ def read(path):
                     v['letter'] = [int(a[0]), a[1]]
                 elif kind == 'expedicion':
                     v['exp'] = [a[0], int(a[1]), a[2]]  # historia, capítulo, pieza
+                elif kind == 'entrega':
+                    v['gift'] = [a[0], int(a[1])]  # historia, céntimos; se apunta días después: no alarga la visita
+                    continue
                 v['end'] = max(v['end'], at)
         except (ValueError, IndexError):
             continue

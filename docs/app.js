@@ -316,21 +316,23 @@ function openDetail(kind, key) {
 /* ---------- Series: la vitrina de medallas ---------- */
 const MEDALS = [['', 'Sin medalla'], ['bronze', 'Bronce'], ['silver', 'Plata'], ['gold', 'Oro']];
 const SET_STATE = {good: ['En buen estado', 'complete'], repair: ['La tienes, falta arreglarla o completarla', 'incomplete'], missing: ['No la tienes', 'missing']};
-const nextMedal = s => s.to_next ? (s.to_next === 1 ? 'Falta 1' : 'Faltan ' + s.to_next) + ' para ' + MEDALS[s.good + s.to_next >= s.total ? 3 : (s.good + s.to_next) * 4 >= s.total * 3 ? 2 : 1][1].toLowerCase() : 'Serie completa';
+const nextMedal = s => 'n' in s ? (s.to_next ? (s.to_next === 1 ? 'Falta 1' : 'Faltan ' + s.to_next) + ' para ' + MEDALS[s.medal + 1][1].toLowerCase() : 'Al completo') : s.to_next ? (s.to_next === 1 ? 'Falta 1' : 'Faltan ' + s.to_next) + ' para ' + MEDALS[s.good + s.to_next >= s.total ? 3 : (s.good + s.to_next) * 4 >= s.total * 3 ? 2 : 1][1].toLowerCase() : 'Serie completa';
 function medal(s) {
+  if ('n' in s) s = {...s, good: s.n, total: s.n + s.to_next}; // piezas devueltas: cuentan hacia la medalla siguiente
   const [cls, name] = MEDALS[s.medal];
-  return '<button class="medal ' + cls + '" data-set="' + E(s.title) + '"><svg viewBox="0 0 80 100" aria-hidden="true"><path class="ribbon" d="M24 2h32v30L40 42 24 32z"/><path class="stripe" d="M36 2h8v37.5L40 42l-4-2.5z"/><circle class="rim" cx="40" cy="66" r="31"/><circle class="face" cx="40" cy="66" r="25"/></svg>' +
+  return '<button class="medal ' + cls + '" ' + ('n' in s ? 'data-go="diary"' : 'data-set="' + E(s.title) + '"') + '><svg viewBox="0 0 80 100" aria-hidden="true"><path class="ribbon" d="M24 2h32v30L40 42 24 32z"/><path class="stripe" d="M36 2h8v37.5L40 42l-4-2.5z"/><circle class="rim" cx="40" cy="66" r="31"/><circle class="face" cx="40" cy="66" r="25"/></svg>' +
     '<b aria-hidden="true">' + s.good + '<i>/' + s.total + '</i></b><strong>' + E(s.title) + '</strong><small><span class="sr">' + name + ', ' + s.good + ' de ' + s.total + '. </span>' + E(nextMedal(s)) + '</small></button>';
 }
 function renderSeries() {
   const s = D.series, groups = [...new Set(s.sets.map(x => x.group))], n = m => s.sets.filter(x => x.medal === m).length;
   const close = s.sets.filter(x => x.to_next === 1).length;
   $('main').innerHTML = heading('Series y medallas', 'Bronce con la mitad de la serie, plata con tres cuartos y oro con todas. Sólo cuentan los objetos enteros y sin daño.') +
-    '<section class="rank"><div><h2>' + E(s.rank) + '</h2><p>' + num(s.points) + ' puntos: ' + n(3) + ' de oro, ' + n(2) + ' de plata y ' + n(1) + ' de bronce' + (close ? '. Tienes ' + close + (close === 1 ? ' medalla' : ' medallas') + ' a una sola pieza.' : '.') + '</p></div>' +
+    '<section class="rank"><div><h2>' + E(s.rank) + '</h2><p>' + num(s.points) + ' puntos: ' + n(3) + ' de oro, ' + n(2) + ' de plata y ' + n(1) + ' de bronce' + (s.gifts.n ? ', y ' + plural(s.gifts.n, 'pieza devuelta', 'piezas devueltas') + ' a su familia' : '') + (close ? '. Tienes ' + close + (close === 1 ? ' medalla' : ' medallas') + ' a una sola pieza.' : '.') + '</p></div>' +
     (s.next ? '<div class="rank-next"><progress max="' + (s.next.points - s.from) + '" value="' + (s.points - s.from) + '" aria-label="Progreso hasta ' + E(s.next.rank) + '"></progress><span>' + num(s.next.points - s.points) + ' puntos para ' + E(s.next.rank) + '</span></div>' : '') + '</section>' +
     groups.map(g => { const sets = s.sets.filter(x => x.group === g).sort((a, b) => b.medal - a.medal || b.good / b.total - a.good / a.total);
       return '<section class="case"><header><h2>' + E(g) + '</h2><span>' + sets.filter(x => x.medal).length + ' de ' + sets.length + ' con medalla</span></header><div class="shelves">' + sets.map(medal).join('') + '</div></section>'; }).join('') +
-    '<p class="note">La medalla sigue a la colección: si vendes o rompes una pieza, la serie baja. Oro vale 3 puntos, plata 2 y bronce 1. En el juego, el rango sube la exigencia de los retos.</p>';
+    '<section class="case"><header><h2>Expediciones</h2><span>' + (s.gifts.n ? plural(s.gifts.n, 'pieza devuelta', 'piezas devueltas') : 'Aún no has devuelto ninguna') + '</span></header><div class="shelves">' + medal(s.gifts) + '</div></section>' +
+    '<p class="note">La medalla sigue a la colección: si vendes o rompes una pieza, la serie baja. Oro vale 3 puntos, plata 2 y bronce 1; cada pieza mandada a su familia, 1 más. A más rango, mejores piezas aparecen en las expediciones. En el juego, el rango sube la exigencia de los retos.</p>';
 }
 function openSet(title) {
   const s = D.series.sets.find(x => x.title === title); if (!s) return;
@@ -346,7 +348,8 @@ const plural = (n, one, many) => num(n) + ' ' + (n === 1 ? one : many);
 const chapterOf = v => D.expediciones.stories.flatMap(s => s.chapters.filter(c => c.visit === v.id).map(c => s.title + ', capítulo ' + c.n)).join(' · ');
 function story(s) {
   return '<article class="story"><h3>' + E(s.title) + '</h3><ol>' + s.chapters.map(c => '<li value="' + c.n + '"><p>' + E(c.text) + '</p><small>' + E(c.piece) + ', en ' + E(c.map) + ' el ' + E(fmtDate(new Date(c.visit * 1000).toISOString())) + '</small></li>').join('') + '</ol>' +
-    '<p class="end">' + (s.end ? E(s.end) : 'La historia sigue. El próximo capítulo te espera excavando.') + '</p></article>';
+    '<p class="end">' + (s.end ? E(s.end) : 'La historia sigue. El próximo capítulo te espera excavando.') + '</p>' +
+    (s.thanks ? '<blockquote class="thanks"><p>' + E(s.thanks[0]) + '</p><footer>La familia, al recibir la pieza. ' + (s.thanks[1] ? 'Te mandaron ' + euros(s.thanks[1]) + '.' : 'No podían pagarte.') + '</footer></blockquote>' : '') + '</article>';
 }
 function outing(v) {
   const d = new Date(v.id * 1000), best = v.items[0], fresh = v.items.filter(i => i.new).length;
