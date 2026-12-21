@@ -36,14 +36,26 @@ local steps={
  end,
  [32]=function() -- unos segundos despues, para que le de tiempo a colocarlas
     try('placas de las armas expuestas',function() local P=require('placas');assert(P.armas==0 or P.puestas>0,'hay '..P.armas..' armas expuestas y ninguna placa') end)
-    try('menú F8',function() assert(UI.IsOpen(),'no se abre');UI.Toggle() end);dig=(Datos.get() and Datos.get().mapas or {'Birch'})[1];go(dig) end,
+    try('menú F8',function() assert(UI.IsOpen(),'no se abre');UI.Toggle() end)
+    try('carteles del mercado',function()
+        local k=StaticFindObject('/Game/StaticInteractables/RandomQuestPoster.RandomQuestPoster_C')
+        if not k:IsValid() then LoadAsset('/Game/StaticInteractables/RandomQuestPoster.RandomQuestPoster');k=StaticFindObject('/Game/StaticInteractables/RandomQuestPoster.RandomQuestPoster_C') end
+        assert(k:IsValid(),'no encuentro el cartel');local r=k:GetCDO():Reflection()
+        for _,x in ipairs({'WantedItem','RewardPrice','Completed','ItemNameText'}) do assert(r:GetProperty(x):IsValid(),'ya no tiene '..x) end
+        assert(H.GetPlayer():Reflection():GetProperty('LookedAtObject'):IsValid(),'ya no se sabe qué miras') end)
+    try('acostarse',function() local b=FindFirstOf('Bed_C');b:Interacted(b.RootMesh) end)
+ end,
+ [34]=function() try('confirmar que duermes',function() FindFirstOf('ConfirmSleep_C')['BndEvt__ConfirmQuitToMenu_YesButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature'](FindFirstOf('ConfirmSleep_C')) end) end,
  [45]=function()
+    try('resumen del día al dormir',function() assert(require('dia').noches==1,'no se entera de que has dormido');assert(require('visitas').spec,'sin libro de visitas') end)
+    dig=(Datos.get() and Datos.get().mapas or {'Birch'})[1];go(dig) end,
+ [58]=function()
     try('entrar en '..dig,function() assert(map()==dig,map()) end)
     try('contador del mapa',function() local c=Maps.state();assert(Maps.hud_spec() and c and c.items and #c.items>20,'no cuenta lo enterrado') end)
     try('objetos enterrados',function() assert(#(FindAllOf('BuriedItemSpawner_C') or {})>0,'no encuentro el generador') end)
-    try('panel en el mapa',panels)
+    try('panel en el mapa',panels);require('tiempo').forzar='niebla'
  end,
- [47]=function() w('FIN') end,
+ [60]=function() try('tiempo del mapa',function() assert(require('tiempo').ahora=='niebla','no cambia') end);w('FIN') end,
 }
 local n=0
 OstaSalud=function() n=n+1;if steps[n] then local ok,e=pcall(steps[n]);if not ok then w('FALLO paso '..n..': '..tostring(e)) end end end -- global: que Lua no la recoja

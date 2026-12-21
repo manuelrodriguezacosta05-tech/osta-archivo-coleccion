@@ -207,7 +207,7 @@ def build(payload, universe):
                  {h: [sum(r['health_group'] == k for r in own if r['origin'] == h) for k in ('good', 'incomplete', 'repair')]
                   for h in {r['origin'] for r in own}}]
     return {'rev': payload['meta']['revision'], 'objetos': spawnable(universe), 'mapas': universe.get('maps', []), 'comprar': shopping(rows, universe), 'items': items, 'piezas': dict(parts), **lists, **sets(payload['series']),
-            'regiones': diario.COUNTRY, 'placas': placas.build(catalogue, universe, expediciones.NAMES), **stories(universe), **expediciones.scenes()}
+            'regiones': diario.COUNTRY, 'placas': placas.build(catalogue, universe, expediciones.NAMES), 'fechas': placas.years(universe), **stories(universe), **expediciones.scenes()}
 
 
 def write(payload, universe, path=DATA / FILE):
