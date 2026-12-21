@@ -1,5 +1,5 @@
--- 2026-12-21 15:40 · al abrir el juego
-return {["rev"]="2026-12-21 15:40 · al abrir el juego",
+-- 2026-12-21 15:47 · expediciones de metal
+return {["rev"]="2026-12-21 15:47 · expediciones de metal",
 ["objetos"]={"AllItemsBook",
 "AllItemsTeleporter",
 "Armor/6B1",
