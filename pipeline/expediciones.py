@@ -1,6 +1,6 @@
 """Expediciones: historias inventadas de tres capítulos que se siguen excavando. Ninguna se repite.
 
-Los dos primeros capítulos buscan un objeto concreto (una expresión sobre su ruta en el juego); el tercero, una pieza
+Los dos primeros capítulos buscan un objeto concreto y de metal (una expresión sobre su ruta en el juego); el tercero, una pieza
 de serie que falte, la elige el mod. Para añadir historias basta con escribirlas aquí: llegan al juego con los datos.
 Se comprueba solo:  python -X utf8 pipeline/expediciones.py
 """
@@ -24,12 +24,12 @@ STORIES = [
      'Una noche le dejaron un bulto en la fragua para que lo arreglara. Mihkel lo enterró sin abrirlo.',
      'En 1950 la fragua volvió a encenderse. El primer caballo que entró salió herrado gratis.'),
     ('oso', 'Estonia', 'El oso de Kalju',
-     (r'Junk/BearSkull', 'Kalju contaba que cazó un oso enorme él solo. Nadie le creyó, así que enterró la prueba y se calló.'),
+     (r'Junk/Sickle', 'Kalju contaba que cazó un oso enorme él solo. Cuando le preguntaban con qué, juraba que con una hoz.'),
      (r'Junk/BowieKnife', 'Su hermana sabía la verdad: el oso ya estaba viejo y Kalju solo llevaba un cuchillo. Lo tiró por aquí.'),
      'Lo que de verdad llevaba Kalju aquel día no se lo contó ni a su hermana.',
      'En la taberna siguen contando la historia del oso. Cada año es un poco más grande.'),
-    ('maestra', 'Estonia', 'La botella de la maestra',
-     (r'Junk/RedBottle', 'La maestra Leida pidió a sus alumnos que escribieran un deseo. Los metió todos en una botella roja.'),
+    ('maestra', 'Estonia', 'La lata de la maestra',
+     (r'Junk/TinCan', 'La maestra Leida pidió a sus alumnos que escribieran un deseo. Los metió todos en una lata y la enterró.'),
      (r'Junk/Lock', 'Cerró la escuela con un candado y enterró el candado, para que nadie pudiera volver a cerrarla.'),
      'Un alumno no pidió ningún deseo. Trajo lo que su padre tenía bajo la cama y rogó que no volviera a verse.',
      'La escuela abrió en primavera. Leida pasó lista y, por primera vez en años, no faltaba nadie.'),
@@ -59,38 +59,38 @@ STORIES = [
      'Rein aprendió el oficio de joven, limando piezas que no eran de juguete. Guardó una de recuerdo.',
      'El hijo aterrizó en Tallin muchos años después. En la cabina llevaba un coche diminuto.'),
     ('vodka', 'Estonia', 'La ruta del vodka',
-     (r'Junk/VodkaBottleLarge', 'Vello y Jaan pasaban vodka por el bosque. Enterraban una botella cada tanto, por si había que volver.'),
-     (r'Junk/FuelCanister', 'En los bidones decían que llevaban gasolina. El coche, desde luego, iba haciendo eses.'),
+     (r'Junk/FuelCanister', 'Vello y Jaan pasaban vodka por el bosque. En los bidones decían que llevaban gasolina. Enterraron uno.'),
+     (r'Tools/Toolbox', 'El coche iba haciendo eses y acabó en la cuneta. Enterraron la caja de herramientas para ir más ligeros.'),
      'Una noche se equivocaron de bulto y trajeron algo que no era vodka. Lo enterraron y cambiaron de oficio.',
      'Vello puso una lechería. Jaan, también. Nunca volvieron a mirar un bidón igual.'),
     ('mamut', 'Estonia', 'El mamut de la profesora',
-     (r'Junk/BearJawbone', 'La profesora Hilja encontró una mandíbula y anunció un mamut. Era de oso. La volvió a enterrar esa misma noche.'),
-     (r'Junk/DeerSkull', 'Siguió excavando sola, los domingos. El segundo mamut resultó ser un ciervo. También lo enterró.'),
+     (r'Tools/Shovels/WideHeadShovel', 'La profesora Hilja anunció que había encontrado un mamut. Era una vaca. Enterró la pala y calló una semana.'),
+     (r'Junk/Hammer2', 'Volvió sola, los domingos, con un martillo de geólogo. Lo perdió el día que casi se rinde.'),
      'Entre tanto hueso que no era de mamut apareció algo muchísimo más moderno. Hilja lo apartó sin decir nada.',
      'El mamut apareció en 1971, a veinte pasos de aquí. Hilja tardó un mes en atreverse a anunciarlo.'),
     ('violonchelo', 'Estonia', 'La orquesta de los tres',
-     (r'Junk/VodkaBottleSmall', 'La orquesta del pueblo tenía tres músicos. Al violonchelista lo llamaron a filas y enterró un trago para la vuelta.'),
+     (r'Junk/Lock', 'Al violonchelista lo llamaron a filas. Escondió el instrumento en casa y enterró el candado del estuche.'),
      (r'Jewelry/GoldRing', 'La pianista vendió el piano para comprar comida, pero el anillo de su madre no lo vendió. Lo trajo aquí.'),
      'El tercer músico tocaba el tambor. Lo que escondió hacía bastante más ruido.',
      'En 1946 dieron un concierto con una sola silla vacía. Dicen que fue el mejor.'),
 
     ('ohio', 'Francia', 'Carta a Ohio',
-     (r'Misc/WW2M1910Canteen', '«Querida Ruth: esta cantimplora me ha salvado dos veces. Si la pierdo, es que ya no me hace falta».'),
+     (r'Junk/TinCan', '«Querida Ruth: hoy he cenado caliente por fin, de lata. La he enterrado como si fuera un tesoro».'),
      (r'Helmets/M1Helmet', '«Querida Ruth: hoy he dejado el casco en la nieve y he escuchado los pájaros. Un minuto entero».'),
      '«Querida Ruth: un chico del otro lado me ha dado lo que llevaba. No sabía qué hacer con ello y lo he enterrado».',
      'Ruth guardó todas las cartas. La última la trajo él en persona.'),
     ('posada', 'Francia', 'La posada de Odette',
-     (r'Junk/WhitePotWithStand', 'Odette servía café a quien llamara a la puerta, sin mirar el uniforme. La cafetera buena la enterró.'),
+     (r'Junk/Lock', 'Odette servía café a quien llamara, sin mirar el uniforme. Le cerraron la puerta con candado y lo enterró.'),
      (r'Jewelry/SilverRing', 'Un soldado sin dinero le pagó con un anillo. Odette lo enterró para devolvérselo.'),
      'Otro cliente dejó un paquete debajo de la mesa y no volvió. Odette lo sacó de la casa esa misma noche.',
      'El soldado volvió en 1951 a por su anillo. Se quedó a tomar café unos cuarenta años.'),
     ('tunel', 'Francia', 'El túnel de 1917',
      (r'Misc/TrenchClub', 'Los zapadores cavaron durante meses sin ver el sol. Tallaban mazas para entretener las manos.'),
-     (r'Misc/WW1M1910Canteen', 'El agua se repartía a sorbos. Cuando sellaron el túnel, dejaron fuera una cantimplora para el que llegara tarde.'),
+     (r'Tools/Shovels/Shovel', 'El día que sellaron el túnel dejaron fuera una pala, para el que llegara tarde.'),
      'El que llegó tarde fue Émile. Se salvó por eso, y dejó aquí algo como agradecimiento.',
      'Émile volvió cada noviembre con una cantimplora llena. Brindaba con la tierra.'),
     ('carpintero', 'Francia', 'El carpintero de las cunas',
-     (r'Junk/Mallet', 'Lucien hacía cunas. Le encargaron ataúdes y enterró el mazo para decir que no tenía herramientas.'),
+     (r'Junk/Hammer', 'Lucien hacía cunas. Le encargaron ataúdes y enterró el martillo para decir que no tenía herramientas.'),
      (r'Tools/Toolbox', 'No le creyeron y le trajeron una caja entera. También se la enterró, claro.'),
      'A la tercera vinieron a amenazarle y se dejaron algo olvidado con las prisas. Adivina qué hizo.',
      'La primera cuna que vendió después de la guerra llevaba una pala tallada en la cabecera.'),
@@ -101,7 +101,7 @@ STORIES = [
      'En el pajar hay una marca en la viga: «T. durmió aquí nueve noches. Roncaba».'),
 
     ('pastor', 'Balcanes', 'El pastor que contaba mal',
-     (r'Junk/SheepSkull', 'Stipe siempre decía que tenía cien ovejas. Cuando perdió una, la enterró y siguió diciendo cien.'),
+     (r'Junk/TinCan', 'Stipe hacía los cencerros con latas. Cuando perdió una oveja, enterró el suyo y siguió diciendo que tenía cien.'),
      (r'Junk/Horseshoe', 'Su burro cojeaba y no había herrero en dos valles. La herradura vieja quedó por aquí.'),
      'Unos hombres le pidieron paso por el monte y le dejaron un bulto. Stipe contó cien ovejas y ningún bulto.',
      'Cuando murió, los vecinos contaron el rebaño. Eran cien justas. Alguien había puesto la que faltaba.'),
@@ -122,18 +122,18 @@ STORIES = [
      'Se casaron con un anillo de latón. El bueno, dijeron, que lo encuentre quien lo busque.'),
 
     ('radista', 'Afganistán', 'Una voz en la radio',
-     (r'Tools/PocketFlashlight', 'Serguéi pasaba las noches en la radio con una linterna. Cuando se le acabó la pila, siguió de memoria.'),
-     (r'Misc/Hats/Panamka', 'Un viento le quitó el panamá en mitad de un mensaje. Lo describió por radio y medio valle se rio.'),
+     (r'Junk/TinCan', 'Serguéi hacía antenas con latas de conserva. La primera no cogió nada y la enterró con honores.'),
+     (r'Helmets/SSh60', 'Un viento le tiró el casco colina abajo en mitad de un mensaje. Lo contó por radio y medio valle se rio.'),
      'Una noche contestó alguien que no debía. Hablaron de sus madres. Al irse, dejó esto para él.',
-     'Treinta años después, un radioaficionado de Kazán recibió una llamada: «¿Encontraste el sombrero?».'),
+     'Treinta años después, un radioaficionado de Kazán recibió una llamada: «¿Encontraste el casco?».'),
     ('zarmina', 'Afganistán', 'La casa de Zarmina',
      (r'Junk/Horseshoe', 'Zarmina heredó una herradura de la suerte y un consejo: entierra la suerte antes de que te la pidan.'),
      (r'Junk/Lock', 'Cerró la casa y se llevó la llave. El candado lo enterró al lado del camino, para acordarse del sitio.'),
      'Al volver encontró la casa en pie y, dentro, algo que no era suyo. Lo sacó al campo.',
      'La llave pasó a su nieta. Abre una casa que tiene puerta nueva y la misma higuera.'),
     ('enfermero', 'Afganistán', 'El enfermero de los dos lados',
-     (r'Misc/SovietTQ(Older)?', 'Nikolái curaba a quien sangrara. Un torniquete suyo acabó enterrado con la venda limpia al lado.'),
-     (r'Misc/Hats/Pilotka', 'Le quitaron el gorro por desobedecer. Lo enterró él mismo, con honores y mucha guasa.'),
+     (r'Tools/Toolbox', 'Nikolái curaba a quien sangrara. Escondía las vendas en una caja de herramientas para que no se las quitaran.'),
+     (r'Helmets/SSh68', 'Le quitaron el puesto por desobedecer. Enterró el casco él mismo, con honores y mucha guasa.'),
      'Un padre le trajo a su hijo en brazos y dejó en la puerta lo que tenía para pagar. Nikolái no lo quiso.',
      'El hijo es médico. En su consulta no se pregunta de dónde vienes, solo dónde te duele.'),
     ('teteria', 'Afganistán', 'La tetería del cruce',
@@ -154,7 +154,7 @@ STORIES = [
      'Nunca se supo quién lo escribió. La letra se parece un poco a la tuya.'),
     ('pala', None, 'El hombre de la pala',
      (r'Tools/Shovels/ShovelFlat', 'Antes que tú hubo otro que excavaba aquí. Dejó una pala clavada y se marchó silbando.'),
-     (r'Junk/RedBottle', 'Dejaba una botella roja en cada sitio donde no había encontrado nada. Le quedaron pocas.'),
+     (r'Junk/TinCan', 'Dejaba una lata en cada sitio donde no había encontrado nada. Le quedaron pocas.'),
      'En su última visita no cavó para sacar, sino para dejar algo al siguiente.',
      'El siguiente eres tú. Cuando te canses, ya sabes lo que toca.'),
 ]
@@ -192,8 +192,8 @@ if __name__ == '__main__':
     assert len({s[0] for s in STORIES}) == len({s[2] for s in STORIES}) == len(STORIES)
     texts = [t for s in STORIES for t in (s[3][1], s[4][1], s[5], s[6])]
     assert len(set(texts)) == len(texts) and max(map(len, texts)) <= 135, [t for t in texts if len(t) > 135]
-    dear = {'Misc/Cello', 'Jewelry/DiamondRing', 'Junk/MammothSkull', 'Junk/MammothTusk', 'Jewelry/AfghanGoldBracelet'}
-    assert not any(re.fullmatch(p, x) for s in STORIES for p, _ in s[3:5] for x in dear), 'objeto que vale más de 600 €: descuadra el dinero del juego'
+    dear = {'Junk/RedBottle', 'Junk/VodkaBottleSmall', 'Junk/Mallet', 'Junk/BearSkull', 'Misc/SovietTQ', 'Misc/Hats/Panamka', 'Misc/Cello', 'Jewelry/DiamondRing', 'Junk/MammothSkull', 'Junk/MammothTusk', 'Jewelry/AfghanGoldBracelet'}
+    assert not any(re.fullmatch(p, x) for s in STORIES for p, _ in s[3:5] for x in dear), 'objeto sin metal (el detector no lo oye) o que vale más de 600 €'
     assert {s[1] for s in STORIES} == set(COUNTRY.values()) | {None}
     empty = [(s['id'], n) for s in g for n in (0, 1) if not s['caps'][n][0]]
     assert not empty, f'objetos que ya no existen en el juego: {empty}'
