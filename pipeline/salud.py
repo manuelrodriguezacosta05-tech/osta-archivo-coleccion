@@ -56,7 +56,7 @@ def log_errors(text):
     return out
 
 
-def run(game, stage, seconds=150):
+def run(game, stage, seconds=240):
     """Una pasada. Devuelve la lista de fallos (vacía si todo va bien)."""
     mods, old = NATIVE_RUNTIME / 'ue4ss/Mods', NATIVE_RUNTIME / 'ue4ss/Mods.antes'
     if old.exists():  # una pasada anterior se cortó a medias

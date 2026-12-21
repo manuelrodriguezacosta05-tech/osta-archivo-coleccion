@@ -16,6 +16,13 @@ local function panels()
     for i,v in ipairs(Panel.views) do Panel.view=i;local s=Panel.spec(Ops);assert(s and s.title,'vista '..v.title) end
     Panel.view=old
 end
+local function placas() local P=require('placas');assert(P.armas==0 or P.puestas==P.armas or P.puestas>0 and next(P.sin_sitio)~=nil,'hay '..P.armas..' armas expuestas y '..P.puestas..' placas') end
+local function espanol()
+    local list,n,mal=Datos.get().nombres,0,nil
+    for _,a in ipairs(FindAllOf('ItemParent_C') or {}) do if a:IsValid() then
+        local es=list[a:GetClass():GetFullName():match(' (.+)$')];if es then n=n+1;if a.ItemName:ToString()~=es then mal=a.ItemName:ToString() end end end end
+    assert(n>20 and not mal,'sin traducir: '..tostring(mal));assert(require('idioma').textos>50 and not require('idioma').fallo,'los menús siguen en inglés')
+end
 local dig
 local steps={
  [7]=function()
@@ -43,13 +50,9 @@ local steps={
     try('abrir F8',UI.Open)
  end,
  [52]=function() -- unos segundos despues, para que le de tiempo a colocarlas
-    try('placas de las armas expuestas',function() local P=require('placas');assert(P.armas==0 or P.puestas==P.armas or P.puestas>0 and next(P.sin_sitio)~=nil,'hay '..P.armas..' armas expuestas y ninguna placa') end)
+    try('placas de las armas expuestas',placas)
     try('reloj del día',function() local r=require('reloj');assert(r.reloj(),'no está en la pared');assert(r.texto():find('^Día %d+ · '),r.texto()) end)
-    try('juego en español',function()
-        local list,n,mal=Datos.get().nombres,0,nil
-        for _,a in ipairs(FindAllOf('ItemParent_C') or {}) do if a:IsValid() then
-            local es=list[a:GetClass():GetFullName():match(' (.+)$')];if es then n=n+1;if a.ItemName:ToString()~=es then mal=a.ItemName:ToString() end end end end
-        assert(n>20 and not mal,'sin traducir: '..tostring(mal));assert(require('idioma').textos>50 and not require('idioma').fallo,'los menús siguen en inglés') end)
+    try('juego en español',espanol)
     try('menú F8',function() assert(UI.IsOpen(),'no se abre');UI.Toggle() end)
     try('carteles del mercado',function()
         local k=StaticFindObject('/Game/StaticInteractables/RandomQuestPoster.RandomQuestPoster_C')
@@ -77,6 +80,9 @@ local steps={
     try('hojas en el aire',function() assert(require('hojas').n()==50,'no aparecen las 50 hojas') end);require('tiempo').forzar={h=23,clima='claro'} end,
  [90]=function() try('luciérnagas de noche',function() assert(require('luciernagas').n()>0,'no salen') end);w('FIN') end,
 }
-local n=0
-OstaSalud=function() n=n+1;if steps[n] then local ok,e=pcall(steps[n]);if not ok then w('FALLO paso '..n..': '..tostring(e)) end end end -- global: que Lua no la recoja
+local n,espera=0,0
+OstaSalud=function()
+    -- los mods avanzan por fotograma y el actualizador corre con prioridad baja: se les espera, con un tope
+    if n==51 and espera<60 and not (pcall(placas) and pcall(espanol)) then espera=espera+1;return end
+    n=n+1;if steps[n] then local ok,e=pcall(steps[n]);if not ok then w('FALLO paso '..n..': '..tostring(e)) end end end -- global: que Lua no la recoja
 LoopInGameThreadWithDelay(1000,OstaSalud)
