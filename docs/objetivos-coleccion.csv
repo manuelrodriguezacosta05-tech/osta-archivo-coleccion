@@ -60,9 +60,9 @@ Book Parent;complete;Por confirmar;Biblioteca;Por asignar;EE-1134;
 9x18 Ammo Box;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1106, EE-1107;
 Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1109, EE-1110, EE-1111, EE-1112, EE-1113, EE-1114, EE-1115, EE-1116, EE-1702, EE-1703, EE-1704, FR-175, FR-176;
 Display Case;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1088, EE-1089, FR-170;
-Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1100, EE-1101, AF-190, AF-191, FR-52, FR-53, FR-54;
+Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1101, EE-1100, AF-190, AF-191, FR-52, FR-53, FR-54;
 Crate Parent;complete;Por confirmar;Cajas y vitrinas;Estonia;EE-1930, EE-1931;
-Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1091, EE-1092, EE-1093, EE-1094, EE-1932, EE-1933, EE-1934, AF-188, AF-189, FR-63, FR-64, FR-65, FR-172, FR-173;
+Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1091, EE-1092, EE-1093, EE-1094, EE-1933, EE-1932, EE-1934, AF-188, AF-189, FR-63, FR-64, FR-65, FR-172, FR-173;
 PSH-77 Box;missing;URSS / Rusia;Cajas y vitrinas;Estonia;;Base: PSH-77 Box
 RGD-2 Grenade Box;missing;URSS / Rusia;Cajas y vitrinas;Estonia;;Base: RGD-2 Grenade Box
 Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1084, EE-1085, EE-1086, EE-1087, EE-1700, EE-1701, AF-187, FR-168;
@@ -366,8 +366,8 @@ M16/M17 · Stirnpanzer;missing;Alemania;Cascos y protección;Francia;;Browplate:
 M18 · M17 Liner;complete;Alemania;Cascos y protección;Francia;EE-1010;
 M18 · M16 Liner;missing;Alemania;Cascos y protección;Francia;;Liner: M16 Liner
 M18 · Stirnpanzer;missing;Alemania;Cascos y protección;Francia;;Browplate: Stirnpanzer
-M18 Earcut · M17 Liner;complete;Alemania;Cascos y protección;Estonia;EE-1415, EE-996;
-M18 Earcut · M16 Liner;missing;Alemania;Cascos y protección;Estonia;;Liner: M16 Liner
+M18 Earcut · M17 Liner;complete;Alemania;Cascos y protección;Francia;EE-996;
+M18 Earcut · M16 Liner;missing;Alemania;Cascos y protección;Francia;;Liner: M16 Liner
 M18 · M17 Liner;complete;Alemania;Cascos y protección;Francia;EE-1043;
 M18 · M16 Liner;missing;Alemania;Cascos y protección;Francia;;Liner: M16 Liner
 M18 · Stirnpanzer;missing;Alemania;Cascos y protección;Francia;;Browplate: Stirnpanzer
@@ -1369,8 +1369,8 @@ Benelli M4 Entry · Comp M4;missing;Estados Unidos;Armas y lanzadores;Francia;;"
 Benelli M4 Entry · Comp M2;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Benelli M4 Entry; Handguard: Benelli M4 Handguard; Optic: Comp M2; Stock: Benelli M4 Collapsible Stock"
 Benelli M4 Entry · Eotech XPS;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Benelli M4 Entry; Handguard: Benelli M4 Handguard; Optic: Eotech XPS; Stock: Benelli M4 Collapsible Stock"
 Benelli M4 Entry · Benelli M4 Handguard;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Benelli M4 Entry; Handguard: Benelli M4 Handguard; Stock: Benelli M4 Collapsible Stock"
-Berdan No.2 · Berdan No.2 Stock;complete;Rusia imperial;Armas y lanzadores;Estonia;EE-263, EE-268;
-Berdan No.2 Carbine · Berdan No.2 Carbine Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: Berdan No.2 Carbine
+Berdan No.2 · Berdan No.2 Stock;complete;Rusia imperial;Armas y lanzadores;Estonia;EE-263, EE-268, EE-1819;
+Berdan No.2 Carbine · Berdan No.2 Carbine Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Berdan No.2 Carbine; Bolt: Berdan No.2 Bolt"
 Berdan No.2 Cavalry · Berdan No.2 Cavalry Stock;complete;Rusia imperial;Armas y lanzadores;Estonia;EE-270;
 Shotgun Conversion Berdan No.2 · Berdan No.2 Modified Stock;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-174;
 M9;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M9; Grips: M9 Grips; Slide: M9 Slide"
@@ -1592,9 +1592,9 @@ M1 Thompson · M1 Thompson 30rd Magazine;missing;Estados Unidos;Armas y lanzador
 M24 SWS · M24 Stock;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Optic: M3A Scope; Stock: M24 Stock"
 M3A1;complete;Estados Unidos;Armas y lanzadores;Francia;EE-1073;
 M3;complete;Estados Unidos;Armas y lanzadores;Estonia;EE-1082;
-M44 · M91/30 Bolt;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-693, EE-694;
-M44 · M1891 Bolt;incomplete;URSS / Rusia;Armas y lanzadores;Estonia;;Revisión de montaje: Hay un requisito adicional sin confirmar
-M44 · M44 Stock;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-693, EE-694;
+M44 · M91/30 Bolt;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-693;
+M44 · M1891 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Bolt: M1891 Bolt
+M44 · M44 Stock;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-693;
 M44 · M38 Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Stock: M38 Stock
 M48 Sniper · Karabiner 98 Magazine;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: M48 Sniper
 M48 Sniper · Gewehr 98 Magazine;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: M48 Sniper
@@ -1659,7 +1659,7 @@ MP41R · PPSh-41 Early Upper Receiver;buildable;Alemania;Armas y lanzadores;Esto
 MP41R · PPSh-41 Stock;complete;Alemania;Armas y lanzadores;Estonia;EE-156;
 IZh-43 · IZh-43 Barrel;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-748;
 IZh-43 · IZh-43 Short Barrel;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-750;
-IZh-43 · IZh-43 Stock;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-748, EE-750, EE-1862;
+IZh-43 · IZh-43 Stock;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-748, EE-750;
 MPi-KM-72 · MPi-KM-72 Handguard;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MPi-KM-72; Handguard: MPi-KM-72 Handguard; Stock: MPi-KM-72 Stock / AK Folding Wire Stock; PistolGrip: MPi-KM-72 Pistol Grip"
 MPi-KM-72 · MPi-KM-72 Stock;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MPi-KM-72; Handguard: MPi-KM-72 Handguard; Stock: MPi-KM-72 Stock; PistolGrip: MPi-KM-72 Pistol Grip"
 MPi-KM-72 · AK Folding Wire Stock;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MPi-KM-72; Handguard: MPi-KM-72 Handguard; Stock: AK Folding Wire Stock; PistolGrip: MPi-KM-72 Pistol Grip"
@@ -1689,32 +1689,32 @@ Early M1891 · M91/30 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Mag
 Early M1891 · Early M1891 Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Magazine: Mosin Sling Swivel Magazine; Stock: Early M1891 Stock"
 Frolovka · Frolovka Bolt;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-669;
 Frolovka · M91/30 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Bolt: M91/30 Bolt
-Frolovka · M1891 Bolt;incomplete;URSS / Rusia;Armas y lanzadores;Estonia;;Revisión de montaje: Hay un requisito adicional sin confirmar
+Frolovka · M1891 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Bolt: M1891 Bolt
 Frolovka · Frolovka Stock;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-669;
-M1891 Dragoon · Mosin Magazine;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 Dragoon; Stock: M1891 Dragoon Stock"
-M1891 Dragoon · Mosin Sling Swivel Magazine;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 Dragoon; Magazine: Mosin Sling Swivel Magazine; Stock: M1891 Dragoon Stock"
-M1891 Dragoon · M1891 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 Dragoon; Stock: M1891 Dragoon Stock"
-M1891 Dragoon · M91/30 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 Dragoon; Stock: M1891 Dragoon Stock; Bolt: M91/30 Bolt"
-M1891 Dragoon · M1891 Dragoon Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 Dragoon; Stock: M1891 Dragoon Stock"
-M1907 Mosin Carbine · Mosin Magazine;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: M1907 Mosin Carbine
-M1907 Mosin Carbine · Mosin Sling Swivel Magazine;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1907 Mosin Carbine; Magazine: Mosin Sling Swivel Magazine"
-M1907 Mosin Carbine · M1891 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: M1907 Mosin Carbine
-M1907 Mosin Carbine · M91/30 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1907 Mosin Carbine; Bolt: M91/30 Bolt"
-M1907 Mosin Carbine · M1907 Mosin Carbine Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: M1907 Mosin Carbine
-M1935 · M91/30 Bolt;missing;Por confirmar;Armas y lanzadores;Estonia;;"Stock: M1935 Stock; Bolt: M91/30 Bolt"
-M1935 · M1891 Bolt;missing;Por confirmar;Armas y lanzadores;Estonia;;Stock: M1935 Stock
-M1935 · M1935 Stock;missing;Por confirmar;Armas y lanzadores;Estonia;;Stock: M1935 Stock
-M/27 Mosin · M/27 Mosin Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/27 Mosin; Magazine: Pieza requerida · opción exacta por confirmar; Stock: M/27 Mosin Stock"
-M/27 Mosin · M91/30 Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/27 Mosin; Magazine: Pieza requerida · opción exacta por confirmar"
-M/27 Mosin · M1891 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/27 Mosin; Magazine: Pieza requerida · opción exacta por confirmar"
+M1891 Dragoon · Mosin Magazine;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 Dragoon; Magazine: Mosin Magazine; Stock: M1891 Dragoon Stock; Bolt: M1891 Bolt / M91/30 Bolt"
+M1891 Dragoon · Mosin Sling Swivel Magazine;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 Dragoon; Magazine: Mosin Sling Swivel Magazine; Stock: M1891 Dragoon Stock; Bolt: M1891 Bolt / M91/30 Bolt"
+M1891 Dragoon · M1891 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 Dragoon; Magazine: Mosin Magazine / Mosin Sling Swivel Magazine; Stock: M1891 Dragoon Stock; Bolt: M1891 Bolt"
+M1891 Dragoon · M91/30 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 Dragoon; Magazine: Mosin Magazine / Mosin Sling Swivel Magazine; Stock: M1891 Dragoon Stock; Bolt: M91/30 Bolt"
+M1891 Dragoon · M1891 Dragoon Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 Dragoon; Magazine: Mosin Magazine / Mosin Sling Swivel Magazine; Stock: M1891 Dragoon Stock; Bolt: M1891 Bolt / M91/30 Bolt"
+M1907 Mosin Carbine · Mosin Magazine;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1907 Mosin Carbine; Magazine: Mosin Magazine; Bolt: M1891 Bolt / M91/30 Bolt"
+M1907 Mosin Carbine · Mosin Sling Swivel Magazine;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1907 Mosin Carbine; Magazine: Mosin Sling Swivel Magazine; Bolt: M1891 Bolt / M91/30 Bolt"
+M1907 Mosin Carbine · M1891 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1907 Mosin Carbine; Magazine: Mosin Magazine / Mosin Sling Swivel Magazine; Bolt: M1891 Bolt"
+M1907 Mosin Carbine · M91/30 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1907 Mosin Carbine; Magazine: Mosin Magazine / Mosin Sling Swivel Magazine; Bolt: M91/30 Bolt"
+M1907 Mosin Carbine · M1907 Mosin Carbine Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1907 Mosin Carbine; Magazine: Mosin Magazine / Mosin Sling Swivel Magazine; Bolt: M1891 Bolt / M91/30 Bolt"
+M1935 · M91/30 Bolt;missing;Por confirmar;Armas y lanzadores;Estonia;;"Magazine: Mosin Magazine; Stock: M1935 Stock; Bolt: M91/30 Bolt"
+M1935 · M1891 Bolt;missing;Por confirmar;Armas y lanzadores;Estonia;;"Magazine: Mosin Magazine; Stock: M1935 Stock; Bolt: M1891 Bolt"
+M1935 · M1935 Stock;missing;Por confirmar;Armas y lanzadores;Estonia;;"Magazine: Mosin Magazine; Stock: M1935 Stock; Bolt: M91/30 Bolt / M1891 Bolt"
+M/27 Mosin · M/27 Mosin Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/27 Mosin; Magazine: Pieza requerida · opción exacta por confirmar; Stock: M/27 Mosin Stock; Bolt: M1891 Bolt / M91/30 Bolt"
+M/27 Mosin · M91/30 Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/27 Mosin; Magazine: Pieza requerida · opción exacta por confirmar; Bolt: M1891 Bolt / M91/30 Bolt"
+M/27 Mosin · M1891 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/27 Mosin; Magazine: Pieza requerida · opción exacta por confirmar; Bolt: M1891 Bolt"
 M/27 Mosin · M91/30 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/27 Mosin; Magazine: Pieza requerida · opción exacta por confirmar; Bolt: M91/30 Bolt"
 M38 · M91/30 Bolt;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-923;
-M38 · M1891 Bolt;incomplete;URSS / Rusia;Armas y lanzadores;Estonia;;Revisión de montaje: Hay un requisito adicional sin confirmar
+M38 · M1891 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Bolt: M1891 Bolt
 M38 · M38 Stock;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-923;
 M38 · M44 Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Stock: M44 Stock
-M/39 Mosin · M/27 Mosin Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/39 Mosin; Magazine: Pieza requerida · opción exacta por confirmar; Stock: M/27 Mosin Stock"
-M/39 Mosin · M91/30 Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/39 Mosin; Magazine: Pieza requerida · opción exacta por confirmar"
-M/39 Mosin · M1891 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/39 Mosin; Magazine: Pieza requerida · opción exacta por confirmar"
+M/39 Mosin · M/27 Mosin Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/39 Mosin; Magazine: Pieza requerida · opción exacta por confirmar; Stock: M/27 Mosin Stock; Bolt: M1891 Bolt / M91/30 Bolt"
+M/39 Mosin · M91/30 Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/39 Mosin; Magazine: Pieza requerida · opción exacta por confirmar; Bolt: M1891 Bolt / M91/30 Bolt"
+M/39 Mosin · M1891 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/39 Mosin; Magazine: Pieza requerida · opción exacta por confirmar; Bolt: M1891 Bolt"
 M/39 Mosin · M91/30 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/39 Mosin; Magazine: Pieza requerida · opción exacta por confirmar; Bolt: M91/30 Bolt"
 M1891 · Mosin Magazine;complete;Rusia imperial;Armas y lanzadores;Estonia;EE-947;
 M1891 · Mosin Sling Swivel Magazine;missing;Rusia imperial;Armas y lanzadores;Estonia;;Magazine: Mosin Sling Swivel Magazine
@@ -1724,22 +1724,22 @@ M1891 · M1891 Stock [M91Stock];complete;Rusia imperial;Armas y lanzadores;Eston
 M1891 · M1891 Stock [M91StockWithoutUpper];missing;Rusia imperial;Armas y lanzadores;Estonia;;Stock: M1891 Stock
 M1891 · Early M1891 Stock;missing;Rusia imperial;Armas y lanzadores;Estonia;;Stock: Early M1891 Stock
 M91/30 · M91/30 Bolt;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-818;
-M91/30 · M1891 Bolt;incomplete;URSS / Rusia;Armas y lanzadores;Estonia;;Revisión de montaje: Hay un requisito adicional sin confirmar
+M91/30 · M1891 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Bolt: M1891 Bolt
 M91/30 · M91/30 Stock;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-818;
 M91/30 · M91/30 Bayonet;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-818;
 M91/30 · Blokadnik Bayonet;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
 M91/30 · Bramit Mosin Suppressor;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Muzzle: Bramit Mosin Suppressor
-M91/30 Hex Receiver · M91/30 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M91/30 Hex Receiver; Bolt: M91/30 Bolt"
-M91/30 Hex Receiver · M1891 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: M91/30 Hex Receiver
-M91/30 Hex Receiver · M91/30 Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: M91/30 Hex Receiver
-M91/30 Hex Receiver · M91/30 Bayonet;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: M91/30 Hex Receiver
-M91/30 Hex Receiver · Blokadnik Bayonet;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: M91/30 Hex Receiver
-M91/30 Hex Receiver · Bramit Mosin Suppressor;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M91/30 Hex Receiver; Muzzle: Bramit Mosin Suppressor"
-M1891 Obrez · M1891 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: M1891 Obrez
-M1891 Obrez · M91/30 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 Obrez; Bolt: M91/30 Bolt"
-M1891 Obrez · Frolovka Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: M1891 Obrez
-M1891 Obrez · M1891 Obrez Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: M1891 Obrez
-M1891 Obrez · Frolovka Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 Obrez; Stock: Frolovka Stock"
+M91/30 Hex Receiver · M91/30 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M91/30 Hex Receiver; Magazine: Mosin Magazine; Bolt: M91/30 Bolt"
+M91/30 Hex Receiver · M1891 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M91/30 Hex Receiver; Magazine: Mosin Magazine; Bolt: M1891 Bolt"
+M91/30 Hex Receiver · M91/30 Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M91/30 Hex Receiver; Magazine: Mosin Magazine; Bolt: M91/30 Bolt / M1891 Bolt"
+M91/30 Hex Receiver · M91/30 Bayonet;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M91/30 Hex Receiver; Magazine: Mosin Magazine; Bolt: M91/30 Bolt / M1891 Bolt"
+M91/30 Hex Receiver · Blokadnik Bayonet;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M91/30 Hex Receiver; Magazine: Mosin Magazine; Bolt: M91/30 Bolt / M1891 Bolt"
+M91/30 Hex Receiver · Bramit Mosin Suppressor;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M91/30 Hex Receiver; Magazine: Mosin Magazine; Bolt: M91/30 Bolt / M1891 Bolt; Muzzle: Bramit Mosin Suppressor"
+M1891 Obrez · M1891 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 Obrez; Magazine: Mosin Magazine; Bolt: M1891 Bolt"
+M1891 Obrez · M91/30 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 Obrez; Magazine: Mosin Magazine; Bolt: M91/30 Bolt"
+M1891 Obrez · Frolovka Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 Obrez; Magazine: Mosin Magazine"
+M1891 Obrez · M1891 Obrez Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 Obrez; Magazine: Mosin Magazine"
+M1891 Obrez · Frolovka Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 Obrez; Magazine: Mosin Magazine; Stock: Frolovka Stock"
 PEM Sniper · PEM Sniper Stock;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-817;
 PEM Sniper · M91/30 Bayonet;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-817;
 PEM Sniper · Blokadnik Bayonet;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
@@ -1748,15 +1748,15 @@ PE Sniper · M91/30 Stock;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-92
 PE Sniper · M91/30 Bayonet;incomplete;URSS / Rusia;Armas y lanzadores;Estonia;;Revisión de montaje: Hay un requisito adicional sin confirmar
 PE Sniper · Blokadnik Bayonet;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
 PE Sniper · Bramit Mosin Suppressor;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Muzzle: Bramit Mosin Suppressor
-PU43 Sniper · PU-43 Sniper Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: PU43 Sniper
-PU43 Sniper · M91/30 Bayonet;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: PU43 Sniper
-PU43 Sniper · Blokadnik Bayonet;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: PU43 Sniper
-PU43 Sniper · Bramit Mosin Suppressor;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: PU43 Sniper; Muzzle: Bramit Mosin Suppressor"
-RMN-50 · M91/30 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RMN-50; Bolt: M91/30 Bolt"
-RMN-50 · M1891 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: RMN-50
+PU43 Sniper · PU-43 Sniper Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: PU43 Sniper; Magazine: Mosin Magazine"
+PU43 Sniper · M91/30 Bayonet;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: PU43 Sniper; Magazine: Mosin Magazine"
+PU43 Sniper · Blokadnik Bayonet;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: PU43 Sniper; Magazine: Mosin Magazine"
+PU43 Sniper · Bramit Mosin Suppressor;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: PU43 Sniper; Magazine: Mosin Magazine; Muzzle: Bramit Mosin Suppressor"
+RMN-50 · M91/30 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RMN-50; Magazine: Mosin Magazine; Bolt: M91/30 Bolt"
+RMN-50 · M1891 Bolt;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RMN-50; Magazine: Mosin Magazine; Bolt: M1891 Bolt"
 Sako Hunting Mosin · Mosin Custom Bolt;missing;Finlandia;Armas y lanzadores;Estonia;;Bolt: Mosin Custom Bolt
 Sako Hunting Mosin · Mosin Custom Plastic Knob Bolt;complete;Finlandia;Armas y lanzadores;Estonia;EE-1;
-Sako Hunting Mosin · Frolovka Bolt;incomplete;Finlandia;Armas y lanzadores;Estonia;;Revisión de montaje: Hay un requisito adicional sin confirmar
+Sako Hunting Mosin · Frolovka Bolt;complete;Finlandia;Armas y lanzadores;Estonia;EE-1354;
 Sako Hunting Mosin · Sako Hunting Mosin Stock;complete;Finlandia;Armas y lanzadores;Estonia;EE-1;
 Nock Gun;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: Nock Gun
 P08;complete;Alemania;Armas y lanzadores;Estonia;EE-211;
@@ -1978,7 +1978,7 @@ Prototype Suppressed PPD-40 · PPD-40 Stock;missing;URSS / Rusia;Armas y lanzado
 Prototype Suppressed PPSh-41 · PPSh-41 Stock;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Prototype Suppressed PPSh-41; Magazine: Subsonic 7,62x25 Drum Magazine"
 TOZ-123 · TOZ-123 handguard;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-678;
 TOZ-123 · TOZ-123 Stock;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-678;
-TOZ-34 · TOZ-34 Stock;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-771, EE-1793;
+TOZ-34 · TOZ-34 Stock;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-771;
 TT · TT Late Slide;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-503;
 TT · TT Early Slide;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-502;
 Tankgewehr · Tankgewehr Stock;missing;Alemania;Armas y lanzadores;Francia;;"Base: Tankgewehr; Bolt: Tankgewehr Bolt"
@@ -2089,8 +2089,8 @@ W85;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: W85
 Welrod MK2;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: Welrod MK2
 XM25;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: XM25; Magazine: XM25 Magazine"
 M70B1 · Zastava M70 handguard;complete;Yugoslavia / Serbia;Armas y lanzadores;Estonia;EE-237;
-M70B1 · Zastava M70 stock;complete;Yugoslavia / Serbia;Armas y lanzadores;Estonia;EE-237;
-M70B1 · Zastava M70 Pistol Grip;complete;Yugoslavia / Serbia;Armas y lanzadores;Estonia;EE-237;
+M70B1 · Zastava M70 stock;complete;Yugoslavia / Serbia;Armas y lanzadores;Estonia;EE-237, EE-242;
+M70B1 · Zastava M70 Pistol Grip;complete;Yugoslavia / Serbia;Armas y lanzadores;Estonia;EE-237, EE-242;
 M70B1 · Zastava M92 Pistol Grip;buildable;Yugoslavia / Serbia;Armas y lanzadores;Estonia;;
 M70B1 · Zastava AK magazine;complete;Yugoslavia / Serbia;Armas y lanzadores;Estonia;EE-237;
 M70B1 · Bosnian Single Rib AK Magazine;missing;Yugoslavia / Serbia;Armas y lanzadores;Estonia;;Magazine: Bosnian Single Rib AK Magazine
@@ -2135,7 +2135,7 @@ Flashlight;complete;Por confirmar;Herramientas;Por asignar;EE-379;
 IMP-1;missing;Por confirmar;Herramientas;Por asignar;;Base: IMP-1
 Linseed Oil;complete;Por confirmar;Herramientas;Por asignar;EE-1256, EE-1257, EE-1616, EE-1946, AF-257, FR-66;
 Metal Detector Parent;missing;Por confirmar;Herramientas;Por asignar;;Base: Metal Detector Parent
-Metal Restore Tool Parent;complete;Por confirmar;Herramientas;Por asignar;EE-1254, EE-1944, EE-1945;
+Metal Restore Tool Parent;complete;Por confirmar;Herramientas;Por asignar;EE-1254, EE-1945, EE-1944;
 Metal Detector Parent;missing;Por confirmar;Herramientas;Por asignar;;Base: Metal Detector Parent
 Penetrating Oil;complete;Por confirmar;Herramientas;Afganistán;AF-253;
 Metal Restore Tool Parent;complete;Por confirmar;Herramientas;Por asignar;EE-1252, EE-1253;
