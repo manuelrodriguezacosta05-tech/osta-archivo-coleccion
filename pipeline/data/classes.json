@@ -11458,5 +11458,60 @@
       "6"
     ],
     "is_part": false
+  },
+  "785": {
+    "natural": {},
+    "name": "SVT-40 Stock",
+    "id": 785,
+    "path": "BlueprintGeneratedClass /Game/Items/Parts/SVT40Stock.SVT40Stock_C",
+    "types": [
+      "0",
+      "2",
+      "4"
+    ],
+    "is_part": true,
+    "slot": "Stock"
+  },
+  "1416": {
+    "natural": [
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/Kar98KMagazine.Kar98KMagazine_C",
+        "weight": 1000
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/Kar98ABolt.Kar98ABolt_C",
+        "weight": 700
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/Kar98AStock.Kar98AStock_C",
+        "weight": 500
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/Gewehr98Magazine.Gewehr98Magazine_C",
+        "weight": 0
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/Gewehr98Bolt.Gewehr98Bolt_C",
+        "weight": 0
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/G98Bayonet.G98Bayonet_C",
+        "weight": 10
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/Kar98KBayonet.Kar98KBayonet_C",
+        "weight": 20
+      }
+    ],
+    "name": "Karabiner 98A",
+    "id": 1416,
+    "path": "BlueprintGeneratedClass /Game/Items/Receivers/Kar98A.Kar98A_C",
+    "types": [
+      "0",
+      "2",
+      "4"
+    ],
+    "is_part": false,
+    "slot": "None"
   }
 }
