@@ -1,5 +1,5 @@
--- 2026-12-20 21:15 · al cerrar el juego
-return {["rev"]="2026-12-20 21:15 · al cerrar el juego",
+-- 2026-12-21 15:40 · al abrir el juego
+return {["rev"]="2026-12-21 15:40 · al abrir el juego",
 ["objetos"]={"AllItemsBook",
 "AllItemsTeleporter",
 "Armor/6B1",
