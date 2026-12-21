@@ -34,14 +34,16 @@ local steps={
     try('dinero y necesidades',function() local g=H.GetGameInstance();assert(tonumber(g.Satiation) and tonumber(g.Hydration),'han cambiado') end)
     try('abrir F8',UI.Open)
  end,
- [22]=function() try('menú F8',function() assert(UI.IsOpen(),'no se abre');UI.Toggle() end);dig=(Datos.get() and Datos.get().mapas or {'Birch'})[1];go(dig) end,
- [35]=function()
+ [32]=function() -- unos segundos despues, para que le de tiempo a colocarlas
+    try('placas de las armas expuestas',function() local P=require('placas');assert(P.armas==0 or P.puestas>0,'hay '..P.armas..' armas expuestas y ninguna placa') end)
+    try('menú F8',function() assert(UI.IsOpen(),'no se abre');UI.Toggle() end);dig=(Datos.get() and Datos.get().mapas or {'Birch'})[1];go(dig) end,
+ [45]=function()
     try('entrar en '..dig,function() assert(map()==dig,map()) end)
     try('contador del mapa',function() local c=Maps.state();assert(Maps.hud_spec() and c and c.items and #c.items>20,'no cuenta lo enterrado') end)
     try('objetos enterrados',function() assert(#(FindAllOf('BuriedItemSpawner_C') or {})>0,'no encuentro el generador') end)
     try('panel en el mapa',panels)
  end,
- [37]=function() w('FIN') end,
+ [47]=function() w('FIN') end,
 }
 local n=0
 OstaSalud=function() n=n+1;if steps[n] then local ok,e=pcall(steps[n]);if not ok then w('FALLO paso '..n..': '..tostring(e)) end end end -- global: que Lua no la recoja
