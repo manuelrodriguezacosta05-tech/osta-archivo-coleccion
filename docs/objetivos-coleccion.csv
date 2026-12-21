@@ -562,7 +562,7 @@ TIG PSH-77 soviético · Visera PSH-77 de nariz larga;missing;URSS / Rusia;Casco
 TIG PSH-77 soviético · Visera 6B6-3R;missing;URSS / Rusia;Cascos y protección;Estonia;;Visor: Visera 6B6-3R
 TIG PSH-77 soviético · Visera 6B6-3R pintada;missing;URSS / Rusia;Cascos y protección;Estonia;;Visor: Visera 6B6-3R pintada
 TIG PSH-77 soviético · Visera Altyn R1;missing;URSS / Rusia;Cascos y protección;Estonia;;Visor: Visera Altyn R1
-TIG PSH-77 soviético · Visera Altyn R2M;incomplete;URSS / Rusia;Cascos y protección;Estonia;;Revisión de montaje: Hay un requisito adicional sin confirmar
+TIG PSH-77 soviético · Visera Altyn R2M;buildable;URSS / Rusia;Cascos y protección;Estonia;;
 TIG PSH-77 soviético · Visera Altyn R2;missing;URSS / Rusia;Cascos y protección;Estonia;;Visor: Visera Altyn R2
 TIG PSH-77 soviético · Visera Altyn R2 amarilla;missing;URSS / Rusia;Cascos y protección;Estonia;;Visor: Visera Altyn R2 amarilla
 TIG PSH-77 soviético · Visera Garant PSH-77;missing;URSS / Rusia;Cascos y protección;Estonia;;Visor: Visera Garant PSH-77
@@ -1102,7 +1102,7 @@ AMD-63 · Empuñadura AMD63;missing;Por confirmar;Armas y lanzadores;Por asignar
 AMD-63 · Empuñadura AMD65;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AMD-63; PistolGrip: Empuñadura AMD65"
 AMD-63 · Empuñadura AMD63 de polímero;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AMD-63; PistolGrip: Empuñadura AMD63 de polímero"
 AMD-65 · Guardamanos AMD65;complete;Hungría;Armas y lanzadores;Estonia;EE-130;
-AMD-65 · Guardamanos AMD63;incomplete;Hungría;Armas y lanzadores;Estonia;;Revisión de montaje: Hay un requisito adicional sin confirmar
+AMD-65 · Guardamanos AMD63;buildable;Hungría;Armas y lanzadores;Estonia;;
 AMD-65 · Guardamanos AMD63 de polímero;missing;Hungría;Armas y lanzadores;Estonia;;Handguard: Guardamanos AMD63 de polímero
 AMD-65 · Culata AMD65;complete;Hungría;Armas y lanzadores;Estonia;EE-130;
 AMD-65 · Empuñadura AMD65;complete;Hungría;Armas y lanzadores;Estonia;EE-130;
@@ -1472,11 +1472,11 @@ KS-23 · Culata KS-23;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: KS
 KS-23M · Guardamanos KS-23;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: KS-23M; Stock: Culata KS-23M"
 KS-23M · Culata KS-23M;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: KS-23M; Stock: Culata KS-23M"
 Karabiner 98A · Cargador Karabiner 98;complete;Alemania;Armas y lanzadores;Estonia;EE-1948;
-Karabiner 98A · Cargador Gewehr 98;incomplete;Alemania;Armas y lanzadores;Estonia;;Revisión de montaje: Hay un requisito adicional sin confirmar
+Karabiner 98A · Cargador Gewehr 98;buildable;Alemania;Armas y lanzadores;Estonia;;
 Karabiner 98A · Cerrojo Kar98A;complete;Alemania;Armas y lanzadores;Estonia;EE-1948;
 Karabiner 98A · Cerrojo Gewehr 98;missing;Alemania;Armas y lanzadores;Estonia;;Bolt: Cerrojo Gewehr 98
 Karabiner 98A · Culata Karabiner 98A;complete;Alemania;Armas y lanzadores;Estonia;EE-1948;
-Karabiner 98A · Bayoneta Kar98K;incomplete;Alemania;Armas y lanzadores;Estonia;;Revisión de montaje: Hay un requisito adicional sin confirmar
+Karabiner 98A · Bayoneta Kar98K;buildable;Alemania;Armas y lanzadores;Estonia;;
 Karabiner 98A · Bayoneta G98;missing;Alemania;Armas y lanzadores;Estonia;;Bayonet: Bayoneta G98
 Karabiner 98 kurz · Cargador Karabiner 98;complete;Alemania;Armas y lanzadores;Francia;EE-697;
 Karabiner 98 kurz · Cargador Gewehr 98;buildable;Alemania;Armas y lanzadores;Francia;;
@@ -1624,7 +1624,7 @@ MG-1M · Tapa del cajón PKM;missing;Por confirmar;Armas y lanzadores;Por asigna
 MG-1M · Tapa del cajón PK;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MG-1M; Barrel: Cañón MG-1M; Stock: Culata MG-1M; DustCover: Tapa del cajón PK; Bolt: Cerrojo PK; Bipod: Bípode PK"
 MG3 · Culata MG3 negra;missing;Alemania;Armas y lanzadores;Francia;;Stock: Culata MG3 negra
 MG3 · Culata MG42;complete;Alemania;Armas y lanzadores;Francia;EE-150;
-MG3 · Culata MG42 de madera;incomplete;Alemania;Armas y lanzadores;Francia;;Revisión de montaje: Hay un requisito adicional sin confirmar
+MG3 · Culata MG42 de madera;buildable;Alemania;Armas y lanzadores;Francia;;
 MG34 · Culata MG34 de baquelita;missing;Alemania;Armas y lanzadores;Francia;;"Base: MG34; Bipod: Bípode MG34; Grip: Empuñadura MG34; Stock: Culata MG34 de baquelita"
 MG34 · Culata MG34 de madera;missing;Alemania;Armas y lanzadores;Francia;;"Base: MG34; Bipod: Bípode MG34; Grip: Empuñadura MG34; Stock: Culata MG34 de madera"
 MG34/41 · Culata MG34 de baquelita;missing;Alemania;Armas y lanzadores;Francia;;"Base: MG34/41; Bipod: Bípode MG34; Grip: Empuñadura MG34; Stock: Culata MG34 de baquelita"
@@ -1632,7 +1632,7 @@ MG34/41 · Culata MG34 de madera;missing;Alemania;Armas y lanzadores;Francia;;"B
 MG34 Panzerlauf · Culata MG34 de baquelita;missing;Alemania;Armas y lanzadores;Francia;;"Base: MG34 Panzerlauf; Grip: Empuñadura MG34; Stock: Culata MG34 de baquelita"
 MG34 Panzerlauf · Culata MG34 de madera;missing;Alemania;Armas y lanzadores;Francia;;"Base: MG34 Panzerlauf; Grip: Empuñadura MG34; Stock: Culata MG34 de madera"
 MG42 · Culata MG42 de madera;complete;Alemania;Armas y lanzadores;Estonia;EE-909, EE-910;
-MG42 · Culata MG42;incomplete;Alemania;Armas y lanzadores;Estonia;;Revisión de montaje: Hay un requisito adicional sin confirmar
+MG42 · Culata MG42;buildable;Alemania;Armas y lanzadores;Estonia;;
 MG-M1 · Culata MG-M1;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MG-M1; Barrel: Cañón MG-M1; Stock: Culata MG-M1; Bolt: Cerrojo PK; Bipod: Bípode PK"
 MG-M1 · Tapa del cajón PK;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MG-M1; Barrel: Cañón MG-M1; Stock: Culata MG-M1; DustCover: Tapa del cajón PK; Bolt: Cerrojo PK; Bipod: Bípode PK"
 MG-M1 · Tapa del cajón PKM;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MG-M1; Barrel: Cañón MG-M1; Stock: Culata MG-M1; Bolt: Cerrojo PK; Bipod: Bípode PK"
@@ -1647,7 +1647,7 @@ MP-153 · Guardamanos MP-153 de polímero;complete;URSS / Rusia;Armas y lanzador
 MP-153 · Culata MP-133/153 de madera;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Stock: Culata MP-133/153 de madera
 MP-153 · Culata MP-133/153 de polímero;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-992;
 MP-153 · Empuñadura MP-133/153 de madera;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Stock: Empuñadura MP-133/153 de madera
-MP-153 · Empuñadura MP-133/153 de polímero;incomplete;URSS / Rusia;Armas y lanzadores;Estonia;;Revisión de montaje: Hay un requisito adicional sin confirmar
+MP-153 · Empuñadura MP-133/153 de polímero;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
 MP-3008 · Cargador MP40;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MP-3008; Muzzle: Cañón Sten; Bolt: Cerrojo Sten; Magazine: Cargador MP40; Stock: Culata MP-3008"
 MP-3008 · Cargador Sten;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MP-3008; Muzzle: Cañón Sten; Bolt: Cerrojo Sten; Stock: Culata MP-3008"
 MP-3008 · Culata MP-3008;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MP-3008; Muzzle: Cañón Sten; Bolt: Cerrojo Sten; Stock: Culata MP-3008"
@@ -1673,10 +1673,10 @@ Mauser Standardmodell · Culata Mauser Standardmodell;missing;Alemania;Armas y l
 Mauser Standardmodell · Culata Karabiner 98 Kurz;missing;Alemania;Armas y lanzadores;Estonia;;Stock: Culata Karabiner 98 Kurz
 Mauser Standardmodell · Bayoneta Kar98K;missing;Alemania;Armas y lanzadores;Estonia;;Stock: Culata Mauser Standardmodell / Culata Karabiner 98 Kurz
 Mauser Standardmodell · Bayoneta G98;missing;Alemania;Armas y lanzadores;Estonia;;"Bayonet: Bayoneta G98; Stock: Culata Mauser Standardmodell / Culata Karabiner 98 Kurz"
-Type-56 fresado · Guardamanos AK;incomplete;China;Armas y lanzadores;Afganistán;;Revisión de montaje: Hay un requisito adicional sin confirmar
-Type-56 fresado · Culata Type-56 fresada;incomplete;China;Armas y lanzadores;Afganistán;;Revisión de montaje: Hay un requisito adicional sin confirmar
-Type-56 fresado · Tapa del cajón AK temprana;incomplete;China;Armas y lanzadores;Afganistán;;Revisión de montaje: Hay un requisito adicional sin confirmar
-Type-56 fresado · Tapa del cajón AK lisa;incomplete;China;Armas y lanzadores;Afganistán;;Revisión de montaje: Hay un requisito adicional sin confirmar
+Type-56 fresado · Guardamanos AK;buildable;China;Armas y lanzadores;Afganistán;;
+Type-56 fresado · Culata Type-56 fresada;buildable;China;Armas y lanzadores;Afganistán;;
+Type-56 fresado · Tapa del cajón AK temprana;buildable;China;Armas y lanzadores;Afganistán;;
+Type-56 fresado · Tapa del cajón AK lisa;buildable;China;Armas y lanzadores;Afganistán;;
 Type-56-1 fresado · Guardamanos AK;missing;China;Armas y lanzadores;Afganistán;;Base: Type-56-1 fresado
 Type-56-1 fresado · Culata AKS temprana;missing;China;Armas y lanzadores;Afganistán;;Base: Type-56-1 fresado
 Type-56-1 fresado · Tapa del cajón AK temprana;missing;China;Armas y lanzadores;Afganistán;;Base: Type-56-1 fresado
@@ -1745,7 +1745,7 @@ PEM de francotirador · Bayoneta M91/30;complete;URSS / Rusia;Armas y lanzadores
 PEM de francotirador · Bayoneta Blokadnik;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
 PEM de francotirador · Silenciador Bramit Mosin;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Muzzle: Silenciador Bramit Mosin
 PE de francotirador · Culata M91/30;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-922;
-PE de francotirador · Bayoneta M91/30;incomplete;URSS / Rusia;Armas y lanzadores;Estonia;;Revisión de montaje: Hay un requisito adicional sin confirmar
+PE de francotirador · Bayoneta M91/30;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
 PE de francotirador · Bayoneta Blokadnik;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
 PE de francotirador · Silenciador Bramit Mosin;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Muzzle: Silenciador Bramit Mosin
 PU43 de francotirador · Culata PU-43 de francotirador;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: PU43 de francotirador; Magazine: Cargador Mosin"
@@ -1756,7 +1756,7 @@ RMN-50 · Cerrojo M91/30;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base:
 RMN-50 · Cerrojo M1891;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RMN-50; Magazine: Cargador Mosin; Bolt: Cerrojo M1891"
 Mosin Sako de caza · Cerrojo Mosin a medida;missing;Finlandia;Armas y lanzadores;Estonia;;Bolt: Cerrojo Mosin a medida
 Mosin Sako de caza · Cerrojo Mosin con pomo de plástico;complete;Finlandia;Armas y lanzadores;Estonia;EE-1;
-Mosin Sako de caza · Cerrojo Frolovka;incomplete;Finlandia;Armas y lanzadores;Estonia;;Revisión de montaje: Hay un requisito adicional sin confirmar
+Mosin Sako de caza · Cerrojo Frolovka;buildable;Finlandia;Armas y lanzadores;Estonia;;
 Mosin Sako de caza · Culata Sako Mosin de caza;complete;Finlandia;Armas y lanzadores;Estonia;EE-1;
 Fusil Nock;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: Fusil Nock
 P08;complete;Alemania;Armas y lanzadores;Francia;EE-211;
@@ -1820,8 +1820,8 @@ PTRS-41 · Culata PTRS-41;missing;Por confirmar;Armas y lanzadores;Por asignar;;
 Panzerfaust 30;complete;Alemania;Armas y lanzadores;Francia;EE-172;
 Panzerfaust 30 Klein;complete;Alemania;Armas y lanzadores;Francia;EE-170;
 P53 Enfield;complete;Reino Unido / Commonwealth;Armas y lanzadores;Francia;EE-177;
-PM md. 63 · Guardamanos Dong AK rumano;incomplete;Por confirmar;Armas y lanzadores;Estonia;;Revisión de montaje: Hay un requisito adicional sin confirmar
-PM md. 63 · Culata AKM;incomplete;Por confirmar;Armas y lanzadores;Estonia;;Revisión de montaje: Hay un requisito adicional sin confirmar
+PM md. 63 · Guardamanos Dong AK rumano;buildable;Por confirmar;Armas y lanzadores;Estonia;;
+PM md. 63 · Culata AKM;buildable;Por confirmar;Armas y lanzadores;Estonia;;
 PM md. 63 · Culata AK rumana de alambre;missing;Por confirmar;Armas y lanzadores;Estonia;;Stock: Culata AK rumana de alambre
 PM md. 90 · Guardamanos Dong AK rumano;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PM md. 90; Stock: Culata AK rumana de alambre; PistolGrip: Empuñadura AK"
 PM md. 90 · Culata AK rumana de alambre;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PM md. 90; Stock: Culata AK rumana de alambre; PistolGrip: Empuñadura AK"
@@ -1859,7 +1859,7 @@ RPK-74 · Tapa del cajón AK lisa;complete;URSS / Rusia;Armas y lanzadores;Afgan
 RPK-74 · Tapa del cajón AK temprana;buildable;URSS / Rusia;Armas y lanzadores;Afganistán;;
 RPK-74 · Empuñadura AK;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-5;
 RPK-74 · Empuñadura AK negra;buildable;URSS / Rusia;Armas y lanzadores;Afganistán;;
-RPK-74 · Empuñadura AK de madera;incomplete;URSS / Rusia;Armas y lanzadores;Afganistán;;Revisión de montaje: Hay un requisito adicional sin confirmar
+RPK-74 · Empuñadura AK de madera;buildable;URSS / Rusia;Armas y lanzadores;Afganistán;;
 RPK-74 · Cargador Molot RPK-74;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-5;
 RPK-74 · Cargador Izhmash RPK-74;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Magazine: Cargador Izhmash RPK-74
 RPK-74 · Cargador Izhmash AK-74 de baquelita;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Magazine: Cargador Izhmash AK-74 de baquelita
@@ -1964,7 +1964,7 @@ SVDS · Cargador SVD;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: SVD
 SVDS · Cargador SVD de baquelita;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: SVDS; Magazine: Cargador SVD de baquelita; Stock: Culata SVDS"
 SVDS · Guardamanos SVD de polímero;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: SVDS; Stock: Culata SVDS"
 SVT-38 · Culata SVT-38;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-813;
-SVT-40 · Culata SVT-40;incomplete;URSS / Rusia;Armas y lanzadores;Estonia;;Revisión de montaje: Hay un requisito adicional sin confirmar
+SVT-40 · Culata SVT-40;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
 SVT-40 de francotirador · Culata SVT-40;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: SVT-40 de francotirador; Magazine: Cargador SVT-40"
 Saiga-9 · Culata AKS-74U;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Saiga-9; Bolt: Cerrojo PP-19-01; Magazine: Cargador PP-19-01; Handguard: Guardamanos AK de polímero; PistolGrip: Empuñadura PP-19-01"
 Saiga-9 · Culata AKS-74;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Saiga-9; Bolt: Cerrojo PP-19-01; Magazine: Cargador PP-19-01; Handguard: Guardamanos AK de polímero; PistolGrip: Empuñadura PP-19-01"
@@ -2062,9 +2062,9 @@ VPO-101 · 1P29;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Scope: 1P29; D
 VPO-101 · 1P63;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Scope: 1P63; DustCover: Tapa del cajón VPO-101"
 VPO-101M · Culata VPO-101;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-94;
 VPO-101M · Cargador Molot .308 de 10 cartuchos;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-94;
-VPO-101M · Cargador Molot .308 de 5 cartuchos;incomplete;URSS / Rusia;Armas y lanzadores;Estonia;;Revisión de montaje: Hay un requisito adicional sin confirmar
+VPO-101M · Cargador Molot .308 de 5 cartuchos;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
 VPO-101M · Cargador AK-308;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Magazine: Cargador AK-308
-VPO-101M · Visor PSO-1;incomplete;URSS / Rusia;Armas y lanzadores;Estonia;;Revisión de montaje: Hay un requisito adicional sin confirmar
+VPO-101M · Visor PSO-1;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
 VPO-101M · PSO-1 de Alemania Oriental;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Scope: PSO-1 de Alemania Oriental
 VPO-101M · OKP-7;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Scope: OKP-7
 VPO-101M · 1P29;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Scope: 1P29
@@ -2110,11 +2110,11 @@ Zastava M84 · Tapa del cajón PK;complete;Yugoslavia / Serbia;Armas y lanzadore
 M92 · Guardamanos Zastava M92;complete;Yugoslavia / Serbia;Armas y lanzadores;Estonia;EE-222;
 M92 · Culata Zastava plegable por debajo;complete;Yugoslavia / Serbia;Armas y lanzadores;Estonia;EE-222;
 M92 · Empuñadura Zastava M92;complete;Yugoslavia / Serbia;Armas y lanzadores;Estonia;EE-222;
-M92 · Empuñadura Zastava M70;incomplete;Yugoslavia / Serbia;Armas y lanzadores;Estonia;;Revisión de montaje: Hay un requisito adicional sin confirmar
+M92 · Empuñadura Zastava M70;buildable;Yugoslavia / Serbia;Armas y lanzadores;Estonia;;
 M92 · Cargador Zastava AK;complete;Yugoslavia / Serbia;Armas y lanzadores;Estonia;EE-222;
 M92 · Cargador AK bosnio de un nervio;missing;Yugoslavia / Serbia;Armas y lanzadores;Estonia;;Magazine: Cargador AK bosnio de un nervio
-M92 · Cargador AK bosnio de dos nervios;incomplete;Yugoslavia / Serbia;Armas y lanzadores;Estonia;;Revisión de montaje: Hay un requisito adicional sin confirmar
-M92 · Cargador AK bosnio con lirio;incomplete;Yugoslavia / Serbia;Armas y lanzadores;Estonia;;Revisión de montaje: Hay un requisito adicional sin confirmar
+M92 · Cargador AK bosnio de dos nervios;buildable;Yugoslavia / Serbia;Armas y lanzadores;Estonia;;
+M92 · Cargador AK bosnio con lirio;buildable;Yugoslavia / Serbia;Armas y lanzadores;Estonia;;
 wz. 88 Tantal · Empuñadura AK;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: wz. 88 Tantal; Stock: Culata AK plegable de alambre; PistolGrip: Empuñadura AK"
 wz. 88 Tantal · Empuñadura AK ciruela;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: wz. 88 Tantal; Stock: Culata AK plegable de alambre; PistolGrip: Empuñadura AK ciruela"
 wz. 88 Tantal · Empuñadura AK de madera;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: wz. 88 Tantal; Stock: Culata AK plegable de alambre"
