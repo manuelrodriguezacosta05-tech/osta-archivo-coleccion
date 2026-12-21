@@ -48,14 +48,16 @@ local steps={
  [34]=function() try('confirmar que duermes',function() FindFirstOf('ConfirmSleep_C')['BndEvt__ConfirmQuitToMenu_YesButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature'](FindFirstOf('ConfirmSleep_C')) end) end,
  [45]=function()
     try('resumen del día al dormir',function() assert(require('dia').noches==1,'no se entera de que has dormido');assert(require('visitas').spec,'sin libro de visitas') end)
+    local ok,L=pcall(require,'lamparas');if ok and map()=='Home' then try('lámparas de casa',function() assert(L.n()>0,'no salen') end) end
     dig=(Datos.get() and Datos.get().mapas or {'Birch'})[1];go(dig) end,
  [58]=function()
     try('entrar en '..dig,function() assert(map()==dig,map()) end)
     try('contador del mapa',function() local c=Maps.state();assert(Maps.hud_spec() and c and c.items and #c.items>20,'no cuenta lo enterrado') end)
     try('objetos enterrados',function() assert(#(FindAllOf('BuriedItemSpawner_C') or {})>0,'no encuentro el generador') end)
-    try('panel en el mapa',panels);require('tiempo').forzar='niebla'
+    try('panel en el mapa',panels);require('tiempo').forzar='amanecer'
  end,
- [60]=function() try('tiempo del mapa',function() assert(require('tiempo').ahora=='niebla','no cambia') end);w('FIN') end,
+ [60]=function() try('tiempo del mapa',function() assert(require('tiempo').ahora=='amanecer','no cambia') end)
+    local ok,J=pcall(require,'hojas');if ok then try('hojas en el aire',function() assert(J.n()>0,'no salen') end) end;w('FIN') end,
 }
 local n=0
 OstaSalud=function() n=n+1;if steps[n] then local ok,e=pcall(steps[n]);if not ok then w('FALLO paso '..n..': '..tostring(e)) end end end -- global: que Lua no la recoja
