@@ -1,20 +1,207 @@
 [
   {
-    "id": 1797864211,
+    "id": 1797865966,
     "map": "Birch",
-    "total": 218,
-    "end": 1797864283,
+    "total": 192,
+    "end": 1797866263,
     "items": [
       [
-        "/Game/Items/UXO/77mmShrapnel.77mmShrapnel_C",
-        2700,
+        "/Game/Items/Receivers/Kar98A.Kar98A_C",
+        9000,
+        1,
+        0
+      ],
+      [
+        "/Game/Items/Parts/M91StockWithoutUpper.M91StockWithoutUpper_C",
+        11340,
+        1,
+        0
+      ],
+      [
+        "/Game/Items/UXO/88mm.88mm_C",
+        2250,
         0,
         0
       ]
     ],
     "retos": [],
     "letter": null,
-    "exp": null
+    "exp": [
+      "violonchelo",
+      3,
+      "Karabiner 98A"
+    ],
+    "gift": null
+  },
+  {
+    "id": 1797864211,
+    "map": "Birch",
+    "total": 218,
+    "end": 1797865917,
+    "items": [
+      [
+        "/Game/Items/UXO/77mmShrapnel.77mmShrapnel_C",
+        2700,
+        0,
+        0
+      ],
+      [
+        "/Game/Items/Parts/M1895Grips.M1895Grips_C",
+        1215,
+        0,
+        0
+      ],
+      [
+        "/Game/Items/Junk/Horseshoe.Horseshoe_C",
+        400,
+        0,
+        1
+      ],
+      [
+        "/Game/Items/UXO/MosinClip.MosinClip_C",
+        450,
+        0,
+        0
+      ],
+      [
+        "/Game/Items/Parts/Berdan2Bolt.Berdan2Bolt_C",
+        3600,
+        0,
+        0
+      ],
+      [
+        "/Game/Items/Parts/M1895Drum.M1895Drum_C",
+        1800,
+        0,
+        0
+      ],
+      [
+        "/Game/Items/Junk/TinCanSmall.TinCanSmall_C",
+        18,
+        0,
+        0
+      ],
+      [
+        "/Game/Items/Misc/NahkampfmesserKnife.NahkampfmesserKnife_C",
+        6250,
+        0,
+        1
+      ],
+      [
+        "/Game/Items/Helmets/M18Earcut.M18Earcut_C",
+        11250,
+        0,
+        0
+      ],
+      [
+        "/Game/Items/Parts/Berdan2Stock.Berdan2Stock_C",
+        16200,
+        0,
+        0
+      ],
+      [
+        "/Game/Items/UXO/Kugelhandgranate.Kugelhandgranate_C",
+        1800,
+        0,
+        0
+      ],
+      [
+        "/Game/Items/Parts/M91Bayonet.M91Bayonet_C",
+        2700,
+        0,
+        0
+      ],
+      [
+        "/Game/Items/Parts/Kar98AStock.Kar98AStock_C",
+        12960,
+        0,
+        0
+      ],
+      [
+        "/Game/Items/Parts/SMLEBolt.SMLEBolt_C",
+        2700,
+        0,
+        0
+      ],
+      [
+        "/Game/Items/UXO/76mm.76mm_C",
+        1800,
+        0,
+        0
+      ],
+      [
+        "/Game/Items/Parts/M1895Grips.M1895Grips_C",
+        1215,
+        0,
+        0
+      ],
+      [
+        "/Game/Items/Parts/M91Bayonet.M91Bayonet_C",
+        2700,
+        0,
+        0
+      ],
+      [
+        "/Game/Items/UXO/125PUW.125PUW_C",
+        4950,
+        0,
+        0
+      ],
+      [
+        "/Game/Items/Parts/M1895Grips.M1895Grips_C",
+        1215,
+        0,
+        0
+      ],
+      [
+        "/Game/Items/Junk/TinCanOpened.TinCanOpened_C",
+        18,
+        0,
+        0
+      ],
+      [
+        "/Game/Items/Parts/MosinMagazine.MosinMagazine_C",
+        1350,
+        0,
+        0
+      ],
+      [
+        "/Game/Items/Receivers/SMLE.SMLE_C",
+        6250,
+        0,
+        1
+      ],
+      [
+        "/Game/Items/Parts/M1910Magazine.M1910Magazine_C",
+        450,
+        0,
+        0
+      ],
+      [
+        "/Game/Items/UXO/Casings/German88mmCasing.German88mmCasing_C",
+        1800,
+        0,
+        0
+      ],
+      [
+        "/Game/Items/UXO/Casings/Russian76mmCasing.Russian76mmCasing_C",
+        1350,
+        0,
+        0
+      ],
+      [
+        "/Game/Items/UXO/Casings/German88mmCasing.German88mmCasing_C",
+        1800,
+        0,
+        0
+      ]
+    ],
+    "retos": [
+      "Encuentra una pieza que te falte"
+    ],
+    "letter": null,
+    "exp": null,
+    "gift": null
   },
   {
     "id": 1797797948,
@@ -205,7 +392,8 @@
     ],
     "retos": [],
     "letter": null,
-    "exp": null
+    "exp": null,
+    "gift": null
   },
   {
     "id": 1797795146,
@@ -453,6 +641,7 @@
       "Encuentra 5 proyectiles o restos"
     ],
     "letter": null,
-    "exp": null
+    "exp": null,
+    "gift": null
   }
 ]
