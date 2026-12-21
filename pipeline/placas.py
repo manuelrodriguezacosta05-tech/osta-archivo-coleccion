@@ -41,7 +41,7 @@ EXACT = {'M1 Carbine Stock': 'Culata fija', 'M1A1 Carbine Stock': 'Culata plegab
          '30rnd Pmag': 'Cargador PMAG de 30 cartuchos', 'M4 Plum RIS Handguard': 'Guardamanos RIS ciruela', 'M4 RIS Handguard': 'Guardamanos RIS',
          '7.62 AK PMAG': 'Cargador PMAG', 'Steel 5.45 AK Magazine': 'Cargador de acero', 'Romanian 40rnd 5.45 AK Magazine': 'Cargador rumano de 40 cartuchos', '10rnd 7.62 AK Magazine': 'Cargador de 10 cartuchos',
          'Belgian Nagant Grips': 'Cachas belgas', 'G36 Red Dot': 'Visor de punto rojo', 'BAR Carryhandle': 'Asa de transporte', 'BAR Stock': 'Culata de plástico', 'PG-2 Grenade': 'Granada PG-2',
-         'Stirnpanzer': 'Placa frontal (Stirnpanzer)', 'M16 Liner': 'Interior M16', 'M17 Liner': 'Interior M17', 'SSh-39 Type 1 Liner': 'Interior del primer tipo', 'SSh-39 Type 2 Liner': 'Interior del segundo tipo',
+         'Stirnpanzer': 'Placa frontal (Stirnpanzer)', 'M16 Liner': 'Interior M16', 'M17 Liner': 'Interior M17', 'SSh-39 Type 1 Liner': 'Interior de lengüetas (1.er tipo)', 'SSh-39 Type 2 Liner': 'Interior de tela (2.º tipo)',
          'SSh-60/68 Liner': 'Interior de SSh-60/68', 'SSh-60 White Liner': 'Interior blanco', 'SSh-68 Liner': 'Interior de SSh-68', 'SSh-40 Liner': '', 'Early SSh-40 Liner': 'Interior temprano', 'Leather SSh-40 Liner': 'Interior de cuero',
          'MP40 Lower Receiver': 'Armazón de MP40', 'Brodie MK I Liner': 'Interior Mk I', 'Brodie MK II Liner': 'Interior Mk II', 'EO-16 Filter': 'Filtro EO-16', 'GP-5 Filter': 'Filtro GP-5',
          'Maska-1Sch one-piece visor': 'Visera Maska-1Sch de una pieza', 'Maska-1Sch two-piece visor': 'Visera Maska-1Sch de dos piezas', 'Maska-1Sch White Two-Piece Visor': 'Visera blanca Maska-1Sch de dos piezas'}
@@ -49,13 +49,14 @@ EXACT = {'M1 Carbine Stock': 'Culata fija', 'M1A1 Carbine Stock': 'Culata plegab
 YEARS = [(r'M9130(Bolt|Stock|Bayonet)', 1930), (r'M38Stock', 1938), (r'M44(Stock|Bayonet)', 1944), (r'BlokadnikK98Bayonet', 1941),
          (r'S9805Bayonet', 1905), (r'ErsatzBayonet', 1914), (r'Kar98K(Bolt|Stock|Magazine|Bayonet|ParadeBayonet)', 1935), (r'M48MauserBolt', 1948), (r'ZF39Scope', 1939), (r'ZF41Scope', 1941),
          (r'P1907\w*SMLEBayonet', 1907), (r'M1905E1\w+|M1(Wood|Plastic)GripsBayonet', 1943), (r'M1DFlashHider', 1944), (r'M1CarbineParatrooperStock', 1942), (r'M1A1Thompson30RoundMagazine', 1942),
-         (r'BARStock', 1942), (r'BARCarryhandle', 'ca. 1944'), (r'MP40Lower', 1940), (r'(Bakelite)?MG42Stock', 1942), (r'BlackMG3Stock', 1968), (r'SVT40(Bayonet|Magazine)', 1940),
-         (r'\w*PPSh41StickMagazine', 'ca. 1942'), (r'NVA6h4Bayonet|6h4\w*Bayonet', 1965), (r'GP25', 1978), (r'PSO1', 1963), (r'AK74Stock|AKS74Stock|(Izhmash|Tula)\w*AK74Magazine', 1974), (r'AKS74UStock', 1979),
+         (r'BARStock', 1942), (r'BARCarryhandle', 1944), (r'MP40Lower', 1940), (r'(Bakelite)?MG42Stock', 1942), (r'BlackMG3Stock', 1968), (r'SVT40(Bayonet|Magazine)', 1940),
+         (r'\w*PPSh41StickMagazine', 1942), (r'NVA6h4Bayonet|6h4\w*Bayonet', 1965), (r'6h5\w*Bayonet', 1989), (r'GP25', 1978), (r'PSO1', 1963), (r'AK74Stock|AKS74Stock|(Izhmash|Tula)\w*AK74Magazine', 1974), (r'AKS74UStock', 1979),
          (r'PG7VLRocket', 'ca. 1977'), (r'(PG7R|TBG7)Rocket', 'ca. 1988'), (r'PKM(Barrel|DustCover)', 1969), (r'(?!M4)\w*Plum\w*(Stock|Handguard|PistolGrip)|\w*PlumAK74Magazine', 'ca. 1986'),
          (r'(AK74|AK|RPK)Polymer(Stock|Handguard)|AKBlackPistolGrip|IzhmashPolymerAK74Magazine', 1991), (r'M4M203Handguard|M4QuadRailHandguard|M4PolymerHandguard|ARDetachableCarryhandle', 1994),
-         (r'M9Bayonet(Green)?', 1984), (r'M7Bayonet', 1964), (r'30RoundPMAG', 2007), (r'ZastavaM92PistolGrip', 1992),
-         (r'M16Liner', 1916), (r'M17Liner', 1917), (r'BrodieWW2Liner', 1938), (r'SSh68Liner', 1968)]
+         (r'M9Bayonet(Green)?', 1984), (r'M7Bayonet', 1964), (r'30RoundPMAG', 2007),
+         (r'SSh39Liner', 'ca. 1941'), (r'M16Liner', 1916), (r'M17Liner', 1917), (r'BrodieWW2Liner', 1938), (r'SSh68Liner', 1968)]
 NATIONS = [(r'(TIG|Norwegian|Swedish|Yugoslav) PSH-77', 'Suiza'), (r'Afghan M16/M17', 'Alemania')]  # fabricante; el catálogo dice quién lo usó o no lo sabe
+SAME = {('SSh-39 Obr.38', 'SSh39Liner')}  # esa pieza es la suya de origen: aquí no cambia el año
 BASE = {'M16/M17': '1916'}  # el casco es el mismo: que sea M16 o M17 lo dice el interior
 # Otros nombres con que el juego llama a la misma arma en sus piezas.
 ALIAS = {'Karabiner 98 kurz': ['Karabiner 98'], 'Leningrad PPD40': ['PPD-40'], 'Vladivostok PPD40': ['PPD-40'], 'Gewehr 98M': ['Gewehr 98'], 'SMLE Mk III': ['SMLE'], 'Berdan No.2': ['Berdan']}
@@ -66,7 +67,7 @@ PLAIN = {'Cargador', 'Cerrojo', 'Tapa', 'Empuñadura', 'Corredera', 'Cajón', 'C
 TYPES = [(r'/Helmets/|/Misc/(?!.*DeathCap).*(?:Cap(?:Obr|Butan|Berezka|VSR|_C)|Hat_C|Pilotka|Panamka)', 'casco'), (r'/Misc/.*(?:Cross|Medal)', 'medalla'), (r'/Armor/', 'chaleco')]
 # País y año de creación de condecoraciones y chalecos conocidos: el catálogo los tiene sin contrastar.
 USSR, DE, US = 'URSS / Rusia', 'Alemania', 'Estados Unidos'
-FACTS = {'WW1IronCross': (DE, 1914), 'WW1IronCrossRibboned': (DE, 1914), 'WW1IronCrossRibbonedNonCombat': (DE, 1914), 'GrandCrossIronCross': (DE, 1914),
+FACTS = {'M35SS': (DE, '1935 (modelo)'), 'WW1IronCross': (DE, 1914), 'WW1IronCrossRibboned': (DE, 1914), 'WW1IronCrossRibbonedNonCombat': (DE, 1914), 'GrandCrossIronCross': (DE, 1914),
          'WW2IronCross': (DE, 1939), 'WW2IronCrossRibboned': (DE, 1939), 'IronCrossKnightsCross': (DE, 1939), 'WarMeritMedal': (DE, 1940),
          **{f'{d}YearFaithfulServiceCross': (DE, 1938) for d in (25, 40, 50)}, **{f'WarMerit{x}': (DE, 1939) for x in ('Cross', 'CrossRibboned', 'CrossSwordless', 'CrossSwordlessRibboned')},
          'SovietCourageMedal': (USSR, 1938), 'LeningradMedal': (USSR, 1942), 'MoscowMedal': (USSR, 1944), 'PartisanMedal1st': (USSR, 1943), 'PartisanMedal2nd': (USSR, 1943),
@@ -166,7 +167,7 @@ def build(catalogue, universe, names={}):
                 if len(options) > 1 or slot not in must or late:
                     x = label(name, i['name'], slot not in must, not late and 0 < weight.get(path, 0) == max(weight.get(o, 0) for o in options))
                     if x:
-                        marks[path] = [int(x[0] * 10), x[1]]
+                        marks[path] = [int(x[0] * 10), x[1]] + [0] * ((i['name'], path.split('.')[-1][:-2]) in SAME)
         out[c['id']] = [names.get(c['id'], c['name']), ' · '.join(facts), marks] + [kind] * bool(kind)
     return out
 
@@ -186,10 +187,11 @@ if __name__ == '__main__':
     assert next(v for k, v in y.items() if k.endswith('.TulaPlumAK74Magazine_C')) == ['ca. 1986', 'Cargador Tula AK-74 ciruela']
     assert last_year('Alemania · década de 1930') == 1939 and last_year('URSS') is None
     assert g['/Game/Items/Receivers/MP38.MP38_C'][2]['/Game/Items/Parts/MP40Lower.MP40Lower_C'][1] == 'Armazón de MP40'
+    assert g['/Game/Items/Helmets/M35SS.M35SS_C'][1] == 'Alemania · 1935 (modelo)'
     assert len(g) > 150 and all(len(v[1]) < 48 for v in g.values())
     seen = collections.defaultdict(set)
     for name, _, marks, *_ in g.values():
-        for path, (_, text) in marks.items():
+        for path, (_, text, *_) in marks.items():
             seen[text].add(path.split('.')[-1][:-2])
     print(len(g), 'armas,', len(seen), 'rasgos')
     for v in g.values():
