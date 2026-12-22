@@ -402,6 +402,12 @@ function trade(o) {
     '<ol class="ladder">' + o.titulos.map(t => '<li class="' + (t.nombre === o.titulo ? 'now' : t.nivel <= o.nivel ? 'past' : '') + '"' + (t.nombre === o.titulo ? ' aria-current="true"' : '') + '><b>' + t.nivel + '</b><span>' + E(t.nombre) + '</span><small>' + num(t.puntos) + ' puntos</small></li>').join('') + '</ol>' +
     '<p class="note">Cada objeto da entre 5 y 25 puntos según lo que valga; 20 más si no lo tenías y la mitad si sale roto. Los retos dan 15, las cartas 40, cada capítulo de una expedición 60 y cada entrega a una familia 100. Es solo por orgullo: no da ventajas en el juego.</p></section>';
 }
+function feats(l) {
+  const won = l.lista.filter(x => x.cuando).sort((a, b) => b.cuando - a.cuando), open = l.lista.filter(x => !x.cuando && !x.secreto), hidden = l.lista.length - won.length - open.length;
+  const row = x => '<li class="' + (x.cuando ? 'won' : '') + '"><b>' + E(x.nombre) + '</b><span>' + E(x.texto) + '</span><small>' + (x.cuando ? E(new Date(x.cuando * 1000).toLocaleDateString('es-ES', {day: 'numeric', month: 'long', year: 'numeric'})) + (x.secreto ? ' · era secreto' : '') : 'Por conseguir') + '</small></li>';
+  return bars('Especialidades', 'Suben con lo que desentierras de cada tipo', l.especialidades.map(s => [s.nombre, s.puntos, s.rango, s.de + ' · ' + num(s.puntos) + (s.pide ? ' de ' + num(s.pide) : '') + ' puntos'])) +
+    '<div class="section-heading"><h2>Logros</h2><span class="note">' + l.ganados + ' de ' + l.total + (hidden ? '. Hay ' + plural(hidden, 'secreto', 'secretos') + ' por descubrir' : '') + '.</span></div><ul class="feats">' + won.map(row).join('') + open.map(row).join('') + '</ul>';
+}
 function renderStats() {
   const I = D.inventory, vs = D.diario, share = n => Math.round(100 * n / I.length) + ' %', count = (list, key) => { const m = new Map(); for (const r of list) { const k = key(r); if (k != null) m.set(k, (m.get(k) || 0) + 1); } return [...m]; };
   const vague = new Set(['Por confirmar', 'Compatibilidad compartida']), known = I.filter(r => !vague.has(r.nation));
@@ -414,7 +420,7 @@ function renderStats() {
   const best = vs.flatMap(v => v.items.map(i => ({...i, map: v.map, dia: v.dia}))).sort((a, b) => b.price - a.price).slice(0, 6);
   const top = (title, rows) => '<section class="panel"><h2>' + title + '</h2><ul class="ledger">' + rows.join('') + '</ul></section>';
   $('main').innerHTML = heading('Oficio y estadísticas', 'Tu nivel de excavador, que también ves en el juego con F6, y lo que dicen los números de la colección.') + trade(D.oficio) +
-    '<div class="stats">' + bars('De qué país es', num(known.length) + ' de ' + num(I.length) + ' objetos tienen país asignado', first.map(([n, v, more]) => [n, v, num(v), more || share(v)])) +
+    (D.logros ? feats(D.logros) : '') + '<div class="section-heading"><h2>Estadísticas</h2></div><div class="stats">' + bars('De qué país es', num(known.length) + ' de ' + num(I.length) + ' objetos tienen país asignado', first.map(([n, v, more]) => [n, v, num(v), more || share(v)])) +
     bars('De qué época es', num(dated.length) + ' de ' + num(I.length) + ' objetos tienen fecha', ages.map(([n, v]) => [n, v, num(v), share(v)])) +
     (vs.length ? bars('Qué mapa te da más', 'Media de objetos por salida', maps.map(r => [r.m, r.per, r.per.toLocaleString('es-ES', {maximumFractionDigits: 1}), plural(r.out, 'salida', 'salidas') + ' · ' + euros(r.hour) + ' por hora'])) +
       bars('Tus últimas salidas', 'Objetos desenterrados, de la más antigua a la más reciente', trips.map(v => { const d = new Date(v.id * 1000); return [d.toLocaleDateString('es-ES', {day: 'numeric', month: 'short'}) + ' · ' + v.map, v.items.length, num(v.items.length), euros(v.value) + ' en ' + v.minutes + ' min']; })) : '') + '</div>' +
@@ -531,7 +537,7 @@ async function loadData(manual = false) {
     if (refs.size !== next.inventory.length || refs.has(undefined) || next.meta.inventory_count !== refs.size) throw Error('Inventario incompleto');
     translate(next); const old = D; D = next; allByModel = null; byRef = refs;
     if (!old) { const v = location.hash.slice(1); view = Object.hasOwn(VIEWS, v) ? v : 'overview'; render(); }
-    else if (old.meta.revision !== D.meta.revision || old.meta.dataset_hash !== D.meta.dataset_hash || JSON.stringify([old.oficio,old.diario,old.series,old.expediciones,old.meta.doubts,old.meta.alerts]) !== JSON.stringify([D.oficio,D.diario,D.series,D.expediciones,D.meta.doubts,D.meta.alerts])) { render(); toast('Nueva revisión cargada: ' + D.meta.revision); }
+    else if (old.meta.revision !== D.meta.revision || old.meta.dataset_hash !== D.meta.dataset_hash || JSON.stringify([old.logros,old.oficio,old.diario,old.series,old.expediciones,old.meta.doubts,old.meta.alerts]) !== JSON.stringify([D.logros,D.oficio,D.diario,D.series,D.expediciones,D.meta.doubts,D.meta.alerts])) { render(); toast('Nueva revisión cargada: ' + D.meta.revision); }
     else if (manual && !res.headers.get('x-sin-conexion')) toast('Ya tienes la última revisión publicada');
     if (res.headers.get('x-sin-conexion') && (manual || !old)) toast('Sin conexión: ves los datos de la última vez.');
   } catch (err) {

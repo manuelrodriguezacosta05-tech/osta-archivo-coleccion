@@ -110,6 +110,8 @@ local steps={
         local T=require('tiempo');T.cupula()['Sun brightness']=T.cupula()['Sun brightness'];require('aves').bandada({X=0,Y=0,Z=0});assert(require('aves').n()>=7,'no vuelan') end)
     E_=require('estacion');E_.fijo=18;require('tiempo').forzar={h=12,clima='nieve',fuerza=1,manto=1}
     try('oficio de excavador',function() local s=require('oficio').spec('x');assert(s.title:find('^Nivel %d+ · '),s.title) end)
+    try('logros y especialidades',function() local L=require('logros');local s,q=L.spec('x'),L.especialidades('x');assert(#L.lista==48 and s.title:find('^%d+ de 48$') and #s.rows==5,s.title);assert(#q.rows==6,'faltan especialidades')
+        for _,l in ipairs(L.lista) do assert(type(l[5]())=='number','no cuenta: '..l[1]) end end)
 end,
  [103]=function()
     try('nieve que cae y que cuaja',function() local c,k=require('nieve').n();assert(c>0 and k>50,'copos '..c..', placas '..k) end)
