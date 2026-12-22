@@ -149,5 +149,16 @@ local n,espera=0,0
 OstaSalud=function()
     -- los mods avanzan por fotograma y el actualizador corre con prioridad baja: se les espera, con un tope
     if n==51 and espera<60 and not (pcall(placas) and pcall(espanol)) then espera=espera+1;return end
+    -- la limpieza de memoria del motor, cada segundo y no cada minuto: lo que un mod deje sin sujetar cierra el juego aqui y no jugando
+    if n>7 then StaticFindObject('/Script/Engine.Default__KismetSystemLibrary'):CollectGarbage() end
     n=n+1;if steps[n] then local ok,e=pcall(steps[n]);if not ok then w('FALLO paso '..n..': '..tostring(e)) end end end -- global: que Lua no la recoja
 LoopInGameThreadWithDelay(1000,OstaSalud)
+-- Mirar alrededor mientras no hay pruebas en marcha: un material borrado solo cierra el juego si lo que lo lleva se ve.
+local antes,giro=nil,0
+OstaMira=function()
+    if not (n>21 and n<45 or n>107 and n<115) then if antes then H.GetPlayerController():SetControlRotation(antes);antes=nil end;return end
+    local pc=H.GetPlayerController();if not pc:IsValid() then return end
+    if not antes then local r=pc:GetControlRotation();antes={Pitch=r.Pitch,Yaw=r.Yaw,Roll=r.Roll} end
+    giro=giro+1;pc:SetControlRotation({Pitch=-25+18*math.sin(giro*.14),Yaw=giro*3.4%360,Roll=0})
+end
+LoopInGameThreadWithDelay(100,OstaMira)
