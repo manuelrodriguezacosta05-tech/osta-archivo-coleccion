@@ -90,6 +90,14 @@ local steps={
     try('buzón, cartas y periódico',function() local B,P,E=require('buzon'),require('papel'),require('expediciones');assert(#B.cosas()==1,'no está el buzón')
         for _,x in ipairs({{t='hola'},{t='carta',id='arvo1'},require('periodico').redacta(1,8,require('periodico').semana(),nil,1)}) do P.pon(B._hoja(x),'x');assert(P.viva(),'no se ve: '..x.t) end;P.quita()
         local g=E.gran_historia();if g then assert(#g.caps==10 and g.gran==true and g.caps[10][4],'la gran expedición no llega entera') end end)
+    try('decorar por Navidad',function() local N,C,O=require('navidad'),require('correo'),require('operations');local v,st=N.forzar,N.state;N.forzar={12,24};N.state={};N.tick(1)
+        local l=H.GetPlayer():K2_GetActorLocation();for i,d in ipairs(N.TIPOS) do assert(not N.pon({t=d.t,x=l.X+i*60,y=l.Y+900,z=l.Z+200,yaw=0,e=d.e and d.e[2],c=2,b=d.donde=='tendido' and {l.X+300,l.Y+900,l.Z+260} or nil}),d.t) end
+        for _,x in ipairs(N.hechos().l) do x.k=#N.zeta(x).pasos end;N.tick(1);assert(N.puesto()>=#N.TIPOS,'no se ven los adornos: '..N.puesto())
+        N.saca(N.hechos().l[1]);N.tick(1);assert(#N.hechos().l==#N.TIPOS-1,'no se quitan');local guardado=N.state;N.state={};N.load(guardado);assert(#N.hechos().l==#N.TIPOS-1,'no se guardan')
+        for _,q in pairs(C.navidad) do for _,c in ipairs(q) do if c.regalo then O.class(c.regalo) end;for _,r in ipairs(c.r or {}) do assert(C.sigue[r[2]],c[1]) end end end
+        N.forzar={7,1};N.tick(1);assert(N.puesto()==0,'no se recoge');N.forzar,N.state=v,st end)
+    try('menú radial y construcción',function() local R,K=require('radial'),require('construir');R.abre(R.raiz(),true);local w=R._w();assert(w and w.root:IsInViewport() and w.n>=5,'no se abre');for i=1,w.n do assert(w.ico[i].i:IsValid(),'falta un icono') end
+        R._apunta(1);R.tick(true,.016);assert(select(2,R._w())==1,'no elige con el ratón');R.cierra();assert(not R.abierto and not R._w(),'no se cierra');K.empieza(require('navidad').TIPOS[1]);assert(K.activo(),'no empieza a construir');K.acaba();assert(not K.activo()) end)
     try('contestar cartas',function() local B,P,C,O=require('buzon'),require('papel'),require('correo'),require('operations');local n=0
         for k,s in pairs(C.sigue) do if s.regalo then assert(O.class(s.regalo),k) end;for _,r in ipairs(s.r or {}) do n=n+1;assert(C.sigue[r[2]],k..' no lleva a ninguna carta') end end;assert(n>10,'faltan respuestas')
         local h=B._hoja({t='carta',id='arvo1'});P.pon(h,'x');P.marca(h,2,'x');assert(#h.r==3 and P.viva(),'no salen las respuestas');P.quita() end)
@@ -125,7 +133,7 @@ local steps={
         local T=require('tiempo');T.cupula()['Sun brightness']=T.cupula()['Sun brightness'];require('aves').bandada({X=0,Y=0,Z=0});assert(require('aves').n()>=7,'no vuelan') end)
     E_=require('estacion');E_.fijo=18;require('tiempo').forzar={h=12,clima='nieve',fuerza=1,manto=1}
     try('oficio de excavador',function() local s=require('oficio').spec('x');assert(s.title:find('^Nivel %d+ · '),s.title) end)
-    try('logros y especialidades',function() local L=require('logros');local s,q=L.spec('x'),L.especialidades('x');assert(#L.lista==52 and s.title:find('^%d+ de 52$') and #s.rows==5,s.title);assert(#q.rows==6,'faltan especialidades')
+    try('logros y especialidades',function() local L=require('logros');local s,q=L.spec('x'),L.especialidades('x');assert(#L.lista==53 and s.title:find('^%d+ de 53$') and #s.rows==5,s.title);assert(#q.rows==6,'faltan especialidades')
         for _,l in ipairs(L.lista) do assert(type(l[5]())=='number','no cuenta: '..l[1]) end end)
 end,
  [103]=function()

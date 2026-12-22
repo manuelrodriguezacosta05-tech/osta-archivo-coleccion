@@ -59,6 +59,7 @@ LISTA = [
     ('correo', 'Abonado a Correos', 'Lee 25 cartas o periódicos del buzón', False),
     ('pluma', 'A vuelta de correo', 'Contesta 10 cartas', False),
     ('mate', 'Su madre pregunta si da clases', 'Gana al ajedrez por correo', True),
+    ('navidad', 'Espíritu navideño', 'Decora una casa por Navidad', False),
     ('cafe', 'Ni para un café', 'Saca algo que valga menos de 20 céntimos', True),
     ('forense', 'Arqueología forense', 'Saca 5 cosas rotas seguidas', True),
     ('paseo', 'Un paseíto por el campo', 'Vuelve de excavar sin nada', True),
