@@ -50,6 +50,7 @@ local steps={
     try('dinero y necesidades',function() local g=H.GetGameInstance();assert(tonumber(g.Satiation) and tonumber(g.Hydration),'han cambiado') end)
     try('abrir F8',UI.Open)
  end,
+ [47]=function() local M=require('mascotas');MASCOTAS_=M.state;M.state={};M.pon({t='casper',x=2440,y=2660,z=180.1,yaw=170});M.pon({t='yaki',x=2385,y=2660,z=180.1,yaw=190}) end,
  [48]=function() try('coger un objeto',function() casco=H.GetWorld():SpawnActor(StaticFindObject('/Game/Items/Helmets/SSh60.SSh60_C'),{X=2500,Y=2540,Z=330},{Pitch=0,Yaw=0,Roll=0})
     H.GetPlayer():K2_SetActorLocation({X=2500,Y=2540,Z=290},false,{},true);H.GetPlayer():SetGrabbedItem(casco);assert(H.GetPlayer().ItemInHand:IsValid(),'no se puede');H.GetPlayerController():SetControlRotation({Pitch=-35,Yaw=40,Roll=0}) end) end,
  [50]=function() try('modo colocar',function() local C=require('colocar');C.tecla('R');C.tick(true);assert(C.activo() and casco.bHidden,'no empieza');C.tick(true);assert(C.estado().donde,'no encuentra dónde ponerlo');assert(C.estado().puntos>=30,'no palpa la forma del objeto')
@@ -109,6 +110,8 @@ local steps={
         local D=require('emisoras');for _,p in ipairs({'Estonia','Francia','Balcanes','Afganistan'}) do assert(D[p] and #D[p]>=5,'faltan emisoras: '..p) end;assert(R.emisoras[1].u,'no salen las del país') end)
     try('radio de los coches',function() local R,C=require('radio'),require('radiocoche');for k in ('LadaNiva LadaNivaLight LadaNivaLong LadaNivaLongBlack LadaNivaLongWhite LadaPickup LadaPickupBlack LadaPickupBlue PlayerCar PlayerCarTan UAZ469 VolgaBlue VolgaCheap GAZTruck'):gmatch('%S+') do LoadAsset('/Game/StaticInteractables/Vehicles/PlayerCars/'..k..'.'..k);assert(StaticFindObject('/Game/StaticInteractables/Vehicles/PlayerCars/'..k..'.'..k..'_C'):IsValid() and C.coches[k..'_C'],'coche sin radio: '..k) end
         local n=0;for _,x in ipairs(R._aparatos()) do if x.tipo=='coche' then n=n+1;assert(R.panel(x.a),'no sale su panel') end end;assert(n==1,'coches con radio: '..n) end)
+    try('lista del panel a mano',function() local v=Panel.view;Panel.on=true;Panel.view=2;local a=Panel.spec(Ops).status;Panel.pasa(1);local b=Panel.spec(Ops).status;Panel.pasa(-1);local c=Panel.spec(Ops).status;Panel.view=v;assert(a==nil or a~=b and a==c,tostring(a)..' '..tostring(b)..' '..tostring(c)) end)
+    try('Casper y Yaki',function() local M=require('mascotas');local n=0;for _,q in pairs(M._puesto()) do if q.listo and q.a:IsValid() and q.b:IsValid() then n=n+1 end end;M.state=MASCOTAS_ or {};assert(n==2,'en pie '..n) end)
     try('lámparas de casa',function()
         local L=require('lamparas')
         assert(map()=='Home' and L.n()==5+#(L.propias.Home or {}),'faltan lámparas de serie o propias')
