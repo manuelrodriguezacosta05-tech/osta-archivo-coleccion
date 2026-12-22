@@ -52,7 +52,7 @@ local steps={
  end,
  [48]=function() try('coger un objeto',function() casco=H.GetWorld():SpawnActor(StaticFindObject('/Game/Items/Helmets/SSh60.SSh60_C'),{X=2500,Y=2540,Z=330},{Pitch=0,Yaw=0,Roll=0})
     H.GetPlayer():K2_SetActorLocation({X=2500,Y=2540,Z=290},false,{},true);H.GetPlayer():SetGrabbedItem(casco);assert(H.GetPlayer().ItemInHand:IsValid(),'no se puede');H.GetPlayerController():SetControlRotation({Pitch=-35,Yaw=40,Roll=0}) end) end,
- [50]=function() try('modo colocar',function() local C=require('colocar');C.tecla('R');C.tick(true);assert(C.activo() and casco.bHidden,'no empieza');C.tick(true);assert(C.estado().donde,'no encuentra dónde ponerlo')
+ [50]=function() try('modo colocar',function() local C=require('colocar');C.tecla('R');C.tick(true);assert(C.activo() and casco.bHidden,'no empieza');C.tick(true);assert(C.estado().donde,'no encuentra dónde ponerlo');assert(C.estado().puntos>=30,'no palpa la forma del objeto')
         C.tecla('X');C.tick(true);assert(not C.activo() and not casco.bHidden,'no se cancela');C.tecla('R');C.tick(true);C.tick(true);C.tecla('R');C.tick(true)
         if C.puestos then assert(not casco.RootMesh:IsSimulatingPhysics(FName('None')),'no se queda quieto') else C.tecla('X');C.tick(true);H.GetPlayer():DropItemInHand() end end);if casco and casco:IsValid() then casco:K2_DestroyActor() end end,
  [52]=function() -- unos segundos despues, para que le de tiempo a colocarlas
@@ -84,6 +84,7 @@ local steps={
         for _,t in ipairs(FindAllOf('TextRenderComponent') or {}) do if t:IsValid() and t:GetFullName():find('PersistentLevel',1,true) and t.Font:IsValid() and t.Font:GetFName():ToString():find('^OstaLetra_') then n=n+1 end end;assert(n>0,'los textos siguen con la del juego')
         local f=StaticFindObject('/Game/Fonts/ZTNature-Regular_Font.ZTNature-Regular_Font').CompositeFont.DefaultTypeface.Fonts[1].Font.FontFaceAsset;assert(f:IsValid() and f:GetFName():ToString():find('^OstaCara_'),'los menús siguen con la del juego') end)
     try('estufa',function() local E=require('estufa');assert(E.sitio(),'no está');local v=E.encendida;E.usar();assert(E.encendida~=v,'no cambia');E.usar() end)
+    try('objetos fijos en casa',function() local P=require('rendimiento');assert(P.enganchado(),'no puede avisar al guardar');local a=P.cuantos();assert(a>100,'solo hay '..a..' fijos') end)
     try('buzón, cartas y periódico',function() local B,P,E=require('buzon'),require('papel'),require('expediciones');assert(#B.cosas()==1,'no está el buzón')
         for _,x in ipairs({{t='hola'},{t='carta',id='arvo1'},require('periodico').redacta(1,8,require('periodico').semana(),nil,1)}) do P.pon(B._hoja(x),'x');assert(P.viva(),'no se ve: '..x.t) end;P.quita()
         local g=E.gran_historia();if g then assert(#g.caps==10 and g.gran==true and g.caps[10][4],'la gran expedición no llega entera') end end)
