@@ -60,6 +60,7 @@ local steps={
         assert(k:IsValid(),'no encuentro el cartel');local r=k:GetCDO():Reflection()
         for _,x in ipairs({'WantedItem','RewardPrice','Completed','ItemNameText'}) do assert(r:GetProperty(x):IsValid(),'ya no tiene '..x) end
         assert(H.GetPlayer():Reflection():GetProperty('LookedAtObject'):IsValid(),'ya no se sabe qué miras') end)
+    try('menú de controles en español',function() local k=StaticFindObject('/Game/Menus/KeybindMenu/KeybindSlot.KeybindSlot_C');assert(k:IsValid(),'ya no existe');assert(k:GetCDO():Reflection():GetProperty('DisplayName'):IsValid(),'ha cambiado') end)
     try('acostarse',function() local b=FindFirstOf('Bed_C');b:Interacted(b.RootMesh) end)
  end,
  [54]=function() try('confirmar que duermes',function() FindFirstOf('ConfirmSleep_C')['BndEvt__ConfirmQuitToMenu_YesButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature'](FindFirstOf('ConfirmSleep_C')) end) end,
@@ -78,7 +79,11 @@ local steps={
  end,
  [85]=function() try('tiempo del mapa',function() assert(require('tiempo').ahora=='amanecer','no cambia: '..tostring(require('tiempo').ahora)) end)
     try('hojas en el aire',function() assert(require('hojas').n()==50,'no aparecen las 50 hojas') end);require('tiempo').forzar={h=23,clima='claro'} end,
- [90]=function() try('luciérnagas de noche',function() assert(require('luciernagas').n()>0,'no salen') end);w('FIN') end,
+ [90]=function() try('luciérnagas de noche',function() assert(require('luciernagas').n()>0,'no salen') end);go('AfghanHotel') end,
+ [104]=function()
+    try('entrar en la casa afgana',function() assert(map()=='AfghanHotel',map()) end)
+    try('luz por horas en la casa afgana',function() local L=require('lamparas');assert(require('tiempo').ahora=='noche','no cambia: '..tostring(require('tiempo').ahora));assert(L.n()==3+#(L.propias.AfghanHotel or {}),'faltan lámparas') end)
+    w('FIN') end,
 }
 local n,espera=0,0
 OstaSalud=function()
