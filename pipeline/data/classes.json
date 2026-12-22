@@ -11540,5 +11540,51 @@
     ],
     "path": "BlueprintGeneratedClass /Game/Items/Parts/M91StockWithoutUpper.M91StockWithoutUpper_C",
     "name": "M1891 Stock"
+  },
+  "1472": {
+    "types": [
+      "0"
+    ],
+    "name": "Wall Mountable Parent",
+    "path": "BlueprintGeneratedClass /Game/Items/MetalHouseShelf.MetalHouseShelf_C",
+    "is_part": false,
+    "slot": "None",
+    "natural": {},
+    "id": 1472
+  },
+  "43": {
+    "types": [
+      "0",
+      "3"
+    ],
+    "name": "Shovel",
+    "path": "BlueprintGeneratedClass /Game/Items/Tools/Shovels/RectangularHeadShovel.RectangularHeadShovel_C",
+    "is_part": false,
+    "slot": "None",
+    "natural": {},
+    "id": 43
+  },
+  "1468": {
+    "types": [
+      "0"
+    ],
+    "name": "Wall Mountable Parent",
+    "path": "BlueprintGeneratedClass /Game/Items/SmallWallShelf.SmallWallShelf_C",
+    "is_part": false,
+    "slot": "None",
+    "natural": {},
+    "id": 1468
+  },
+  "40": {
+    "types": [
+      "0",
+      "3"
+    ],
+    "name": "Shovel",
+    "path": "BlueprintGeneratedClass /Game/Items/Tools/Shovels/ShovelFlat.ShovelFlat_C",
+    "is_part": false,
+    "slot": "None",
+    "natural": {},
+    "id": 40
   }
 }

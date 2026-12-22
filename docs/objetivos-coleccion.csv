@@ -62,7 +62,7 @@ Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1109, EE-111
 Vitrina;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1088, EE-1089, FR-170;
 Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1101, EE-1100, AF-190, AF-191, FR-52, FR-53, FR-54;
 Crate Parent;complete;Por confirmar;Cajas y vitrinas;Estonia;EE-1930, EE-2059;
-Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1091, EE-1092, EE-1093, EE-1094, EE-1933, EE-2060, EE-2061, AF-188, AF-189, FR-63, FR-64, FR-65, FR-172, FR-173;
+Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1091, EE-1092, EE-1093, EE-1094, EE-1933, EE-2061, EE-2060, AF-188, AF-189, FR-63, FR-64, FR-65, FR-172, FR-173;
 Caja del PSH-77;missing;URSS / Rusia;Cajas y vitrinas;Estonia;;Base: Caja del PSH-77
 Caja de granadas RGD-2;missing;URSS / Rusia;Cajas y vitrinas;Estonia;;Base: Caja de granadas RGD-2
 Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1084, EE-1085, EE-1086, EE-1087, EE-1700, EE-1701, AF-187, FR-168;
@@ -737,7 +737,7 @@ Neumático de Volga;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: 
 Vela roja;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Vela roja
 Maceta blanca;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Maceta blanca
 Metal Detector Parent;missing;Por confirmar;Herramientas;Por asignar;;Base: Metal Detector Parent
-Wall Mountable Parent;missing;Por confirmar;Mobiliario;Por asignar;;Base: Wall Mountable Parent
+Wall Mountable Parent;complete;Por confirmar;Mobiliario;Estonia;EE-2077;
 Cuchillo de trinchera 1917;missing;Por confirmar;Equipo y objetos de colección;Por asignar;;Base: Cuchillo de trinchera 1917
 Cuchillo de trinchera 1918;missing;Por confirmar;Equipo y objetos de colección;Por asignar;;Base: Cuchillo de trinchera 1918
 Bote de máscara antigás alemana 1930;missing;Alemania;Equipo y objetos de colección;Francia;;Base: Bote de máscara antigás alemana 1930
@@ -1369,7 +1369,7 @@ Benelli M4 Entry · Comp M4;missing;Estados Unidos;Armas y lanzadores;Francia;;"
 Benelli M4 Entry · Comp M2;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Benelli M4 Entry; Handguard: Guardamanos Benelli M4; Optic: Comp M2; Stock: Culata Benelli M4 extensible"
 Benelli M4 Entry · Eotech XPS;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Benelli M4 Entry; Handguard: Guardamanos Benelli M4; Optic: Eotech XPS; Stock: Culata Benelli M4 extensible"
 Benelli M4 Entry · Guardamanos Benelli M4;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Benelli M4 Entry; Handguard: Guardamanos Benelli M4; Stock: Culata Benelli M4 extensible"
-Berdan No.2 · Culata Berdan No.2;complete;Rusia imperial;Armas y lanzadores;Estonia;EE-263, EE-268;
+Berdan No.2 · Culata Berdan No.2;complete;Rusia imperial;Armas y lanzadores;Estonia;EE-268;
 Carabina Berdan No.2 · Culata de carabina Berdan No.2;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Carabina Berdan No.2; Bolt: Cerrojo Berdan No.2"
 Berdan No.2 de caballería · Culata Berdan No.2 de caballería;complete;Rusia imperial;Armas y lanzadores;Estonia;EE-270;
 Berdan No.2 convertido en escopeta · Culata Berdan No.2 modificada;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-174;
@@ -2127,7 +2127,7 @@ Caja de envío;missing;Por confirmar;Cajas y vitrinas;Por asignar;;Base: Caja de
 Wall Mountable Parent;missing;Por confirmar;Mobiliario;Por asignar;;Base: Wall Mountable Parent
 Wall Mountable Parent;missing;Por confirmar;Mobiliario;Por asignar;;Base: Wall Mountable Parent
 Wall Mountable Parent;missing;Por confirmar;Mobiliario;Por asignar;;Base: Wall Mountable Parent
-Wall Mountable Parent;missing;Por confirmar;Mobiliario;Por asignar;;Base: Wall Mountable Parent
+Wall Mountable Parent;complete;Por confirmar;Mobiliario;Estonia;EE-2076;
 Wall Mountable Parent;missing;Por confirmar;Mobiliario;Por asignar;;Base: Wall Mountable Parent
 Beyond Repair Tool Parent;missing;Por confirmar;Herramientas;Por asignar;;Base: Beyond Repair Tool Parent
 Embalador;complete;Por confirmar;Herramientas;Por asignar;EE-381;
@@ -2135,7 +2135,7 @@ Linterna;complete;Por confirmar;Herramientas;Por asignar;EE-379;
 IMP-1;missing;Por confirmar;Herramientas;Por asignar;;Base: IMP-1
 Aceite de linaza;complete;Por confirmar;Herramientas;Por asignar;EE-1256, EE-1257, EE-1616, EE-2072, AF-257, FR-66;
 Metal Detector Parent;missing;Por confirmar;Herramientas;Por asignar;;Base: Metal Detector Parent
-Metal Restore Tool Parent;complete;Por confirmar;Herramientas;Por asignar;EE-1254, EE-2070, EE-2071;
+Metal Restore Tool Parent;complete;Por confirmar;Herramientas;Por asignar;EE-1254, EE-2071, EE-2070;
 Metal Detector Parent;missing;Por confirmar;Herramientas;Por asignar;;Base: Metal Detector Parent
 Aceite penetrante;complete;Por confirmar;Herramientas;Estonia;EE-2069, AF-253;
 Metal Restore Tool Parent;complete;Por confirmar;Herramientas;Por asignar;EE-1252, EE-1253;
@@ -2145,9 +2145,9 @@ Activador de óxido;missing;Por confirmar;Herramientas;Por asignar;;Base: Activa
 Pala;missing;Por confirmar;Herramientas;Por asignar;;Base: Pala
 MPL-50;complete;Por confirmar;Herramientas;Por asignar;EE-1245;
 Pala;missing;Por confirmar;Herramientas;Por asignar;;Base: Pala
+Pala;complete;Por confirmar;Herramientas;Estonia;EE-2074;
 Pala;missing;Por confirmar;Herramientas;Por asignar;;Base: Pala
-Pala;missing;Por confirmar;Herramientas;Por asignar;;Base: Pala
-Pala;missing;Por confirmar;Herramientas;Por asignar;;Base: Pala
+Pala;complete;Por confirmar;Herramientas;Estonia;EE-2075;
 Pala alemana de la Primera Guerra Mundial;missing;Alemania;Herramientas;Francia;;Base: Pala alemana de la Primera Guerra Mundial
 Pala alemana de la Segunda Guerra Mundial;complete;Alemania;Herramientas;Por asignar;EE-1249;
 Pala;missing;Por confirmar;Herramientas;Por asignar;;Base: Pala
@@ -2157,7 +2157,7 @@ Wood Aging Parent;complete;Por confirmar;Herramientas;Por asignar;EE-1255;
 Wall Mountable Parent;missing;Por confirmar;Mobiliario;Por asignar;;Base: Wall Mountable Parent
 Caja de munición 9x39;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Caja de munición 9x39
 Granada de mortero de 10 cm;complete;Por confirmar;Munición y accesorios;Por asignar;EE-476;
-Bomba PUW de 12,5 kg;complete;Alemania;Munición y accesorios;Estonia;EE-1970, EE-188;
+Bomba PUW de 12,5 kg;complete;Alemania;Munición y accesorios;Francia;EE-188;
 Caja soviética del calibre 12;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-1712;
 Granada de mortero de 12 cm;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-483, FR-239;
 Carga de demolición alemana de 1 kg;complete;Alemania;Munición y accesorios;Francia;EE-9;
