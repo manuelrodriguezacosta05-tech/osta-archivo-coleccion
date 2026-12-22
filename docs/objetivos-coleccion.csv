@@ -491,8 +491,8 @@ SSSh-94 negro · Funda VSR-93 para Sfera;missing;URSS / Rusia;Cascos y protecci�
 SSSh-94 negro · Funda caqui para Sfera;missing;URSS / Rusia;Cascos y protección;Estonia;;Cover: Funda caqui para Sfera
 SSSh-94 negro · Funda Berezka para Sfera;missing;URSS / Rusia;Cascos y protección;Estonia;;Cover: Funda Berezka para Sfera
 SSh-36 · Interior SSh-36;complete;URSS / Rusia;Cascos y protección;Estonia;EE-668;
-SSh-36 Obr.36 · Interior SSh-36;missing;URSS / Rusia;Cascos y protección;Estonia;;Base: SSh-36 Obr.36
-SSh-36 Obr.38 · Interior SSh-36;complete;URSS / Rusia;Cascos y protección;Estonia;EE-647;
+SSh-36 Obr.36 · Interior SSh-36;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: SSh-36 Obr.36; Liner: Interior SSh-36"
+SSh-36 Obr.38 · Interior SSh-36;complete;URSS / Rusia;Cascos y protección;Estonia;EE-647, EE-648;
 SSh-39 · Interior SSh-39 Type 2;complete;URSS / Rusia;Cascos y protección;Estonia;EE-665;
 SSh-39 · Interior SSh-39 Type 1;complete;URSS / Rusia;Cascos y protección;Estonia;EE-666;
 SSh-39 Luftschutz · Interior SSh-39 Type 2;missing;URSS / Rusia;Cascos y protección;Estonia;;Base: SSh-39 Luftschutz
@@ -928,33 +928,33 @@ AK-74M · Guardamanos AK de polímero;missing;Por confirmar;Armas y lanzadores;P
 AK-74M · 1P63;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74M; Scope: 1P63; Handguard: Guardamanos AK de polímero; Stock: Culata de la serie AK-100"
 AK-74M · 1P78;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74M; Scope: 1P78; Handguard: Guardamanos AK de polímero; Stock: Culata de la serie AK-100"
 AK-74M · 1P29;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74M; Scope: 1P29; Handguard: Guardamanos AK de polímero; Stock: Culata de la serie AK-100"
-AK-74N · Guardamanos AKM/AK74;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Handguard: Guardamanos AKM/AK74"
+AK-74N · Guardamanos AKM/AK74;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: AK-74N
 AK-74N · Guardamanos AK ciruela;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Handguard: Guardamanos AK ciruela"
 AK-74N · Guardamanos AK de polímero;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Handguard: Guardamanos AK de polímero"
 AK-74N · AK74 Border Guard Green Handguard [AKBorderGuardlHandguard];missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Handguard: Guardamanos AK74 verde de guardafronteras"
 AK-74N · AK74 Border Guard Green Handguard [EarlyBorderGuardAKHandguard];missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Handguard: Guardamanos AK74 verde de guardafronteras"
-AK-74N · Culata AK-74;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Handguard: Guardamanos AKM/AK74 / Guardamanos AK ciruela / Guardamanos AK de polímero / Guardamanos AK74 verde de guardafronteras / Guardamanos AK74 verde de guardafronteras"
-AK-74N · Culata AK-74 ciruela;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Handguard: Guardamanos AKM/AK74 / Guardamanos AK ciruela / Guardamanos AK de polímero / Guardamanos AK74 verde de guardafronteras / Guardamanos AK74 verde de guardafronteras; Stock: Culata AK-74 ciruela"
-AK-74N · Culata AK-74 verde de guardafronteras;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Handguard: Guardamanos AKM/AK74 / Guardamanos AK ciruela / Guardamanos AK de polímero / Guardamanos AK74 verde de guardafronteras / Guardamanos AK74 verde de guardafronteras; Stock: Culata AK-74 verde de guardafronteras"
-AK-74N · Culata AK temprana verde de guardafronteras;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Handguard: Guardamanos AKM/AK74 / Guardamanos AK ciruela / Guardamanos AK de polímero / Guardamanos AK74 verde de guardafronteras / Guardamanos AK74 verde de guardafronteras; Stock: Culata AK temprana verde de guardafronteras"
-AK-74N · Culata AK de polímero;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Handguard: Guardamanos AKM/AK74 / Guardamanos AK ciruela / Guardamanos AK de polímero / Guardamanos AK74 verde de guardafronteras / Guardamanos AK74 verde de guardafronteras; Stock: Culata AK de polímero"
-AK-74N · Empuñadura AK;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Handguard: Guardamanos AKM/AK74 / Guardamanos AK ciruela / Guardamanos AK de polímero / Guardamanos AK74 verde de guardafronteras / Guardamanos AK74 verde de guardafronteras; PistolGrip: Empuñadura AK"
-AK-74N · Empuñadura AK negra;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Handguard: Guardamanos AKM/AK74 / Guardamanos AK ciruela / Guardamanos AK de polímero / Guardamanos AK74 verde de guardafronteras / Guardamanos AK74 verde de guardafronteras"
-AK-74N · Empuñadura AK ciruela;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Handguard: Guardamanos AKM/AK74 / Guardamanos AK ciruela / Guardamanos AK de polímero / Guardamanos AK74 verde de guardafronteras / Guardamanos AK74 verde de guardafronteras; PistolGrip: Empuñadura AK ciruela"
-AK-74N · Empuñadura AK-74 verde de guardafronteras;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Handguard: Guardamanos AKM/AK74 / Guardamanos AK ciruela / Guardamanos AK de polímero / Guardamanos AK74 verde de guardafronteras / Guardamanos AK74 verde de guardafronteras; PistolGrip: Empuñadura AK-74 verde de guardafronteras"
-AK-74N · Empuñadura AK temprana verde de guardafronteras;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Handguard: Guardamanos AKM/AK74 / Guardamanos AK ciruela / Guardamanos AK de polímero / Guardamanos AK74 verde de guardafronteras / Guardamanos AK74 verde de guardafronteras; PistolGrip: Empuñadura AK temprana verde de guardafronteras"
-AK-74N · Cargador Izhmash AK-74 de baquelita;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Handguard: Guardamanos AKM/AK74 / Guardamanos AK ciruela / Guardamanos AK de polímero / Guardamanos AK74 verde de guardafronteras / Guardamanos AK74 verde de guardafronteras; Magazine: Cargador Izhmash AK-74 de baquelita"
-AK-74N · Cargador Tula AK-74 de baquelita;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Handguard: Guardamanos AKM/AK74 / Guardamanos AK ciruela / Guardamanos AK de polímero / Guardamanos AK74 verde de guardafronteras / Guardamanos AK74 verde de guardafronteras"
-AK-74N · Cargador Tula AK-74 ciruela;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Handguard: Guardamanos AKM/AK74 / Guardamanos AK ciruela / Guardamanos AK de polímero / Guardamanos AK74 verde de guardafronteras / Guardamanos AK74 verde de guardafronteras; Magazine: Cargador Tula AK-74 ciruela"
-AK-74N · Cargador Molot RPK-74;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Handguard: Guardamanos AKM/AK74 / Guardamanos AK ciruela / Guardamanos AK de polímero / Guardamanos AK74 verde de guardafronteras / Guardamanos AK74 verde de guardafronteras; Magazine: Cargador Molot RPK-74"
-AK-74N · Cargador AK-74 temprano verde de guardafronteras;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Handguard: Guardamanos AKM/AK74 / Guardamanos AK ciruela / Guardamanos AK de polímero / Guardamanos AK74 verde de guardafronteras / Guardamanos AK74 verde de guardafronteras; Magazine: Cargador AK-74 temprano verde de guardafronteras"
-AK-74N · Cargador AK-74 verde de guardafronteras;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Handguard: Guardamanos AKM/AK74 / Guardamanos AK ciruela / Guardamanos AK de polímero / Guardamanos AK74 verde de guardafronteras / Guardamanos AK74 verde de guardafronteras; Magazine: Cargador AK-74 verde de guardafronteras"
-AK-74N · Bayoneta 6H4;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Handguard: Guardamanos AKM/AK74 / Guardamanos AK ciruela / Guardamanos AK de polímero / Guardamanos AK74 verde de guardafronteras / Guardamanos AK74 verde de guardafronteras"
-AK-74N · Bayoneta 6H5;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Handguard: Guardamanos AKM/AK74 / Guardamanos AK ciruela / Guardamanos AK de polímero / Guardamanos AK74 verde de guardafronteras / Guardamanos AK74 verde de guardafronteras"
-AK-74N · Bayoneta 6H5 verde de guardafronteras;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Bayonet: Bayoneta 6H5 verde de guardafronteras; Handguard: Guardamanos AKM/AK74 / Guardamanos AK ciruela / Guardamanos AK de polímero / Guardamanos AK74 verde de guardafronteras / Guardamanos AK74 verde de guardafronteras"
-AK-74N · Bayoneta 6H4 verde de guardafronteras;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Bayonet: Bayoneta 6H4 verde de guardafronteras; Handguard: Guardamanos AKM/AK74 / Guardamanos AK ciruela / Guardamanos AK de polímero / Guardamanos AK74 verde de guardafronteras / Guardamanos AK74 verde de guardafronteras"
-AK-74N · Visor PGO-7;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Scope: Visor PGO-7; Handguard: Guardamanos AKM/AK74 / Guardamanos AK ciruela / Guardamanos AK de polímero / Guardamanos AK74 verde de guardafronteras / Guardamanos AK74 verde de guardafronteras"
-AK-74N · 1P29;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Scope: 1P29; Handguard: Guardamanos AKM/AK74 / Guardamanos AK ciruela / Guardamanos AK de polímero / Guardamanos AK74 verde de guardafronteras / Guardamanos AK74 verde de guardafronteras"
+AK-74N · Culata AK-74;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: AK-74N
+AK-74N · Culata AK-74 ciruela;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Stock: Culata AK-74 ciruela"
+AK-74N · Culata AK-74 verde de guardafronteras;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Stock: Culata AK-74 verde de guardafronteras"
+AK-74N · Culata AK temprana verde de guardafronteras;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Stock: Culata AK temprana verde de guardafronteras"
+AK-74N · Culata AK de polímero;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Stock: Culata AK de polímero"
+AK-74N · Empuñadura AK;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; PistolGrip: Empuñadura AK"
+AK-74N · Empuñadura AK negra;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: AK-74N
+AK-74N · Empuñadura AK ciruela;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; PistolGrip: Empuñadura AK ciruela"
+AK-74N · Empuñadura AK-74 verde de guardafronteras;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; PistolGrip: Empuñadura AK-74 verde de guardafronteras"
+AK-74N · Empuñadura AK temprana verde de guardafronteras;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; PistolGrip: Empuñadura AK temprana verde de guardafronteras"
+AK-74N · Cargador Izhmash AK-74 de baquelita;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Magazine: Cargador Izhmash AK-74 de baquelita"
+AK-74N · Cargador Tula AK-74 de baquelita;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: AK-74N
+AK-74N · Cargador Tula AK-74 ciruela;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Magazine: Cargador Tula AK-74 ciruela"
+AK-74N · Cargador Molot RPK-74;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Magazine: Cargador Molot RPK-74"
+AK-74N · Cargador AK-74 temprano verde de guardafronteras;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Magazine: Cargador AK-74 temprano verde de guardafronteras"
+AK-74N · Cargador AK-74 verde de guardafronteras;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Magazine: Cargador AK-74 verde de guardafronteras"
+AK-74N · Bayoneta 6H4;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: AK-74N
+AK-74N · Bayoneta 6H5;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: AK-74N
+AK-74N · Bayoneta 6H5 verde de guardafronteras;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Bayonet: Bayoneta 6H5 verde de guardafronteras"
+AK-74N · Bayoneta 6H4 verde de guardafronteras;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Bayonet: Bayoneta 6H4 verde de guardafronteras"
+AK-74N · Visor PGO-7;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Scope: Visor PGO-7"
+AK-74N · 1P29;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Scope: 1P29"
 AKM · Guardamanos AKM/AK74;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-16;
 AKM · Guardamanos AK74 verde de guardafronteras;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Handguard: Guardamanos AK74 verde de guardafronteras
 AKM · Culata AKM;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-16;
@@ -971,22 +971,22 @@ AKM · Cargador Izhmash AG4S AKM oscuro;missing;URSS / Rusia;Armas y lanzadores;
 AKM · Cargador Tula AG4S AKM oscuro;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Magazine: Cargador Tula AG4S AKM oscuro
 AKM · Cargador Izhmash AKM jaspeado;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Magazine: Cargador Izhmash AKM jaspeado
 AKM · Cargador AKM verde de guardafronteras;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Magazine: Cargador AKM verde de guardafronteras
-AKMN · Guardamanos AKM/AK74;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMN; Handguard: Guardamanos AKM/AK74"
+AKMN · Guardamanos AKM/AK74;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKMN
 AKMN · Guardamanos AK74 verde de guardafronteras;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMN; Handguard: Guardamanos AK74 verde de guardafronteras"
-AKMN · Culata AKM;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMN; Handguard: Guardamanos AKM/AK74 / Guardamanos AK74 verde de guardafronteras"
-AKMN · Culata AK temprana verde de guardafronteras;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMN; Handguard: Guardamanos AKM/AK74 / Guardamanos AK74 verde de guardafronteras; Stock: Culata AK temprana verde de guardafronteras"
-AKMN · Empuñadura AK de madera;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMN; Handguard: Guardamanos AKM/AK74 / Guardamanos AK74 verde de guardafronteras"
-AKMN · Empuñadura AK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMN; Handguard: Guardamanos AKM/AK74 / Guardamanos AK74 verde de guardafronteras; PistolGrip: Empuñadura AK"
-AKMN · Empuñadura AK temprana verde de guardafronteras;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMN; Handguard: Guardamanos AKM/AK74 / Guardamanos AK74 verde de guardafronteras; PistolGrip: Empuñadura AK temprana verde de guardafronteras"
-AKMN · Cargador Izhmash AKM de baquelita;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMN; Handguard: Guardamanos AKM/AK74 / Guardamanos AK74 verde de guardafronteras"
-AKMN · Cargador AK de acero;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMN; Handguard: Guardamanos AKM/AK74 / Guardamanos AK74 verde de guardafronteras"
-AKMN · Cargador AKM de aluminio;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMN; Handguard: Guardamanos AKM/AK74 / Guardamanos AK74 verde de guardafronteras"
-AKMN · Cargador RPK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMN; Handguard: Guardamanos AKM/AK74 / Guardamanos AK74 verde de guardafronteras"
-AKMN · Cargador Izhmash AG4S AKM oscuro;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMN; Handguard: Guardamanos AKM/AK74 / Guardamanos AK74 verde de guardafronteras; Magazine: Cargador Izhmash AG4S AKM oscuro"
-AKMN · Cargador AK de acero con marca lateral;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMN; Handguard: Guardamanos AKM/AK74 / Guardamanos AK74 verde de guardafronteras; Magazine: Cargador AK de acero con marca lateral"
-AKMN · Cargador Tula AG4S AKM oscuro;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMN; Handguard: Guardamanos AKM/AK74 / Guardamanos AK74 verde de guardafronteras; Magazine: Cargador Tula AG4S AKM oscuro"
-AKMN · Cargador Izhmash AKM jaspeado;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMN; Handguard: Guardamanos AKM/AK74 / Guardamanos AK74 verde de guardafronteras; Magazine: Cargador Izhmash AKM jaspeado"
-AKMN · Cargador AKM verde de guardafronteras;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMN; Handguard: Guardamanos AKM/AK74 / Guardamanos AK74 verde de guardafronteras; Magazine: Cargador AKM verde de guardafronteras"
+AKMN · Culata AKM;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKMN
+AKMN · Culata AK temprana verde de guardafronteras;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMN; Stock: Culata AK temprana verde de guardafronteras"
+AKMN · Empuñadura AK de madera;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKMN
+AKMN · Empuñadura AK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMN; PistolGrip: Empuñadura AK"
+AKMN · Empuñadura AK temprana verde de guardafronteras;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMN; PistolGrip: Empuñadura AK temprana verde de guardafronteras"
+AKMN · Cargador Izhmash AKM de baquelita;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKMN
+AKMN · Cargador AK de acero;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKMN
+AKMN · Cargador AKM de aluminio;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKMN
+AKMN · Cargador RPK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKMN
+AKMN · Cargador Izhmash AG4S AKM oscuro;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMN; Magazine: Cargador Izhmash AG4S AKM oscuro"
+AKMN · Cargador AK de acero con marca lateral;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMN; Magazine: Cargador AK de acero con marca lateral"
+AKMN · Cargador Tula AG4S AKM oscuro;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMN; Magazine: Cargador Tula AG4S AKM oscuro"
+AKMN · Cargador Izhmash AKM jaspeado;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMN; Magazine: Cargador Izhmash AKM jaspeado"
+AKMN · Cargador AKM verde de guardafronteras;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMN; Magazine: Cargador AKM verde de guardafronteras"
 AKMS · Guardamanos AKM/AK74;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-47;
 AKMS · Culata AKMS;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-47;
 AKMS · Empuñadura AK de madera;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-47;
@@ -999,27 +999,27 @@ AKMS · Cargador Tula AG4S AKM oscuro;missing;URSS / Rusia;Armas y lanzadores;Af
 AKMS · Cargador Izhmash AG4S AKM oscuro;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Magazine: Cargador Izhmash AG4S AKM oscuro
 AKMS · Cargador AK de acero con marca lateral;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Magazine: Cargador AK de acero con marca lateral
 AKMS · Cargador Izhmash AKM jaspeado;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Magazine: Cargador Izhmash AKM jaspeado
-AKMSN con PBS-1 · Guardamanos AKM/AK74;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMSN con PBS-1; Handguard: Guardamanos AKM/AK74"
-AKMSN con PBS-1 · Culata AKMS;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMSN con PBS-1; Handguard: Guardamanos AKM/AK74"
-AKMSN con PBS-1 · Empuñadura AK de madera;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMSN con PBS-1; Handguard: Guardamanos AKM/AK74"
-AKMSN con PBS-1 · Empuñadura AK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMSN con PBS-1; Handguard: Guardamanos AKM/AK74; PistolGrip: Empuñadura AK"
-AKMSN con PBS-1 · Cargador Izhmash AKM de baquelita;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMSN con PBS-1; Handguard: Guardamanos AKM/AK74"
-AKMSN con PBS-1 · Cargador AK de acero;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMSN con PBS-1; Handguard: Guardamanos AKM/AK74"
-AKMSN con PBS-1 · Cargador AKM de aluminio;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMSN con PBS-1; Handguard: Guardamanos AKM/AK74"
-AKMSN con PBS-1 · Cargador RPK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMSN con PBS-1; Handguard: Guardamanos AKM/AK74"
-AKMSN con PBS-1 · Cargador AK de acero con marca lateral;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMSN con PBS-1; Handguard: Guardamanos AKM/AK74; Magazine: Cargador AK de acero con marca lateral"
-AKMSN con PBS-1 · Cargador Izhmash AG4S AKM oscuro;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMSN con PBS-1; Handguard: Guardamanos AKM/AK74; Magazine: Cargador Izhmash AG4S AKM oscuro"
-AKMSN con PBS-1 · Cargador Tula AG4S AKM oscuro;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMSN con PBS-1; Handguard: Guardamanos AKM/AK74; Magazine: Cargador Tula AG4S AKM oscuro"
-AKMSN con PBS-1 · Cargador Izhmash AKM jaspeado;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMSN con PBS-1; Handguard: Guardamanos AKM/AK74; Magazine: Cargador Izhmash AKM jaspeado"
-AKS-366-Lancaster-03 · Guardamanos AKM/AK74;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKS-366-Lancaster-03; Handguard: Guardamanos AKM/AK74"
+AKMSN con PBS-1 · Guardamanos AKM/AK74;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKMSN con PBS-1
+AKMSN con PBS-1 · Culata AKMS;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKMSN con PBS-1
+AKMSN con PBS-1 · Empuñadura AK de madera;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKMSN con PBS-1
+AKMSN con PBS-1 · Empuñadura AK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMSN con PBS-1; PistolGrip: Empuñadura AK"
+AKMSN con PBS-1 · Cargador Izhmash AKM de baquelita;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKMSN con PBS-1
+AKMSN con PBS-1 · Cargador AK de acero;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKMSN con PBS-1
+AKMSN con PBS-1 · Cargador AKM de aluminio;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKMSN con PBS-1
+AKMSN con PBS-1 · Cargador RPK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKMSN con PBS-1
+AKMSN con PBS-1 · Cargador AK de acero con marca lateral;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMSN con PBS-1; Magazine: Cargador AK de acero con marca lateral"
+AKMSN con PBS-1 · Cargador Izhmash AG4S AKM oscuro;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMSN con PBS-1; Magazine: Cargador Izhmash AG4S AKM oscuro"
+AKMSN con PBS-1 · Cargador Tula AG4S AKM oscuro;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMSN con PBS-1; Magazine: Cargador Tula AG4S AKM oscuro"
+AKMSN con PBS-1 · Cargador Izhmash AKM jaspeado;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMSN con PBS-1; Magazine: Cargador Izhmash AKM jaspeado"
+AKS-366-Lancaster-03 · Guardamanos AKM/AK74;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKS-366-Lancaster-03
 AKS-366-Lancaster-03 · Guardamanos AK de polímero;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKS-366-Lancaster-03; Handguard: Guardamanos AK de polímero"
 AKS-366-Lancaster-03 · Guardamanos B10U AK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKS-366-Lancaster-03; Handguard: Guardamanos B10U AK"
 AKS-366-Lancaster-03 · Guardamanos AK ciruela;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKS-366-Lancaster-03; Handguard: Guardamanos AK ciruela"
-AKS-366-Lancaster-03 · Culata AKS-74;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKS-366-Lancaster-03; Handguard: Guardamanos AKM/AK74 / Guardamanos AK de polímero / Guardamanos B10U AK / Guardamanos AK ciruela"
-AKS-366-Lancaster-03 · Culata AKS-74U;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKS-366-Lancaster-03; Handguard: Guardamanos AKM/AK74 / Guardamanos AK de polímero / Guardamanos B10U AK / Guardamanos AK ciruela"
-AKS-366-Lancaster-03 · Empuñadura AK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKS-366-Lancaster-03; Handguard: Guardamanos AKM/AK74 / Guardamanos AK de polímero / Guardamanos B10U AK / Guardamanos AK ciruela; PistolGrip: Empuñadura AK"
-AKS-366-Lancaster-03 · Empuñadura AK negra;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKS-366-Lancaster-03; Handguard: Guardamanos AKM/AK74 / Guardamanos AK de polímero / Guardamanos B10U AK / Guardamanos AK ciruela"
-AKS-366-Lancaster-03 · Empuñadura AK ciruela;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKS-366-Lancaster-03; Handguard: Guardamanos AKM/AK74 / Guardamanos AK de polímero / Guardamanos B10U AK / Guardamanos AK ciruela; PistolGrip: Empuñadura AK ciruela"
+AKS-366-Lancaster-03 · Culata AKS-74;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKS-366-Lancaster-03
+AKS-366-Lancaster-03 · Culata AKS-74U;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKS-366-Lancaster-03
+AKS-366-Lancaster-03 · Empuñadura AK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKS-366-Lancaster-03; PistolGrip: Empuñadura AK"
+AKS-366-Lancaster-03 · Empuñadura AK negra;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKS-366-Lancaster-03
+AKS-366-Lancaster-03 · Empuñadura AK ciruela;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKS-366-Lancaster-03; PistolGrip: Empuñadura AK ciruela"
 AKS-74 · Guardamanos AKM/AK74;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-41;
 AKS-74 · Guardamanos AK ciruela;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Handguard: Guardamanos AK ciruela
 AKS-74 · Guardamanos AK de polímero;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Handguard: Guardamanos AK de polímero
@@ -1384,7 +1384,7 @@ DP-27 · Culata DP-27;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-791;
 DPM;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-810;
 DShK-38;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: DShK-38
 DShKM;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: DShKM
-Carabina De Lisle · Culata SMLE;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: Carabina De Lisle
+Carabina De Lisle · Culata SMLE;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Carabina De Lisle; Magazine: Cargador M1911"
 Deer Gun;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: Deer Gun
 Dragunov MA · Cargador Izhmash AK-74 estriado ciruela;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Dragunov MA; Magazine: Cargador Izhmash AK-74 estriado ciruela"
 Dragunov MA · Cargador Tula AK-74 ciruela;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Dragunov MA; Magazine: Cargador Tula AK-74 ciruela"
@@ -1393,7 +1393,7 @@ Dragunov MA · Cargador TsNIITochMash AK-74;missing;Por confirmar;Armas y lanzad
 Dragunov MA · Cargador Molot RPK-74;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Dragunov MA; Magazine: Cargador Molot RPK-74"
 Dragunov MA · Cargador Izhmash AK-74 de baquelita;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Dragunov MA; Magazine: Cargador Izhmash AK-74 de baquelita"
 MKb 42(H) temprano · Culata StG44;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MKb 42(H) temprano; Handguard: Guardamanos StG44; Stock: Culata StG44"
-MKb 42(H) temprano · Bayoneta Kar98K;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MKb 42(H) temprano; Handguard: Guardamanos StG44; Stock: Culata StG44"
+MKb 42(H) temprano · Bayoneta Kar98K;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MKb 42(H) temprano; Bayonet: Bayoneta Kar98K; Handguard: Guardamanos StG44; Stock: Culata StG44"
 MKb 42(H) temprano · Bayoneta G98;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MKb 42(H) temprano; Bayonet: Bayoneta G98; Handguard: Guardamanos StG44; Stock: Culata StG44"
 MKb 42(H) temprano · Guardamanos StG44;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MKb 42(H) temprano; Handguard: Guardamanos StG44; Stock: Culata StG44"
 MP40 temprano;missing;Alemania;Armas y lanzadores;Francia;;"Base: MP40 temprano; Bolt: Cerrojo MP40; Magazine: Cargador MP40"
@@ -1429,7 +1429,7 @@ Mauser G40k · Cargador Gewehr 98;missing;Por confirmar;Armas y lanzadores;Por a
 Mauser G40k · Cerrojo Karabiner 98 Kurz;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Mauser G40k; Stock: Culata G40k"
 Mauser G40k · Cerrojo Gewehr 98;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Mauser G40k; Stock: Culata G40k; Bolt: Cerrojo Gewehr 98"
 Mauser G40k · Culata G40k;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Mauser G40k; Stock: Culata G40k"
-Mauser G40k · Bayoneta Kar98K;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Mauser G40k; Stock: Culata G40k"
+Mauser G40k · Bayoneta Kar98K;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Mauser G40k; Bayonet: Bayoneta Kar98K; Stock: Culata G40k"
 Mauser G40k · Bayoneta G98;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Mauser G40k; Bayonet: Bayoneta G98; Stock: Culata G40k"
 Gewehr 98 · Cargador Gewehr 98;complete;Alemania;Armas y lanzadores;Francia;EE-717;
 Gewehr 98 · Cargador Karabiner 98;buildable;Alemania;Armas y lanzadores;Francia;;
@@ -1456,7 +1456,7 @@ Gewehr 98M · Bayoneta Ersatz;missing;Alemania;Armas y lanzadores;Francia;;Stock
 Gewehr 98M · Bayoneta S98;missing;Alemania;Armas y lanzadores;Francia;;Stock: Culata Gewehr 98M / Culata Gewehr 98 / Culata Karabiner 98B
 Gewehr 98M · Bayoneta G98;missing;Alemania;Armas y lanzadores;Francia;;"Bayonet: Bayoneta G98; Stock: Culata Gewehr 98M / Culata Gewehr 98 / Culata Karabiner 98B"
 Gewehr 98M · Bayoneta S98 de gala;missing;Alemania;Armas y lanzadores;Francia;;"Bayonet: Bayoneta S98 de gala; Stock: Culata Gewehr 98M / Culata Gewehr 98 / Culata Karabiner 98B"
-Gewehr 98M · Bayoneta Kar98K;missing;Alemania;Armas y lanzadores;Francia;;Stock: Culata Gewehr 98M / Culata Gewehr 98 / Culata Karabiner 98B
+Gewehr 98M · Bayoneta Kar98K;missing;Alemania;Armas y lanzadores;Francia;;"Bayonet: Bayoneta Kar98K; Stock: Culata Gewehr 98M / Culata Gewehr 98 / Culata Karabiner 98B"
 HK243 · Cargador G36 de 10 cartuchos;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: HK243; Bolt: Cerrojo G36; FCG: Conjunto de disparo HK243; Magazine: Cargador G36 de 10 cartuchos; Stock: Culata HK243"
 HK243 · Cargador G36;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: HK243; Bolt: Cerrojo G36; FCG: Conjunto de disparo HK243; Magazine: Cargador G36; Stock: Culata HK243"
 HK243 · Culata HK243;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: HK243; Bolt: Cerrojo G36; FCG: Conjunto de disparo HK243; Stock: Culata HK243"
@@ -1472,11 +1472,11 @@ KS-23 · Culata KS-23;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: KS
 KS-23M · Guardamanos KS-23;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: KS-23M; Stock: Culata KS-23M"
 KS-23M · Culata KS-23M;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: KS-23M; Stock: Culata KS-23M"
 Karabiner 98A · Cargador Karabiner 98;complete;Alemania;Armas y lanzadores;Estonia;EE-1948;
-Karabiner 98A · Cargador Gewehr 98;buildable;Alemania;Armas y lanzadores;Estonia;;
+Karabiner 98A · Cargador Gewehr 98;incomplete;Alemania;Armas y lanzadores;Estonia;;Revisión de montaje: Hay un requisito adicional sin confirmar
 Karabiner 98A · Cerrojo Kar98A;complete;Alemania;Armas y lanzadores;Estonia;EE-1948;
 Karabiner 98A · Cerrojo Gewehr 98;missing;Alemania;Armas y lanzadores;Estonia;;Bolt: Cerrojo Gewehr 98
 Karabiner 98A · Culata Karabiner 98A;complete;Alemania;Armas y lanzadores;Estonia;EE-1948;
-Karabiner 98A · Bayoneta Kar98K;buildable;Alemania;Armas y lanzadores;Estonia;;
+Karabiner 98A · Bayoneta Kar98K;complete;Alemania;Armas y lanzadores;Estonia;EE-1948;
 Karabiner 98A · Bayoneta G98;missing;Alemania;Armas y lanzadores;Estonia;;Bayonet: Bayoneta G98
 Karabiner 98 kurz · Cargador Karabiner 98;complete;Alemania;Armas y lanzadores;Francia;EE-697;
 Karabiner 98 kurz · Cargador Gewehr 98;buildable;Alemania;Armas y lanzadores;Francia;;
@@ -1589,7 +1589,7 @@ M1 Thompson · Guardamanos M1 Thompson;missing;Estados Unidos;Armas y lanzadores
 M1 Thompson · Culata M1 Thompson;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M1 Thompson; Handguard: Guardamanos M1 Thompson; PistolGrip: Empuñadura Thompson"
 M1 Thompson · Cargador M1 Thompson de 20 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M1 Thompson; Handguard: Guardamanos M1 Thompson; PistolGrip: Empuñadura Thompson"
 M1 Thompson · Cargador M1 Thompson de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M1 Thompson; Handguard: Guardamanos M1 Thompson; Magazine: Cargador M1 Thompson de 30 cartuchos; PistolGrip: Empuñadura Thompson"
-M24 SWS · Culata M24;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Optic: Visor M3A; Stock: Culata M24"
+M24 SWS · Culata M24;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Magazine: Cargador M700; Optic: Visor M3A; Stock: Culata M24"
 M3A1;complete;Estados Unidos;Armas y lanzadores;Francia;EE-1073;
 M3;complete;Estados Unidos;Armas y lanzadores;Estonia;EE-1082;
 M44 · Cerrojo M91/30;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-693;
@@ -1671,7 +1671,7 @@ Mauser Standardmodell · Cerrojo Gewehr 98;incomplete;Alemania;Armas y lanzadore
 Mauser Standardmodell · Cerrojo Karabiner 98 Kurz;missing;Alemania;Armas y lanzadores;Estonia;;Stock: Culata Mauser Standardmodell / Culata Karabiner 98 Kurz
 Mauser Standardmodell · Culata Mauser Standardmodell;missing;Alemania;Armas y lanzadores;Estonia;;Stock: Culata Mauser Standardmodell
 Mauser Standardmodell · Culata Karabiner 98 Kurz;missing;Alemania;Armas y lanzadores;Estonia;;Stock: Culata Karabiner 98 Kurz
-Mauser Standardmodell · Bayoneta Kar98K;missing;Alemania;Armas y lanzadores;Estonia;;Stock: Culata Mauser Standardmodell / Culata Karabiner 98 Kurz
+Mauser Standardmodell · Bayoneta Kar98K;missing;Alemania;Armas y lanzadores;Estonia;;"Bayonet: Bayoneta Kar98K; Stock: Culata Mauser Standardmodell / Culata Karabiner 98 Kurz"
 Mauser Standardmodell · Bayoneta G98;missing;Alemania;Armas y lanzadores;Estonia;;"Bayonet: Bayoneta G98; Stock: Culata Mauser Standardmodell / Culata Karabiner 98 Kurz"
 Type-56 fresado · Guardamanos AK;buildable;China;Armas y lanzadores;Afganistán;;
 Type-56 fresado · Culata Type-56 fresada;buildable;China;Armas y lanzadores;Afganistán;;
