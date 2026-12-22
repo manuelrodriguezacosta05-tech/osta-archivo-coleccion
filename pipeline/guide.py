@@ -155,9 +155,9 @@ def build(payload, universe):
         if c['name'].endswith(' Parent'):  # plantilla interna del juego, no un objeto
             continue
         if not own:
-            missing.append([c['category'], c['name'], 'No tienes ninguno'])
+            missing.append([c['category'], named.get(c['id'], c['name']), 'No tienes ninguno'])
         elif lack:
-            missing.append([c['category'], c['name'], 'Te falta: ' + some(lack)])
+            missing.append([c['category'], named.get(c['id'], c['name']), 'Te falta: ' + some(lack)])
 
     for path in sorted(set(by_path) | set(fits)):
         if path in items:
@@ -214,7 +214,7 @@ def build(payload, universe):
                  {h: [sum(r['health_group'] == k for r in own if r['origin'] == h) for k in ('good', 'incomplete', 'repair')]
                   for h in {r['origin'] for r in own}}]
     return {'rev': payload['meta']['revision'], 'objetos': spawnable(universe), 'mapas': universe.get('maps', []), 'comprar': shopping(rows, universe), 'items': items, 'piezas': dict(parts), **lists, **sets(payload['series']),
-            'regiones': diario.COUNTRY, 'nombres': named, 'placas': placas.build(english, source, {c['id']: c['name'] for c in catalogue} | named), 'fechas': placas.years(universe), **stories(universe), **expediciones.scenes()}
+            'regiones': diario.COUNTRY, 'nombres': named, 'propios': dict.fromkeys(idioma.sin_nombre(), 1), 'placas': placas.build(english, source, {c['id']: c['name'] for c in catalogue} | named), 'fechas': placas.years(universe), **stories(universe), **expediciones.scenes()}
 
 
 def write(payload, universe, path=DATA / FILE):

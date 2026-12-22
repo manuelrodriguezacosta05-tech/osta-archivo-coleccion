@@ -19,7 +19,7 @@ LEEME = '''Cada carpeta de aquí es una emisora de la radio VEF 202 de tu casa e
 - Crea una carpeta con el nombre de la emisora y mete dentro las canciones.
 - Sirven MP3, M4A, FLAC, WAV y WMA. OGG no.
 - Se preparan solas la próxima vez que abras el juego.
-- En el juego, mira a la radio y pulsa G: se enciende, cambia de emisora y se apaga.
+- En el juego, mira a la radio y pulsa F para encenderla o apagarla; las flechas cambian la emisora y el volumen.
 
 La carpeta .lista la rehace el actualizador: no guardes nada ahí.
 '''

@@ -400,7 +400,8 @@ Thompson Foregrip = Empuñadura delantera Thompson
 Chauchat Foregrip = Empuñadura delantera Chauchat
 Short M1895 grips = Cachas de M1895 corto
 """)
-# Objetos de verdad a los que el juego dejó el nombre de su plantilla («Book Parent»). Solo cambia cómo se leen en el juego y en la guía.
+# Objetos de verdad a los que el juego dejó el nombre de su plantilla («Book Parent») o el de aquel del que se copiaron: la bolsa de
+# basura se llama «F1 Grenade». Solo cambia cómo se leen en el juego y en la guía.
 SIN_NOMBRE = table("""
 Books/BritishBook = Libro de armas británicas
 Books/FrenchBook = Libro de armas francesas
@@ -445,7 +446,7 @@ Tools/BeyondRepairTool = Oxidante sin arreglo
 Tools/SuperRustCan = Superóxido
 Tools/ModernMetalDetector = Detector de metales moderno
 Tools/OrangeMetalDetector = Detector de metales naranja
-Tools/Oil40Jug = Garrafa de aceite OIL40
+Tools/Oil40Jug = Garrafa de aceite 40
 Tools/PenetratingOilCanLarge = Aceite penetrante grande
 Tools/PenetratingOilCanSmall = Aceite penetrante pequeño
 Tools/Toolbox = Caja de herramientas
@@ -454,6 +455,18 @@ Books/PostWarGermanBook = Libro de armas alemanas de posguerra
 Furniture/OrangeGunWall = Panel naranja para armas
 Furniture/SmallGreenGunWall = Panel verde pequeño para armas
 Misc/TutorialPaper = Hoja del tutorial
+Junk/TrashBag = Bolsa de basura
+Junk/TatteredBoxOfBooks = Caja vieja de libros
+Furniture/WoodSingleGunMount = Soporte de madera para un arma
+Food/BoiledSausage = Salchicha cocida
+Food/SmokedSausage = Salchicha ahumada
+Food/CamembertSlice = Trozo de camembert
+Food/GoudaSlice = Trozo de gouda
+Food/GingerbreadSnowflake = Copo de nieve de jengibre
+Books/GasMaskBook = Libro de máscaras antigás
+Books/MilitaryHatsBook = Libro de gorras militares
+Books/SovietHelmetBook = Libro de cascos soviéticos
+Books/StahlhelmBook = Libro de cascos alemanes
 """)
 # Nombres que el catálogo exportado no trae, pero que salen en la colección o en las plantillas de montaje.
 SUELTOS = table("""
@@ -599,4 +612,6 @@ if __name__ == '__main__':
     print('exactos que ya no existen:', set(EXACT) - raw, '· fuera del catálogo:', set(SIN_NOMBRE) - {i['asset'] for i in u['items']})
     assert not twins, 'dos objetos distintos acaban con el mismo nombre'
     assert n['PPSh-41 Drum Magazine'] == 'Tambor PPSh-41' and n['M1 Wood Grips Bayonet'] == 'Bayoneta M1 con cachas de madera' and 'SSh-36' not in n
+    r = rutas(u)
+    assert r['/Game/Items/Junk/TrashBag.TrashBag_C'] == 'Bolsa de basura' and r['/Game/Items/UXO/105mm.105mm_C'] == n['105mm HE Howitzer Shell'] and r['/Game/Items/UXO/F1.F1_C'] == 'F1 soviética'
     assert frase('PPSh-41 Stock; M91/30 Bolt / x', n) == 'Culata PPSh-41; Cerrojo M91/30 / x'

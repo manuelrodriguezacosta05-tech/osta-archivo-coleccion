@@ -80,11 +80,13 @@ local steps={
     try('panel flotante',function() local F,E,R=require('flotante'),require('estufa'),require('radio');F.show(E.panel());assert(F.on(),'no sale el de la estufa')
         local r=FindFirstOf('VEF202_C');if r:IsValid() then F.show(R.panel(r));assert(F.on(),'no sale el de la radio') end;F.show(nil);assert(not F.on(),'no se quita') end)
     try('clic de cada casa',function() local S=require('sonido');for _,k in ipairs({'Estonia','Francia','Afganistán','mando','puerta'}) do S.clic(k) end end)
-    try('letras de época',function() local L=require('letras');assert(L.textos>0,'no ha cambiado ninguna');local n=0
+    try('letras de época',function() local L=require('letras');assert(L.textos>0,'no ha cambiado ninguna');assert(require('modelo').get('/Game/Materials/BeyondRepairParent.BeyondRepairParent'):IsValid(),'no hay material para las etiquetas');local n=0
         for _,t in ipairs(FindAllOf('TextRenderComponent') or {}) do if t:IsValid() and t:GetFullName():find('PersistentLevel',1,true) and t.Font:IsValid() and t.Font:GetFName():ToString():find('^OstaLetra_') then n=n+1 end end;assert(n>0,'los textos siguen con la del juego')
         local f=StaticFindObject('/Game/Fonts/ZTNature-Regular_Font.ZTNature-Regular_Font').CompositeFont.DefaultTypeface.Fonts[1].Font.FontFaceAsset;assert(f:IsValid() and f:GetFName():ToString():find('^OstaCara_'),'los menús siguen con la del juego') end)
     try('estufa',function() local E=require('estufa');assert(E.sitio(),'no está');local v=E.encendida;E.usar();assert(E.encendida~=v,'no cambia');E.usar() end)
     try('objetos fijos en casa',function() local P=require('rendimiento');assert(P.enganchado(),'no puede avisar al guardar');local a=P.cuantos();assert(a>100,'solo hay '..a..' fijos') end)
+    try('piezas originales con las flechas',function() local A,O,Q=require('OstaUI.analisis'),require('opciones'),require('operations');local g;for _,a in ipairs(FindAllOf('ItemParent_C') or {}) do if a:IsValid() and a:GetClass():GetFullName():find('/Receivers/') and #A.slots(a)>1 then g=a;break end end
+        assert(g,'ningún arma tiene huecos');local v=Q.aim_target;Q.aim_target=function() return g end;O.flecha('abajo');O.paso(true);local a=O.abierto() and O.spec();O.paso(false);Q.aim_target=v;assert(a and #a.rows>1 and #a.title>1,'no enseña las piezas') end)
     try('buzón, cartas y periódico',function() local B,P,E=require('buzon'),require('papel'),require('expediciones');assert(#B.cosas()==1,'no está el buzón')
         for _,x in ipairs({{t='hola'},{t='carta',id='arvo1'},require('periodico').redacta(1,8,require('periodico').semana(),nil,1)}) do P.pon(B._hoja(x),'x');assert(P.viva(),'no se ve: '..x.t) end;P.quita()
         local g=E.gran_historia();if g then assert(#g.caps==10 and g.gran==true and g.caps[10][4],'la gran expedición no llega entera') end end)

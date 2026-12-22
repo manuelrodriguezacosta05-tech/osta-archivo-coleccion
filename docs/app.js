@@ -519,7 +519,7 @@ function translate(data) {
       if (k === 'historical_sources') continue; // títulos de documentos: se citan tal cual
       if (typeof v === 'string') {
         if (!SPOKEN.has(k)) continue;
-        const s = own && / ?Parent$/.test(v) ? own : say(v);
+        const s = own && (k === 'name' || / ?Parent$/.test(v)) ? own : say(v);
         if (s !== v) { o[k] = s; en.push(v); }
       } else if (Array.isArray(v) && typeof v[0] === 'string') { if (SPOKEN.has(k)) o[k] = v.map(say); }
       else if (v && typeof v === 'object') walk(v);
