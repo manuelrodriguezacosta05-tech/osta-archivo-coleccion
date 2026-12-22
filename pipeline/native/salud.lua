@@ -90,6 +90,12 @@ local steps={
     try('buzón, cartas y periódico',function() local B,P,E=require('buzon'),require('papel'),require('expediciones');assert(#B.cosas()==1,'no está el buzón')
         for _,x in ipairs({{t='hola'},{t='carta',id='arvo1'},require('periodico').redacta(1,8,require('periodico').semana(),nil,1)}) do P.pon(B._hoja(x),'x');assert(P.viva(),'no se ve: '..x.t) end;P.quita()
         local g=E.gran_historia();if g then assert(#g.caps==10 and g.gran==true and g.caps[10][4],'la gran expedición no llega entera') end end)
+    try('contestar cartas',function() local B,P,C,O=require('buzon'),require('papel'),require('correo'),require('operations');local n=0
+        for k,s in pairs(C.sigue) do if s.regalo then assert(O.class(s.regalo),k) end;for _,r in ipairs(s.r or {}) do n=n+1;assert(C.sigue[r[2]],k..' no lleva a ninguna carta') end end;assert(n>10,'faltan respuestas')
+        local h=B._hoja({t='carta',id='arvo1'});P.pon(h,'x');P.marca(h,2,'x');assert(#h.r==3 and P.viva(),'no salen las respuestas');P.quita() end)
+    try('portadas en español',function() local M=require('portadas');for _,k in ipairs({'Books/AKBook.AKBook','Food/LemonadeBottle.LemonadeBottle','Books/AR15Book.AR15Book'}) do
+        local l=H.GetPlayer():K2_GetActorLocation();local a=H.GetWorld():SpawnActor(require('operations').class('/Game/Items/'..k..'_C'),{X=l.X,Y=l.Y,Z=l.Z+2500},{Pitch=0,Yaw=0,Roll=0});M._repasa(a.RootMesh);local si=false
+        for i=0,a.RootMesh:GetNumMaterials()-1 do si=si or a.RootMesh:GetMaterial(i):GetFName():ToString():find('^OstaPortada')~=nil end;a:K2_DestroyActor();assert(si,'sigue la original: '..k) end end)
     try('radio',function() local R=require('radio');R.leer();assert(StaticFindObject('/Script/MediaAssets.MediaPlayer'):IsValid() and StaticFindObject('/Script/MediaAssets.MediaSoundComponent'):IsValid(),'el motor ya no trae el reproductor')
         local f=io.open(R.carpeta..'\\.lista\\lista.lua');if f then local s=f:read('a');f:close();if s:find('{f=',1,true) then assert(#R.emisoras>0,'no lee las emisoras');local i,t=R.ahora(R.emisoras[1]);assert(i>=1 and t>=0 and t<R.emisoras[1].t[i].s,'la emisora se pierde') end end end)
     try('lámparas de casa',function()
@@ -116,7 +122,7 @@ local steps={
         local T=require('tiempo');T.cupula()['Sun brightness']=T.cupula()['Sun brightness'];require('aves').bandada({X=0,Y=0,Z=0});assert(require('aves').n()>=7,'no vuelan') end)
     E_=require('estacion');E_.fijo=18;require('tiempo').forzar={h=12,clima='nieve',fuerza=1,manto=1}
     try('oficio de excavador',function() local s=require('oficio').spec('x');assert(s.title:find('^Nivel %d+ · '),s.title) end)
-    try('logros y especialidades',function() local L=require('logros');local s,q=L.spec('x'),L.especialidades('x');assert(#L.lista==50 and s.title:find('^%d+ de 50$') and #s.rows==5,s.title);assert(#q.rows==6,'faltan especialidades')
+    try('logros y especialidades',function() local L=require('logros');local s,q=L.spec('x'),L.especialidades('x');assert(#L.lista==52 and s.title:find('^%d+ de 52$') and #s.rows==5,s.title);assert(#q.rows==6,'faltan especialidades')
         for _,l in ipairs(L.lista) do assert(type(l[5]())=='number','no cuenta: '..l[1]) end end)
 end,
  [103]=function()
@@ -124,6 +130,7 @@ end,
     E_.fijo=nil;require('tiempo').forzar={h=23,clima='claro'};go('AfghanHotel') end,
  [117]=function()
     try('entrar en la casa afgana',function() assert(map()=='AfghanHotel',map()) end)
+    try('buzón de Afganistán',function() assert(#require('buzon').cosas()==1,'no está el buzón') end)
     try('luz por horas en la casa afgana',function() local L=require('lamparas');assert(require('tiempo').ahora=='noche','no cambia: '..tostring(require('tiempo').ahora));assert(L.n()==5+#(L.propias.AfghanHotel or {}),'faltan lámparas') end)
     w('FIN') end,
 }
