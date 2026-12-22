@@ -50,7 +50,7 @@ def log_errors(text):
     for line in text.splitlines():
         hit = re.search(r'\[Lua\] (?:\[Osta\w+\] )?(.*(?:\.lua:\d+:|[Ee]rror|no disponible).*)', line)
         if not hit:
-            hit = re.search(r'(Error loading script.*|\[Osta\w+\] (?:Ajustes|Tiempo|Rendimiento|Mapas|Escenas|Retos|Expediciones|Placas|Hojas|Lamparas|Diario|Idioma|Reloj|Luciernagas|Lluvia|Sonido|Tormenta|Carteles|Panel|Letras|Estufa|Interruptores|Radio|Usar): .*)', line)
+            hit = re.search(r'(Error loading script.*|\[Osta\w+\] (?:Ajustes|Tiempo|Rendimiento|Mapas|Escenas|Retos|Expediciones|Placas|Hojas|Lamparas|Diario|Idioma|Reloj|Luciernagas|Lluvia|Sonido|Tormenta|Carteles|Panel|Letras|Estufa|Interruptores|Radio|Usar|Colocar): .*)', line)
         if hit and 'Entra en una partida' not in line and hit.group(1) not in out:
             out.append(hit.group(1))
     return out

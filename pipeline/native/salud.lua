@@ -9,6 +9,7 @@ local function try(name,fn)
     local ok,e=pcall(fn);w((ok and 'BIEN ' or 'FALLO ')..name..(ok and '' or ': '..tostring(e):gsub('\n',' ')))
 end
 local function map() return H.GetWorld():GetFName():ToString() end
+local casco
 local function go(name) H.GetGameInstance().CurrentSave=1
     StaticFindObject('/Script/Engine.Default__KismetSystemLibrary'):ExecuteConsoleCommand(H.GetWorld(),'open '..name,nil) end
 local function panels()
@@ -31,7 +32,7 @@ local steps={
     UI.Set('maps','tiempo',true)
     UI.Set('maps','hojas',true)
     for _,k in ipairs({'noche','reloj','luciernagas'}) do UI.Set('maps',k,true) end
-    UI.Set('casa','idioma',true);for _,k in ipairs({'estaciones','cielo','aves','lluvia'}) do UI.Set('maps',k,true) end;for _,k in ipairs({'llaves','estufa','radio'}) do UI.Set('hogar',k,true) end;UI.Set('casa','letras',true);require('estacion').fijo=4
+    UI.Set('casa','idioma',true);for _,k in ipairs({'estaciones','cielo','aves','lluvia'}) do UI.Set('maps',k,true) end;for _,k in ipairs({'colocar','llaves','estufa','radio'}) do UI.Set('hogar',k,true) end;UI.Set('casa','letras',true);require('estacion').fijo=4
     go('Home')
  end,
  [19]=function()
@@ -49,6 +50,11 @@ local steps={
     try('dinero y necesidades',function() local g=H.GetGameInstance();assert(tonumber(g.Satiation) and tonumber(g.Hydration),'han cambiado') end)
     try('abrir F8',UI.Open)
  end,
+ [48]=function() try('coger un objeto',function() casco=H.GetWorld():SpawnActor(StaticFindObject('/Game/Items/Helmets/SSh60.SSh60_C'),{X=2500,Y=2540,Z=330},{Pitch=0,Yaw=0,Roll=0})
+    H.GetPlayer():K2_SetActorLocation({X=2500,Y=2540,Z=290},false,{},true);H.GetPlayer():SetGrabbedItem(casco);assert(H.GetPlayer().ItemInHand:IsValid(),'no se puede');H.GetPlayerController():SetControlRotation({Pitch=-35,Yaw=40,Roll=0}) end) end,
+ [50]=function() try('modo colocar',function() local C=require('colocar');C.tecla('R');C.tick(true);assert(C.activo() and casco.bHidden,'no empieza');C.tick(true);assert(C.estado().donde,'no encuentra dónde ponerlo')
+        C.tecla('X');C.tick(true);assert(not C.activo() and not casco.bHidden,'no se cancela');C.tecla('R');C.tick(true);C.tick(true);C.tecla('R');C.tick(true)
+        if C.puestos then assert(not casco.RootMesh:IsSimulatingPhysics(FName('None')),'no se queda quieto') else C.tecla('X');C.tick(true);H.GetPlayer():DropItemInHand() end end);if casco and casco:IsValid() then casco:K2_DestroyActor() end end,
  [52]=function() -- unos segundos despues, para que le de tiempo a colocarlas
     try('placas de las armas expuestas',placas)
     try('reloj del día',function() local r=require('reloj');assert(r.reloj(),'no está en la pared');assert(r.texto():find('^Día %d+ · '),r.texto()) end)
