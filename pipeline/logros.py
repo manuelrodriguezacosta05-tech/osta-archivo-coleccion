@@ -55,6 +55,8 @@ LISTA = [
     ('estufa', 'Calorcito', 'Enciende la estufa', False),
     ('museo', 'Comisario de exposiciones', 'Coloca 25 objetos con vista previa', False),
     ('nivelado', 'Con nivel de burbuja', 'Cuelga 10 armas rectas en un panel', False),
+    ('cartero', 'El cartero llama diez veces', 'Completa la gran expedición', False),
+    ('correo', 'Abonado a Correos', 'Lee 25 cartas o periódicos del buzón', False),
     ('cafe', 'Ni para un café', 'Saca algo que valga menos de 20 céntimos', True),
     ('forense', 'Arqueología forense', 'Saca 5 cosas rotas seguidas', True),
     ('paseo', 'Un paseíto por el campo', 'Vuelve de excavar sin nada', True),

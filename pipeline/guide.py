@@ -7,6 +7,7 @@ import json
 
 import diario
 import expediciones
+import gran
 import idioma
 import placas
 import series
@@ -33,6 +34,8 @@ def lua(v):
         return '{' + ',\n'.join(map(lua, v)) + '}'
     if isinstance(v, str):  # los saltos y comillas de JSON valen en Lua; los demás controles no aparecen en los datos
         return json.dumps(v, ensure_ascii=False)
+    if isinstance(v, bool):  # antes que int: True en Lua es una variable vacía
+        return str(v).lower()
     if isinstance(v, int):
         return str(v)
     raise TypeError(type(v))
@@ -97,8 +100,9 @@ def sets(s):
 
 
 def stories(universe):
-    done = expediciones.finished(json.loads(diario.FILE.read_text(encoding='utf-8'))) if diario.FILE.exists() else []
-    return {'expediciones': expediciones.build(universe, done)}
+    visits = json.loads(diario.FILE.read_text(encoding='utf-8')) if diario.FILE.exists() else []
+    done = expediciones.finished(visits)
+    return {'expediciones': expediciones.build(universe, done), 'gran': gran.build(universe, visits)}
 
 
 def spawnable(universe):
@@ -245,6 +249,7 @@ if __name__ == '__main__':
     assert shopping([gun('1', 'Cargador')], u) == {'/C': [['1 (Estonia)', 0, 1]]}
     assert all(c[0] for s in g['expediciones'] for c in s['caps'][:2])
     assert not any('Parent' in g['items'][p][0] for s in g['expediciones'] for c in s['caps'] for p in c[0] if p in g['items'])
+    assert g['gran']['gran'] is True and lua([True, False, 1]) == '{true,\nfalse,\n1}'
     assert len(g['series']) == len(g['medallas']) - 1 == len(series.SERIES) and g['rango'][2] == sum(g['medallas'].values()) + payload['series']['gifts']['n']
     print({k: len(v) for k, v in g.items() if k != 'rev'}, (DATA / FILE).stat().st_size, 'bytes')
     for k in ('montar', 'falta', 'mover'):

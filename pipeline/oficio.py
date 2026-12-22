@@ -30,7 +30,7 @@ def nivel(xp):
 def web(visits):
     por = {'Desenterrar': sum(objeto(c, n, b) for v in visits for _, c, n, b, *_ in v['items']), 'Retos': 15 * sum(len(v['retos']) for v in visits),
            'Cartas antiguas': 40 * sum(bool(v.get('letter') and v['letter'][0]) for v in visits), 'Expediciones': 60 * sum(bool(v.get('exp')) for v in visits),
-           'Entregas a familias': 100 * sum(bool(v.get('gift')) for v in visits)}
+           'Gran expedición': 75 * sum(bool(v.get('gran')) for v in visits), 'Entregas a familias': 100 * sum(bool(v.get('gift')) for v in visits)}
     xp = sum(por.values())
     n, have = nivel(xp)
     return {'xp': xp, 'nivel': n, 'maximo': MAXIMO, 'titulo': [t for m, t in TITULOS if n >= m][-1], 'lleva': have, 'pide': pide(n),

@@ -8,6 +8,7 @@ import time
 import build as builder
 import diario
 import expediciones
+import gran
 import guide
 import idioma
 import native
@@ -152,6 +153,8 @@ def generate(items, dates, reason, base_inventory=None, base_raw=None, use_nativ
     payload['expediciones'] = expediciones.web(files['diario.json'])
     payload['oficio'] = oficio.web(files['diario.json'])
     files['logros.json'] = logros.merged(load('logros.json') if logros.FILE.exists() else {})
+    payload['gran'] = gran.web(files['diario.json'])
+    files['periodicos.json'] = payload['periodicos'] = gran.papers(load('periodicos.json') if gran.FILE.exists() else [])
     payload['logros'] = logros.web(files['diario.json'], files['logros.json'])
     payload['nombres'] = idioma.nombres(universe) | idioma.MAPAS  # la web traduce al cargar
     payload['sin_nombre'] = idioma.sin_nombre()
@@ -165,7 +168,7 @@ def visits():
 
 def publish_key(payload):
     m = payload.get('meta', {})
-    return json.dumps([m.get('dataset_hash'), m.get('doubts', []), m.get('alerts', []), payload.get('series'), payload.get('diario', []), payload.get('expediciones'), payload.get('nombres'), payload.get('oficio'), payload.get('logros')], ensure_ascii=False, sort_keys=True)
+    return json.dumps([m.get('dataset_hash'), m.get('doubts', []), m.get('alerts', []), payload.get('series'), payload.get('diario', []), payload.get('expediciones'), payload.get('nombres'), payload.get('oficio'), payload.get('logros'), payload.get('gran'), payload.get('periodicos')], ensure_ascii=False, sort_keys=True)
 
 
 def write_outputs(payload, files, hashes):

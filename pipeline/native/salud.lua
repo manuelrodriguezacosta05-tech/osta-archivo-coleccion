@@ -84,6 +84,9 @@ local steps={
         for _,t in ipairs(FindAllOf('TextRenderComponent') or {}) do if t:IsValid() and t:GetFullName():find('PersistentLevel',1,true) and t.Font:IsValid() and t.Font:GetFName():ToString():find('^OstaLetra_') then n=n+1 end end;assert(n>0,'los textos siguen con la del juego')
         local f=StaticFindObject('/Game/Fonts/ZTNature-Regular_Font.ZTNature-Regular_Font').CompositeFont.DefaultTypeface.Fonts[1].Font.FontFaceAsset;assert(f:IsValid() and f:GetFName():ToString():find('^OstaCara_'),'los menús siguen con la del juego') end)
     try('estufa',function() local E=require('estufa');assert(E.sitio(),'no está');local v=E.encendida;E.usar();assert(E.encendida~=v,'no cambia');E.usar() end)
+    try('buzón, cartas y periódico',function() local B,P,E=require('buzon'),require('papel'),require('expediciones');assert(#B.cosas()==1,'no está el buzón')
+        for _,x in ipairs({{t='hola'},{t='carta',id='arvo1'},require('periodico').redacta(1,8,require('periodico').semana(),nil,1)}) do P.pon(B._hoja(x),'x');assert(P.viva(),'no se ve: '..x.t) end;P.quita()
+        local g=E.gran_historia();if g then assert(#g.caps==10 and g.gran==true and g.caps[10][4],'la gran expedición no llega entera') end end)
     try('radio',function() local R=require('radio');R.leer();assert(StaticFindObject('/Script/MediaAssets.MediaPlayer'):IsValid() and StaticFindObject('/Script/MediaAssets.MediaSoundComponent'):IsValid(),'el motor ya no trae el reproductor')
         local f=io.open(R.carpeta..'\\.lista\\lista.lua');if f then local s=f:read('a');f:close();if s:find('{f=',1,true) then assert(#R.emisoras>0,'no lee las emisoras');local i,t=R.ahora(R.emisoras[1]);assert(i>=1 and t>=0 and t<R.emisoras[1].t[i].s,'la emisora se pierde') end end end)
     try('lámparas de casa',function()
@@ -110,7 +113,7 @@ local steps={
         local T=require('tiempo');T.cupula()['Sun brightness']=T.cupula()['Sun brightness'];require('aves').bandada({X=0,Y=0,Z=0});assert(require('aves').n()>=7,'no vuelan') end)
     E_=require('estacion');E_.fijo=18;require('tiempo').forzar={h=12,clima='nieve',fuerza=1,manto=1}
     try('oficio de excavador',function() local s=require('oficio').spec('x');assert(s.title:find('^Nivel %d+ · '),s.title) end)
-    try('logros y especialidades',function() local L=require('logros');local s,q=L.spec('x'),L.especialidades('x');assert(#L.lista==48 and s.title:find('^%d+ de 48$') and #s.rows==5,s.title);assert(#q.rows==6,'faltan especialidades')
+    try('logros y especialidades',function() local L=require('logros');local s,q=L.spec('x'),L.especialidades('x');assert(#L.lista==50 and s.title:find('^%d+ de 50$') and #s.rows==5,s.title);assert(#q.rows==6,'faltan especialidades')
         for _,l in ipairs(L.lista) do assert(type(l[5]())=='number','no cuenta: '..l[1]) end end)
 end,
  [103]=function()

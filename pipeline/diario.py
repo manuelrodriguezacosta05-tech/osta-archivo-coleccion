@@ -48,6 +48,8 @@ def read(path):
                         warnings.warn(f'Capítulo inválido en visita {vid}')
                         continue
                     v['exp'] = [a[0], int(a[1]), a[2]]  # historia, capítulo, pieza
+                elif kind == 'gran':
+                    v['gran'] = [int(a[0]), a[1]]  # capítulo de la gran expedición y pieza
                 elif kind == 'entrega':
                     v['gift'] = [a[0], int(a[1])]  # historia, céntimos; se apunta días después: no alarga la visita
                     continue
@@ -66,7 +68,7 @@ def merged(old, path=None):
             visits[vid] = incoming
             continue
         row = visits[vid]
-        for field in ('map', 'total', 'token', 'exp', 'gift', 'letter', 'items', 'retos', 'dia'):
+        for field in ('map', 'total', 'token', 'exp', 'gran', 'gift', 'letter', 'items', 'retos', 'dia'):
             a, b = row.get(field), incoming.get(field)
             if b is None or a == b:
                 continue

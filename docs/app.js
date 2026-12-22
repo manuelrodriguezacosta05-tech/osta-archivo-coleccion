@@ -376,11 +376,23 @@ function calendar(vs) {
   }
   return '<section class="calendar"><h2>Días jugados</h2><ol>' + cells.join('') + '</ol></section>';
 }
+// La gran expedición: solo lo ya descubierto; lo que falta se cuenta, no se enseña.
+function bigStory(g) {
+  const left = g.total - g.chapters.length;
+  return '<div class="section-heading"><h2>Gran expedición</h2><span class="note">' + g.chapters.length + ' de ' + g.total + ' capítulos. Cada uno llega por carta al buzón de la casa de Estonia.</span></div>' +
+    '<div class="stories"><article class="story"><h3>' + E(g.title) + '</h3><ol>' + g.chapters.map(c => '<li value="' + c.n + '"><p>' + E(c.letter) + '</p><p>' + E(c.after) + '</p><small>' + E(c.piece) + ', en ' + E(c.map) + ' el ' + E(fmtDate(new Date(c.visit * 1000).toISOString())) + '</small></li>').join('') + '</ol>' +
+    '<p class="end">' + (g.end ? E(g.end) : g.chapters.length ? (left === 1 ? 'Queda un capítulo.' : 'Quedan ' + left + ' capítulos.') : 'La primera carta te espera en el buzón.') + '</p></article></div>';
+}
+function paper(p, i) {
+  return '<details class="paper"' + (i ? '' : ' open') + '><summary>N.º ' + p.n + ' · día ' + p.dia + '<b>' + E(p.title) + '</b></summary><article><header>Metsa Sõnumid<small>El periódico del bosque</small></header>' +
+    '<h3>' + E(p.title) + '</h3><p class="lead">' + E(p.lead) + '</p><div class="cols"><p>' + E(p.body) + '</p>' + p.news.map(([h, t]) => '<section><h4>' + E(h) + '</h4><p>' + E(t) + '</p></section>').join('') + '</div></article></details>';
+}
 function renderDiary() {
   const vs = D.diario, head = heading('Diario de excavación', 'Cada salida queda apuntada con lo que desenterraste, aunque luego lo vendieras o lo dejaras allí.');
   if (!vs.length) { $('main').innerHTML = head + '<div class="empty"><h2>Aún no hay ninguna salida apuntada</h2><p>Ve a excavar con el mod instalado. Al cerrar Osta, la visita aparecerá aquí.</p></div>'; return; }
   const maps = [...new Set(vs.map(v => v.map))].map(m => { const x = vs.filter(v => v.map === m); return {m, n: x.length, dug: x.reduce((t, v) => t + v.items.length, 0), best: Math.max(...x.map(v => v.items.length)), value: Math.max(...x.map(v => v.value)), top: x.flatMap(v => v.items).sort((a, b) => b.price - a.price)[0]}; }).sort((a, b) => b.n - a.n || cmp(a.m, b.m));
   $('main').innerHTML = head + calendar(vs) + '<div class="section-heading"><h2>Salidas</h2></div>' + vs.map(outing).join('') +
+    (D.periodicos?.length ? '<div class="section-heading"><h2>Periódicos</h2><span class="note">Uno cada siete días de juego.</span></div>' + D.periodicos.map(paper).join('') : '') + (D.gran ? bigStory(D.gran) : '') +
     (D.expediciones.stories.length ? '<div class="section-heading"><h2>Expediciones</h2><span class="note">' + D.expediciones.done + ' de ' + D.expediciones.total + ' completadas. Son historias inventadas y ninguna se repite.</span></div><div class="stories">' + D.expediciones.stories.map(story).join('') + '</div>' : '') +
     '<div class="section-heading"><h2>Tus marcas por mapa</h2></div><div class="records"><table><thead><tr><th>Mapa</th><th>Salidas</th><th>Desenterrados</th><th>Más en una visita</th><th>Mayor valor</th><th>Mejor pieza</th></tr></thead><tbody>' +
     maps.map(r => '<tr><td><b>' + E(r.m) + '</b></td><td>' + num(r.n) + '</td><td>' + num(r.dug) + '</td><td>' + num(r.best) + '</td><td>' + euros(r.value) + '</td><td>' + E(r.top.name) + ' · ' + euros(r.top.price) + '</td></tr>').join('') + '</tbody></table></div>' +
@@ -514,7 +526,7 @@ function translate(data) {
     }
     if (en.length) o.en = en.join(' ');
   };
-  for (const k of ['inventory', 'catalogue', 'variants', 'photos', 'series', 'diario', 'expediciones']) walk(data[k]);
+  for (const k of ['inventory', 'catalogue', 'variants', 'photos', 'series', 'diario', 'expediciones', 'gran']) walk(data[k]);
   walk({doubts: data.meta.doubts || [], alerts: data.meta.alerts || []});
 }
 
@@ -537,7 +549,7 @@ async function loadData(manual = false) {
     if (refs.size !== next.inventory.length || refs.has(undefined) || next.meta.inventory_count !== refs.size) throw Error('Inventario incompleto');
     translate(next); const old = D; D = next; allByModel = null; byRef = refs;
     if (!old) { const v = location.hash.slice(1); view = Object.hasOwn(VIEWS, v) ? v : 'overview'; render(); }
-    else if (old.meta.revision !== D.meta.revision || old.meta.dataset_hash !== D.meta.dataset_hash || JSON.stringify([old.logros,old.oficio,old.diario,old.series,old.expediciones,old.meta.doubts,old.meta.alerts]) !== JSON.stringify([D.logros,D.oficio,D.diario,D.series,D.expediciones,D.meta.doubts,D.meta.alerts])) { render(); toast('Nueva revisión cargada: ' + D.meta.revision); }
+    else if (old.meta.revision !== D.meta.revision || old.meta.dataset_hash !== D.meta.dataset_hash || JSON.stringify([old.gran,old.periodicos,old.logros,old.oficio,old.diario,old.series,old.expediciones,old.meta.doubts,old.meta.alerts]) !== JSON.stringify([D.gran,D.periodicos,D.logros,D.oficio,D.diario,D.series,D.expediciones,D.meta.doubts,D.meta.alerts])) { render(); toast('Nueva revisión cargada: ' + D.meta.revision); }
     else if (manual && !res.headers.get('x-sin-conexion')) toast('Ya tienes la última revisión publicada');
     if (res.headers.get('x-sin-conexion') && (manual || !old)) toast('Sin conexión: ves los datos de la última vez.');
   } catch (err) {
