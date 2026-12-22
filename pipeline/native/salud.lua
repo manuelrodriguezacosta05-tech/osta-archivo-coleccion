@@ -31,7 +31,7 @@ local steps={
     UI.Set('maps','tiempo',true)
     UI.Set('maps','hojas',true)
     for _,k in ipairs({'noche','reloj','luciernagas'}) do UI.Set('maps',k,true) end
-    UI.Set('casa','idioma',true);for _,k in ipairs({'estaciones','cielo','aves','lluvia'}) do UI.Set('maps',k,true) end;for _,k in ipairs({'llaves','estufa','radio'}) do UI.Set('hogar',k,true) end;require('estacion').fijo=4
+    UI.Set('casa','idioma',true);for _,k in ipairs({'estaciones','cielo','aves','lluvia'}) do UI.Set('maps',k,true) end;for _,k in ipairs({'llaves','estufa','radio'}) do UI.Set('hogar',k,true) end;UI.Set('casa','letras',true);require('estacion').fijo=4
     go('Home')
  end,
  [19]=function()
@@ -74,6 +74,9 @@ local steps={
     try('panel flotante',function() local F,E,R=require('flotante'),require('estufa'),require('radio');F.show(E.panel());assert(F.on(),'no sale el de la estufa')
         local r=FindFirstOf('VEF202_C');if r:IsValid() then F.show(R.panel(r));assert(F.on(),'no sale el de la radio') end;F.show(nil);assert(not F.on(),'no se quita') end)
     try('clic de cada casa',function() local S=require('sonido');for _,k in ipairs({'Estonia','Francia','Afganistán','mando','puerta'}) do S.clic(k) end end)
+    try('letras de época',function() local L=require('letras');assert(L.textos>0,'no ha cambiado ninguna');local n=0
+        for _,t in ipairs(FindAllOf('TextRenderComponent') or {}) do if t:IsValid() and t:GetFullName():find('PersistentLevel',1,true) and t.Font:IsValid() and t.Font:GetFName():ToString():find('^OstaLetra_') then n=n+1 end end;assert(n>0,'los textos siguen con la del juego')
+        local f=StaticFindObject('/Game/Fonts/ZTNature-Regular_Font.ZTNature-Regular_Font').CompositeFont.DefaultTypeface.Fonts[1].Font.FontFaceAsset;assert(f:IsValid() and f:GetFName():ToString():find('^OstaCara_'),'los menús siguen con la del juego') end)
     try('estufa',function() local E=require('estufa');assert(E.sitio(),'no está');local v=E.encendida;E.usar();assert(E.encendida~=v,'no cambia');E.usar() end)
     try('radio',function() local R=require('radio');R.leer();assert(StaticFindObject('/Script/MediaAssets.MediaPlayer'):IsValid() and StaticFindObject('/Script/MediaAssets.MediaSoundComponent'):IsValid(),'el motor ya no trae el reproductor')
         local f=io.open(R.carpeta..'\\.lista\\lista.lua');if f then local s=f:read('a');f:close();if s:find('{f=',1,true) then assert(#R.emisoras>0,'no lee las emisoras');local i,t=R.ahora(R.emisoras[1]);assert(i>=1 and t>=0 and t<R.emisoras[1].t[i].s,'la emisora se pierde') end end end)
