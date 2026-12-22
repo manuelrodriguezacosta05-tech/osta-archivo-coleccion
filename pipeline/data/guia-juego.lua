@@ -1,5 +1,5 @@
--- 2026-12-21 23:37:09 · al cerrar el juego b73404826811d5cc
-return {["rev"]="2026-12-21 23:37:09 · al cerrar el juego",
+-- 2026-12-22 14:25:30 · logros y especialidades 985cc46952d2e5a9
+return {["rev"]="2026-12-22 14:25:30 · logros y especialidades",
 ["objetos"]={"AllItemsBook",
 "AllItemsTeleporter",
 "Armor/6B1",
