@@ -5,7 +5,7 @@ import os
 import warnings
 from pathlib import Path
 
-from config import DATA, game_manifest
+from config import DATA, mods_dir
 
 FILE = DATA / 'diario.json'
 COUNTRY = {'Pine': 'Estonia', 'Birch': 'Estonia', 'Aspen': 'Estonia', 'Ardennes': 'Francia', 'Livno': 'Balcanes',
@@ -15,8 +15,8 @@ COUNTRY = {'Pine': 'Estonia', 'Birch': 'Estonia', 'Aspen': 'Estonia', 'Ardennes'
 def source():
     if os.environ.get('OSTA_DIARIO'):
         return Path(os.environ['OSTA_DIARIO'])
-    m = game_manifest()
-    return m and m.parent / 'common/Osta/Osta/Binaries/Win64/ue4ss/Mods/OstaCheatMenu/diario.tsv'
+    mods = mods_dir()
+    return mods and mods / 'OstaCheatMenu/diario.tsv'
 
 
 def read(path):

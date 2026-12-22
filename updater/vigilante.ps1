@@ -40,6 +40,8 @@ function Get-UntestedBuild {
 function Test-OstaRunning {
     $games = @(Get-Process -Name 'Osta-Win64-Shipping' -ErrorAction SilentlyContinue)
     if (!$games.Count) { return $false }
+    # La copia modificada, si este PC la tiene (pipeline/copia.py).
+    if ($cfg.copia -and ($games | Where-Object { $_.Path -eq (Join-Path $cfg.copia 'Osta\Binaries\Win64\Osta-Win64-Shipping.exe') })) { return $true }
     try {
         $state = Get-Content (Join-Path $Work 'salud.json') -Raw -Encoding utf8 -ErrorAction Stop | ConvertFrom-Json
         $acf = Get-Content -LiteralPath $state.manifiesto -Raw -ErrorAction Stop

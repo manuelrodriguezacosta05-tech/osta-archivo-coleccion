@@ -1,4 +1,5 @@
 """Rutas y constantes del lector. Detecta Steam/Osta en cualquier PC."""
+import json
 import os
 import re
 from pathlib import Path
@@ -77,6 +78,28 @@ def game_manifest():
         if m.exists():
             return m
     return None
+
+
+def steam_game():
+    """Carpeta del juego de Steam, o None."""
+    m = game_manifest()
+    hit = m and re.search(r'"installdir"\s+"([^"]+)"', m.read_text(encoding='utf-8', errors='replace'))
+    return m.parent / 'common' / hit.group(1) if hit else None
+
+
+def mod_copy():
+    """Carpeta de la copia modificada (ver copia.py), o None si en este PC los mods van en la de Steam."""
+    try:
+        path = json.loads((WORK / 'config.json').read_text(encoding='utf-8-sig')).get('copia')
+    except (OSError, ValueError):
+        return None
+    return Path(path) if path and (Path(path) / 'Osta/Binaries/Win64/ue4ss/Mods').is_dir() else None
+
+
+def mods_dir():
+    """Carpeta de los mods con los que se juega, o None."""
+    game = mod_copy() or steam_game()
+    return game and game / 'Osta/Binaries/Win64/ue4ss/Mods'
 
 
 def game_build():

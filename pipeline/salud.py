@@ -14,8 +14,9 @@ import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import copia  # noqa: E402
 import native  # noqa: E402
-from config import NATIVE_RUNTIME, SAVES, WORK, game_build, game_manifest, game_running  # noqa: E402
+from config import NATIVE_RUNTIME, SAVES, WORK, game_build, game_manifest, game_running, mods_dir, steam_game  # noqa: E402
 
 EXE = 'Osta-Win64-Shipping.exe'
 STATE = WORK / 'salud.json'
@@ -24,10 +25,9 @@ NO_WINDOW = getattr(subprocess, 'CREATE_NO_WINDOW', 0)
 
 
 def installed():
-    """Carpeta Win64 del juego instalado, o None."""
-    m = game_manifest()
-    hit = m and re.search(r'"installdir"\s+"([^"]+)"', m.read_text(encoding='utf-8', errors='replace'))
-    return m.parent / 'common' / hit.group(1) / 'Osta/Binaries/Win64' if hit else None
+    """Carpeta Win64 donde están los mods con los que se juega (la copia modificada, si la hay), o None."""
+    mods = mods_dir()
+    return mods and mods.parents[1]
 
 
 def fingerprint(mods):
@@ -118,7 +118,8 @@ def notify(title, text):
 
 
 def check(log=print, force=False):
-    game = installed()
+    game, steam = installed(), steam_game()
+    steam = steam and steam / 'Osta/Binaries/Win64'  # el motor con el que se prueba es siempre el de Steam: así se sabe antes de pasarlo
     if game and game.resolve() == NATIVE_RUNTIME.resolve():
         raise RuntimeError('La copia de prueba no puede ser el juego instalado')
     if not game or not (game / 'ue4ss/Mods/OstaCheatMenu').exists() or not native.available():
@@ -141,9 +142,9 @@ def check(log=print, force=False):
                         digest.update(block)
                     result.append((p.name, digest.hexdigest()))
         return result
-    if runtime_signature(game) != runtime_signature(NATIVE_RUNTIME):
+    if runtime_signature(steam) != runtime_signature(NATIVE_RUNTIME):
         native.refresh_runtime(log=log)
-        if runtime_signature(game) != runtime_signature(NATIVE_RUNTIME):
+        if runtime_signature(steam) != runtime_signature(NATIVE_RUNTIME):
             raise RuntimeError('El motor de prueba difiere de Steam')
     faults = run(game, WORK / 'native/salud')
     now['primer_intento'] = list(faults)
@@ -153,9 +154,15 @@ def check(log=print, force=False):
         if not faults:
             log('Segundo intento correcto: queda apuntado, pero no cuenta como fallo.')
     STATE.write_text(json.dumps({**now, 'fallos': faults, 'manifiesto': str(game_manifest())}, ensure_ascii=False), encoding='utf-8')
-    (WORK / 'salud.lua').write_text('return {build=%s,fallos={%s}}\n' % (json.dumps(now['build']), ','.join(json.dumps(x, ensure_ascii=False) for x in faults)), encoding='utf-8')
+    mine = copia.build()
+    behind = mine and mine != now['build']
+    shown = f'{now["build"]} de Steam (tu copia sigue en la {mine})' if behind else now['build']
+    (WORK / 'salud.lua').write_text('return {build=%s,fallos={%s}}\n' % (json.dumps(shown, ensure_ascii=False), ','.join(json.dumps(x, ensure_ascii=False) for x in faults)), encoding='utf-8')
     log(f'Mods probados con la build {now["build"]}: ' + (' · '.join(faults) or 'todo bien'))
-    if faults:
+    if behind and last.get('build') != now['build']:
+        notify('Osta: Steam ha actualizado el juego', f'Tu copia sigue en la {mine}, sin tocar. Los mods con la nueva: ' +
+               ('fallan. ' if faults else 'funcionan. ') + 'Díselo a Claude antes de abrir la original.')
+    elif faults:
         notify('Osta: los mods fallan con esta versión', 'Tus partidas están a salvo. Díselo a Claude: ' + ' · '.join(faults))
     elif last.get('build') != now['build']:
         notify('Osta: mods comprobados', 'Funcionan con la versión nueva del juego.')

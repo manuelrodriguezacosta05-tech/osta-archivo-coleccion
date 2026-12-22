@@ -18,6 +18,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from config import DATA, DOCS, REPO, WORK  # noqa: E402
+import copia  # noqa: E402
 import partidas  # noqa: E402
 import radio  # noqa: E402
 import salud  # noqa: E402
@@ -191,6 +192,10 @@ def main():
         if not (WORK / 'update.lock').exists() or (WORK / 'update.lock').read_text() != str(os.getppid()):
             raise RuntimeError('Bloqueo de actualización no válido')
         return run_locked(a)
+    try:
+        copia.level(log=log)
+    except Exception as e:
+        log(f'AVISO: no se pudieron igualar la copia y la original: {e!r}')
     try:  # lo primero, para que haya copia aunque no haya internet; si falla, la web se actualiza igual
         with Lock(WORK / 'partidas.lock'):
             copy = partidas.backup()

@@ -73,7 +73,10 @@ git -C $Dest config user.email "$id+$login@users.noreply.github.com"
 
 $work = Join-Path $Dest '.work'
 New-Item -ItemType Directory -Force $work | Out-Null
-@{ python = $py; gitDir = (Split-Path (Get-Command git).Source) } | ConvertTo-Json | Set-Content (Join-Path $work 'config.json') -Encoding utf8
+$config = @{ python = $py; gitDir = (Split-Path (Get-Command git).Source) }
+$previous = Join-Path $work 'config.json'
+if (Test-Path $previous) { $copy = (Get-Content $previous -Raw | ConvertFrom-Json).copia; if ($copy) { $config.copia = $copy } }  # la copia modificada
+$config | ConvertTo-Json | Set-Content $previous -Encoding utf8
 
 Step 'Partidas de Osta'
 $saves = Join-Path $env:LOCALAPPDATA 'Osta\Saved\SaveGames'
