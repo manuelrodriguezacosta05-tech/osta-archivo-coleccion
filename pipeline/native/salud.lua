@@ -31,7 +31,7 @@ local steps={
     UI.Set('maps','tiempo',true)
     UI.Set('maps','hojas',true)
     for _,k in ipairs({'noche','reloj','luciernagas'}) do UI.Set('maps',k,true) end
-    UI.Set('casa','idioma',true);for _,k in ipairs({'estaciones','cielo','aves','lluvia'}) do UI.Set('maps',k,true) end;require('estacion').fijo=4
+    UI.Set('casa','idioma',true);for _,k in ipairs({'estaciones','cielo','aves','lluvia'}) do UI.Set('maps',k,true) end;for _,k in ipairs({'llaves','estufa','radio'}) do UI.Set('hogar',k,true) end;require('estacion').fijo=4
     go('Home')
  end,
  [19]=function()
@@ -66,6 +66,17 @@ local steps={
  [54]=function() try('confirmar que duermes',function() FindFirstOf('ConfirmSleep_C')['BndEvt__ConfirmQuitToMenu_YesButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature'](FindFirstOf('ConfirmSleep_C')) end) end,
  [65]=function()
     try('resumen del día al dormir',function() assert(require('dia').noches==1,'no se entera de que has dormido');assert(require('visitas').spec,'sin libro de visitas') end)
+    try('interruptores',function() local L=require('interruptores');local a,b=L.n();assert(a>0 and b>0,'hay '..a..' y '..b..' lámparas')
+        local x;for _,q in ipairs(L.cosas()) do if q.texto:find('el salón',1,true) then x=q end end;assert(x,'falta el del salón')
+        local antes=L.sala(1);x.usar();assert(L.sala(1)~=antes,'el salón no cambia');x.usar();if L.sala(1)~=antes then for _,q in ipairs(L.cosas()) do if q.texto:find('el salón',1,true) then q.usar() end end end;assert(L.sala(1)==antes,'el salón no vuelve') end)
+    try('encender una lámpara suelta',function() local L=require('interruptores');local function una() for _,q in ipairs(L.cosas()) do if q.lampara then return q end end end
+        local x=una();local antes=x.texto;x.usar();assert(una().texto~=antes,'no cambia');una().usar();assert(una().texto==antes,'no vuelve') end)
+    try('panel flotante',function() local F,E,R=require('flotante'),require('estufa'),require('radio');F.show(E.panel());assert(F.on(),'no sale el de la estufa')
+        local r=FindFirstOf('VEF202_C');if r:IsValid() then F.show(R.panel(r));assert(F.on(),'no sale el de la radio') end;F.show(nil);assert(not F.on(),'no se quita') end)
+    try('clic de cada casa',function() local S=require('sonido');for _,k in ipairs({'Estonia','Francia','Afganistán','mando','puerta'}) do S.clic(k) end end)
+    try('estufa',function() local E=require('estufa');assert(E.sitio(),'no está');local v=E.encendida;E.usar();assert(E.encendida~=v,'no cambia');E.usar() end)
+    try('radio',function() local R=require('radio');R.leer();assert(StaticFindObject('/Script/MediaAssets.MediaPlayer'):IsValid() and StaticFindObject('/Script/MediaAssets.MediaSoundComponent'):IsValid(),'el motor ya no trae el reproductor')
+        local f=io.open(R.carpeta..'\\.lista\\lista.lua');if f then local s=f:read('a');f:close();if s:find('{f=',1,true) then assert(#R.emisoras>0,'no lee las emisoras');local i,t=R.ahora(R.emisoras[1]);assert(i>=1 and t>=0 and t<R.emisoras[1].t[i].s,'la emisora se pierde') end end end)
     try('lámparas de casa',function()
         local L=require('lamparas')
         assert(map()=='Home' and L.n()==5+#(L.propias.Home or {}),'faltan lámparas de serie o propias')
