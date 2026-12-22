@@ -4458,6 +4458,85 @@
       "complete": true,
       "missing_native": {},
       "key": "1416:566,826,1417,1474"
+    },
+    "115:129,313,319,328,330,574": {
+      "original_error": "nil",
+      "missing_native": {},
+      "slots": [
+        {
+          "tags": [
+            "Part1",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true,
+          "name": "Handguard"
+        },
+        {
+          "tags": [
+            "Part2",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true,
+          "name": "Stock"
+        },
+        {
+          "tags": [
+            "Part3",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true,
+          "name": "DustCover"
+        },
+        {
+          "tags": [
+            "Part4",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true,
+          "name": "PistolGrip"
+        },
+        {
+          "tags": [
+            "Part6",
+            "Part"
+          ],
+          "has_mesh": true,
+          "name": "Magazine"
+        },
+        {
+          "tags": [
+            "Part7",
+            "Part"
+          ],
+          "has_mesh": false,
+          "name": "Underbarrel"
+        },
+        {
+          "tags": [
+            "Bayonet",
+            "Part"
+          ],
+          "has_mesh": true,
+          "name": "Bayonet"
+        }
+      ],
+      "rejected": {},
+      "IsOrginal": true,
+      "key": "115:129,313,319,328,330,574",
+      "complete": true,
+      "original_check": true,
+      "attached": [
+        "BlueprintGeneratedClass /Game/Items/Parts/TulaAK74Magazine.TulaAK74Magazine_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AKWoodHandguard.AKWoodHandguard_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AKRibbedDustCover.AKRibbedDustCover_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AKBlackPistolGrip.AKBlackPistolGrip_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AK74Stock.AK74Stock_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/6h4Bayonet.6h4Bayonet_C"
+      ]
     }
   },
   "templates": {},

@@ -18956,6 +18956,304 @@
       "original_error": "nil",
       "key": "1178:",
       "original_check": true
+    },
+    "115:319,330": {
+      "attached": [
+        "BlueprintGeneratedClass /Game/Items/Parts/AKRibbedDustCover.AKRibbedDustCover_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AK74Stock.AK74Stock_C"
+      ],
+      "rejected": {},
+      "original_error": "nil",
+      "key": "115:319,330",
+      "complete": false,
+      "slots": [
+        {
+          "name": "Handguard",
+          "tags": [
+            "Part1",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": false
+        },
+        {
+          "name": "Stock",
+          "tags": [
+            "Part2",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "DustCover",
+          "tags": [
+            "Part3",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "PistolGrip",
+          "tags": [
+            "Part4",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": false
+        },
+        {
+          "name": "Magazine",
+          "tags": [
+            "Part6",
+            "Part"
+          ],
+          "has_mesh": false
+        },
+        {
+          "name": "Underbarrel",
+          "tags": [
+            "Part7",
+            "Part"
+          ],
+          "has_mesh": false
+        },
+        {
+          "name": "Bayonet",
+          "tags": [
+            "Bayonet",
+            "Part"
+          ],
+          "has_mesh": false
+        }
+      ],
+      "missing_native": {},
+      "original_check": true,
+      "IsOrginal": true
+    },
+    "92:232,290,314": {
+      "attached": [
+        "BlueprintGeneratedClass /Game/Items/Parts/ChineseAKMagazine.ChineseAKMagazine_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/MilledType56Stock.MilledType56Stock_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AKSmoothDustCover.AKSmoothDustCover_C"
+      ],
+      "rejected": {},
+      "original_error": "nil",
+      "key": "92:232,290,314",
+      "complete": false,
+      "slots": [
+        {
+          "name": "Handguard",
+          "tags": [
+            "Part1",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": false
+        },
+        {
+          "name": "Stock",
+          "tags": [
+            "Part2",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "DustCover",
+          "tags": [
+            "Part3",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "PistolGrip",
+          "tags": [
+            "Part4",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": false
+        },
+        {
+          "name": "Magazine",
+          "tags": [
+            "Part6",
+            "Part"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Bayonet",
+          "tags": [
+            "Part7",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": false
+        }
+      ],
+      "missing_native": {},
+      "original_check": true,
+      "IsOrginal": true
+    },
+    "115:129,313,319,330,574": {
+      "attached": [
+        "BlueprintGeneratedClass /Game/Items/Parts/AKWoodHandguard.AKWoodHandguard_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AK74Stock.AK74Stock_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AKRibbedDustCover.AKRibbedDustCover_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/6h4Bayonet.6h4Bayonet_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/TulaAK74Magazine.TulaAK74Magazine_C"
+      ],
+      "rejected": {},
+      "original_error": "nil",
+      "key": "115:129,313,319,330,574",
+      "complete": false,
+      "slots": [
+        {
+          "name": "Handguard",
+          "tags": [
+            "Part1",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Stock",
+          "tags": [
+            "Part2",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "DustCover",
+          "tags": [
+            "Part3",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "PistolGrip",
+          "tags": [
+            "Part4",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": false
+        },
+        {
+          "name": "Magazine",
+          "tags": [
+            "Part6",
+            "Part"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Underbarrel",
+          "tags": [
+            "Part7",
+            "Part"
+          ],
+          "has_mesh": false
+        },
+        {
+          "name": "Bayonet",
+          "tags": [
+            "Bayonet",
+            "Part"
+          ],
+          "has_mesh": true
+        }
+      ],
+      "missing_native": {},
+      "original_check": true,
+      "IsOrginal": true
+    },
+    "114:271,319,324": {
+      "attached": [
+        "BlueprintGeneratedClass /Game/Items/Parts/IzhmashAKMagazine.IzhmashAKMagazine_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AKRibbedDustCover.AKRibbedDustCover_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AKMStock.AKMStock_C"
+      ],
+      "rejected": {},
+      "original_error": "nil",
+      "key": "114:271,319,324",
+      "complete": false,
+      "slots": [
+        {
+          "name": "Handguard",
+          "tags": [
+            "Part1",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": false
+        },
+        {
+          "name": "Stock",
+          "tags": [
+            "Part2",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "DustCover",
+          "tags": [
+            "Part3",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "PistolGrip",
+          "tags": [
+            "Part4",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": false
+        },
+        {
+          "name": "Magazine",
+          "tags": [
+            "Part6",
+            "Part"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Underbarrel",
+          "tags": [
+            "Part7",
+            "Part"
+          ],
+          "has_mesh": false
+        },
+        {
+          "name": "Bayonet",
+          "tags": [
+            "Bayonet",
+            "Part"
+          ],
+          "has_mesh": false
+        }
+      ],
+      "missing_native": {},
+      "original_check": true,
+      "IsOrginal": true
     }
   },
   "templates": {
@@ -25911,6 +26209,123 @@
       ]
     },
     "114": {
+      "path": "BlueprintGeneratedClass /Game/Items/Receivers/AKM.AKM_C",
+      "natural": [
+        {
+          "weight": 300,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKWoodHandguard.AKWoodHandguard_C",
+          "slot": "Part1",
+          "name": "AKM/AK74 handguard"
+        },
+        {
+          "weight": 300,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKMStock.AKMStock_C",
+          "slot": "Part2",
+          "name": "AKM stock"
+        },
+        {
+          "weight": 500,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKRibbedDustCover.AKRibbedDustCover_C",
+          "slot": "Part3",
+          "name": "Ribbed AK dust cover"
+        },
+        {
+          "weight": 300,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKBakelitePistolGrip.AKBakelitePistolGrip_C",
+          "slot": "Part4",
+          "name": "AK Pistol Grip"
+        },
+        {
+          "weight": 30,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/IzhmashAKMagazine.IzhmashAKMagazine_C",
+          "slot": "Part6",
+          "name": "Izhmash bakelite AKM magazine"
+        },
+        {
+          "weight": 30,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/SteelAKMagazine.SteelAKMagazine_C",
+          "slot": "Part6",
+          "name": "Steel AK magazine"
+        },
+        {
+          "weight": 10,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/RPKMagazine.RPKMagazine_C",
+          "slot": "Part6",
+          "name": "RPK magazine"
+        },
+        {
+          "weight": 30,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/WaffleAKMagazine.WaffleAKMagazine_C",
+          "slot": "Part6",
+          "name": "Aluminium AKM magazine"
+        },
+        {
+          "weight": 3,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/GP25.GP25_C",
+          "slot": "Part7",
+          "name": "GP-25"
+        },
+        {
+          "weight": 400,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKWoodPistolGrip.AKWoodPistolGrip_C",
+          "slot": "Part4",
+          "name": "AK Wood Pistol Grip"
+        },
+        {
+          "weight": 10,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/6h4Bayonet.6h4Bayonet_C",
+          "slot": "Bayonet",
+          "name": "6H4 Bayonet"
+        },
+        {
+          "weight": 1,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/EarlyBoderGuardAKStock.EarlyBoderGuardAKStock_C",
+          "slot": "Part2",
+          "name": "Early Border Guard Green AK Stock"
+        },
+        {
+          "weight": 1,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/EarlyBorderGuardAKHandguard.EarlyBorderGuardAKHandguard_C",
+          "slot": "Part1",
+          "name": "AK74 Border Guard Green Handguard"
+        },
+        {
+          "weight": 1,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/EarlyBorderGuardAKPistolGrip.EarlyBorderGuardAKPistolGrip_C",
+          "slot": "Part4",
+          "name": "Early Border Guard Green AK Pistol Grip"
+        },
+        {
+          "weight": 1,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/BorderGuardAKMMagazine.BorderGuardAKMMagazine_C",
+          "slot": "Part6",
+          "name": "Borderguard AKM magazine"
+        },
+        {
+          "weight": 5,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/IzhSidestampAKMagazine.IzhSidestampAKMagazine_C",
+          "slot": "Part6",
+          "name": "Sidestamp steel AK magazine"
+        },
+        {
+          "weight": 5,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/IzhmashDarkAKMagazine.IzhmashDarkAKMagazine_C",
+          "slot": "Part6",
+          "name": "Izhmash Dark AG4S AKM magazine"
+        },
+        {
+          "weight": 5,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/DarkTulaAKMagazine.DarkTulaAKMagazine_C",
+          "slot": "Part6",
+          "name": "Tula Dark AG4S AKM magazine"
+        },
+        {
+          "weight": 5,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/BeaverbarfAKMMagazine.BeaverbarfAKMMagazine_C",
+          "slot": "Part6",
+          "name": "Izhmash Beaverbarf AKM magazine"
+        }
+      ],
       "slots": [
         {
           "name": "Handguard",
@@ -25928,7 +26343,7 @@
             "Part",
             "Required"
           ],
-          "has_mesh": false
+          "has_mesh": true
         },
         {
           "name": "DustCover",
@@ -25937,7 +26352,7 @@
             "Part",
             "Required"
           ],
-          "has_mesh": false
+          "has_mesh": true
         },
         {
           "name": "PistolGrip",
@@ -25954,7 +26369,7 @@
             "Part6",
             "Part"
           ],
-          "has_mesh": false
+          "has_mesh": true
         },
         {
           "name": "Underbarrel",
@@ -25971,117 +26386,6 @@
             "Part"
           ],
           "has_mesh": false
-        }
-      ],
-      "path": "BlueprintGeneratedClass /Game/Items/Receivers/AKM.AKM_C",
-      "natural": [
-        {
-          "slot": "Part1",
-          "name": "AKM/AK74 handguard",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKWoodHandguard.AKWoodHandguard_C",
-          "weight": 300
-        },
-        {
-          "slot": "Part2",
-          "name": "AKM stock",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKMStock.AKMStock_C",
-          "weight": 300
-        },
-        {
-          "slot": "Part3",
-          "name": "Ribbed AK dust cover",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKRibbedDustCover.AKRibbedDustCover_C",
-          "weight": 500
-        },
-        {
-          "slot": "Part4",
-          "name": "AK Pistol Grip",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKBakelitePistolGrip.AKBakelitePistolGrip_C",
-          "weight": 300
-        },
-        {
-          "slot": "Part6",
-          "name": "Izhmash bakelite AKM magazine",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/IzhmashAKMagazine.IzhmashAKMagazine_C",
-          "weight": 30
-        },
-        {
-          "slot": "Part6",
-          "name": "Steel AK magazine",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/SteelAKMagazine.SteelAKMagazine_C",
-          "weight": 30
-        },
-        {
-          "slot": "Part6",
-          "name": "RPK magazine",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/RPKMagazine.RPKMagazine_C",
-          "weight": 10
-        },
-        {
-          "slot": "Part6",
-          "name": "Aluminium AKM magazine",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/WaffleAKMagazine.WaffleAKMagazine_C",
-          "weight": 30
-        },
-        {
-          "slot": "Part7",
-          "name": "GP-25",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/GP25.GP25_C",
-          "weight": 3
-        },
-        {
-          "slot": "Part4",
-          "name": "AK Wood Pistol Grip",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKWoodPistolGrip.AKWoodPistolGrip_C",
-          "weight": 400
-        },
-        {
-          "slot": "Bayonet",
-          "name": "6H4 Bayonet",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/6h4Bayonet.6h4Bayonet_C",
-          "weight": 10
-        },
-        {
-          "slot": "Part2",
-          "name": "Early Border Guard Green AK Stock",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/EarlyBoderGuardAKStock.EarlyBoderGuardAKStock_C",
-          "weight": 1
-        },
-        {
-          "slot": "Part1",
-          "name": "AK74 Border Guard Green Handguard",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/EarlyBorderGuardAKHandguard.EarlyBorderGuardAKHandguard_C",
-          "weight": 1
-        },
-        {
-          "slot": "Part4",
-          "name": "Early Border Guard Green AK Pistol Grip",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/EarlyBorderGuardAKPistolGrip.EarlyBorderGuardAKPistolGrip_C",
-          "weight": 1
-        },
-        {
-          "slot": "Part6",
-          "name": "Borderguard AKM magazine",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/BorderGuardAKMMagazine.BorderGuardAKMMagazine_C",
-          "weight": 1
-        },
-        {
-          "slot": "Part6",
-          "name": "Sidestamp steel AK magazine",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/IzhSidestampAKMagazine.IzhSidestampAKMagazine_C",
-          "weight": 5
-        },
-        {
-          "slot": "Part6",
-          "name": "Izhmash dark bakelite AKM magazine",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/IzhmashDarkAKMagazine.IzhmashDarkAKMagazine_C",
-          "weight": 5
-        },
-        {
-          "slot": "Part6",
-          "name": "Tula AG4S AKM magazine",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/DarkTulaAKMagazine.DarkTulaAKMagazine_C",
-          "weight": 5
         }
       ]
     },
@@ -26392,6 +26696,51 @@
       "natural": {}
     },
     "92": {
+      "path": "BlueprintGeneratedClass /Game/Items/Receivers/MilledType56.MilledType56_C",
+      "natural": [
+        {
+          "weight": 300,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKFlatHandguard.AKFlatHandguard_C",
+          "slot": "Part1",
+          "name": "AK handguard"
+        },
+        {
+          "weight": 300,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/MilledType56Stock.MilledType56Stock_C",
+          "slot": "Part2",
+          "name": "Milled Type-56 Stock"
+        },
+        {
+          "weight": 500,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/EarlyAKDustCover.EarlyAKDustCover_C",
+          "slot": "Part3",
+          "name": "Early AK dust cover"
+        },
+        {
+          "weight": 700,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKWoodPistolGrip.AKWoodPistolGrip_C",
+          "slot": "Part4",
+          "name": "AK Wood Pistol Grip"
+        },
+        {
+          "weight": 30,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/ChineseAKMagazine.ChineseAKMagazine_C",
+          "slot": "Part6",
+          "name": "Chinese AK magazine"
+        },
+        {
+          "weight": 300,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/Type56Bayonet.Type56Bayonet_C",
+          "slot": "Part7",
+          "name": "Type-56 Bayonet"
+        },
+        {
+          "weight": 0,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKSmoothDustCover.AKSmoothDustCover_C",
+          "slot": "Part3",
+          "name": "Smooth AK dust cover"
+        }
+      ],
       "slots": [
         {
           "name": "Handguard",
@@ -26400,7 +26749,7 @@
             "Part",
             "Required"
           ],
-          "has_mesh": true
+          "has_mesh": false
         },
         {
           "name": "Stock",
@@ -26445,51 +26794,6 @@
             "Required"
           ],
           "has_mesh": false
-        }
-      ],
-      "path": "BlueprintGeneratedClass /Game/Items/Receivers/MilledType56.MilledType56_C",
-      "natural": [
-        {
-          "slot": "Part1",
-          "name": "AK handguard",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKFlatHandguard.AKFlatHandguard_C",
-          "weight": 300
-        },
-        {
-          "slot": "Part2",
-          "name": "Milled Type-56 Stock",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/MilledType56Stock.MilledType56Stock_C",
-          "weight": 300
-        },
-        {
-          "slot": "Part3",
-          "name": "Early AK dust cover",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/EarlyAKDustCover.EarlyAKDustCover_C",
-          "weight": 500
-        },
-        {
-          "slot": "Part4",
-          "name": "AK Wood Pistol Grip",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKWoodPistolGrip.AKWoodPistolGrip_C",
-          "weight": 700
-        },
-        {
-          "slot": "Part6",
-          "name": "Chinese AK magazine",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/ChineseAKMagazine.ChineseAKMagazine_C",
-          "weight": 30
-        },
-        {
-          "slot": "Part7",
-          "name": "Type-56 Bayonet",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/Type56Bayonet.Type56Bayonet_C",
-          "weight": 300
-        },
-        {
-          "slot": "Part3",
-          "name": "Smooth AK dust cover",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKSmoothDustCover.AKSmoothDustCover_C",
-          "weight": 0
         }
       ]
     },
@@ -28234,6 +28538,171 @@
       ]
     },
     "115": {
+      "path": "BlueprintGeneratedClass /Game/Items/Receivers/AK74.AK74_C",
+      "natural": [
+        {
+          "weight": 1200,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKWoodHandguard.AKWoodHandguard_C",
+          "slot": "Part1",
+          "name": "AKM/AK74 handguard"
+        },
+        {
+          "weight": 1200,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AK74Stock.AK74Stock_C",
+          "slot": "Part2",
+          "name": "AK-74 stock"
+        },
+        {
+          "weight": 2000,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKRibbedDustCover.AKRibbedDustCover_C",
+          "slot": "Part3",
+          "name": "Ribbed AK dust cover"
+        },
+        {
+          "weight": 1400,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKBakelitePistolGrip.AKBakelitePistolGrip_C",
+          "slot": "Part4",
+          "name": "AK Pistol Grip"
+        },
+        {
+          "weight": 80,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/IzhmashBakeliteAK74Magazine.IzhmashBakeliteAK74Magazine_C",
+          "slot": "Part6",
+          "name": "Izhmash bakelite AK-74 magazine"
+        },
+        {
+          "weight": 80,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/TulaAK74Magazine.TulaAK74Magazine_C",
+          "slot": "Part6",
+          "name": "Tula bakelite AK-74 magazine"
+        },
+        {
+          "weight": 80,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/TulaPlumAK74Magazine.TulaPlumAK74Magazine_C",
+          "slot": "Part6",
+          "name": "Tula plum AK-74 magazine"
+        },
+        {
+          "weight": 20,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/MolotRPK74Magazine.MolotRPK74Magazine_C",
+          "slot": "Part6",
+          "name": "Molot RPK-74 magazine"
+        },
+        {
+          "weight": 1400,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKBlackPistolGrip.AKBlackPistolGrip_C",
+          "slot": "Part4",
+          "name": "AK black pistol grip"
+        },
+        {
+          "weight": 20,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AK74PlumStock.AK74PlumStock_C",
+          "slot": "Part2",
+          "name": "AK-74 plum stock"
+        },
+        {
+          "weight": 20,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKPlumHandguard.AKPlumHandguard_C",
+          "slot": "Part1",
+          "name": "AK plum handguard"
+        },
+        {
+          "weight": 2,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKPolymerHandguard.AKPolymerHandguard_C",
+          "slot": "Part1",
+          "name": "AK polymer handguard"
+        },
+        {
+          "weight": 40,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKPlumPistolGrip.AKPlumPistolGrip_C",
+          "slot": "Part4",
+          "name": "AK Plum Pistol Grip"
+        },
+        {
+          "weight": 20,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/GP25.GP25_C",
+          "slot": "Part7",
+          "name": "GP-25"
+        },
+        {
+          "weight": 20,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/6h4Bayonet.6h4Bayonet_C",
+          "slot": "Bayonet",
+          "name": "6H4 Bayonet"
+        },
+        {
+          "weight": 20,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/6h5Bayonet.6h5Bayonet_C",
+          "slot": "Bayonet",
+          "name": "6H5 Bayonet"
+        },
+        {
+          "weight": 1,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AK74BorderGuardGreenStock.AK74BorderGuardGreenStock_C",
+          "slot": "Part2",
+          "name": "AK-74 Border Guard Green Stock"
+        },
+        {
+          "weight": 1,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKBorderGuardlHandguard.AKBorderGuardlHandguard_C",
+          "slot": "Part1",
+          "name": "AK74 Border Guard Green Handguard"
+        },
+        {
+          "weight": 1,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKBorderGuardPistolGrip.AKBorderGuardPistolGrip_C",
+          "slot": "Part4",
+          "name": "AK-74 Border Guard Green Pistol Grip"
+        },
+        {
+          "weight": 1,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/6h5BorderGuardBayonet.6h5BorderGuardBayonet_C",
+          "slot": "Bayonet",
+          "name": "6H5 Border Guard Green Bayonet"
+        },
+        {
+          "weight": 1,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/6h4BorderGuardBayonet.6h4BorderGuardBayonet_C",
+          "slot": "Bayonet",
+          "name": "6H4 Border Guard Green Bayonet"
+        },
+        {
+          "weight": 1,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/BorderguardAK74Magazine.BorderguardAK74Magazine_C",
+          "slot": "Part6",
+          "name": "Early Borderguard AK-74 magazine"
+        },
+        {
+          "weight": 1,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/BorderguardPaintedAK74Magazine.BorderguardPaintedAK74Magazine_C",
+          "slot": "Part6",
+          "name": "Borderguard AK-74 magazine"
+        },
+        {
+          "weight": 0,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/EarlyBoderGuardAKStock.EarlyBoderGuardAKStock_C",
+          "slot": "Part2",
+          "name": "Early Border Guard Green AK Stock"
+        },
+        {
+          "weight": 0,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/EarlyBorderGuardAKHandguard.EarlyBorderGuardAKHandguard_C",
+          "slot": "Part1",
+          "name": "AK74 Border Guard Green Handguard"
+        },
+        {
+          "weight": 0,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/EarlyBorderGuardAKPistolGrip.EarlyBorderGuardAKPistolGrip_C",
+          "slot": "Part4",
+          "name": "Early Border Guard Green AK Pistol Grip"
+        },
+        {
+          "weight": 0,
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AK74PolymerStock.AK74PolymerStock_C",
+          "slot": "Part2",
+          "name": "AK Polymer Stock"
+        }
+      ],
       "slots": [
         {
           "name": "Handguard",
@@ -28242,7 +28711,7 @@
             "Part",
             "Required"
           ],
-          "has_mesh": true
+          "has_mesh": false
         },
         {
           "name": "Stock",
@@ -28269,7 +28738,7 @@
             "Part",
             "Required"
           ],
-          "has_mesh": true
+          "has_mesh": false
         },
         {
           "name": "Magazine",
@@ -28277,7 +28746,7 @@
             "Part6",
             "Part"
           ],
-          "has_mesh": true
+          "has_mesh": false
         },
         {
           "name": "Underbarrel",
@@ -28293,166 +28762,7 @@
             "Bayonet",
             "Part"
           ],
-          "has_mesh": true
-        }
-      ],
-      "path": "BlueprintGeneratedClass /Game/Items/Receivers/AK74.AK74_C",
-      "natural": [
-        {
-          "slot": "Part1",
-          "name": "AKM/AK74 handguard",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKWoodHandguard.AKWoodHandguard_C",
-          "weight": 1200
-        },
-        {
-          "slot": "Part2",
-          "name": "AK-74 stock",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AK74Stock.AK74Stock_C",
-          "weight": 1200
-        },
-        {
-          "slot": "Part3",
-          "name": "Ribbed AK dust cover",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKRibbedDustCover.AKRibbedDustCover_C",
-          "weight": 2000
-        },
-        {
-          "slot": "Part4",
-          "name": "AK Pistol Grip",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKBakelitePistolGrip.AKBakelitePistolGrip_C",
-          "weight": 1400
-        },
-        {
-          "slot": "Part6",
-          "name": "Izhmash bakelite AK-74 magazine",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/IzhmashBakeliteAK74Magazine.IzhmashBakeliteAK74Magazine_C",
-          "weight": 80
-        },
-        {
-          "slot": "Part6",
-          "name": "Tula bakelite AK-74 magazine",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/TulaAK74Magazine.TulaAK74Magazine_C",
-          "weight": 80
-        },
-        {
-          "slot": "Part6",
-          "name": "Tula plum AK-74 magazine",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/TulaPlumAK74Magazine.TulaPlumAK74Magazine_C",
-          "weight": 80
-        },
-        {
-          "slot": "Part6",
-          "name": "Molot RPK-74 magazine",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/MolotRPK74Magazine.MolotRPK74Magazine_C",
-          "weight": 20
-        },
-        {
-          "slot": "Part4",
-          "name": "AK black pistol grip",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKBlackPistolGrip.AKBlackPistolGrip_C",
-          "weight": 1400
-        },
-        {
-          "slot": "Part2",
-          "name": "AK-74 plum stock",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AK74PlumStock.AK74PlumStock_C",
-          "weight": 20
-        },
-        {
-          "slot": "Part1",
-          "name": "AK plum handguard",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKPlumHandguard.AKPlumHandguard_C",
-          "weight": 20
-        },
-        {
-          "slot": "Part1",
-          "name": "AK polymer handguard",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKPolymerHandguard.AKPolymerHandguard_C",
-          "weight": 2
-        },
-        {
-          "slot": "Part4",
-          "name": "AK Plum Pistol Grip",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKPlumPistolGrip.AKPlumPistolGrip_C",
-          "weight": 40
-        },
-        {
-          "slot": "Part7",
-          "name": "GP-25",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/GP25.GP25_C",
-          "weight": 20
-        },
-        {
-          "slot": "Bayonet",
-          "name": "6H4 Bayonet",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/6h4Bayonet.6h4Bayonet_C",
-          "weight": 20
-        },
-        {
-          "slot": "Bayonet",
-          "name": "6H5 Bayonet",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/6h5Bayonet.6h5Bayonet_C",
-          "weight": 20
-        },
-        {
-          "slot": "Part2",
-          "name": "AK-74 Border Guard Green Stock",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AK74BorderGuardGreenStock.AK74BorderGuardGreenStock_C",
-          "weight": 1
-        },
-        {
-          "slot": "Part1",
-          "name": "AK74 Border Guard Green Handguard",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKBorderGuardlHandguard.AKBorderGuardlHandguard_C",
-          "weight": 1
-        },
-        {
-          "slot": "Part4",
-          "name": "AK-74 Border Guard Green Pistol Grip",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKBorderGuardPistolGrip.AKBorderGuardPistolGrip_C",
-          "weight": 1
-        },
-        {
-          "slot": "Bayonet",
-          "name": "6H5 Border Guard Green Bayonet",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/6h5BorderGuardBayonet.6h5BorderGuardBayonet_C",
-          "weight": 1
-        },
-        {
-          "slot": "Bayonet",
-          "name": "6H4 Border Guard Green Bayonet",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/6h4BorderGuardBayonet.6h4BorderGuardBayonet_C",
-          "weight": 1
-        },
-        {
-          "slot": "Part6",
-          "name": "Early Borderguard AK-74 magazine",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/BorderguardAK74Magazine.BorderguardAK74Magazine_C",
-          "weight": 1
-        },
-        {
-          "slot": "Part6",
-          "name": "Borderguard AK-74 magazine",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/BorderguardPaintedAK74Magazine.BorderguardPaintedAK74Magazine_C",
-          "weight": 1
-        },
-        {
-          "slot": "Part2",
-          "name": "Early Border Guard Green AK Stock",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/EarlyBoderGuardAKStock.EarlyBoderGuardAKStock_C",
-          "weight": 0
-        },
-        {
-          "slot": "Part1",
-          "name": "AK74 Border Guard Green Handguard",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/EarlyBorderGuardAKHandguard.EarlyBorderGuardAKHandguard_C",
-          "weight": 0
-        },
-        {
-          "slot": "Part4",
-          "name": "Early Border Guard Green AK Pistol Grip",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/EarlyBorderGuardAKPistolGrip.EarlyBorderGuardAKPistolGrip_C",
-          "weight": 0
+          "has_mesh": false
         }
       ]
     },
