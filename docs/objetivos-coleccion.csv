@@ -61,8 +61,8 @@ Caja de munición 9x18;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-11
 Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1109, EE-1110, EE-1111, EE-1112, EE-1113, EE-1114, EE-1115, EE-1116, EE-1702, EE-1703, EE-1704, FR-175, FR-176;
 Vitrina;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1088, EE-1089, FR-170;
 Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1101, EE-1100, AF-190, AF-191, FR-52, FR-53, FR-54;
-Crate Parent;complete;Por confirmar;Cajas y vitrinas;Estonia;EE-1930, EE-2059;
-Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1091, EE-1092, EE-1093, EE-1094, EE-1933, EE-2061, EE-2060, AF-188, AF-189, FR-63, FR-64, FR-65, FR-172, FR-173;
+Crate Parent;complete;Por confirmar;Cajas y vitrinas;Estonia;EE-1930;
+Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1091, EE-1092, EE-1093, EE-1094, EE-1933, EE-2061, AF-188, AF-189, FR-63, FR-64, FR-65, FR-172, FR-173;
 Caja del PSH-77;missing;URSS / Rusia;Cajas y vitrinas;Estonia;;Base: Caja del PSH-77
 Caja de granadas RGD-2;missing;URSS / Rusia;Cajas y vitrinas;Estonia;;Base: Caja de granadas RGD-2
 Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1084, EE-1085, EE-1086, EE-1087, EE-1700, EE-1701, AF-187, FR-168;
@@ -553,7 +553,7 @@ STSh-81 · Funda caqui para Sfera;missing;Por confirmar;Cascos y protección;Por
 STSh-81 · Funda VSR-93 para Sfera;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: STSh-81; Cover: Funda VSR-93 para Sfera"
 STSh-81 · Funda Berezka para Sfera;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: STSh-81; Cover: Funda Berezka para Sfera"
 Sauerland M35 · Interior M35;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: Sauerland M35; Liner: Interior M35"
-M15 Adrian francés de camuflaje de nieve · Interior Adrian;missing;Francia;Cascos y protección;Estonia;;"Base: M15 Adrian francés de camuflaje de nieve; Liner: Interior Adrian"
+M15 Adrian francés de camuflaje de nieve · Interior Adrian;missing;Francia;Cascos y protección;Francia;;"Base: M15 Adrian francés de camuflaje de nieve; Liner: Interior Adrian"
 Sokol-2S · Visera Sokol-2S;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: Sokol-2S; Visor: Visera Sokol-2S"
 Adrian soviético · Interior Adrian;missing;Por confirmar;Cascos y protección;Estonia;;Liner: Interior Adrian
 TIG PSH-77 soviético · Visera PSH-77 soviética estrecha;missing;URSS / Rusia;Cascos y protección;Estonia;;Visor: Visera PSH-77 soviética estrecha
@@ -833,7 +833,7 @@ Plato de comedor del Heer;missing;Alemania;Equipo y objetos de colección;Franci
 Cruz de Hierro de la Primera Guerra Mundial;complete;Alemania;Equipo y objetos de colección;Francia;EE-426;
 Cruz de Hierro de 2.ª clase de la Primera Guerra Mundial;missing;Alemania;Equipo y objetos de colección;Francia;;Base: Cruz de Hierro de 2.ª clase de la Primera Guerra Mundial
 Cruz de Hierro de 2.ª clase para no combatientes de la Primera Guerra Mundial;missing;Alemania;Equipo y objetos de colección;Francia;;Base: Cruz de Hierro de 2.ª clase para no combatientes de la Primera Guerra Mundial
-Cantimplora M1910;complete;Estados Unidos;Equipo y objetos de colección;Estonia;EE-50;
+Cantimplora M1910;complete;Estados Unidos;Equipo y objetos de colección;Francia;EE-50;
 Cruz de Hierro de la Segunda Guerra Mundial;complete;Alemania;Equipo y objetos de colección;Francia;EE-441;
 Cruz de Hierro de 2.ª clase;missing;Alemania;Equipo y objetos de colección;Francia;;Base: Cruz de Hierro de 2.ª clase
 Cantimplora M1942;complete;Estados Unidos;Equipo y objetos de colección;Francia;EE-25;
@@ -1569,14 +1569,14 @@ M1 Carbine · Culata M1 Carbine;complete;Estados Unidos;Armas y lanzadores;Franc
 M1 Carbine · Culata M1A1 Carbine;complete;Estados Unidos;Armas y lanzadores;Francia;EE-779;
 M1 Carbine · M1 Carbine Magazine [M1CarbineMagazine];complete;Estados Unidos;Armas y lanzadores;Francia;EE-779, EE-778;
 M1 Carbine · M1 Carbine Magazine [M2CarbineMagazine];missing;Estados Unidos;Armas y lanzadores;Francia;;Magazine: Cargador M1 Carbine
-M1D Garand · Culata M1 Garand;repair;Estados Unidos;Armas y lanzadores;Estonia;;Stock: Culata M1 Garand
-M1D Garand · Apagallamas M1D Garand;missing;Estados Unidos;Armas y lanzadores;Estonia;;"Bayonet: Apagallamas M1D Garand; Stock: Culata M1 Garand"
-M1D Garand · Bayoneta M1905;missing;Estados Unidos;Armas y lanzadores;Estonia;;"Bayonet: Bayoneta M1905; Stock: Culata M1 Garand"
-M1D Garand · Bayoneta M1905E1 de punta de cincel;missing;Estados Unidos;Armas y lanzadores;Estonia;;"Bayonet: Bayoneta M1905E1 de punta de cincel; Stock: Culata M1 Garand"
-M1D Garand · Bayoneta M1905E1 de punta de lanza;missing;Estados Unidos;Armas y lanzadores;Estonia;;"Bayonet: Bayoneta M1905E1 de punta de lanza; Stock: Culata M1 Garand"
-M1D Garand · Bayoneta M1 con cachas de plástico;missing;Estados Unidos;Armas y lanzadores;Estonia;;"Bayonet: Bayoneta M1 con cachas de plástico; Stock: Culata M1 Garand"
-M1D Garand · Bayoneta M1 con cachas de madera;missing;Estados Unidos;Armas y lanzadores;Estonia;;Stock: Culata M1 Garand
-M1D Garand · Bayoneta M1905 cromada de gala;missing;Estados Unidos;Armas y lanzadores;Estonia;;"Bayonet: Bayoneta M1905 cromada de gala; Stock: Culata M1 Garand"
+M1D Garand · Culata M1 Garand;missing;Estados Unidos;Armas y lanzadores;Francia;;Stock: Culata M1 Garand
+M1D Garand · Apagallamas M1D Garand;missing;Estados Unidos;Armas y lanzadores;Francia;;"Bayonet: Apagallamas M1D Garand; Stock: Culata M1 Garand"
+M1D Garand · Bayoneta M1905;missing;Estados Unidos;Armas y lanzadores;Francia;;"Bayonet: Bayoneta M1905; Stock: Culata M1 Garand"
+M1D Garand · Bayoneta M1905E1 de punta de cincel;missing;Estados Unidos;Armas y lanzadores;Francia;;"Bayonet: Bayoneta M1905E1 de punta de cincel; Stock: Culata M1 Garand"
+M1D Garand · Bayoneta M1905E1 de punta de lanza;missing;Estados Unidos;Armas y lanzadores;Francia;;"Bayonet: Bayoneta M1905E1 de punta de lanza; Stock: Culata M1 Garand"
+M1D Garand · Bayoneta M1 con cachas de plástico;missing;Estados Unidos;Armas y lanzadores;Francia;;"Bayonet: Bayoneta M1 con cachas de plástico; Stock: Culata M1 Garand"
+M1D Garand · Bayoneta M1 con cachas de madera;missing;Estados Unidos;Armas y lanzadores;Francia;;Stock: Culata M1 Garand
+M1D Garand · Bayoneta M1905 cromada de gala;missing;Estados Unidos;Armas y lanzadores;Francia;;"Bayonet: Bayoneta M1905 cromada de gala; Stock: Culata M1 Garand"
 M1 Garand · Culata M1 Garand;complete;Estados Unidos;Armas y lanzadores;Francia;EE-851;
 M1 Garand · Guardamanos M1 Garand;complete;Estados Unidos;Armas y lanzadores;Francia;EE-851;
 M1 Garand · Bayoneta M1 con cachas de plástico;missing;Estados Unidos;Armas y lanzadores;Francia;;Bayonet: Bayoneta M1 con cachas de plástico
@@ -1591,7 +1591,7 @@ M1 Thompson · Cargador M1 Thompson de 20 cartuchos;missing;Estados Unidos;Armas
 M1 Thompson · Cargador M1 Thompson de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M1 Thompson; Handguard: Guardamanos M1 Thompson; Magazine: Cargador M1 Thompson de 30 cartuchos; PistolGrip: Empuñadura Thompson"
 M24 SWS · Culata M24;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Magazine: Cargador M700; Optic: Visor M3A; Stock: Culata M24"
 M3A1;complete;Estados Unidos;Armas y lanzadores;Francia;EE-1073;
-M3;complete;Estados Unidos;Armas y lanzadores;Estonia;EE-1082;
+M3;complete;Estados Unidos;Armas y lanzadores;Francia;EE-1082;
 M44 · Cerrojo M91/30;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-693;
 M44 · Cerrojo M1891;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Bolt: Cerrojo M1891
 M44 · Culata M44;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-693;
@@ -1721,7 +1721,7 @@ M1891 · Cargador Mosin con anilla para correa;missing;Rusia imperial;Armas y la
 M1891 · Cerrojo M1891;complete;Rusia imperial;Armas y lanzadores;Estonia;EE-947;
 M1891 · Cerrojo M91/30;missing;Rusia imperial;Armas y lanzadores;Estonia;;Bolt: Cerrojo M91/30
 M1891 · M1891 Stock [M91Stock];complete;Rusia imperial;Armas y lanzadores;Estonia;EE-947;
-M1891 · M1891 Stock [M91StockWithoutUpper];buildable;Rusia imperial;Armas y lanzadores;Estonia;;
+M1891 · M1891 Stock [M91StockWithoutUpper];missing;Rusia imperial;Armas y lanzadores;Estonia;;Stock: Culata M1891
 M1891 · Culata M1891 temprana;missing;Rusia imperial;Armas y lanzadores;Estonia;;Stock: Culata M1891 temprana
 M91/30 · Cerrojo M91/30;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-818;
 M91/30 · Cerrojo M1891;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Bolt: Cerrojo M1891
@@ -1759,7 +1759,7 @@ Mosin Sako de caza · Cerrojo Mosin con pomo de plástico;complete;Finlandia;Arm
 Mosin Sako de caza · Cerrojo Frolovka;buildable;Finlandia;Armas y lanzadores;Estonia;;
 Mosin Sako de caza · Culata Sako Mosin de caza;complete;Finlandia;Armas y lanzadores;Estonia;EE-1;
 Fusil Nock;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: Fusil Nock
-P08;complete;Alemania;Armas y lanzadores;Estonia;EE-211;
+P08;complete;Alemania;Armas y lanzadores;Francia;EE-211;
 P38;complete;Alemania;Armas y lanzadores;Francia;EE-85;
 PA md.86 · Guardamanos PA md. 86;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PA md.86; Handguard: Guardamanos PA md. 86; Stock: Culata AK rumana de alambre; PistolGrip: Empuñadura AK / Empuñadura AK ciruela"
 PA md.86 · Culata AK rumana de alambre;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PA md.86; Handguard: Guardamanos PA md. 86; Stock: Culata AK rumana de alambre; PistolGrip: Empuñadura AK / Empuñadura AK ciruela"
@@ -2133,11 +2133,11 @@ Beyond Repair Tool Parent;missing;Por confirmar;Herramientas;Por asignar;;Base: 
 Embalador;complete;Por confirmar;Herramientas;Por asignar;EE-381;
 Linterna;complete;Por confirmar;Herramientas;Por asignar;EE-379;
 IMP-1;missing;Por confirmar;Herramientas;Por asignar;;Base: IMP-1
-Aceite de linaza;complete;Por confirmar;Herramientas;Por asignar;EE-1256, EE-1257, EE-1616, EE-2072, AF-257, FR-66;
+Aceite de linaza;complete;Por confirmar;Herramientas;Por asignar;EE-1256, EE-1257, EE-1616, AF-257, FR-66;
 Metal Detector Parent;missing;Por confirmar;Herramientas;Por asignar;;Base: Metal Detector Parent
-Metal Restore Tool Parent;complete;Por confirmar;Herramientas;Por asignar;EE-1254, EE-2071, EE-2070;
+Metal Restore Tool Parent;complete;Por confirmar;Herramientas;Por asignar;EE-1254;
 Metal Detector Parent;missing;Por confirmar;Herramientas;Por asignar;;Base: Metal Detector Parent
-Aceite penetrante;complete;Por confirmar;Herramientas;Estonia;EE-2069, AF-253;
+Aceite penetrante;complete;Por confirmar;Herramientas;Afganistán;AF-253;
 Metal Restore Tool Parent;complete;Por confirmar;Herramientas;Por asignar;EE-1252, EE-1253;
 Metal Restore Tool Parent;missing;Por confirmar;Herramientas;Por asignar;;Base: Metal Restore Tool Parent
 Linterna de bolsillo;missing;Por confirmar;Herramientas;Por asignar;;Base: Linterna de bolsillo
@@ -2145,9 +2145,9 @@ Activador de óxido;missing;Por confirmar;Herramientas;Por asignar;;Base: Activa
 Pala;missing;Por confirmar;Herramientas;Por asignar;;Base: Pala
 MPL-50;complete;Por confirmar;Herramientas;Por asignar;EE-1245;
 Pala;missing;Por confirmar;Herramientas;Por asignar;;Base: Pala
-Pala;complete;Por confirmar;Herramientas;Estonia;EE-2074;
 Pala;missing;Por confirmar;Herramientas;Por asignar;;Base: Pala
-Pala;complete;Por confirmar;Herramientas;Estonia;EE-2075;
+Pala;missing;Por confirmar;Herramientas;Por asignar;;Base: Pala
+Pala;missing;Por confirmar;Herramientas;Por asignar;;Base: Pala
 Pala alemana de la Primera Guerra Mundial;missing;Alemania;Herramientas;Francia;;Base: Pala alemana de la Primera Guerra Mundial
 Pala alemana de la Segunda Guerra Mundial;complete;Alemania;Herramientas;Por asignar;EE-1249;
 Pala;missing;Por confirmar;Herramientas;Por asignar;;Base: Pala
@@ -2162,7 +2162,7 @@ Caja soviética del calibre 12;complete;URSS / Rusia;Munición y accesorios;Esto
 Granada de mortero de 12 cm;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-483, FR-239;
 Carga de demolición alemana de 1 kg;complete;Alemania;Munición y accesorios;Francia;EE-9;
 Caja de munición 7.62x39 de 20 cartuchos;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Caja de munición 7.62x39 de 20 cartuchos
-Cartucho 20x99mmR ShVAK;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-315, EE-1978;
+Cartucho 20x99mmR ShVAK;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-315;
 Cartucho francés 25x194mmR Hotchkiss;complete;Francia;Munición y accesorios;Francia;EE-1080;
 Cartucho 25x218 SR UBR-132;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Cartucho 25x218 SR UBR-132
 Cartucho 25x218 SR ORZ-132;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Cartucho 25x218 SR ORZ-132
@@ -2238,7 +2238,7 @@ Granada M24;repair;Estados Unidos;Munición y accesorios;Estonia;;Base: Granada 
 Granada M24 agrupada;complete;Alemania;Munición y accesorios;Francia;EE-413;
 M39 Eihandgranate;complete;Alemania;Munición y accesorios;Francia;EE-442, FR-30;
 Granada M43;complete;Por confirmar;Munición y accesorios;Por asignar;EE-406, EE-407;
-M43 81mm;complete;Estados Unidos;Munición y accesorios;Estonia;EE-45;
+M43 81mm;complete;Estados Unidos;Munición y accesorios;Francia;EE-45;
 M49A2 60mm;complete;Estados Unidos;Munición y accesorios;Francia;EE-34;
 M56 81mm;complete;Por confirmar;Munición y accesorios;Por asignar;EE-48;
 M67;complete;Estados Unidos;Munición y accesorios;Afganistán;AF-4;
@@ -2254,7 +2254,7 @@ Lata de munición de MG-42 amarillenta;missing;Alemania;Munición y accesorios;F
 30mm MK108;complete;Alemania;Munición y accesorios;Francia;EE-22, FR-187;
 Granada MK1;complete;Por confirmar;Munición y accesorios;Por asignar;EE-29;
 Granada MK2;complete;Estados Unidos;Munición y accesorios;Francia;EE-43;
-Granada MK3A1;complete;Estados Unidos;Munición y accesorios;Estonia;EE-38;
+Granada MK3A1;complete;Estados Unidos;Munición y accesorios;Francia;EE-38;
 Granada MK3A2;complete;Estados Unidos;Munición y accesorios;Francia;EE-47;
 Bomba MKIII;complete;Por confirmar;Munición y accesorios;Por asignar;EE-24;
 Peine 7.92x57mm;complete;Compatibilidad compartida;Munición y accesorios;Francia;EE-461;
