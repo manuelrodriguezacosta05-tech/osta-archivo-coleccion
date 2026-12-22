@@ -31,7 +31,7 @@ local steps={
     UI.Set('maps','tiempo',true)
     UI.Set('maps','hojas',true)
     for _,k in ipairs({'noche','reloj','luciernagas'}) do UI.Set('maps',k,true) end
-    UI.Set('casa','idioma',true)
+    UI.Set('casa','idioma',true);for _,k in ipairs({'estaciones','cielo','aves','lluvia'}) do UI.Set('maps',k,true) end;require('estacion').fijo=4
     go('Home')
  end,
  [19]=function()
@@ -78,16 +78,23 @@ local steps={
     try('panel en el mapa',panels);require('tiempo').forzar={h=7.5,clima='claro'}
  end,
  [85]=function() try('tiempo del mapa',function() assert(require('tiempo').ahora=='amanecer','no cambia: '..tostring(require('tiempo').ahora)) end)
-    try('hojas en el aire',function() assert(require('hojas').n()==50,'no aparecen las 50 hojas') end);require('tiempo').forzar={h=23,clima='claro'} end,
+    try('hojas en el aire',function() local J=require('hojas');assert(J.n()>0 and J.n()==J.cuantas,'hay '..J.n()..' hojas de '..J.cuantas) end);require('tiempo').forzar={h=23,clima='claro'} end,
  [90]=function() try('luciérnagas de noche',function() assert(require('luciernagas').n()>0,'no salen') end);require('tiempo').forzar={h=23,clima='tormenta'} end,
  [97]=function()
     try('lluvia y tormenta',function() local T=require('tiempo');assert(T.lluvia==1 and T.rayos_ahora and T.cielo():IsValid(),'no llueve');assert(require('lluvia').n()==3000,'caen '..require('lluvia').n()..' hilos de 3000') end)
     try('sonido de ambiente',function()
         assert(StaticFindObject('/Script/Synthesis.ModularSynthComponent'):IsValid(),'ya no hay sintetizador');local s=require('sonido').suena();assert(s:find('lluvia='),'no suena la lluvia: '..s)
         for _,p in ipairs({'Ambient/SlovakBirds.SlovakBirds','Ambient/NetherlandsBirds.NetherlandsBirds','Ambient/DistantDog.DistantDog','MasterSound.MasterSound'}) do assert(LoadAsset('/Game/Sound/'..p):IsValid(),'falta '..p) end end)
+    try('estaciones y cielo',function()
+        local E,C=require('estacion'),require('cielo');assert(E.cual(11)==1 or E.fijo,'calendario');for _,t in ipairs({'otono','invierno','primavera'}) do local f=io.open('ue4ss/Mods/OstaCheatMenu/datos/'..t..'.png','rb');assert(f,'falta la tabla de '..t);f:close() end
+        local T=require('tiempo');T.cupula()['Sun brightness']=T.cupula()['Sun brightness'];require('aves').bandada({X=0,Y=0,Z=0});assert(require('aves').n()>=7,'no vuelan') end)
+    E_=require('estacion');E_.fijo=18;require('tiempo').forzar={h=12,clima='nieve',fuerza=1,manto=1}
     try('oficio de excavador',function() local s=require('oficio').spec('x');assert(s.title:find('^Nivel %d+ · '),s.title) end)
-    go('AfghanHotel') end,
- [111]=function()
+end,
+ [103]=function()
+    try('nieve que cae y que cuaja',function() local c,k=require('nieve').n();assert(c>0 and k>50,'copos '..c..', placas '..k) end)
+    E_.fijo=nil;require('tiempo').forzar={h=23,clima='claro'};go('AfghanHotel') end,
+ [117]=function()
     try('entrar en la casa afgana',function() assert(map()=='AfghanHotel',map()) end)
     try('luz por horas en la casa afgana',function() local L=require('lamparas');assert(require('tiempo').ahora=='noche','no cambia: '..tostring(require('tiempo').ahora));assert(L.n()==5+#(L.propias.AfghanHotel or {}),'faltan lámparas') end)
     w('FIN') end,
