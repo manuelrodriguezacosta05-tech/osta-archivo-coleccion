@@ -4339,6 +4339,125 @@
       "IsOrginal": true,
       "original_check": true,
       "key": "96:230,241,244,655"
+    },
+    "876:706,873,875,877": {
+      "rejected": {},
+      "slots": [
+        {
+          "has_mesh": true,
+          "name": "DustCover",
+          "tags": [
+            "DustCover",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": true,
+          "name": "Stock",
+          "tags": [
+            "Stock",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": true,
+          "name": "Scope",
+          "tags": [
+            "AKRail",
+            "Part"
+          ]
+        },
+        {
+          "has_mesh": true,
+          "name": "Magazine",
+          "tags": [
+            "Magazine",
+            "Part"
+          ]
+        }
+      ],
+      "original_check": true,
+      "attached": [
+        "BlueprintGeneratedClass /Game/Items/Parts/1P29.1P29_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/VPO10110roundMagazine.VPO10110roundMagazine_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/VPO101DustCover.VPO101DustCover_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/VPO101Stock.VPO101Stock_C"
+      ],
+      "original_error": "nil",
+      "IsOrginal": true,
+      "complete": true,
+      "missing_native": {},
+      "key": "876:706,873,875,877"
+    },
+    "1416:566,826,1417,1474": {
+      "rejected": {},
+      "slots": [
+        {
+          "has_mesh": true,
+          "name": "Magazine",
+          "tags": [
+            "Part1",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": true,
+          "name": "Stock",
+          "tags": [
+            "Part2",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": true,
+          "name": "Bolt",
+          "tags": [
+            "Part3",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "RearScope",
+          "tags": [
+            "RearScope",
+            "Part"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "FrontScope",
+          "tags": [
+            "FrontScope",
+            "Part"
+          ]
+        },
+        {
+          "has_mesh": true,
+          "name": "Bayonet",
+          "tags": [
+            "Bayonet",
+            "Part"
+          ]
+        }
+      ],
+      "original_check": true,
+      "attached": [
+        "BlueprintGeneratedClass /Game/Items/Parts/Gewehr98Magazine.Gewehr98Magazine_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/Kar98KBayonet.Kar98KBayonet_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/Kar98AStock.Kar98AStock_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/Kar98ABolt.Kar98ABolt_C"
+      ],
+      "original_error": "nil",
+      "IsOrginal": true,
+      "complete": true,
+      "missing_native": {},
+      "key": "1416:566,826,1417,1474"
     }
   },
   "templates": {},

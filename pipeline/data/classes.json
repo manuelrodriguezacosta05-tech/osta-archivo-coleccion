@@ -11586,5 +11586,55 @@
     "slot": "None",
     "natural": {},
     "id": 40
+  },
+  "682": {
+    "types": [
+      "0"
+    ],
+    "is_part": false,
+    "slot": "None",
+    "id": 682,
+    "path": "BlueprintGeneratedClass /Game/Items/Junk/WhitePotWithStand.WhitePotWithStand_C",
+    "natural": {},
+    "name": "White Pot"
+  },
+  "1178": {
+    "types": [
+      "0",
+      "4"
+    ],
+    "is_part": false,
+    "slot": "None",
+    "id": 1178,
+    "path": "BlueprintGeneratedClass /Game/Items/UXO/SKSClip.SKSClip_C",
+    "natural": {},
+    "name": "SKS Clip"
+  },
+  "260": {
+    "types": [
+      "0",
+      "4"
+    ],
+    "is_part": true,
+    "slot": "Part1",
+    "id": 260,
+    "path": "BlueprintGeneratedClass /Game/Items/Parts/LeatherSSh68Liner.LeatherSSh68Liner_C",
+    "natural": {},
+    "name": "SSh-60/68 Liner"
+  },
+  "706": {
+    "types": [
+      "0",
+      "2",
+      "4",
+      "7",
+      "9"
+    ],
+    "is_part": true,
+    "slot": "AKRail",
+    "id": 706,
+    "path": "BlueprintGeneratedClass /Game/Items/Parts/1P29.1P29_C",
+    "natural": {},
+    "name": "1P29"
   }
 }

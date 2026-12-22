@@ -542,7 +542,7 @@ SSh-60 Politsei · Interior SSh-60 blanco;missing;URSS / Rusia;Cascos y protecci
 SSh-60 Politsei · SSh-60/68 Liner [LeatherSSh68Liner];missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: SSh-60 Politsei; Liner: Interior SSh-60/68"
 SSh-60 Politsei · Interior SSh-68;missing;URSS / Rusia;Cascos y protección;Estonia;;"Base: SSh-60 Politsei; Liner: Interior SSh-68"
 SSh-68 · Interior SSh-68;complete;URSS / Rusia;Cascos y protección;Estonia;EE-660;
-SSh-68 · SSh-60/68 Liner [LeatherSSh68Liner];missing;URSS / Rusia;Cascos y protección;Estonia;;Liner: Interior SSh-60/68
+SSh-68 · SSh-60/68 Liner [LeatherSSh68Liner];complete;URSS / Rusia;Cascos y protección;Estonia;EE-663;
 SSh-68 · SSh-60/68 Liner [SSh60Liner];complete;URSS / Rusia;Cascos y protección;Estonia;EE-659;
 SSh-68 · Interior SSh-60 blanco;missing;URSS / Rusia;Cascos y protección;Estonia;;Liner: Interior SSh-60 blanco
 SSh-68 pintado de camuflaje · Interior SSh-68;complete;URSS / Rusia;Cascos y protección;Estonia;EE-658;
@@ -735,7 +735,7 @@ Vodka;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Vodka
 Vodka;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Vodka
 Neumático de Volga;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Neumático de Volga
 Vela roja;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Vela roja
-Maceta blanca;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Maceta blanca
+Maceta blanca;complete;Por confirmar;Objetos cotidianos;Estonia;EE-2078;
 Metal Detector Parent;missing;Por confirmar;Herramientas;Por asignar;;Base: Metal Detector Parent
 Wall Mountable Parent;complete;Por confirmar;Mobiliario;Estonia;EE-2077;
 Cuchillo de trinchera 1917;missing;Por confirmar;Equipo y objetos de colección;Por asignar;;Base: Cuchillo de trinchera 1917
@@ -871,7 +871,7 @@ AK-105 · Cargador Molot RPK-74;missing;Por confirmar;Armas y lanzadores;Por asi
 AK-105 · Culata de la serie AK-100;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-105; Handguard: Guardamanos AK de polímero; Stock: Culata de la serie AK-100"
 AK-105 · 1P63;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-105; Scope: 1P63; Handguard: Guardamanos AK de polímero; Stock: Culata de la serie AK-100"
 AK-105 · Visor PSO-1;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-105; Handguard: Guardamanos AK de polímero; Stock: Culata de la serie AK-100"
-AK-105 · 1P29;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-105; Scope: 1P29; Handguard: Guardamanos AK de polímero; Stock: Culata de la serie AK-100"
+AK-105 · 1P29;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-105; Handguard: Guardamanos AK de polímero; Stock: Culata de la serie AK-100"
 AK-105 · Guardamanos AK de polímero;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-105; Handguard: Guardamanos AK de polímero; Stock: Culata de la serie AK-100"
 AK-12 Gen1 · Guardamanos AK-12;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-12 Gen1; Handguard: Guardamanos AK-12; Stock: Culata AK-12 Gen1; PistolGrip: Empuñadura AK-12 Gen1"
 AK-12 Gen1 · Culata AK-12 Gen1;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-12 Gen1; Handguard: Guardamanos AK-12; Stock: Culata AK-12 Gen1; PistolGrip: Empuñadura AK-12 Gen1"
@@ -927,7 +927,7 @@ AK-74M · Culata de la serie AK-100;missing;Por confirmar;Armas y lanzadores;Por
 AK-74M · Guardamanos AK de polímero;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74M; Handguard: Guardamanos AK de polímero; Stock: Culata de la serie AK-100"
 AK-74M · 1P63;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74M; Scope: 1P63; Handguard: Guardamanos AK de polímero; Stock: Culata de la serie AK-100"
 AK-74M · 1P78;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74M; Scope: 1P78; Handguard: Guardamanos AK de polímero; Stock: Culata de la serie AK-100"
-AK-74M · 1P29;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74M; Scope: 1P29; Handguard: Guardamanos AK de polímero; Stock: Culata de la serie AK-100"
+AK-74M · 1P29;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74M; Handguard: Guardamanos AK de polímero; Stock: Culata de la serie AK-100"
 AK-74N · Guardamanos AKM/AK74;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: AK-74N
 AK-74N · Guardamanos AK ciruela;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Handguard: Guardamanos AK ciruela"
 AK-74N · Guardamanos AK de polímero;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Handguard: Guardamanos AK de polímero"
@@ -954,7 +954,7 @@ AK-74N · Bayoneta 6H5;missing;Por confirmar;Armas y lanzadores;Por asignar;;Bas
 AK-74N · Bayoneta 6H5 verde de guardafronteras;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Bayonet: Bayoneta 6H5 verde de guardafronteras"
 AK-74N · Bayoneta 6H4 verde de guardafronteras;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Bayonet: Bayoneta 6H4 verde de guardafronteras"
 AK-74N · Visor PGO-7;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Scope: Visor PGO-7"
-AK-74N · 1P29;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Scope: 1P29"
+AK-74N · 1P29;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: AK-74N
 AKM · Guardamanos AKM/AK74;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-16;
 AKM · Guardamanos AK74 verde de guardafronteras;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Handguard: Guardamanos AK74 verde de guardafronteras
 AKM · Culata AKM;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-16;
@@ -1472,7 +1472,7 @@ KS-23 · Culata KS-23;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: KS
 KS-23M · Guardamanos KS-23;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: KS-23M; Stock: Culata KS-23M"
 KS-23M · Culata KS-23M;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: KS-23M; Stock: Culata KS-23M"
 Karabiner 98A · Cargador Karabiner 98;complete;Alemania;Armas y lanzadores;Estonia;EE-1948;
-Karabiner 98A · Cargador Gewehr 98;incomplete;Alemania;Armas y lanzadores;Estonia;;Revisión de montaje: Hay un requisito adicional sin confirmar
+Karabiner 98A · Cargador Gewehr 98;buildable;Alemania;Armas y lanzadores;Estonia;;
 Karabiner 98A · Cerrojo Kar98A;complete;Alemania;Armas y lanzadores;Estonia;EE-1948;
 Karabiner 98A · Cerrojo Gewehr 98;missing;Alemania;Armas y lanzadores;Estonia;;Bolt: Cerrojo Gewehr 98
 Karabiner 98A · Culata Karabiner 98A;complete;Alemania;Armas y lanzadores;Estonia;EE-1948;
@@ -1780,7 +1780,7 @@ PKP · Culata PKP;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: P
 PKP · Tapa del cajón PKM;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PKP; Barrel: Cañón PKP; Stock: Culata PKP; Bolt: Cerrojo PK"
 PKP · Tapa del cajón PK;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PKP; Barrel: Cañón PKP; Stock: Culata PKP; DustCover: Tapa del cajón PK; Bolt: Cerrojo PK"
 PKP · 1P78;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PKP; Scope: 1P78; Barrel: Cañón PKP; Stock: Culata PKP; Bolt: Cerrojo PK"
-PKP · 1P29;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PKP; Scope: 1P29; Barrel: Cañón PKP; Stock: Culata PKP; Bolt: Cerrojo PK"
+PKP · 1P29;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PKP; Barrel: Cañón PKP; Stock: Culata PKP; Bolt: Cerrojo PK"
 PM md. 65 · Guardamanos Dong invertido rumano;missing;Rumanía;Armas y lanzadores;Estonia;;Handguard: Guardamanos Dong invertido rumano
 PM md. 65 · Culata AKMS;complete;Rumanía;Armas y lanzadores;Estonia;EE-127;Handguard: Guardamanos Dong invertido rumano
 Walther PP;complete;Alemania;Armas y lanzadores;Francia;EE-21;
@@ -1888,7 +1888,7 @@ RPK-74N · Cargador Izhmash RPK-74 jaspeado;missing;URSS / Rusia;Armas y lanzado
 RPK-74N · Cargador Izhmash AG4S RPK-74 oscuro;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; Stock: Culata RPK / Culata RPK ciruela / Culata RPK de polímero; Magazine: Cargador Izhmash AG4S RPK-74 oscuro"
 RPK-74N · Cargador Molot RPK-74 estriado;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; Stock: Culata RPK / Culata RPK ciruela / Culata RPK de polímero; Magazine: Cargador Molot RPK-74 estriado"
 RPK-74N · Visor PGO-7;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; AKRail: Visor PGO-7; Stock: Culata RPK / Culata RPK ciruela / Culata RPK de polímero"
-RPK-74N · 1P29;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; AKRail: 1P29; Stock: Culata RPK / Culata RPK ciruela / Culata RPK de polímero"
+RPK-74N · 1P29;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; Stock: Culata RPK / Culata RPK ciruela / Culata RPK de polímero"
 RPKS · Guardamanos RPK de madera;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPKS; Stock: Culata RPKS"
 RPKS · Culata RPKS;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPKS; Stock: Culata RPKS"
 RPKS · Tapa del cajón AK lisa;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPKS; Stock: Culata RPKS"
@@ -2058,7 +2058,7 @@ VPO-101 · Visor PSO-1;missing;URSS / Rusia;Armas y lanzadores;Estonia;;DustCove
 VPO-101 · PSO-1 de Alemania Oriental;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Scope: PSO-1 de Alemania Oriental; DustCover: Tapa del cajón VPO-101"
 VPO-101 · Visor LPS-2;missing;URSS / Rusia;Armas y lanzadores;Estonia;;DustCover: Tapa del cajón VPO-101
 VPO-101 · OKP-7;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Scope: OKP-7; DustCover: Tapa del cajón VPO-101"
-VPO-101 · 1P29;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Scope: 1P29; DustCover: Tapa del cajón VPO-101"
+VPO-101 · 1P29;missing;URSS / Rusia;Armas y lanzadores;Estonia;;DustCover: Tapa del cajón VPO-101
 VPO-101 · 1P63;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Scope: 1P63; DustCover: Tapa del cajón VPO-101"
 VPO-101M · Culata VPO-101;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-94;
 VPO-101M · Cargador Molot .308 de 10 cartuchos;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-94;
@@ -2067,7 +2067,7 @@ VPO-101M · Cargador AK-308;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Mag
 VPO-101M · Visor PSO-1;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
 VPO-101M · PSO-1 de Alemania Oriental;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Scope: PSO-1 de Alemania Oriental
 VPO-101M · OKP-7;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Scope: OKP-7
-VPO-101M · 1P29;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Scope: 1P29
+VPO-101M · 1P29;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
 VPO-101M · 1P63;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Scope: 1P63
 VPO-192 · Culata VPO-192;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: VPO-192; Magazine: Cargador VPO-192; Optic: Pieza requerida · opción exacta por confirmar; Stock: Culata VPO-192"
 VSS · Culata VSS;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: VSS; Bolt: Cerrojo VSS; Handguard: Guardamanos VSS; Suppressor: Silenciador VSS/AS VAL"
@@ -2080,7 +2080,7 @@ Vepr Pioneer 7.62x39 · Visor PSO-1;missing;Por confirmar;Armas y lanzadores;Por
 Vepr Pioneer 7.62x39 · PSO-1 de Alemania Oriental;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Vepr Pioneer 7.62x39; Scope: PSO-1 de Alemania Oriental; DustCover: Tapa del cajón VPO-101; Magazine: Cargador 7.62 AK de 10 cartuchos; Stock: Culata VPO-101"
 Vepr Pioneer 7.62x39 · Visor LPS-2;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Vepr Pioneer 7.62x39; DustCover: Tapa del cajón VPO-101; Magazine: Cargador 7.62 AK de 10 cartuchos; Stock: Culata VPO-101"
 Vepr Pioneer 7.62x39 · OKP-7;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Vepr Pioneer 7.62x39; Scope: OKP-7; DustCover: Tapa del cajón VPO-101; Magazine: Cargador 7.62 AK de 10 cartuchos; Stock: Culata VPO-101"
-Vepr Pioneer 7.62x39 · 1P29;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Vepr Pioneer 7.62x39; Scope: 1P29; DustCover: Tapa del cajón VPO-101; Magazine: Cargador 7.62 AK de 10 cartuchos; Stock: Culata VPO-101"
+Vepr Pioneer 7.62x39 · 1P29;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Vepr Pioneer 7.62x39; DustCover: Tapa del cajón VPO-101; Magazine: Cargador 7.62 AK de 10 cartuchos; Stock: Culata VPO-101"
 Vepr Pioneer 7.62x39 · 1P63;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Vepr Pioneer 7.62x39; Scope: 1P63; DustCover: Tapa del cajón VPO-101; Magazine: Cargador 7.62 AK de 10 cartuchos; Stock: Culata VPO-101"
 Vladivostok PPD40 · Guardamanos Vladivostok PPD-40;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: Vladivostok PPD40
 Vladivostok PPD40 · Guardamanos PPD-40;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: Vladivostok PPD40
@@ -2288,7 +2288,7 @@ Lata rumana de 7.62x39mm;missing;Por confirmar;Munición y accesorios;Por asigna
 Granada rusa M1914;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-245;
 Bomba SD15;repair;Alemania;Munición y accesorios;Francia;;Base: Bomba SD15
 SD70;complete;Alemania;Munición y accesorios;Estonia;EE-23;
-Peine SKS;missing;URSS / Rusia;Munición y accesorios;Estonia;;Base: Peine SKS
+Peine SKS;complete;Por confirmar;Munición y accesorios;Estonia;EE-2079;
 S-Mine;complete;Alemania;Munición y accesorios;Francia;EE-478;
 Caja alemana de 7.62x51;missing;Alemania;Munición y accesorios;Francia;;Base: Caja alemana de 7.62x51
 Caja de munición soviética de Maxim;missing;URSS / Rusia;Munición y accesorios;Estonia;;Base: Caja de munición soviética de Maxim

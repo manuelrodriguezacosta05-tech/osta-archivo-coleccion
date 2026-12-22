@@ -23,7 +23,7 @@
   "/Game/Items/Receivers/Gewehr98.Gewehr98_C|/Game/Items/Parts/S9805Bayonet.S9805Bayonet_C": "1059:564,566,567,833",
   "/Game/Items/Receivers/Gewehr98.Gewehr98_C|/Game/Items/Parts/ErsatzBayonet.ErsatzBayonet_C": "1059:564,566,567,834",
   "/Game/Items/Receivers/Gewehr98.Gewehr98_C|/Game/Items/Parts/S98Bayonet.S98Bayonet_C": "1059:564,566,567,831",
-  "/Game/Items/Receivers/Kar98A.Kar98A_C|/Game/Items/Parts/Gewehr98Magazine.Gewehr98Magazine_C": "1416:566,1417,1474",
+  "/Game/Items/Receivers/Kar98A.Kar98A_C|/Game/Items/Parts/Gewehr98Magazine.Gewehr98Magazine_C": "1416:566,826,1417,1474",
   "/Game/Items/Receivers/Kar98A.Kar98A_C|/Game/Items/Parts/Kar98KBayonet.Kar98KBayonet_C": "1416:263,826,1417,1474",
   "/Game/Items/Receivers/Kar98K.Kar98K_C|/Game/Items/Parts/Gewehr98Magazine.Gewehr98Magazine_C": "102:262,264,566,826",
   "/Game/Items/Receivers/Kar98K.Kar98K_C|/Game/Items/Parts/Kar98KParadeBayonet.Kar98KParadeBayonet_C": "102:262,263,264,825",
@@ -70,5 +70,6 @@
   "/Game/Items/Receivers/ZastavaM92.ZastavaM92_C|/Game/Items/Parts/ZastavaM70PistolGrip.ZastavaM70PistolGrip_C": "916:914,917,922,923",
   "/Game/Items/Receivers/ZastavaM92.ZastavaM92_C|/Game/Items/Parts/DoubleRibAKMagazine.DoubleRibAKMagazine_C": "916:917,918,920,922",
   "/Game/Items/Receivers/ZastavaM92.ZastavaM92_C|/Game/Items/Parts/DoubleRibLilyAKMagazine.DoubleRibLilyAKMagazine_C": "916:917,918,921,922",
-  "/Game/Items/Receivers/Mosins/M91.M91_C|/Game/Items/Parts/M91StockWithoutUpper.M91StockWithoutUpper_C": "96:230,241,244,655"
+  "/Game/Items/Receivers/Mosins/M91.M91_C|/Game/Items/Parts/M91StockWithoutUpper.M91StockWithoutUpper_C": "96:230,241,244,655",
+  "/Game/Items/Receivers/VPO101M.VPO101M_C|/Game/Items/Parts/1P29.1P29_C": "876:706,873,875,877"
 }
