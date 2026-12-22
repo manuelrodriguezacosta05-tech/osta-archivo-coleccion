@@ -1,0 +1,16 @@
+{
+  "name": "Osta · Archivo de la colección",
+  "short_name": "Osta",
+  "description": "Tu colección de Osta: lo que tienes, lo que falta y lo que has excavado.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1d3529",
+  "theme_color": "#1d3529",
+  "icons": [
+    {"src": "media/icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "media/icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "media/icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

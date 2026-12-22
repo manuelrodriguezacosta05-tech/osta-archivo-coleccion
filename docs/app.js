@@ -6,7 +6,7 @@ const N = s => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerC
 const num = n => Number(n || 0).toLocaleString('es-ES');
 const cmp = (a, b) => String(a ?? '').localeCompare(String(b ?? ''), 'es', {numeric: true});
 
-const VIEWS = {overview: 'Vista general', collection: 'Mi colección', buildable: 'Puedes montar', missing: 'Me falta', series: 'Series y medallas', diary: 'Diario de excavación',
+const VIEWS = {overview: 'Vista general', collection: 'Mi colección', buildable: 'Puedes montar', missing: 'Me falta', series: 'Series y medallas', diary: 'Diario de excavación', stats: 'Oficio y estadísticas',
   catalogue: 'Catálogo del juego', workshop: 'Pendientes', photos: 'Fotos y dudas', updates: 'Datos y actualizaciones'};
 const STATES = {complete: 'Ya completo', buildable: 'Puedes montarlo', repair: 'Pendiente de reparar', incomplete: 'Incompleto', missing: 'Por conseguir'};
 const STATE_TAG = {complete: '', buildable: 'blue', repair: 'red', incomplete: 'amber', missing: 'gray'};
@@ -84,7 +84,7 @@ function render() {
   const c = navCounts(), max = Math.max(D.meta.inventory_count, ...Object.values(c));
   for (const [k, n] of Object.entries(c)) { $('nav-' + k).textContent = num(n); $('ext-' + k).style.setProperty('--w', (100 * n / max).toFixed(2) + '%'); }
   $('alerts').innerHTML = (D.meta.alerts || []).map(a => '<div class="callout alert"><b>' + E(a.tipo) + '.</b> ' + E(a.detalle) + '</div>').join('');
-  if (view === 'overview') renderOverview(); else if (view === 'photos') renderPhotos(); else if (view === 'updates') renderUpdates(); else if (view === 'series') renderSeries(); else if (view === 'diary') renderDiary(); else renderList();
+  if (view === 'overview') renderOverview(); else if (view === 'photos') renderPhotos(); else if (view === 'updates') renderUpdates(); else if (view === 'series') renderSeries(); else if (view === 'diary') renderDiary(); else if (view === 'stats') renderStats(); else renderList();
 }
 
 /* ---------- Vista general: el plano de las tres casas ---------- */
@@ -308,6 +308,7 @@ function openDetail(kind, key) {
     const owned = r.refs.map(ref => byRef.get(ref)).filter(Boolean);
     h += '<h3>Ejemplares registrados · ' + owned.length + '</h3><ul class="part-list">' + (owned.map(i => '<li><button class="row-title" data-detail="inventory" data-key="' + E(i.ref) + '"><strong>' + E(i.ref) + ' · ' + E(i.name) + '</strong></button><small>' + E(i.health_label) + ' · ' + E(variantHint(i)) + '</small></li>').join('') || '<li>Este modelo no figura en los guardados analizados.</li>') + '</ul>';
   }
+  if (kind !== 'variant') h += provenance(kind === 'inventory' ? String(r.class || '').split(' ').pop() : r.id);
   h += '<div class="detail-actions"><button class="btn" data-query="' + E(r.name) + '" data-target="collection">Buscar en mi colección</button><button class="btn" data-query="' + E(r.name) + '" data-target="missing">Ver lo que falta</button></div>';
   $('detail-content').innerHTML = h;
   if (!$('detail-dialog').open) $('detail-dialog').showModal();
@@ -386,6 +387,47 @@ function renderDiary() {
     '<p class="note">Los precios son los que el juego daba a cada pieza tal y como estaba enterrada.</p>';
 }
 
+/* ---------- Oficio y estadísticas ---------- */
+// Barras de un solo color con su número al lado: se comparan largos, no colores. rows: [nombre, valor, texto, aclaración]
+function bars(title, note, rows) {
+  const top = Math.max(1, ...rows.map(r => r[1]));
+  return '<section class="bars"><h2>' + E(title) + '</h2><p class="note">' + E(note) + '</p><ul>' + rows.map(([n, v, t, more]) =>
+    '<li title="' + E(n + ': ' + t + (more ? ' · ' + more : '')) + '"><span>' + E(n) + '</span><i style="--w:' + (100 * v / top).toFixed(1) + '%"></i><b>' + E(t) + '</b>' + (more ? '<small>' + E(more) + '</small>' : '') + '</li>').join('') + '</ul></section>';
+}
+function trade(o) {
+  const done = o.nivel >= o.maximo, next = o.titulos.find(t => t.nivel > o.nivel);
+  return '<section class="trade"><div class="rank"><strong>' + o.nivel + '</strong><div><h2>' + E(o.titulo) + '</h2><p>' + num(o.xp) + ' puntos en total</p></div></div>' +
+    '<div class="progress" role="progressbar" aria-label="Hacia el siguiente nivel" aria-valuemin="0" aria-valuemax="' + o.pide + '" aria-valuenow="' + (done ? o.pide : o.lleva) + '"><i style="--w:' + (done ? 100 : 100 * o.lleva / o.pide).toFixed(1) + '%"></i></div>' +
+    '<p>' + (done ? 'Has llegado al último nivel.' : 'Faltan ' + num(o.pide - o.lleva) + ' puntos para el nivel ' + (o.nivel + 1) + (next ? '. El próximo título, <b>' + E(next.nombre) + '</b>, llega en el ' + next.nivel : '') + '.') + '</p>' +
+    '<ol class="ladder">' + o.titulos.map(t => '<li class="' + (t.nombre === o.titulo ? 'now' : t.nivel <= o.nivel ? 'past' : '') + '"' + (t.nombre === o.titulo ? ' aria-current="true"' : '') + '><b>' + t.nivel + '</b><span>' + E(t.nombre) + '</span><small>' + num(t.puntos) + ' puntos</small></li>').join('') + '</ol>' +
+    '<p class="note">Cada objeto da entre 5 y 25 puntos según lo que valga; 20 más si no lo tenías y la mitad si sale roto. Los retos dan 15, las cartas 40, cada capítulo de una expedición 60 y cada entrega a una familia 100. Es solo por orgullo: no da ventajas en el juego.</p></section>';
+}
+function renderStats() {
+  const I = D.inventory, vs = D.diario, share = n => Math.round(100 * n / I.length) + ' %', count = (list, key) => { const m = new Map(); for (const r of list) { const k = key(r); if (k != null) m.set(k, (m.get(k) || 0) + 1); } return [...m]; };
+  const vague = new Set(['Por confirmar', 'Compatibilidad compartida']), known = I.filter(r => !vague.has(r.nation));
+  const nations = count(known, r => r.nation).sort((a, b) => b[1] - a[1] || cmp(a[0], b[0])), first = nations.slice(0, 9), rest = nations.slice(9);
+  if (rest.length) first.push(['Otros ' + rest.length, rest.reduce((t, r) => t + r[1], 0), rest.map(r => r[0]).join(', ')]);
+  const dated = I.filter(r => Number(r.year)), decade = y => y < 1900 ? 'Antes de 1900' : 'Años ' + (y < 2000 ? Math.floor(y / 10) % 10 * 10 || '1900' : '2000 o más');
+  const ages = count(dated, r => decade(Number(r.year))).sort((a, b) => Math.min(...dated.filter(r => decade(Number(r.year)) === a[0]).map(r => r.year)) - Math.min(...dated.filter(r => decade(Number(r.year)) === b[0]).map(r => r.year)));
+  const maps = [...new Set(vs.map(v => v.map))].map(m => { const x = vs.filter(v => v.map === m), n = x.reduce((t, v) => t + v.items.length, 0), min = x.reduce((t, v) => t + v.minutes, 0); return {m, out: x.length, per: n / x.length, hour: x.reduce((t, v) => t + v.value, 0) * 60 / Math.max(1, min)}; }).sort((a, b) => b.per - a.per);
+  const trips = vs.slice(0, 15).reverse(), old = dated.filter(r => r.health_group === 'good').sort((a, b) => a.year - b.year || cmp(a.name, b.name)).filter((r, i, l) => l.findIndex(x => x.name === r.name) === i).slice(0, 6);
+  const best = vs.flatMap(v => v.items.map(i => ({...i, map: v.map, dia: v.dia}))).sort((a, b) => b.price - a.price).slice(0, 6);
+  const top = (title, rows) => '<section class="panel"><h2>' + title + '</h2><ul class="ledger">' + rows.join('') + '</ul></section>';
+  $('main').innerHTML = heading('Oficio y estadísticas', 'Tu nivel de excavador, que también ves en el juego con F6, y lo que dicen los números de la colección.') + trade(D.oficio) +
+    '<div class="stats">' + bars('De qué país es', num(known.length) + ' de ' + num(I.length) + ' objetos tienen país asignado', first.map(([n, v, more]) => [n, v, num(v), more || share(v)])) +
+    bars('De qué época es', num(dated.length) + ' de ' + num(I.length) + ' objetos tienen fecha', ages.map(([n, v]) => [n, v, num(v), share(v)])) +
+    (vs.length ? bars('Qué mapa te da más', 'Media de objetos por salida', maps.map(r => [r.m, r.per, r.per.toLocaleString('es-ES', {maximumFractionDigits: 1}), plural(r.out, 'salida', 'salidas') + ' · ' + euros(r.hour) + ' por hora'])) +
+      bars('Tus últimas salidas', 'Objetos desenterrados, de la más antigua a la más reciente', trips.map(v => { const d = new Date(v.id * 1000); return [d.toLocaleDateString('es-ES', {day: 'numeric', month: 'short'}) + ' · ' + v.map, v.items.length, num(v.items.length), euros(v.value) + ' en ' + v.minutes + ' min']; })) : '') + '</div>' +
+    '<div class="next">' + top('Lo más antiguo, en buen estado', old.map(r => '<li><div><button class="row-title" data-detail="inventory" data-key="' + E(r.ref) + '"><strong>' + E(r.name) + '</strong></button><small>' + E(r.nation) + '</small></div><b>' + E(r.year) + '</b></li>')) +
+    (best.length ? top('Lo más valioso que has desenterrado', best.map(i => '<li><div>' + (i.id ? '<button class="row-title" data-detail="catalogue" data-key="' + E(i.id) + '"><strong>' + E(i.name) + '</strong></button>' : '<strong>' + E(i.name) + '</strong>') + '<small>' + E(i.map) + ', día ' + i.dia + '</small></div><b>' + euros(i.price) + '</b></li>')) : '') + '</div>';
+}
+// De dónde salió: el juego no distingue dos objetos iguales, así que va por modelo.
+function provenance(id) {
+  const x = D.diario.flatMap(v => v.items.filter(i => i.id === id).map(i => [v, i])); if (!x.length) return '';
+  return '<h3>Procedencia · ' + plural(x.length, 'desenterrado', 'desenterrados') + '</h3><ul class="part-list">' + x.slice(0, 8).map(([v, i]) => '<li><b>' + E(v.map) + '</b>, día ' + v.dia + (i.como ? ', ' + E(i.como) : '') + '<small>' + E(fmtDate(new Date(v.id * 1000).toISOString())) + ' · ' + euros(i.price) + (i.broken ? ' · salió roto' : '') + '</small></li>').join('') + '</ul>' +
+    '<p class="note">El juego no distingue dos objetos iguales: aquí están todos los de este modelo que has sacado desde el ' + E(fmtDate(new Date(Math.min(...D.diario.map(v => v.id)) * 1000).toISOString())) + ', cuando empezó el diario.</p>';
+}
+
 /* ---------- Fotos y dudas ---------- */
 function renderPhotos() {
   const pending = D.photos.filter(p => !p.reviewed).sort((a, b) => a.priority - b.priority || cmp(a.id, b.id));
@@ -412,7 +454,9 @@ function renderUpdates() {
     '<section class="panel"><h2>Qué cuenta como conseguido</h2><p>Debe existir un conjunto completo, sin daño marcado y con la opción exacta montada. Tener la pieza suelta, el cuerpo incompleto o un ejemplar dañado no lo marca como conseguido.</p><p>' + E(m.variant_method) + '</p></section>' +
     '<section class="panel"><h2>Piezas y originalidad</h2><p>' + E(m.buildable_method) + '</p><p>La originalidad procede de las comprobaciones del juego. Las fechas son referencias de modelo o configuración, no certificados de fabricación. País o nación describe la atribución de la familia, no la procedencia real de un ejemplar.</p><p>«Irrecuperable» conserva la marca del guardado: no promete que el juego permita recuperarlo.</p></section></div>' +
     '<details class="unresolved"><summary>' + m.unresolved_assets.length + ' entradas técnicas del catálogo sin confirmar · no se cuentan como faltantes</summary><p>Rutas que no resolvieron una clase utilizable durante la inspección. Incluyen nombres internos o antiguos; no se presupone que sean objetos obtenibles.</p><ul>' + m.unresolved_assets.map(a => '<li>' + E(typeof a === 'string' ? a : a.asset) + '</li>').join('') + '</ul></details>' +
+    '<section class="panel install"><h2>Llévala en el móvil</h2><p>Se instala como una aplicación, con su icono, y sin conexión te enseña los últimos datos que cargó.</p>' + (install ? '<button class="btn primary" id="install">Instalar ahora</button>' : '<ul><li><b>Android, con Chrome:</b> menú de los tres puntos y «Añadir a pantalla de inicio» o «Instalar aplicación».</li><li><b>iPhone, con Safari:</b> botón de compartir y «Añadir a pantalla de inicio».</li></ul>') + '</section>' +
     '<div class="status"><b>Visibilidad.</b> Esta web es pública (GitHub Pages) pero no se indexa en buscadores. Sus datos son una colección dentro de un videojuego.</div>';
+  if ($('install')) $('install').onclick = async () => { install.prompt(); await install.userChoice; install = null; renderUpdates(); };
   $('download-json').onclick = () => download('osta-coleccion-datos.json', JSON.stringify(D, null, 2), 'application/json');
 }
 
@@ -468,6 +512,11 @@ function translate(data) {
   walk({doubts: data.meta.doubts || [], alerts: data.meta.alerts || []});
 }
 
+// Aplicación instalable: sw.js guarda lo último cargado para cuando no haya conexión.
+let install = null;
+window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); install = e; if (D && view === 'updates') renderUpdates(); });
+if ('serviceWorker' in navigator && location.protocol === 'https:' || location.hostname === 'localhost') navigator.serviceWorker?.register('sw.js').catch(() => {});
+
 let loading = false;
 async function loadData(manual = false) {
   if (loading) return; loading = true;
@@ -477,13 +526,14 @@ async function loadData(manual = false) {
     const next = await res.json();
     if (!next.meta?.dataset_hash || !next.meta.revision ||
         !['inventory', 'catalogue', 'photos', 'diario', 'variants'].every(k => Array.isArray(next[k])) ||
-        !Array.isArray(next.series?.sets) || !Array.isArray(next.expediciones?.stories)) throw Error('Formato inválido');
+        !Array.isArray(next.series?.sets) || !Array.isArray(next.expediciones?.stories) || !next.oficio) throw Error('Formato inválido');
     const refs = new Map(next.inventory.map(r => [r.ref, r]));
     if (refs.size !== next.inventory.length || refs.has(undefined) || next.meta.inventory_count !== refs.size) throw Error('Inventario incompleto');
     translate(next); const old = D; D = next; allByModel = null; byRef = refs;
     if (!old) { const v = location.hash.slice(1); view = Object.hasOwn(VIEWS, v) ? v : 'overview'; render(); }
-    else if (old.meta.revision !== D.meta.revision || old.meta.dataset_hash !== D.meta.dataset_hash || JSON.stringify([old.diario,old.series,old.expediciones,old.meta.doubts,old.meta.alerts]) !== JSON.stringify([D.diario,D.series,D.expediciones,D.meta.doubts,D.meta.alerts])) { render(); toast('Nueva revisión cargada: ' + D.meta.revision); }
-    else if (manual) toast('Ya tienes la última revisión publicada');
+    else if (old.meta.revision !== D.meta.revision || old.meta.dataset_hash !== D.meta.dataset_hash || JSON.stringify([old.oficio,old.diario,old.series,old.expediciones,old.meta.doubts,old.meta.alerts]) !== JSON.stringify([D.oficio,D.diario,D.series,D.expediciones,D.meta.doubts,D.meta.alerts])) { render(); toast('Nueva revisión cargada: ' + D.meta.revision); }
+    else if (manual && !res.headers.get('x-sin-conexion')) toast('Ya tienes la última revisión publicada');
+    if (res.headers.get('x-sin-conexion') && (manual || !old)) toast('Sin conexión: ves los datos de la última vez.');
   } catch (err) {
     if (!D) $('main').innerHTML = '<div class="empty"><h1>No se pudo abrir el archivo</h1><p>Vuelve a intentarlo con el botón Actualizar.</p></div>';
     else toast('No se pudo consultar la revisión. Tus datos actuales siguen disponibles.');

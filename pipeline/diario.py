@@ -38,7 +38,7 @@ def read(path):
             elif vid in visits:
                 v = visits[vid]
                 if kind == 'objeto':
-                    v['items'].append([a[0], int(float(a[1])), int(a[2]), int(a[3])])  # ruta, céntimos, nuevo, roto
+                    v['items'].append([a[0], int(float(a[1])), int(a[2]), int(a[3]), *a[4:6]])  # ruta, céntimos, nuevo, roto y, desde la 1.21, hora y tiempo
                 elif kind == 'reto':
                     v['retos'].append(a[0])
                 elif kind == 'carta':
@@ -96,7 +96,7 @@ def web(visits, catalogue, universe):
     out = []
     for v in visits:
         items = [{'id': p if p in known else None, 'name': names.get(p) or p.rsplit('.', 1)[-1].removesuffix('_C'),
-                  'price': c, 'new': bool(n), 'broken': bool(b)} for p, c, n, b in v['items']]
+                  'price': c, 'new': bool(n), 'broken': bool(b), **({'como': ', '.join(filter(None, x))} if x else {})} for p, c, n, b, *x in v['items']]
         out.append({'id': v['id'], 'map': v['map'], 'country': COUNTRY.get(v['map'], 'Mapa nuevo'), 'dia': v.get('dia', 1), 'total': v['total'],
                     'minutes': max(1, round((v['end'] - v['id']) / 60)), 'value': sum(i['price'] for i in items),
                     'record': len(items) == best[v['map']] and sum(o['map'] == v['map'] for o in visits) > 1,
@@ -122,4 +122,7 @@ if __name__ == '__main__':
         warnings.simplefilter('always')
         x = merged([{**v[1], 'map': 'Khost', 'items': [[it, 7, 0, 0]] * 3}], p)
         assert seen and x[1]['map'] == 'Khost' and len(x[1]['items']) == 3
+    p.write_text(f'100\t100\tvisita\tPine\t9\n160\t100\tobjeto\t{it}\t500\t0\t0\t14:20\tcon lluvia\n170\t100\tobjeto\t{it}\t500\t0\t0\t14:30\t\n', encoding='utf-8')
+    x = web(merged([], p), [], {'items': []})[0]['items']
+    assert [i['como'] for i in x] == ['14:20, con lluvia', '14:30']
     print('diario: bien ·', source())

@@ -11,6 +11,7 @@ import expediciones
 import guide
 import idioma
 import native
+import oficio
 import series
 from config import DATA, DOCS, HOMES, SAVES, WORK, game_build, game_running
 from inventory import build_inventory
@@ -148,6 +149,7 @@ def generate(items, dates, reason, base_inventory=None, base_raw=None, use_nativ
     payload['series'] = series.build(payload['catalogue'], len(expediciones.gifts(files['diario.json'])))
     payload['diario'] = diario.web(files['diario.json'], payload['catalogue'], universe)
     payload['expediciones'] = expediciones.web(files['diario.json'])
+    payload['oficio'] = oficio.web(files['diario.json'])
     payload['nombres'] = idioma.nombres(universe) | idioma.MAPAS  # la web traduce al cargar
     payload['sin_nombre'] = idioma.sin_nombre()
     return payload, files
@@ -160,7 +162,7 @@ def visits():
 
 def publish_key(payload):
     m = payload.get('meta', {})
-    return json.dumps([m.get('dataset_hash'), m.get('doubts', []), m.get('alerts', []), payload.get('series'), payload.get('diario', []), payload.get('expediciones'), payload.get('nombres')], ensure_ascii=False, sort_keys=True)
+    return json.dumps([m.get('dataset_hash'), m.get('doubts', []), m.get('alerts', []), payload.get('series'), payload.get('diario', []), payload.get('expediciones'), payload.get('nombres'), payload.get('oficio')], ensure_ascii=False, sort_keys=True)
 
 
 def write_outputs(payload, files, hashes):
