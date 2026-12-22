@@ -97,7 +97,10 @@ local steps={
         local l=H.GetPlayer():K2_GetActorLocation();local a=H.GetWorld():SpawnActor(require('operations').class('/Game/Items/'..k..'_C'),{X=l.X,Y=l.Y,Z=l.Z+2500},{Pitch=0,Yaw=0,Roll=0});M._repasa(a.RootMesh);local si=false
         for i=0,a.RootMesh:GetNumMaterials()-1 do si=si or a.RootMesh:GetMaterial(i):GetFName():ToString():find('^OstaPortada')~=nil end;a:K2_DestroyActor();assert(si,'sigue la original: '..k) end end)
     try('radio',function() local R=require('radio');R.leer();assert(StaticFindObject('/Script/MediaAssets.MediaPlayer'):IsValid() and StaticFindObject('/Script/MediaAssets.MediaSoundComponent'):IsValid(),'el motor ya no trae el reproductor')
-        local f=io.open(R.carpeta..'\\.lista\\lista.lua');if f then local s=f:read('a');f:close();if s:find('{f=',1,true) then assert(#R.emisoras>0,'no lee las emisoras');local i,t=R.ahora(R.emisoras[1]);assert(i>=1 and t>=0 and t<R.emisoras[1].t[i].s,'la emisora se pierde') end end end)
+        local f=io.open(R.carpeta..'\\.lista\\lista.lua');if f then local s=f:read('a');f:close();if s:find('{f=',1,true) then local e;for _,x in ipairs(R.emisoras) do e=e or x.t and x end;assert(e,'no lee las emisoras propias');local i,t=R.ahora(e);assert(i>=1 and t>=0 and t<e.t[i].s,'la emisora se pierde') end end
+        local D=require('emisoras');for _,p in ipairs({'Estonia','Francia','Balcanes','Afganistan'}) do assert(D[p] and #D[p]>=5,'faltan emisoras: '..p) end;assert(R.emisoras[1].u,'no salen las del país') end)
+    try('radio de los coches',function() local R,C=require('radio'),require('radiocoche');for k in ('LadaNiva LadaNivaLight LadaNivaLong LadaNivaLongBlack LadaNivaLongWhite LadaPickup LadaPickupBlack LadaPickupBlue PlayerCar PlayerCarTan UAZ469 VolgaBlue VolgaCheap GAZTruck'):gmatch('%S+') do LoadAsset('/Game/StaticInteractables/Vehicles/PlayerCars/'..k..'.'..k);assert(StaticFindObject('/Game/StaticInteractables/Vehicles/PlayerCars/'..k..'.'..k..'_C'):IsValid() and C.coches[k..'_C'],'coche sin radio: '..k) end
+        local n=0;for _,x in ipairs(R._aparatos()) do if x.tipo=='coche' then n=n+1;assert(R.panel(x.a),'no sale su panel') end end;assert(n==1,'coches con radio: '..n) end)
     try('lámparas de casa',function()
         local L=require('lamparas')
         assert(map()=='Home' and L.n()==5+#(L.propias.Home or {}),'faltan lámparas de serie o propias')

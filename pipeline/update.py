@@ -17,7 +17,7 @@ import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from config import DATA, DOCS, REPO, WORK  # noqa: E402
+from config import DATA, DOCS, REPO, WORK, mods_dir  # noqa: E402
 import copia  # noqa: E402
 import partidas  # noqa: E402
 import radio  # noqa: E402
@@ -205,6 +205,8 @@ def main():
         log(f'AVISO: no se pudo copiar las partidas: {e!r}')
     try:
         radio.preparar(log=log)
+        if mods := mods_dir():
+            radio.directo(mods / 'OstaCheatMenu/Scripts/emisoras.lua', log=log)
     except Exception as e:
         log(f'AVISO: no se pudo preparar la radio: {e!r}')
     with Lock(WORK / 'update.lock'):
