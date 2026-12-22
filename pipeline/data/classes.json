@@ -11513,5 +11513,32 @@
     ],
     "is_part": false,
     "slot": "None"
+  },
+  "1452": {
+    "slot": "Bolt",
+    "is_part": true,
+    "natural": {},
+    "id": 1452,
+    "types": [
+      "0",
+      "2",
+      "4"
+    ],
+    "path": "BlueprintGeneratedClass /Game/Items/Parts/VPO192Bolt.VPO192Bolt_C",
+    "name": "VPO-192 Bolt"
+  },
+  "241": {
+    "slot": "Part2",
+    "is_part": true,
+    "natural": {},
+    "id": 241,
+    "types": [
+      "0",
+      "2",
+      "4",
+      "5"
+    ],
+    "path": "BlueprintGeneratedClass /Game/Items/Parts/M91StockWithoutUpper.M91StockWithoutUpper_C",
+    "name": "M1891 Stock"
   }
 }

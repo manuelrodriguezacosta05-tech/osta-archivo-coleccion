@@ -4287,6 +4287,58 @@
       ],
       "IsOrginal": true,
       "complete": true
+    },
+    "96:230,241,244,655": {
+      "rejected": {},
+      "slots": [
+        {
+          "has_mesh": true,
+          "tags": [
+            "Part1",
+            "Part",
+            "Required"
+          ],
+          "name": "Magazine"
+        },
+        {
+          "has_mesh": true,
+          "tags": [
+            "Part2",
+            "Part",
+            "Required"
+          ],
+          "name": "Stock"
+        },
+        {
+          "has_mesh": true,
+          "tags": [
+            "Part3",
+            "Part",
+            "Required"
+          ],
+          "name": "Bolt"
+        },
+        {
+          "has_mesh": true,
+          "tags": [
+            "Part4",
+            "Part"
+          ],
+          "name": "Muzzle"
+        }
+      ],
+      "original_error": "nil",
+      "attached": [
+        "BlueprintGeneratedClass /Game/Items/Parts/MosinMagazine.MosinMagazine_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/M91StockWithoutUpper.M91StockWithoutUpper_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/M91Bolt.M91Bolt_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/M91Bayonet.M91Bayonet_C"
+      ],
+      "complete": true,
+      "missing_native": {},
+      "IsOrginal": true,
+      "original_check": true,
+      "key": "96:230,241,244,655"
     }
   },
   "templates": {},

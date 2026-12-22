@@ -69,5 +69,6 @@
   "/Game/Items/Receivers/ZastavaM84.ZastavaM84_C|/Game/Items/Parts/PKMDustCover.PKMDustCover_C": "904:203,206,207,208,905,906",
   "/Game/Items/Receivers/ZastavaM92.ZastavaM92_C|/Game/Items/Parts/ZastavaM70PistolGrip.ZastavaM70PistolGrip_C": "916:914,917,922,923",
   "/Game/Items/Receivers/ZastavaM92.ZastavaM92_C|/Game/Items/Parts/DoubleRibAKMagazine.DoubleRibAKMagazine_C": "916:917,918,920,922",
-  "/Game/Items/Receivers/ZastavaM92.ZastavaM92_C|/Game/Items/Parts/DoubleRibLilyAKMagazine.DoubleRibLilyAKMagazine_C": "916:917,918,921,922"
+  "/Game/Items/Receivers/ZastavaM92.ZastavaM92_C|/Game/Items/Parts/DoubleRibLilyAKMagazine.DoubleRibLilyAKMagazine_C": "916:917,918,921,922",
+  "/Game/Items/Receivers/Mosins/M91.M91_C|/Game/Items/Parts/M91StockWithoutUpper.M91StockWithoutUpper_C": "96:230,241,244,655"
 }

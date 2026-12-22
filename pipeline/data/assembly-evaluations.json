@@ -18824,6 +18824,36 @@
       "complete": true,
       "original_check": true,
       "original_error": "nil"
+    },
+    "893:": {
+      "IsOrginal": true,
+      "attached": {},
+      "slots": [
+        {
+          "tags": [
+            "Part2",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": false,
+          "name": "Stock"
+        },
+        {
+          "tags": [
+            "Part1",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": false,
+          "name": "Bolt"
+        }
+      ],
+      "rejected": {},
+      "original_check": true,
+      "complete": false,
+      "original_error": "nil",
+      "key": "893:",
+      "missing_native": {}
     }
   },
   "templates": {
@@ -22225,39 +22255,39 @@
       ]
     },
     "893": {
+      "natural": [
+        {
+          "weight": 1000,
+          "slot": "Part1",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/Berdan2Bolt.Berdan2Bolt_C",
+          "name": "Berdan No.2 Bolt"
+        },
+        {
+          "weight": 500,
+          "slot": "Part2",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/Berdan2SporterizedStock.Berdan2SporterizedStock_C",
+          "name": "Berdan No.2 Modified Stock"
+        }
+      ],
+      "path": "BlueprintGeneratedClass /Game/Items/Receivers/Berdan2Shotgun.Berdan2Shotgun_C",
       "slots": [
         {
-          "has_mesh": true,
-          "name": "Stock",
           "tags": [
             "Part2",
             "Part",
             "Required"
-          ]
+          ],
+          "has_mesh": false,
+          "name": "Stock"
         },
         {
-          "has_mesh": false,
-          "name": "Bolt",
           "tags": [
             "Part1",
             "Part",
             "Required"
-          ]
-        }
-      ],
-      "path": "BlueprintGeneratedClass /Game/Items/Receivers/Berdan2Shotgun.Berdan2Shotgun_C",
-      "natural": [
-        {
-          "slot": "Part1",
-          "name": "Berdan No.2 Bolt",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/Berdan2Bolt.Berdan2Bolt_C",
-          "weight": 1000
-        },
-        {
-          "slot": "Part2",
-          "name": "Berdan No.2 Modified Stock",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/Berdan2SporterizedStock.Berdan2SporterizedStock_C",
-          "weight": 500
+          ],
+          "has_mesh": false,
+          "name": "Bolt"
         }
       ]
     },
