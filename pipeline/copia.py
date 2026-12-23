@@ -18,7 +18,7 @@ from config import game_build, game_running, mod_copy, steam_game  # noqa: E402
 WIN64 = Path('Osta/Binaries/Win64')
 MODS = WIN64 / 'ue4ss/Mods'
 # Lo que escriben los mods al jugar: la versión más reciente vale para las dos carpetas.
-STATE = ('OstaCheatMenu/config.json', 'OstaAutoIdentify/config.json', 'OstaCheatMenu/diario.tsv',
+STATE = ('OstaCheatMenu/config.json', 'OstaAutoIdentify/config.json', 'OstaCheatMenu/diario.tsv', 'OstaCheatMenu/cuentas.tsv',
          'OstaCheatMenu/mapas-visitas.lua')
 
 

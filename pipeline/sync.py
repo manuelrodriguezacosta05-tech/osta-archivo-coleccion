@@ -6,6 +6,7 @@ import re
 import time
 
 import build as builder
+import cuentas
 import diario
 import expediciones
 import gran
@@ -165,6 +166,8 @@ def generate(items, dates, reason, base_inventory=None, base_raw=None, use_nativ
     payload['series'] = series.build(payload['catalogue'], len(expediciones.gifts(files['diario.json'])))
     payload['diario'] = diario.web(files['diario.json'], payload['catalogue'], universe)
     payload['expediciones'] = expediciones.web(files['diario.json'])
+    files['cuentas.json'] = cuentas.merged(load('cuentas.json') if cuentas.FILE.exists() else {})
+    payload['cuentas'] = cuentas.web(files['cuentas.json'])
     payload['oficio'] = oficio.web(files['diario.json'])
     files['logros.json'] = logros.merged(load('logros.json') if logros.FILE.exists() else {})
     payload['gran'] = gran.web(files['diario.json'])
@@ -182,7 +185,7 @@ def visits():
 
 def publish_key(payload):
     m = payload.get('meta', {})
-    return json.dumps([m.get('dataset_hash'), m.get('doubts', []), m.get('alerts', []), payload.get('series'), payload.get('diario', []), payload.get('expediciones'), payload.get('nombres'), payload.get('oficio'), payload.get('logros'), payload.get('gran'), payload.get('periodicos')], ensure_ascii=False, sort_keys=True)
+    return json.dumps([m.get('dataset_hash'), m.get('doubts', []), m.get('alerts', []), payload.get('series'), payload.get('diario', []), payload.get('expediciones'), payload.get('nombres'), payload.get('oficio'), payload.get('logros'), payload.get('gran'), payload.get('periodicos'), payload.get('cuentas')], ensure_ascii=False, sort_keys=True)
 
 
 def write_outputs(payload, files, hashes):

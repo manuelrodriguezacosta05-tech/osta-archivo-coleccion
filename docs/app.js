@@ -6,7 +6,7 @@ const N = s => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerC
 const num = n => Number(n || 0).toLocaleString('es-ES');
 const cmp = (a, b) => String(a ?? '').localeCompare(String(b ?? ''), 'es', {numeric: true});
 
-const VIEWS = {overview: 'Vista general', collection: 'Mi colección', buildable: 'Puedes montar', missing: 'Me falta', series: 'Series y medallas', diary: 'Diario de excavación', stats: 'Oficio y estadísticas',
+const VIEWS = {overview: 'Vista general', collection: 'Mi colección', buildable: 'Puedes montar', missing: 'Me falta', series: 'Series y medallas', diary: 'Diario de excavación', stats: 'Oficio y estadísticas', accounts: 'Libro de cuentas',
   catalogue: 'Catálogo del juego', workshop: 'Pendientes', photos: 'Fotos y dudas', updates: 'Datos y actualizaciones'};
 const STATES = {complete: 'Ya completo', buildable: 'Puedes montarlo', repair: 'Pendiente de reparar', incomplete: 'Incompleto', missing: 'Por conseguir'};
 const STATE_TAG = {complete: '', buildable: 'blue', repair: 'red', incomplete: 'amber', missing: 'gray'};
@@ -84,7 +84,7 @@ function render() {
   const c = navCounts(), max = Math.max(D.meta.inventory_count, ...Object.values(c));
   for (const [k, n] of Object.entries(c)) { $('nav-' + k).textContent = num(n); $('ext-' + k).style.setProperty('--w', (100 * n / max).toFixed(2) + '%'); }
   $('alerts').innerHTML = (D.meta.alerts || []).map(a => '<div class="callout alert"><b>' + E(a.tipo) + '.</b> ' + E(a.detalle) + '</div>').join('');
-  if (view === 'overview') renderOverview(); else if (view === 'photos') renderPhotos(); else if (view === 'updates') renderUpdates(); else if (view === 'series') renderSeries(); else if (view === 'diary') renderDiary(); else if (view === 'stats') renderStats(); else renderList();
+  if (view === 'overview') renderOverview(); else if (view === 'photos') renderPhotos(); else if (view === 'updates') renderUpdates(); else if (view === 'series') renderSeries(); else if (view === 'diary') renderDiary(); else if (view === 'stats') renderStats(); else if (view === 'accounts') renderAccounts(); else renderList();
 }
 
 /* ---------- Vista general: el plano de las tres casas ---------- */
@@ -114,7 +114,7 @@ function renderOverview() {
     '<div class="overview-head"><h1>La colección,<br>sala por sala</h1><div class="revision"><span>Revisión ' + E(last ? fmtDateTime(last) : m.revision) + '</span>' +
     (ds ? '<button class="row-title" data-go="photos">' + stamp(ds === 1 ? '1 duda abierta' : ds + ' dudas abiertas') + '</button>' : stamp('Sin dudas', 'green')) + '</div></div>' +
     '<div class="figures">' +
-    figure(num(m.inventory_count), 'objetos en las tres casas', 'Inventario', 'collection') +
+    figure(num(m.inventory_count), (D.inventory.some(r => r.origin === 'En el coche') ? 'objetos entre las casas y el coche' : 'objetos en las tres casas'), 'Inventario', 'collection') +
     figure(num(m.display_count), 'en buen estado y seleccionados', 'En exposición', 'collection') +
     figure(num(achieved) + '<small> / ' + num(orig.length) + '</small>', 'opciones originales completas', 'Objetivos cubiertos', 'missing') +
     figure(num(build.length), 'con tus repuestos sueltos', 'Puedes montar', 'buildable') +
@@ -420,6 +420,45 @@ function feats(l) {
   return bars('Especialidades', 'Suben con lo que desentierras de cada tipo', l.especialidades.map(s => [s.nombre, s.puntos, s.rango, s.de + ' · ' + num(s.puntos) + (s.pide ? ' de ' + num(s.pide) : '') + ' puntos'])) +
     '<div class="section-heading"><h2>Logros</h2><span class="note">' + l.ganados + ' de ' + l.total + (hidden ? '. Hay ' + plural(hidden, 'secreto', 'secretos') + ' por descubrir' : '') + '.</span></div><ul class="feats">' + won.map(row).join('') + open.map(row).join('') + '</ul>';
 }
+/* ---------- Libro de cuentas ---------- */
+const eur2 = c => (c / 100).toLocaleString('es-ES', {style: 'currency', currency: 'EUR', useGrouping: 'always'});
+const when = (t, long) => new Date(t * 1000).toLocaleString('es-ES', {day: 'numeric', month: long ? 'long' : 'short', hour: '2-digit', minute: '2-digit'});
+function renderAccounts() {
+  const C = D.cuentas || {linea: [], conceptos: [], apuntes: []}, L = C.linea;
+  if (!L.length) { $('main').innerHTML = heading('Libro de cuentas', 'Todavía no hay ningún saldo apuntado.'); return; }
+  const last = L[L.length - 1], top = L.reduce((a, b) => b[1] > a[1] ? b : a), inn = C.conceptos.reduce((t, r) => t + r[1], 0), out = C.conceptos.reduce((t, r) => t + r[2], 0);
+  const box = (v, label, note) => '<div class="sum"><strong>' + v + '</strong><span>' + label + '</span><small>' + note + '</small></div>';
+  const gains = C.conceptos.filter(r => r[1]).sort((a, b) => b[1] - a[1]), costs = C.conceptos.filter(r => r[2]).sort((a, b) => b[2] - a[2]);
+  $('main').innerHTML = heading('Libro de cuentas', 'Lo que tienes, lo que entra y lo que sale. En el juego lo abres con la G.') +
+    '<div class="purse">' + box(E(eur2(last[1])), 'Saldo', when(last[0], true)) + box(E(eur2(top[1])), 'Lo más que has tenido', when(top[0], true)) +
+      (C.apuntes.length ? box(E(eur2(inn)), 'Ha entrado', 'desde que hay libro') + box(E(eur2(out)), 'Ha salido', 'desde que hay libro') : '') + '</div>' +
+    '<section class="panel"><h2>Cómo ha ido el saldo</h2><div class="balance" id="line" tabindex="0" role="img" aria-label="Saldo de ' + E(eur2(L[0][1])) + ' a ' + E(eur2(last[1])) + '; máximo, ' + E(eur2(top[1])) + '"></div>' +
+      '<details><summary>Ver los números</summary><table class="book"><thead><tr><th>Cuándo</th><th>Saldo</th><th>Cambio</th></tr></thead><tbody>' + L.map((p, i) => '<tr><td>' + E(when(p[0], true)) + '</td><td>' + E(eur2(p[1])) + '</td><td>' + (i && p[1] !== L[i - 1][1] ? E((p[1] > L[i - 1][1] ? '+' : '−') + eur2(Math.abs(p[1] - L[i - 1][1]))) : '') + '</td></tr>').reverse().join('') + '</tbody></table></details></section>' +
+    (gains.length || costs.length ? '<div class="stats">' + (gains.length ? bars('De dónde entra', 'Desde que el juego lleva el libro', gains.map(r => [r[0], r[1], eur2(r[1])])) : '') + (costs.length ? bars('En qué se va', 'Desde que el juego lleva el libro', costs.map(r => [r[0], r[2], eur2(r[2])])) : '') + '</div>' : '') +
+    (C.apuntes.length ? '<section class="panel"><h2>Últimos apuntes</h2><table class="book"><thead><tr><th>Cuándo</th><th>Concepto</th><th>Importe</th><th>Saldo</th></tr></thead><tbody>' + C.apuntes.slice(0, 60).map(r => '<tr><td>' + E(when(r[0])) + '</td><td>' + E(r[5]) + (r[6] ? ' · ' + E(r[6]) : '') + '<small>' + E(r[1]) + ' · día ' + r[2] + '</small></td><td class="' + (r[3] < 0 ? 'out' : 'in') + '">' + E((r[3] < 0 ? '−' : '+') + eur2(Math.abs(r[3]))) + '</td><td>' + E(eur2(r[4])) + '</td></tr>').join('') + '</tbody></table></section>'
+      : '<div class="callout"><b>Los apuntes empiezan con la próxima partida.</b> Hasta ahora solo se guardaba el saldo; desde la 1.38 el juego anota cada compra, venta y viaje.</div>');
+  drawLine(L);
+}
+function drawLine(L) {
+  const el = $('line'), W = Math.max(300, el.clientWidth), H = W < 560 ? 220 : 280, m = {t: 14, r: 14, b: 30, l: 58}, t0 = L[0][0], t1 = Math.max(t0 + 1, L[L.length - 1][0]);
+  const raw = Math.max(...L.map(p => p[1])) / 4, mag = 10 ** Math.floor(Math.log10(raw)), step = [1, 2, 2.5, 5, 10].map(k => k * mag).find(k => k >= raw), max = step * 4;
+  const x = t => m.l + (W - m.l - m.r) * (t - t0) / (t1 - t0), y = v => m.t + (H - m.t - m.b) * (1 - v / max);
+  const path = L.map((p, i) => (i ? 'H' + x(p[0]).toFixed(1) + 'V' : 'M' + x(p[0]).toFixed(1) + ',') + y(p[1]).toFixed(1)).join('');
+  const days = []; for (let d = new Date(t0 * 1000), k = new Date(d.getFullYear(), d.getMonth(), d.getDate() + 1); k / 1000 < t1; k = new Date(k.getFullYear(), k.getMonth(), k.getDate() + 1)) days.push(k);
+  const every = Math.ceil(days.length / Math.floor((W - m.l) / 74));
+  el.innerHTML = '<svg viewBox="0 0 ' + W + ' ' + H + '" height="' + H + '" aria-hidden="true">' + [0, 1, 2, 3, 4].map(i => '<line class="grid" x1="' + m.l + '" x2="' + (W - m.r) + '" y1="' + y(i * step) + '" y2="' + y(i * step) + '"/><text x="' + (m.l - 9) + '" y="' + (y(i * step) + 4) + '" text-anchor="end">' + E(num(i * step / 100)) + ' €</text>').join('') +
+    days.filter((_, i) => i % every === 0).map(d => '<text x="' + x(d / 1000) + '" y="' + (H - 8) + '" text-anchor="middle">' + E(d.toLocaleDateString('es-ES', {day: 'numeric', month: 'short'})) + '</text>').join('') +
+    '<path d="' + path + '"/><line class="cross" y1="' + m.t + '" y2="' + (H - m.b) + '" hidden/><circle r="4.5" cx="' + x(t1) + '" cy="' + y(L[L.length - 1][1]) + '"/></svg><div class="tip" hidden></div>';
+  const cross = el.querySelector('.cross'), dot = el.querySelector('circle'), tip = el.querySelector('.tip'); let at = L.length - 1;
+  const show = i => { at = i; const p = L[i], px = x(p[0]); cross.removeAttribute('hidden'); cross.setAttribute('x1', px); cross.setAttribute('x2', px); dot.setAttribute('cx', px); dot.setAttribute('cy', y(p[1])); tip.hidden = false; tip.innerHTML = '<b>' + E(eur2(p[1])) + '</b>' + E(when(p[0], true)); tip.style.left = Math.min(W - tip.offsetWidth - 4, Math.max(4, px - tip.offsetWidth / 2)) + 'px'; };
+  const hide = () => { cross.setAttribute('hidden', ''); tip.hidden = true; dot.setAttribute('cx', x(t1)); dot.setAttribute('cy', y(L[L.length - 1][1])); };
+  el.onpointermove = e => { const t = t0 + (e.clientX - el.getBoundingClientRect().left - m.l) / (W - m.l - m.r) * (t1 - t0); let i = 0; while (i < L.length - 1 && L[i + 1][0] <= t) i++; show(i); };
+  el.onpointerleave = hide; el.onblur = hide; el.onfocus = () => show(at);
+  el.onkeydown = e => { if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); show(Math.max(0, Math.min(L.length - 1, at + (e.key === 'ArrowLeft' ? -1 : 1)))); } };
+}
+let lineWidth = innerWidth;
+addEventListener('resize', () => { if (innerWidth !== lineWidth && D && view === 'accounts' && $('line')) { lineWidth = innerWidth; drawLine(D.cuentas.linea); } });
+
 function renderStats() {
   const I = D.inventory, vs = D.diario, share = n => Math.round(100 * n / I.length) + ' %', count = (list, key) => { const m = new Map(); for (const r of list) { const k = key(r); if (k != null) m.set(k, (m.get(k) || 0) + 1); } return [...m]; };
   const vague = new Set(['Por confirmar', 'Compatibilidad compartida']), known = I.filter(r => !vague.has(r.nation));

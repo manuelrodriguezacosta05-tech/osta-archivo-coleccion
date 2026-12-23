@@ -370,3 +370,15 @@ dialog::backdrop{background:rgba(15,29,22,.55)}
 .install{margin-top:20px}.install ul{margin:8px 0 0;padding-left:20px}
 @media (max-width:820px){.stats{grid-template-columns:minmax(0,1fr);gap:30px}}
 @media (max-width:620px){.ladder{grid-template-columns:repeat(2,minmax(0,1fr))}.trade{padding:18px 16px}.trade .rank strong{font-size:56px}.trade h2{font-size:25px}}
+
+/* Libro de cuentas */
+.purse{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px 28px;margin:4px 0 30px}.panel+.stats{margin-top:34px}
+.purse .sum strong{display:block;font:700 clamp(25px,3vw,34px)/1.1 var(--sign);font-variant-numeric:tabular-nums}.purse .sum span{display:block;font-weight:600}.purse .sum small{color:var(--faint);font-size:13.5px}
+.balance{position:relative;margin:10px 0 4px;touch-action:pan-y}.balance svg{display:block;width:100%}.balance .grid{stroke:var(--seam);stroke-width:1}
+.balance text{fill:var(--muted);font:500 13px var(--read);font-variant-numeric:tabular-nums}.balance path{fill:none;stroke:var(--ee);stroke-width:2;stroke-linejoin:round}
+.balance circle{fill:var(--ee);stroke:var(--panel);stroke-width:2}.balance .cross{stroke:var(--seam-strong);stroke-width:1}
+.balance .tip{position:absolute;top:0;background:var(--spruce);color:var(--rail-ink);padding:6px 10px;border-radius:var(--r);font-size:13px;pointer-events:none;white-space:nowrap}.balance .tip b{display:block;font:700 18px/1.2 var(--sign)}
+.book{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}.book th{text-align:left;font-weight:600;font-size:14px;color:var(--muted);padding:8px 12px 8px 0}.book td{padding:8px 12px 8px 0;border-top:1px solid var(--seam);vertical-align:top}
+.book td small{display:block;color:var(--faint);font-size:13px}.book th:nth-child(n+2):not(:nth-child(2):nth-last-child(3)),.book td:nth-child(n+2):not(:nth-child(2):nth-last-child(3)){text-align:right}.book .out{color:var(--rust)}
+@media (max-width:760px){.book thead{display:none}.book tbody tr{display:grid!important;grid-template-columns:minmax(0,1fr) auto;gap:0 14px;border:0;border-top:1px solid var(--seam);padding:9px 0;margin:0}.book tbody td{display:block;border:0;padding:0;width:auto}
+  .book td:nth-child(1):nth-last-child(4){order:3;color:var(--faint);font-size:13px}.book td:nth-child(2):nth-last-child(3){order:1}.book td:nth-child(3):nth-last-child(2){order:2;font-weight:600}.book td:nth-child(4){order:4;color:var(--faint);font-size:13px}.book td:nth-child(3):nth-last-child(1){grid-column:1/-1;color:var(--faint);font-size:13px}}
