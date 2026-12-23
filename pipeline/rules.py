@@ -7,7 +7,7 @@ plantillas nativas actuales.
 """
 import json
 import re
-from config import DATA
+from config import COCHE, DATA
 
 country = {}
 family = {}
@@ -153,10 +153,11 @@ def classify(r):
             c = next(iter(countries)) if len(countries) == 1 else 'Compatibilidad compartida'
             basis = 'Compatibilidad del juego: ' + ', '.join(par)
         # Los repuestos occidentales viajan con la colección; los compartidos se quedan en origen.
-        if r['origin'] == 'Estonia' and c in ('Alemania', 'Estados Unidos', 'Reino Unido / Commonwealth', 'Francia', 'Bélgica'):
+        base = 'Estonia' if r['origin'] == COCHE else r['origin']
+        if base == 'Estonia' and c in ('Alemania', 'Estados Unidos', 'Reino Unido / Commonwealth', 'Francia', 'Bélgica'):
             h = 'Francia'
         else:
-            h = r['origin']
+            h = base
     elif cat == 'Receivers' and 'Hookah' not in n:
         typ = 'Pistola' if n in PISTOLS else 'Revólver' if n == 'M1895' else 'Subfusil' if n in SMG else 'Ametralladora / fusil automático' if n in MG else 'Escopeta' if n in SHOTGUN else 'Fusil con óptica' if n in SNIPER else 'Lanzador' if n in LAUNCHERS else 'Fusil / carabina'
     elif 'Hookah' in n:

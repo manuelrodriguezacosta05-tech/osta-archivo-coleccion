@@ -11,7 +11,7 @@ import gran
 import idioma
 import placas
 import series
-from config import DATA, DOCS
+from config import COCHE, DATA, DOCS
 
 FILE = 'guia-juego.lua'
 NO_HOUSE = 'Por asignar'
@@ -188,7 +188,7 @@ def build(payload, universe):
         if r['display_selected'] and r['display_house'] not in (NO_HOUSE, r['origin']):
             pending[r['group'], r['name'], r['origin'], r['display_house'], r['section']] += 1
     for (group, name, origin, house, section), n in pending.items():
-        move.append(['Armas y lanzadores' if group == 'Armas' else group, name + (f' x{n}' if n > 1 else ''), f'De {origin} a {house} · {section}'])
+        move.append(['Armas y lanzadores' if group == 'Armas' else group, name + (f' x{n}' if n > 1 else ''), f'{"Va en el coche: déjalo en" if origin == COCHE else "De " + origin + " a"} {house} · {section}'])
 
     lists = {'montar': build_list, 'falta': missing, 'mover': move}
     for key, rows_ in lists.items():

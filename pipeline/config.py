@@ -21,6 +21,11 @@ HOMES = {
     'Save1FrenchHotel.sav': ('Francia', 'FR'),
 }
 
+# La carga del coche viaja con él: al volar se queda en el aeropuerto y al parar en una tienda, en la tienda. En estos mapas lo que no está
+# a la venta es del jugador. Los de excavación y el mercado de casa no cuentan: tienen cosas propias que tampoco se venden.
+COCHE = 'En el coche'
+TRANSIT = [f'Save1{m}.sav' for m in ('Airport', 'AfghanAirport', 'Highway', 'StoresNew', 'FrenchStores', 'FrenchMarket', 'BalkanStores', 'Bazaar', 'Fair', 'Dealership')]
+
 # Runtime aislado (copia del juego con UE4SS) para comprobar montajes nuevos.
 # Opcional: si no existe, los montajes nuevos quedan como duda en vez de inventarse.
 NATIVE_RUNTIME = Path(os.environ.get('OSTA_NATIVE_RUNTIME') or

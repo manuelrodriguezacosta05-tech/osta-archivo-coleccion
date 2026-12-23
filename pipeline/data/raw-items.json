@@ -66162,5 +66162,4418 @@
     },
     "origin": "Francia",
     "uid": "FR-62"
+  },
+  {
+    "index": 18,
+    "ID": 562,
+    "Transform": {
+      "Rotation": [
+        0.6196459596074999,
+        0.3741064408493651,
+        -0.37044993427303596,
+        0.58210832484532
+      ],
+      "Translation": [
+        3370.51569915763,
+        3465.331352935997,
+        183.48916822757712
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1950"
+  },
+  {
+    "index": 19,
+    "ID": 569,
+    "Transform": {
+      "Rotation": [
+        -0.5925227534603508,
+        0.46058041875316186,
+        0.23488556367755956,
+        0.6177469032450116
+      ],
+      "Translation": [
+        3363.4702687776644,
+        3557.5870886805824,
+        169.04704422910345
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1951"
+  },
+  {
+    "index": 21,
+    "ID": 570,
+    "Transform": {
+      "Rotation": [
+        0.46862787078178797,
+        -0.5845340499059194,
+        -0.5568355926235504,
+        -0.35866695695964484
+      ],
+      "Translation": [
+        3339.4781918664166,
+        3488.2815241242665,
+        185.89556816049668
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1952"
+  },
+  {
+    "index": 22,
+    "ID": 836,
+    "Transform": {
+      "Rotation": [
+        0.6544972195948046,
+        -0.2185295417888147,
+        0.2549147658023131,
+        0.6774191398862247
+      ],
+      "Translation": [
+        3342.162469502987,
+        3560.8962848075867,
+        195.92193842798903
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1953"
+  },
+  {
+    "index": 25,
+    "ID": 1446,
+    "Transform": {
+      "Rotation": [
+        0.1457773488741382,
+        0.05408276772249446,
+        0.9858501239525445,
+        0.06263826221612023
+      ],
+      "Translation": [
+        3347.0401390843713,
+        3558.057411333416,
+        173.66410274839683
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1954"
+  },
+  {
+    "index": 47,
+    "ID": 559,
+    "Transform": {
+      "Rotation": [
+        -0.1380067430574226,
+        0.300202451023317,
+        0.012311763730340652,
+        0.9437589987619318
+      ],
+      "Translation": [
+        3353.5648568652045,
+        3556.860526602723,
+        180.8520372165614
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1955"
+  },
+  {
+    "index": 54,
+    "ID": 651,
+    "Transform": {
+      "Rotation": [
+        -0.12017935291991418,
+        -0.3530355924584164,
+        0.4368497946461352,
+        0.8185872284044721
+      ],
+      "Translation": [
+        3362.806201391031,
+        3501.20565086489,
+        194.59988360734894
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1962"
+  },
+  {
+    "index": 62,
+    "ID": 649,
+    "Transform": {
+      "Rotation": [
+        0.4231831409890953,
+        -0.5258530947674542,
+        -0.6005812256820824,
+        0.42859858056729766
+      ],
+      "Translation": [
+        3341.0200389116135,
+        3560.8194362188588,
+        166.45872673277054
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [
+      652
+    ],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1963"
+  },
+  {
+    "index": 64,
+    "ID": 652,
+    "Transform": {
+      "Rotation": [
+        -0.6138170307762528,
+        0.07544381850451443,
+        -0.008098712120059748,
+        0.7857934167708962
+      ],
+      "Translation": [
+        3372.751862022203,
+        3478.3444580994674,
+        180.73412173827205
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1964"
+  },
+  {
+    "index": 65,
+    "ID": 652,
+    "Transform": {
+      "Rotation": [
+        0.5930336193133903,
+        -0.4215344840231595,
+        -0.4991044167547975,
+        0.4706533611047977
+      ],
+      "Translation": [
+        3372.1726985681685,
+        3482.206430414229,
+        179.60666601338514
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1965"
+  },
+  {
+    "index": 155,
+    "ID": 192,
+    "Transform": {
+      "Rotation": [
+        -0.5650782161783143,
+        0.5598552994156161,
+        0.16941744606859258,
+        0.581847387451882
+      ],
+      "Translation": [
+        3341.3014901120623,
+        3541.6936926163,
+        172.3633161581326
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1977"
+  },
+  {
+    "index": 158,
+    "ID": 683,
+    "Transform": {
+      "Rotation": [
+        -0.8054437674278181,
+        -0.061309792382637285,
+        0.589419188819178,
+        0.009298748379389099
+      ],
+      "Translation": [
+        3369.1323791578607,
+        3516.332023534361,
+        174.98120450524988
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": true,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": false,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1978"
+  },
+  {
+    "index": 205,
+    "ID": 193,
+    "Transform": {
+      "Rotation": [
+        -0.48475823110025984,
+        -0.5550930534803264,
+        -0.4258166578264438,
+        0.5249393615227876
+      ],
+      "Translation": [
+        3355.681520341763,
+        3508.6590610754556,
+        199.61479657776567
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1988"
+  },
+  {
+    "index": 263,
+    "ID": 187,
+    "Transform": {
+      "Rotation": [
+        -0.4651508620383104,
+        0.3998294465010751,
+        -0.5301896323505639,
+        0.5853802550510516
+      ],
+      "Translation": [
+        3337.3030557329826,
+        3542.180718379005,
+        201.83072072978723
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1991"
+  },
+  {
+    "index": 265,
+    "ID": 962,
+    "Transform": {
+      "Rotation": [
+        0.5882619060494892,
+        -0.8073344877713177,
+        -0.0015475162169894183,
+        0.04643877625007395
+      ],
+      "Translation": [
+        3351.890548056754,
+        3518.6912053618344,
+        201.39038245517187
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1993"
+  },
+  {
+    "index": 326,
+    "ID": 579,
+    "Transform": {
+      "Rotation": [
+        0.5941515697755427,
+        0.5938616527768736,
+        0.3776097680115448,
+        0.3895165113273705
+      ],
+      "Translation": [
+        3369.8605543515055,
+        3509.8989296456984,
+        168.33140580117214
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [
+      536
+    ],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2022"
+  },
+  {
+    "index": 330,
+    "ID": 784,
+    "Transform": {
+      "Rotation": [
+        -0.3753129602249221,
+        0.5643319578353829,
+        0.5930495953594263,
+        0.43469736679316373
+      ],
+      "Translation": [
+        3376.7215949518795,
+        3464.6126471006964,
+        186.08354395678552
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2025"
+  },
+  {
+    "index": 366,
+    "ID": 1422,
+    "Transform": {
+      "Rotation": [
+        0.446550909905373,
+        -0.44314817011010216,
+        -0.5530967168387815,
+        0.5461648157954818
+      ],
+      "Translation": [
+        3361.623579278654,
+        3530.96263633881,
+        166.43325172894083
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": true,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": false,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1997"
+  },
+  {
+    "index": 410,
+    "ID": 130,
+    "Transform": {
+      "Rotation": [
+        0.5421510447259454,
+        0.4360343603116807,
+        0.5195905670177697,
+        0.49595556655440587
+      ],
+      "Translation": [
+        3356.30664097938,
+        3529.714791221014,
+        190.48904207545857
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1994"
+  },
+  {
+    "index": 435,
+    "ID": 257,
+    "Transform": {
+      "Rotation": [
+        -0.4603749561095247,
+        -0.5362230594611724,
+        0.5367459710151788,
+        0.4608942317801624
+      ],
+      "Translation": [
+        3343.023099663424,
+        3458.090349954345,
+        166.81032110781538
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1979"
+  },
+  {
+    "index": 436,
+    "ID": 257,
+    "Transform": {
+      "Rotation": [
+        0.5027064261248895,
+        -0.49727884444518766,
+        0.5027064261248894,
+        0.4972788444451877
+      ],
+      "Translation": [
+        3341.595929451179,
+        3462.7216852417578,
+        166.91201596618362
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1980"
+  },
+  {
+    "index": 437,
+    "ID": 257,
+    "Transform": {
+      "Rotation": [
+        0.11130354340175552,
+        0.7188527446325688,
+        0.19631884615926437,
+        0.657511340893168
+      ],
+      "Translation": [
+        3370.485263187946,
+        3476.429252658505,
+        177.14955654980716
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1981"
+  },
+  {
+    "index": 442,
+    "ID": 256,
+    "Transform": {
+      "Rotation": [
+        0.51653647941297,
+        0.4018217663569218,
+        0.4866820622660585,
+        0.5786794482145656
+      ],
+      "Translation": [
+        3352.6208372898013,
+        3492.5021957061417,
+        171.46724429854797
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1982"
+  },
+  {
+    "index": 464,
+    "ID": 102,
+    "Transform": {
+      "Rotation": [
+        0.25668325702432904,
+        0.3190638979508116,
+        0.6438717762382193,
+        0.6463289180840175
+      ],
+      "Translation": [
+        3343.350117956293,
+        3477.386233477551,
+        176.82470096729364
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1998"
+  },
+  {
+    "index": 465,
+    "ID": 262,
+    "Transform": {
+      "Rotation": [
+        -0.6930268893113704,
+        -0.7207543139704862,
+        0.014918599972692386,
+        0.002094029415749249
+      ],
+      "Translation": [
+        3336.1018018356913,
+        3510.712471166162,
+        188.5406430534326
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2020"
+  },
+  {
+    "index": 466,
+    "ID": 262,
+    "Transform": {
+      "Rotation": [
+        0.4246784895713768,
+        0.5827798042926836,
+        0.5261333400243752,
+        0.4507766505917876
+      ],
+      "Translation": [
+        3357.326840407043,
+        3514.7483883821005,
+        194.52871564476413
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2019"
+  },
+  {
+    "index": 467,
+    "ID": 262,
+    "Transform": {
+      "Rotation": [
+        -0.4899259843996095,
+        -0.4300689730901023,
+        0.586256091411393,
+        0.4809542633955283
+      ],
+      "Translation": [
+        3339.083534984357,
+        3509.87508773872,
+        188.63655890618398
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2021"
+  },
+  {
+    "index": 479,
+    "ID": 1059,
+    "Transform": {
+      "Rotation": [
+        -0.017296031221669905,
+        0.06674806813886854,
+        0.7712386893019387,
+        0.63280046367519
+      ],
+      "Translation": [
+        3362.217499474959,
+        3487.727443588432,
+        201.421787083209
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1999"
+  },
+  {
+    "index": 480,
+    "ID": 1059,
+    "Transform": {
+      "Rotation": [
+        0.12555363796825972,
+        -0.1689589920691157,
+        -0.6803881538200613,
+        0.7019694460111866
+      ],
+      "Translation": [
+        3335.887717563532,
+        3531.4979765211538,
+        177.32270345269163
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2000"
+  },
+  {
+    "index": 481,
+    "ID": 1059,
+    "Transform": {
+      "Rotation": [
+        -0.4618503446619253,
+        0.47282966922992425,
+        -0.4945461446944479,
+        0.5644027584973689
+      ],
+      "Translation": [
+        3372.3791037316737,
+        3529.676821921994,
+        171.34688921743975
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2001"
+  },
+  {
+    "index": 494,
+    "ID": 253,
+    "Transform": {
+      "Rotation": [
+        0.10243105902810945,
+        0.5101578242820172,
+        -0.8498159658971527,
+        0.08402200055049713
+      ],
+      "Translation": [
+        3361.718349858202,
+        3570.5869912466037,
+        168.34224315741184
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1990"
+  },
+  {
+    "index": 507,
+    "ID": 1147,
+    "Transform": {
+      "Rotation": [
+        0.4903691684228994,
+        0.6316269008147507,
+        0.42574938916308247,
+        0.4234654583961357
+      ],
+      "Translation": [
+        3370.6937998423737,
+        3556.8792272518476,
+        177.4809631418175
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1976"
+  },
+  {
+    "index": 534,
+    "ID": 97,
+    "Transform": {
+      "Rotation": [
+        0.47331140299187807,
+        -0.46046710845054256,
+        -0.5283073282184286,
+        0.5337019062957916
+      ],
+      "Translation": [
+        3365.803532583907,
+        3517.668748973155,
+        166.46035104468052
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2023"
+  },
+  {
+    "index": 535,
+    "ID": 288,
+    "Transform": {
+      "Rotation": [
+        0.7230267685746955,
+        -0.6896928106370217,
+        0.010579499651672816,
+        0.0380025402724557
+      ],
+      "Translation": [
+        3373.2017036655175,
+        3544.698664391698,
+        191.052065114253
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2024"
+  },
+  {
+    "index": 571,
+    "ID": 1339,
+    "Transform": {
+      "Rotation": [
+        0.6955022822003679,
+        -0.6060532936326382,
+        -0.24472449755493794,
+        0.29847261353027743
+      ],
+      "Translation": [
+        3369.5575577764744,
+        3510.425356575281,
+        190.42314127201522
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1974"
+  },
+  {
+    "index": 577,
+    "ID": 301,
+    "Transform": {
+      "Rotation": [
+        0.5333193051003744,
+        0.7891237893296672,
+        0.07993329475964271,
+        0.29404903045259134
+      ],
+      "Translation": [
+        3364.1947293391863,
+        3560.904490933571,
+        180.23233859006612
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1975"
+  },
+  {
+    "index": 586,
+    "ID": 977,
+    "Transform": {
+      "Rotation": [
+        -0.3879580483826908,
+        -0.3632088290538861,
+        0.5424934606168137,
+        0.6505910730869217
+      ],
+      "Translation": [
+        3358.7735225504302,
+        3471.862025621964,
+        171.5697922405174
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1971"
+  },
+  {
+    "index": 590,
+    "ID": 95,
+    "Transform": {
+      "Rotation": [
+        0.685570888381825,
+        0.7223735970931143,
+        0.0690315656474071,
+        0.058340262001279765
+      ],
+      "Translation": [
+        3336.7668805640724,
+        3478.8683277810983,
+        167.91611110691508
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2026"
+  },
+  {
+    "index": 605,
+    "ID": 156,
+    "Transform": {
+      "Rotation": [
+        0.0836103252644714,
+        0.5214609454647404,
+        -0.25055348637227565,
+        0.8113635105986012
+      ],
+      "Translation": [
+        3364.023863097986,
+        3542.8315416584746,
+        172.3334497785811
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1992"
+  },
+  {
+    "index": 607,
+    "ID": 155,
+    "Transform": {
+      "Rotation": [
+        -0.663278337898823,
+        0.058907616582040134,
+        0.07309896461508097,
+        0.7424609623104783
+      ],
+      "Translation": [
+        3362.8713193570093,
+        3520.644885893078,
+        169.58989880506832
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1995"
+  },
+  {
+    "index": 633,
+    "ID": 534,
+    "Transform": {
+      "Rotation": [
+        0.7030173599293976,
+        -0.6820557770922719,
+        -0.09205056804418883,
+        0.1791457548916502
+      ],
+      "Translation": [
+        3337.461308499659,
+        3530.875498547255,
+        195.69130143020183
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2029"
+  },
+  {
+    "index": 634,
+    "ID": 534,
+    "Transform": {
+      "Rotation": [
+        -0.44182086148171285,
+        -0.5252458471874462,
+        0.5720224400854227,
+        0.44911185066820297
+      ],
+      "Translation": [
+        3361.039333045297,
+        3509.3885108989366,
+        199.8136365257778
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2030"
+  },
+  {
+    "index": 644,
+    "ID": 533,
+    "Transform": {
+      "Rotation": [
+        -0.6937483102778943,
+        -0.6888899951820571,
+        0.15096448687647288,
+        0.14612864273220105
+      ],
+      "Translation": [
+        3350.182124133842,
+        3481.6295050981757,
+        169.53048248404144
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2031"
+  },
+  {
+    "index": 645,
+    "ID": 533,
+    "Transform": {
+      "Rotation": [
+        0.42344856056228053,
+        0.43164726881822163,
+        0.6060203880395186,
+        0.5168280576361289
+      ],
+      "Translation": [
+        3372.6210612106324,
+        3482.264461851787,
+        170.5932926204541
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2032"
+  },
+  {
+    "index": 659,
+    "ID": 1417,
+    "Transform": {
+      "Rotation": [
+        -0.40173562095515475,
+        0.3213629323327849,
+        -0.6120670244983472,
+        0.6005899716944916
+      ],
+      "Translation": [
+        3348.068903362667,
+        3521.3366841332045,
+        193.83761402713392
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2033"
+  },
+  {
+    "index": 672,
+    "ID": 566,
+    "Transform": {
+      "Rotation": [
+        0.17864905799232117,
+        0.26434818652231634,
+        -0.6529931013299926,
+        0.6868803097893089
+      ],
+      "Translation": [
+        3374.8068463030354,
+        3536.669030013213,
+        180.32592223428253
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2034"
+  },
+  {
+    "index": 673,
+    "ID": 566,
+    "Transform": {
+      "Rotation": [
+        -0.5541911577837348,
+        -0.7165160589792252,
+        0.045938147905971366,
+        0.42114912373905317
+      ],
+      "Translation": [
+        3362.2154236513356,
+        3537.8502181430554,
+        181.45790879068824
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2035"
+  },
+  {
+    "index": 674,
+    "ID": 566,
+    "Transform": {
+      "Rotation": [
+        0.5806621359528588,
+        0.6137059976062584,
+        0.3697562247280496,
+        -0.38662225317178944
+      ],
+      "Translation": [
+        3361.968626061634,
+        3534.124039302586,
+        187.8244107291389
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2036"
+  },
+  {
+    "index": 676,
+    "ID": 564,
+    "Transform": {
+      "Rotation": [
+        0.25520983188992064,
+        0.033166087969745156,
+        -0.6711606940089812,
+        0.6952059228263844
+      ],
+      "Translation": [
+        3358.365373662368,
+        3544.2227115912992,
+        193.68672869072813
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2037"
+  },
+  {
+    "index": 677,
+    "ID": 564,
+    "Transform": {
+      "Rotation": [
+        0.2370037610295434,
+        0.14254750460527088,
+        0.6950749827633828,
+        0.663611478596584
+      ],
+      "Translation": [
+        3372.560845571924,
+        3531.4684022711795,
+        175.5283467128143
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2038"
+  },
+  {
+    "index": 682,
+    "ID": 264,
+    "Transform": {
+      "Rotation": [
+        0.4796856981817534,
+        -0.2936058070156171,
+        -0.5077440783161051,
+        0.6526049432708284
+      ],
+      "Translation": [
+        3371.2157384869665,
+        3523.3137999720925,
+        199.7893936761904
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2039"
+  },
+  {
+    "index": 689,
+    "ID": 826,
+    "Transform": {
+      "Rotation": [
+        0.5681808001393618,
+        0.4527997379755361,
+        0.6187147505264541,
+        0.29888966714034837
+      ],
+      "Translation": [
+        3368.0534905996383,
+        3494.173874829981,
+        182.34196386635435
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2040"
+  },
+  {
+    "index": 734,
+    "ID": 305,
+    "Transform": {
+      "Rotation": [
+        -0.5356094091778364,
+        0.6041990350078641,
+        -0.43194638478212877,
+        0.40185620260160704
+      ],
+      "Translation": [
+        3369.1226231693163,
+        3466.0275200258297,
+        189.8594629868592
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2041"
+  },
+  {
+    "index": 740,
+    "ID": 236,
+    "Transform": {
+      "Rotation": [
+        -0.379835194549583,
+        0.3775258423526262,
+        -0.5888470506809044,
+        0.6053582528072287
+      ],
+      "Translation": [
+        3371.535325608642,
+        3500.8448998377676,
+        185.84659384804897
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2042"
+  },
+  {
+    "index": 741,
+    "ID": 236,
+    "Transform": {
+      "Rotation": [
+        -0.6817497735492448,
+        -0.705210460184314,
+        0.14406419063328785,
+        0.13092349708649492
+      ],
+      "Translation": [
+        3368.9411859742822,
+        3532.4019029807446,
+        196.79890033747284
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2043"
+  },
+  {
+    "index": 742,
+    "ID": 234,
+    "Transform": {
+      "Rotation": [
+        -0.5733355206766878,
+        0.7604382532074053,
+        -0.24479955106155768,
+        0.181915429772522
+      ],
+      "Translation": [
+        3369.6055907907253,
+        3553.6666953506956,
+        186.95698941484193
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2044"
+  },
+  {
+    "index": 767,
+    "ID": 215,
+    "Transform": {
+      "Rotation": [
+        -0.6183609880668914,
+        0.14528941915970897,
+        -0.701008906628502,
+        0.3242023842365823
+      ],
+      "Translation": [
+        3349.4382750749733,
+        3570.2811632790135,
+        187.23137206533733
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1983"
+  },
+  {
+    "index": 768,
+    "ID": 215,
+    "Transform": {
+      "Rotation": [
+        -0.4888485846946561,
+        0.4298812938474168,
+        0.6048012225925116,
+        0.4587424283764321
+      ],
+      "Translation": [
+        3358.240368988661,
+        3494.8072383611207,
+        199.80829870246004
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1984"
+  },
+  {
+    "index": 778,
+    "ID": 86,
+    "Transform": {
+      "Rotation": [
+        0.7403705619677134,
+        -0.004683062373185165,
+        -0.13396984164223563,
+        0.6586968812957712
+      ],
+      "Translation": [
+        3343.510322576988,
+        3551.7817421771088,
+        168.00365219400783
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1957"
+  },
+  {
+    "index": 799,
+    "ID": 543,
+    "Transform": {
+      "Rotation": [
+        -0.39032994971404034,
+        0.38910784590272646,
+        -0.6084241157319252,
+        0.5710146320445736
+      ],
+      "Translation": [
+        3344.521360275927,
+        3493.3730352302837,
+        170.3266184994206
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1958"
+  },
+  {
+    "index": 810,
+    "ID": 655,
+    "Transform": {
+      "Rotation": [
+        -0.3048695050357456,
+        0.06595389593702433,
+        -0.6187366292900511,
+        0.7210198694105271
+      ],
+      "Translation": [
+        3369.163600993738,
+        3527.8147484610686,
+        188.8008700477221
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2045"
+  },
+  {
+    "index": 811,
+    "ID": 655,
+    "Transform": {
+      "Rotation": [
+        0.5382620071874741,
+        -0.39018156948139304,
+        -0.5671072576636172,
+        0.4862321593239182
+      ],
+      "Translation": [
+        3376.6123483576157,
+        3493.751579027685,
+        182.75147856909297
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2046"
+  },
+  {
+    "index": 812,
+    "ID": 655,
+    "Transform": {
+      "Rotation": [
+        0.6729439477143286,
+        0.7347336389802711,
+        0.03369047110275379,
+        0.07859946019113744
+      ],
+      "Translation": [
+        3332.890892857423,
+        3542.731365610157,
+        191.93911981656154
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2047"
+  },
+  {
+    "index": 816,
+    "ID": 247,
+    "Transform": {
+      "Rotation": [
+        0.7290963489628246,
+        -0.6143441761829728,
+        -0.16152286438904712,
+        0.2547746286401004
+      ],
+      "Translation": [
+        3362.5078440636403,
+        3503.6442667061183,
+        193.7113700969038
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2052"
+  },
+  {
+    "index": 817,
+    "ID": 247,
+    "Transform": {
+      "Rotation": [
+        0.46653664013877116,
+        0.36786186617657646,
+        0.6092702733565116,
+        0.5251770604521826
+      ],
+      "Translation": [
+        3376.493429655287,
+        3511.943073356996,
+        195.492589605413
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2051"
+  },
+  {
+    "index": 856,
+    "ID": 226,
+    "Transform": {
+      "Rotation": [
+        0.5213917464807678,
+        -0.6142666901740231,
+        -0.45888349158528946,
+        0.3745036998413755
+      ],
+      "Translation": [
+        3363.2376452013373,
+        3536.0126220528614,
+        172.48614405962084
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1985"
+  },
+  {
+    "index": 857,
+    "ID": 225,
+    "Transform": {
+      "Rotation": [
+        0.4713777593496371,
+        0.4807729712682917,
+        0.5361618390267456,
+        0.5091078868568354
+      ],
+      "Translation": [
+        3374.6257599409473,
+        3488.560747888694,
+        175.74302379807483
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1989"
+  },
+  {
+    "index": 906,
+    "ID": 549,
+    "Transform": {
+      "Rotation": [
+        0.7085499681876767,
+        -0.09735896326220495,
+        0.1214897469593868,
+        0.6882720510361402
+      ],
+      "Translation": [
+        3373.8188052730256,
+        3464.1253118023064,
+        179.572449296525
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1959"
+  },
+  {
+    "index": 907,
+    "ID": 549,
+    "Transform": {
+      "Rotation": [
+        -0.5221780533860629,
+        0.1873426584703914,
+        -0.7727003686628204,
+        0.3084914085473531
+      ],
+      "Translation": [
+        3351.9619331089048,
+        3568.4874317109925,
+        187.06594115769747
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1960"
+  },
+  {
+    "index": 917,
+    "ID": 244,
+    "Transform": {
+      "Rotation": [
+        0.387029350874194,
+        -0.08554487699084473,
+        -0.7808134577408827,
+        0.48292929067643825
+      ],
+      "Translation": [
+        3361.5306025280865,
+        3495.26820495898,
+        188.1208921490669
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2048"
+  },
+  {
+    "index": 918,
+    "ID": 244,
+    "Transform": {
+      "Rotation": [
+        0.38554525096493925,
+        0.36947443814058506,
+        0.6122823313294535,
+        0.5830556112077564
+      ],
+      "Translation": [
+        3374.9249197401646,
+        3500.4501837023586,
+        189.6284155973304
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2049"
+  },
+  {
+    "index": 919,
+    "ID": 244,
+    "Transform": {
+      "Rotation": [
+        0.4007774836780523,
+        0.12601834369927442,
+        0.5245383908931041,
+        0.740510811607267
+      ],
+      "Translation": [
+        3362.585041730354,
+        3549.576165866799,
+        184.1434060885093
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2050"
+  },
+  {
+    "index": 922,
+    "ID": 241,
+    "Transform": {
+      "Rotation": [
+        0.5878800260371929,
+        0.4373545427979019,
+        0.38958138934151404,
+        0.5579824548848141
+      ],
+      "Translation": [
+        3286.596312075272,
+        3497.7729927494456,
+        161.11970054906442
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": true,
+    "WoodRestored": true,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": false,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2053"
+  },
+  {
+    "index": 924,
+    "ID": 230,
+    "Transform": {
+      "Rotation": [
+        0.6104316902889328,
+        0.6075215530211417,
+        0.40473501163604436,
+        0.3073764539806977
+      ],
+      "Translation": [
+        3357.4113925055044,
+        3531.124660378016,
+        187.01614178978963
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2054"
+  },
+  {
+    "index": 936,
+    "ID": 63,
+    "Transform": {
+      "Rotation": [
+        -0.6538690982682325,
+        -0.6581134258510716,
+        0.29639145995005006,
+        0.22692294620230105
+      ],
+      "Translation": [
+        3340.0043807210263,
+        3484.578368597679,
+        178.86301595294648
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-1996"
+  },
+  {
+    "index": 968,
+    "ID": 87,
+    "Transform": {
+      "Rotation": [
+        -0.6566287417179706,
+        -0.16280311688333976,
+        0.713605240089163,
+        0.18193790699090845
+      ],
+      "Translation": [
+        3374.2012058173664,
+        3477.157504418561,
+        191.73029689652589
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2008"
+  },
+  {
+    "index": 969,
+    "ID": 87,
+    "Transform": {
+      "Rotation": [
+        0.4909860010219598,
+        -0.2681199374744106,
+        -0.6110186719352083,
+        0.5600898396469238
+      ],
+      "Translation": [
+        3355.952800857269,
+        3552.509248520866,
+        192.69346529851254
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2007"
+  },
+  {
+    "index": 985,
+    "ID": 135,
+    "Transform": {
+      "Rotation": [
+        -0.05607421089645972,
+        0.04272473709028292,
+        0.7299095572533899,
+        0.6798987556563592
+      ],
+      "Translation": [
+        3341.8318655571684,
+        3504.2684504787817,
+        194.45847673100235
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2009"
+  },
+  {
+    "index": 986,
+    "ID": 135,
+    "Transform": {
+      "Rotation": [
+        -0.45924112165362785,
+        -0.49636760315808065,
+        0.5880540604830108,
+        0.44374453987273293
+      ],
+      "Translation": [
+        3353.19402887699,
+        3502.163998138426,
+        200.2513475471788
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2011"
+  },
+  {
+    "index": 987,
+    "ID": 135,
+    "Transform": {
+      "Rotation": [
+        0.4733098496049912,
+        -0.5102979593359863,
+        -0.45839483017768334,
+        0.5526734647427917
+      ],
+      "Translation": [
+        3342.9406310757945,
+        3511.7148083062457,
+        198.6663684629616
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2012"
+  },
+  {
+    "index": 994,
+    "ID": 134,
+    "Transform": {
+      "Rotation": [
+        0.4567911927975902,
+        -0.3994624619126742,
+        -0.45738112976990647,
+        0.6500569589163893
+      ],
+      "Translation": [
+        3366.221632331353,
+        3549.41907288308,
+        176.15122331697523
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2015"
+  },
+  {
+    "index": 997,
+    "ID": 62,
+    "Transform": {
+      "Rotation": [
+        0.5821622598637409,
+        0.6096330869123495,
+        0.38906854314544037,
+        0.37156462596262674
+      ],
+      "Translation": [
+        3356.204984102237,
+        3468.1876637188416,
+        168.25814026193484
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [
+      135
+    ],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2017"
+  },
+  {
+    "index": 1014,
+    "ID": 803,
+    "Transform": {
+      "Rotation": [
+        0.366255219825045,
+        0.16498984219599053,
+        0.7351483623856371,
+        0.5460699142094962
+      ],
+      "Translation": [
+        3362.784918771221,
+        3544.3689920571437,
+        192.42793118627338
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2027"
+  },
+  {
+    "index": 1072,
+    "ID": 400,
+    "Transform": {
+      "Rotation": [
+        0.19981496222541287,
+        0.1447102739011732,
+        0.909834274200465,
+        0.333668264880581
+      ],
+      "Translation": [
+        3355.3416628399373,
+        3505.5822505061114,
+        180.83779895237637
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2056"
+  },
+  {
+    "index": 1083,
+    "ID": 414,
+    "Transform": {
+      "Rotation": [
+        -0.2314474219847433,
+        0.10736786273512974,
+        -0.9437961314121783,
+        0.2101263792095432
+      ],
+      "Translation": [
+        3350.7572195669572,
+        3531.9359831460947,
+        179.84016557361204
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2057"
+  },
+  {
+    "index": 1084,
+    "ID": 414,
+    "Transform": {
+      "Rotation": [
+        0.033070184001113244,
+        -0.025366090016193416,
+        0.9990178259240475,
+        0.015043533275551801
+      ],
+      "Translation": [
+        3357.801080449947,
+        3472.4391085257034,
+        181.49161684547073
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2058"
+  },
+  {
+    "index": 1127,
+    "ID": 443,
+    "Transform": {
+      "Rotation": [
+        0.028660049877975494,
+        0.029905136900007068,
+        0.7217413837463746,
+        0.6909223250958478
+      ],
+      "Translation": [
+        3302.657654034302,
+        3517.4462485228923,
+        193.42786723092502
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": true,
+    "WoodRestored": true,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": false,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2059"
+  },
+  {
+    "index": 1134,
+    "ID": 442,
+    "Transform": {
+      "Rotation": [
+        0.00034748749173430866,
+        0.0003621775050099387,
+        0.7219966236668216,
+        0.6918963965028347
+      ],
+      "Translation": [
+        3354.900572350487,
+        3514.100207109709,
+        191.44643243780797
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": true,
+    "WoodRestored": true,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 1189,
+    "BeyondRepair": false,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2060"
+  },
+  {
+    "index": 1225,
+    "ID": 189,
+    "Transform": {
+      "Rotation": [
+        0.6670293646288771,
+        0.25787856549749755,
+        -0.07599106991855431,
+        0.6948351095564924
+      ],
+      "Translation": [
+        3360.6288635867713,
+        3517.559422181336,
+        189.44741513707712
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2064"
+  },
+  {
+    "index": 1241,
+    "ID": 191,
+    "Transform": {
+      "Rotation": [
+        0.8573929082295977,
+        0.2874567810364962,
+        0.4087660019811488,
+        0.1231111513148834
+      ],
+      "Translation": [
+        3366.3114454924057,
+        3565.396773142124,
+        186.31246635800562
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2065"
+  },
+  {
+    "index": 1250,
+    "ID": 143,
+    "Transform": {
+      "Rotation": [
+        -0.08722261403638487,
+        0.815916186617353,
+        -0.5710936826787628,
+        -0.022912826557756394
+      ],
+      "Translation": [
+        3365.105420902709,
+        3539.8239408088534,
+        186.31510813944433
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2066"
+  },
+  {
+    "index": 1252,
+    "ID": 541,
+    "Transform": {
+      "Rotation": [
+        0.6099695558369065,
+        -0.6369562739928137,
+        0.1601520328414877,
+        0.4433679875115677
+      ],
+      "Translation": [
+        3361.8761856352266,
+        3492.477244635415,
+        172.13691439162778
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2067"
+  },
+  {
+    "index": 1266,
+    "ID": 224,
+    "Transform": {
+      "Rotation": [
+        -0.5608392837134796,
+        0.14586420053613117,
+        0.19070306023380568,
+        0.7923479511320568
+      ],
+      "Translation": [
+        3371.8179400969193,
+        3537.201461233319,
+        183.6860165634117
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2062"
+  },
+  {
+    "index": 1267,
+    "ID": 224,
+    "Transform": {
+      "Rotation": [
+        0.6495605758037677,
+        -0.5162112753286208,
+        0.32749343174866197,
+        0.45204538460929045
+      ],
+      "Translation": [
+        3365.179047594928,
+        3492.7574174380507,
+        186.13842319150322
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2063"
+  },
+  {
+    "index": 1269,
+    "ID": 43,
+    "Transform": {
+      "Rotation": [
+        0.7065318164776766,
+        -0.03865556012424923,
+        -0.0052418759563743755,
+        0.7066053090040394
+      ],
+      "Translation": [
+        3307.5094008601354,
+        3348.33905488902,
+        190.3296403565858
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": true,
+    "WoodRestored": true,
+    "Toggled": false,
+    "Durability": 129,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": false,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2074"
+  },
+  {
+    "index": 1270,
+    "ID": 40,
+    "Transform": {
+      "Rotation": [
+        0.0008280366129833432,
+        -0.03344066368330345,
+        -0.03515654353332813,
+        0.9988218328683939
+      ],
+      "Translation": [
+        3349.4910215442833,
+        3367.842066632603,
+        190.06348692669678
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": true,
+    "WoodRestored": true,
+    "Toggled": false,
+    "Durability": 277,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": false,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2075"
+  },
+  {
+    "index": 1274,
+    "ID": 48,
+    "Transform": {
+      "Rotation": [
+        -0.7237325906116916,
+        0.18322063980875064,
+        -0.2077580988224377,
+        0.6320426463524821
+      ],
+      "Translation": [
+        3283.013540115966,
+        3364.6059927179376,
+        178.1052478767985
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": true,
+    "WoodRestored": true,
+    "Toggled": false,
+    "Durability": 8,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": false,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2069"
+  },
+  {
+    "index": 1277,
+    "ID": 669,
+    "Transform": {
+      "Rotation": [
+        0.7149061121580355,
+        0.06887079181518202,
+        0.07118018872888081,
+        0.692170098723105
+      ],
+      "Translation": [
+        3329.630237751938,
+        3379.880655853871,
+        174.9719728194379
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": true,
+    "WoodRestored": true,
+    "Toggled": false,
+    "Durability": 33,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": false,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2071"
+  },
+  {
+    "index": 1278,
+    "ID": 669,
+    "Transform": {
+      "Rotation": [
+        -0.08811977276740982,
+        -0.011876905959726063,
+        -0.3216502284882601,
+        0.94267437393073
+      ],
+      "Translation": [
+        3273.8806349561664,
+        3371.1869821320433,
+        186.83297232526917
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": true,
+    "WoodRestored": true,
+    "Toggled": false,
+    "Durability": 16,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": false,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2070"
+  },
+  {
+    "index": 1283,
+    "ID": 52,
+    "Transform": {
+      "Rotation": [
+        0.7342929766533807,
+        -0.18995530713061407,
+        -0.6465804512105867,
+        -0.08163654722454772
+      ],
+      "Translation": [
+        3301.791564823605,
+        3364.8843259814967,
+        180.07040344328306
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": true,
+    "WoodRestored": true,
+    "Toggled": false,
+    "Durability": 5,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": false,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2072"
+  },
+  {
+    "index": 1286,
+    "ID": 928,
+    "Transform": {
+      "Rotation": [
+        0.6929592355072656,
+        -0.4484086545291142,
+        0.00895909295642705,
+        0.5644970426157906
+      ],
+      "Translation": [
+        3335.846040761237,
+        3565.8623803867813,
+        197.13703184094697
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": false,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Estonia",
+    "uid": "EE-2068"
+  },
+  {
+    "index": 65,
+    "ID": 319,
+    "Transform": {
+      "Rotation": [
+        0.9730005988215411,
+        0.12785712052548137,
+        -0.0574184589184201,
+        0.18337260427688765
+      ],
+      "Translation": [
+        -3600.6302631423773,
+        -3468.308153088728,
+        126.64729414868725
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": true,
+    "WoodRestored": true,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": true,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 1189,
+    "BeyondRepair": false,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Afganistán",
+    "uid": "AF-65"
+  },
+  {
+    "index": 67,
+    "ID": 319,
+    "Transform": {
+      "Rotation": [
+        0.45779341760241243,
+        -0.8890585957802373,
+        -7.6197880435512815e-06,
+        3.3337962796219567e-06
+      ],
+      "Translation": [
+        -2807.4935644518714,
+        -3564.674798046824,
+        111.79300734941374
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": true,
+    "WoodRestored": true,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": true,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": false,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Afganistán",
+    "uid": "AF-67"
+  },
+  {
+    "index": 78,
+    "ID": 314,
+    "Transform": {
+      "Rotation": [
+        0.14133086613554494,
+        -0.004563651918579655,
+        -0.9899518954885428,
+        -6.306491475918728e-05
+      ],
+      "Translation": [
+        -3626.705918218977,
+        -3458.700476898181,
+        120.09232332548747
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": true,
+    "WoodRestored": true,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": true,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 1189,
+    "BeyondRepair": false,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Afganistán",
+    "uid": "AF-78"
+  },
+  {
+    "index": 107,
+    "ID": 283,
+    "Transform": {
+      "Rotation": [
+        0.7714608780189882,
+        0.06669828185466477,
+        -0.01838128797131023,
+        0.6325042143229748
+      ],
+      "Translation": [
+        -3605.6756280811937,
+        -3469.8212966818674,
+        122.89336145843124
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": true,
+    "WoodRestored": true,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": true,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 1189,
+    "BeyondRepair": false,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Afganistán",
+    "uid": "AF-107"
+  },
+  {
+    "index": 114,
+    "ID": 574,
+    "Transform": {
+      "Rotation": [
+        -0.703196887128092,
+        -0.07426234376173703,
+        0.07426229905825321,
+        0.7031958142444802
+      ],
+      "Translation": [
+        -3242.755904291932,
+        -3461.6749007135395,
+        111.30004731564685
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": true,
+    "WoodRestored": true,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": true,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": false,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Afganistán",
+    "uid": "AF-114"
+  },
+  {
+    "index": 126,
+    "ID": 324,
+    "Transform": {
+      "Rotation": [
+        -0.6582061689858324,
+        0.0758635481013572,
+        0.007991897923956832,
+        0.74896294350658
+      ],
+      "Translation": [
+        -3608.859022618611,
+        -3474.612997131149,
+        124.29265656734074
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": true,
+    "WoodRestored": true,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": true,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": false,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Afganistán",
+    "uid": "AF-126"
+  },
+  {
+    "index": 148,
+    "ID": 232,
+    "Transform": {
+      "Rotation": [
+        0.6198777335918221,
+        -0.6335338724798294,
+        -0.2537484972813323,
+        0.3872959178009017
+      ],
+      "Translation": [
+        -3235.249406573727,
+        -3242.233565613175,
+        128.23826648974003
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": true,
+    "WoodRestored": true,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": true,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 1189,
+    "BeyondRepair": false,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Afganistán",
+    "uid": "AF-148"
+  },
+  {
+    "index": 158,
+    "ID": 330,
+    "Transform": {
+      "Rotation": [
+        -0.7741409427357048,
+        -0.07106428489831673,
+        -0.1377589980553134,
+        0.6137410908900932
+      ],
+      "Translation": [
+        -3606.756683903503,
+        -3459.3626631724137,
+        129.91629891001548
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": true,
+    "WoodRestored": true,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": true,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": false,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Afganistán",
+    "uid": "AF-158"
+  },
+  {
+    "index": 159,
+    "ID": 330,
+    "Transform": {
+      "Rotation": [
+        -0.7044349299375603,
+        0.03465606638153957,
+        -0.034040499413793154,
+        0.7081042514675949
+      ],
+      "Translation": [
+        -3250.461102030276,
+        -3192.442492917258,
+        125.96592502237404
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": true,
+    "WoodRestored": true,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": true,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 1189,
+    "BeyondRepair": false,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Afganistán",
+    "uid": "AF-159"
+  },
+  {
+    "index": 200,
+    "ID": 290,
+    "Transform": {
+      "Rotation": [
+        0.1635191205623526,
+        -0.6546877279051563,
+        -0.6865054037691103,
+        0.2708427712469176
+      ],
+      "Translation": [
+        -3238.8374672845357,
+        -3120.1926469428054,
+        131.54405253971385
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": true,
+    "WoodRestored": true,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": true,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": false,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Afganistán",
+    "uid": "AF-200"
+  },
+  {
+    "index": 246,
+    "ID": 129,
+    "Transform": {
+      "Rotation": [
+        -0.23332052334206335,
+        0.6675043220913675,
+        -0.6675021763241188,
+        0.23332457645797794
+      ],
+      "Translation": [
+        -2993.6821897729974,
+        -3586.32189869554,
+        111.47408572522532
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": false,
+    "WoodRestored": false,
+    "Toggled": false,
+    "Durability": 1,
+    "AttachedParts": [],
+    "SimulatesPhysics": true,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": true,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Afganistán",
+    "uid": "AF-246"
+  },
+  {
+    "index": 253,
+    "ID": 48,
+    "Transform": {
+      "Rotation": [
+        0.49819334006522803,
+        0.21517320687900754,
+        0.5062871146512232,
+        0.6702068669404952
+      ],
+      "Translation": [
+        -3014.9480248211353,
+        -3806.8936932287534,
+        117.31471247159061
+      ],
+      "Scale3D": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SellingPrice": 0,
+    "IsForSale": false,
+    "MetalsRestored": true,
+    "WoodRestored": true,
+    "Toggled": false,
+    "Durability": 2,
+    "AttachedParts": [],
+    "SimulatesPhysics": true,
+    "IsInMuseumSlot": false,
+    "ItemInBox": 0,
+    "BeyondRepair": false,
+    "DisablePriceTag": false,
+    "ExtraVariables": {
+      "serialized_bytes": 8
+    },
+    "origin": "Afganistán",
+    "uid": "AF-253"
   }
 ]

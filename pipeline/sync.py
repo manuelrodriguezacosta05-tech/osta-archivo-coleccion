@@ -15,7 +15,7 @@ import native
 import logros
 import oficio
 import series
-from config import DATA, DOCS, HOMES, SAVES, WORK, game_build, game_running
+from config import COCHE, DATA, DOCS, HOMES, SAVES, TRANSIT, WORK, game_build, game_running
 from inventory import build_inventory
 from read_save import parse_items
 
@@ -65,6 +65,20 @@ def read_saves(saves=SAVES, min_age=10, log=print):
         for row in records:
             row.update(origin=origin, uid=prefix + '-' + str(row['index']))
             items.append(row)
+    for filename in TRANSIT:  # lo que va en el coche; un mapa sin visitar no tiene lista de objetos
+        source = saves / filename
+        if not source.exists():
+            continue
+        blob = source.read_bytes()
+        try:
+            cargo = [r for r in parse_items(blob) if not r['IsForSale']]
+        except Exception:
+            continue
+        if cargo:
+            hashes[filename] = hashlib.sha256(blob).hexdigest()
+            for row in cargo:
+                row.update(origin=COCHE, uid=f'{filename[5:-4]}-{row["index"]}')
+                items.append(row)
     for filename, digest in hashes.items():
         if hashlib.sha256((saves / filename).read_bytes()).hexdigest() != digest:
             raise SyncError('Un guardado cambió durante la lectura; se reintentará.')

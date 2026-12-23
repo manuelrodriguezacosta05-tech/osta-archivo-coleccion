@@ -9,12 +9,13 @@ import copy
 import json
 
 import rules
+from config import COCHE
 
 HISTORY = ['year', 'end', 'date', 'precision', 'date_note', 'source', 'source_title', 'source_url', 'identification',
            'historical_origin', 'date_basis', 'historical_status', 'confirmed_details', 'uncertain_details',
            'historical_sources', 'photo_review', 'photo_representative_ref', 'photo_batch', 'photo_numbers']
 DISPLAY_CATS = ('Receivers', 'Helmets', 'UXO', 'Misc')
-PREFIX = {'Estonia': 'EE', 'Afganistán': 'AF', 'Francia': 'FR'}
+PREFIX = {'Estonia': 'EE', 'Afganistán': 'AF', 'Francia': 'FR', COCHE: 'EE'}
 
 
 def mount_key(item):
@@ -148,7 +149,7 @@ def build_inventory(items, classes, ev, old, raw, reviews, chronology):
             status = 'irrecuperable · ' + status
         ready = bool(complete and not r['BeyondRepair'] and group != 'Fuera de exposición')
         row = {**historical, 'ref': ref, 'name': name, 'class': path, 'group': group,
-               'house': previous['display_house'] if previous else r['origin'], 'origin': r['origin'],
+               'house': previous['display_house'] if previous else 'Estonia' if r['origin'] == COCHE else r['origin'], 'origin': r['origin'],
                'complete': complete, 'damaged': r['BeyondRepair'], 'original': original, 'status': status,
                'parts': part_names, 'missing': '; '.join(missing), 'correction': '; '.join(changes),
                'note': previous.get('note', '') if previous else '', 'ready': ready, 'inventory_index': r['index'],
