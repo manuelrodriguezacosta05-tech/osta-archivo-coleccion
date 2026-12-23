@@ -61,8 +61,8 @@ Caja de munición 9x18;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-11
 Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1109, EE-1110, EE-1111, EE-1112, EE-1113, EE-1114, EE-1115, EE-1116, EE-1702, EE-1703, EE-1704, FR-175, FR-176;
 Vitrina;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1088, EE-1089, FR-170;
 Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1101, EE-1100, AF-190, AF-191, FR-52, FR-53, FR-54;
-Crate Parent;complete;Por confirmar;Cajas y vitrinas;Estonia;EE-1930, AF-258, EE-2059;
-Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1091, EE-1092, EE-1093, EE-1094, EE-1933, EE-2061, AF-188, AF-189, AF-259, AF-260, FR-63, FR-64, FR-65, FR-172, FR-173, EE-2060;
+Crate Parent;complete;Por confirmar;Cajas y vitrinas;Estonia;EE-1930, EE-2059;
+Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1091, EE-1092, EE-1093, EE-1094, EE-1933, EE-2061, AF-188, AF-189, FR-63, FR-64, FR-65, FR-172, FR-173, EE-2060;
 Caja del PSH-77;missing;URSS / Rusia;Cajas y vitrinas;Estonia;;Base: Caja del PSH-77
 Caja de granadas RDG-2;missing;URSS / Rusia;Cajas y vitrinas;Estonia;;Base: Caja de granadas RDG-2
 Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1084, EE-1085, EE-1086, EE-1087, EE-1700, EE-1701, AF-187, FR-168;
@@ -1510,14 +1510,14 @@ M1928 Thompson tardío · Cargador M1 Thompson de 20 cartuchos;missing;Estados U
 M1928 Thompson tardío · Cargador Thompson de 50 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M1928 Thompson tardío; Handguard: Guardamanos M1 Thompson; PistolGrip: Empuñadura Thompson"
 M1928 Thompson tardío · Cargador M1 Thompson de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M1928 Thompson tardío; Handguard: Guardamanos M1 Thompson; Magazine: Cargador M1 Thompson de 30 cartuchos; PistolGrip: Empuñadura Thompson"
 M1928 Thompson tardío · Cargador Thompson de 100 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M1928 Thompson tardío; Handguard: Guardamanos M1 Thompson; Magazine: Cargador Thompson de 100 cartuchos; PistolGrip: Empuñadura Thompson"
-Later PPSh-41 · Cajón PPSh-41;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: Later PPSh-41
-Later PPSh-41 · Cajón PPSh-41 temprano;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: Later PPSh-41
-Later PPSh-41 · Cargador PPSh-41;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: Later PPSh-41
-Later PPSh-41 · Tambor PPSh-41;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: Later PPSh-41
-Later PPSh-41 · Cargador PPSh-41 temprano sencillo;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Later PPSh-41; Magazine: Cargador PPSh-41 temprano sencillo"
-Later PPSh-41 · Cargador PPSh-41 estriado temprano;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Later PPSh-41; Magazine: Cargador PPSh-41 estriado temprano"
-Later PPSh-41 · Cargador PPSh-41 estriado tardío;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Later PPSh-41; Magazine: Cargador PPSh-41 estriado tardío"
-Later PPSh-41 · Culata PPSh-41;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: Later PPSh-41
+Later PPSh-41 · Cajón PPSh-41;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Later PPSh-41; Stock: Culata PPSh-41"
+Later PPSh-41 · Cajón PPSh-41 temprano;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Later PPSh-41; Stock: Culata PPSh-41"
+Later PPSh-41 · Cargador PPSh-41;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Later PPSh-41; Stock: Culata PPSh-41"
+Later PPSh-41 · Tambor PPSh-41;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Later PPSh-41; Stock: Culata PPSh-41"
+Later PPSh-41 · Cargador PPSh-41 temprano sencillo;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Later PPSh-41; Magazine: Cargador PPSh-41 temprano sencillo; Stock: Culata PPSh-41"
+Later PPSh-41 · Cargador PPSh-41 estriado temprano;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Later PPSh-41; Magazine: Cargador PPSh-41 estriado temprano; Stock: Culata PPSh-41"
+Later PPSh-41 · Cargador PPSh-41 estriado tardío;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Later PPSh-41; Magazine: Cargador PPSh-41 estriado tardío; Stock: Culata PPSh-41"
+Later PPSh-41 · Culata PPSh-41;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Later PPSh-41; Stock: Culata PPSh-41"
 Mle 1886 M93 · Culata Mle 1886;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Mle 1886 M93; Bolt: Cerrojo Mle 1886 M93; Handguard: Guardamanos Mle 1886 M93; Stock: Culata Mle 1886"
 Mle 1886 M93 · Guardamanos Mle 1886 M93;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Mle 1886 M93; Bolt: Cerrojo Mle 1886 M93; Handguard: Guardamanos Mle 1886 M93; Stock: Culata Mle 1886"
 Mle 1886 M93 · Bayoneta Mle 1886;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Mle 1886 M93; Bayonet: Bayoneta Mle 1886; Bolt: Cerrojo Mle 1886 M93; Handguard: Guardamanos Mle 1886 M93; Stock: Culata Mle 1886"
@@ -1808,7 +1808,7 @@ PPSh-41 · Cajón PPSh-41;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-29
 PPSh-41 · Cajón PPSh-41 temprano;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
 PPSh-41 · Cargador PPSh-41;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
 PPSh-41 · Tambor PPSh-41;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-293;
-PPSh-41 · Cargador PPSh-41 temprano sencillo;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
+PPSh-41 · Cargador PPSh-41 temprano sencillo;incomplete;URSS / Rusia;Armas y lanzadores;Estonia;;Magazine: Cargador PPSh-41 temprano sencillo
 PPSh-41 · Cargador PPSh-41 estriado temprano;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Magazine: Cargador PPSh-41 estriado temprano
 PPSh-41 · Cargador PPSh-41 estriado tardío;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Magazine: Cargador PPSh-41 estriado tardío
 PPSh-41 · Culata PPSh-41;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-293;
@@ -1975,7 +1975,7 @@ StG44 · Culata StG44;complete;Alemania;Armas y lanzadores;Francia;EE-731;
 Sten MKII · Culata Sten MKII;incomplete;Reino Unido / Commonwealth;Armas y lanzadores;Francia;;Bolt: Cerrojo Sten
 Sten MKII · Culata Sten MKII mejorada;incomplete;Reino Unido / Commonwealth;Armas y lanzadores;Francia;;Bolt: Cerrojo Sten
 PPD-40 con silenciador (prototipo) · Culata PPD-40;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: PPD-40 con silenciador (prototipo); Magazine: Tambor 7,62x25 subsónico; Bolt: Cerrojo PPD-40"
-PPSh-41 con silenciador (prototipo) · Culata PPSh-41;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: PPSh-41 con silenciador (prototipo); Magazine: Tambor 7,62x25 subsónico"
+PPSh-41 con silenciador (prototipo) · Culata PPSh-41;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: PPSh-41 con silenciador (prototipo); Magazine: Tambor 7,62x25 subsónico; Stock: Culata PPSh-41"
 TOZ-123 · Guardamanos TOZ-123;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-678;
 TOZ-123 · Culata TOZ-123;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-678;
 TOZ-34 · Culata TOZ-34;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-771;
