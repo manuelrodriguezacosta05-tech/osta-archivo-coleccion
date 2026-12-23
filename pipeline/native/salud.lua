@@ -55,6 +55,10 @@ local steps={
     H.GetPlayer():K2_SetActorLocation({X=2500,Y=2540,Z=290},false,{},true);H.GetPlayer():SetGrabbedItem(casco);assert(H.GetPlayer().ItemInHand:IsValid(),'no se puede');H.GetPlayerController():SetControlRotation({Pitch=-35,Yaw=40,Roll=0}) end) end,
  [49]=function() local C,M=require('cartel'),require('museo');MUSEO_=C.state;C.state={};UI.Set('hogar','museo',true);C.pon({t='cartel_e1',x=2925,y=2782,z=268,yaw=-90})
     try('abrir y cerrar el museo',function() assert(#C.TIPOS==9,'faltan carteles');local a=M.abierto('Home');M.on=true;M.cosas()[1].usar();assert(M.abierto('Home')~=a,'la F no lo cambia');if a then M.cosas()[1].usar() end;assert(#M.rueda().opciones==6 and M.estado().title,'sin horario') end) end,
+ [53]=function() try('historias de los hallazgos',function() local S,T,P=require('historias'),require('historias_textos'),require('recuerdos');local antes=S.state;S.state={};local ok,e=pcall(function() S.ritmo='A menudo';assert(#T.LISTA==26,'faltan historias')
+        local J='/Game/Items/Junk/';local h=S.POR.jaan;local e={m='Birch',d=1,fin=1,p={['1']={p=J..'Horseshoe.Horseshoe_C',n='x',m='Birch',d=1},['2']={p=J..'Hammer.Hammer_C',n='x',m='Birch',d=1}}};S.casilla().h.jaan=e;S.casilla().rec={jaan=true}
+        assert(S.vale(h.p[1][1],e.p['1'].p) and not S.vale(h.p[1][1],e.p['2'].p),'no reconoce las piezas');local arma=false;for p in pairs(Datos.get().items) do arma=arma or S.vale({'arma:URSS / Rusia<1946'},p) end;assert(arma,'no reconoce armas por país')
+        assert(S.hoja('jaan').fin and #S.rueda().opciones==1,'sin expediente');assert(S.foto('Horseshoe'),'sin fotos');local l=P.tipos();assert(#l==1 and #P.zeta({t='rec_jaan',x=0,y=0,z=0,yaw=0}).geos()>2,'sin recuerdo') end);S.state=antes;P.tipos();assert(ok,e) end) end,
  [51]=function() try('visitas del museo',function() local C,M=require('cartel'),require('museo');assert(C._p() and C._p().k=='si','el cartel no se ve');for _,k in ipairs({'llaman','timbre','paso','museo','cerrojo','pomo'}) do assert(require('grabado').hay(k),'sin sonido '..k) end
         local e=M._ficha('Home');local f=M.nuevo();f.l=e.l;f.marcha,f.t=true,0;f.vista={k=30,c=4,d=20,t=3,co=1,me=1,an=2,h=1,p={Francia=3},y={arma=20,casco=0,medalla=5,chaleco=0}};local n=0;for d=1,13 do M._pasa('Home',f,d*1440+1439,true);n=n+f.hoy.n end;assert(n>0 and f.fama>=0 and f.fama<=100,'no viene nadie') end);require('cartel').state=MUSEO_ end,
  [50]=function() try('modo colocar',function() local C=require('colocar');C.tecla('R');C.tick(true);assert(C.activo() and casco.bHidden,'no empieza');C.tick(true);assert(C.estado().donde,'no encuentra dónde ponerlo');assert(C.estado().puntos>=30,'no palpa la forma del objeto')
@@ -159,7 +163,7 @@ local steps={
         local T=require('tiempo');T.cupula()['Sun brightness']=T.cupula()['Sun brightness'];require('aves').bandada({X=0,Y=0,Z=0});assert(require('aves').n()>=7,'no vuelan') end)
     E_=require('estacion');E_.fijo=18;require('tiempo').forzar={h=12,clima='nieve',fuerza=1,manto=1}
     try('oficio de excavador',function() local s=require('oficio').spec('x');assert(s.title:find('^Nivel %d+ · '),s.title) end)
-    try('logros y especialidades',function() local L=require('logros');local s,q=L.spec('x'),L.especialidades('x');assert(#L.lista==53 and s.title:find('^%d+ de 53$') and #s.rows==5,s.title);assert(#q.rows==6,'faltan especialidades')
+    try('logros y especialidades',function() local L=require('logros');local s,q=L.spec('x'),L.especialidades('x');assert(#L.lista==56 and s.title:find('^%d+ de 56$') and #s.rows==5,s.title);assert(#q.rows==6,'faltan especialidades')
         for _,l in ipairs(L.lista) do assert(type(l[5]())=='number','no cuenta: '..l[1]) end end)
 end,
  [103]=function()
