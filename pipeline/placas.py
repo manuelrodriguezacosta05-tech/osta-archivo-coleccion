@@ -1,6 +1,6 @@
 """Texto de las placas que el mod pone junto a lo expuesto en casa: nombre, país y año, y lo que distingue esa variante.
 
-Si lleva montada una pieza posterior al modelo, el año de la placa es el de esa pieza (`years`): entera no puede ser anterior.
+El año es siempre el del modelo; de cuándo es lo que lleva montado lo dice epocas.py.
 Para cada arma o casco se listan las piezas que la hacen distinta de otra igual (la culata plegable, el cañón corto, el tambor…);
 el mod mira cuáles lleva puestas. La pieza corriente de cada modelo no se comenta. Se comprueba solo:
 python -X utf8 pipeline/placas.py

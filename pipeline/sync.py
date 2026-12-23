@@ -11,6 +11,8 @@ import diario
 import expediciones
 import gran
 import guide
+import conjuntos
+import epocas
 import idioma
 import native
 import logros
@@ -173,6 +175,9 @@ def generate(items, dates, reason, base_inventory=None, base_raw=None, use_nativ
     payload['gran'] = gran.web(files['diario.json'])
     files['periodicos.json'] = payload['periodicos'] = gran.papers(load('periodicos.json') if gran.FILE.exists() else [])
     payload['logros'] = logros.web(files['diario.json'], files['logros.json'])
+    modelos, fechas = epocas.tablas(universe, {c['id']: c['year'] for c in payload['catalogue']})
+    tabla = conjuntos.tabla(universe, modelos, fechas)
+    payload['conjuntos'] = {'modelos': tabla, 'piezas': {p: fechas[p][2] for v in tabla.values() for c in v for _, l in c['p'] for p in l + c['j']}}
     payload['nombres'] = idioma.nombres(universe) | idioma.MAPAS  # la web traduce al cargar
     payload['sin_nombre'] = idioma.sin_nombre()
     return payload, files

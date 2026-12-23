@@ -9,6 +9,7 @@ import hashlib
 import json
 
 import attribution
+import epocas
 
 pathkey = lambda p: p.replace('BlueprintGeneratedClass ', '')
 
@@ -40,6 +41,7 @@ def dataset_hash(inventory, variants, photos, catalogue):
 
 def build(inventory, raw_items, classes, universe, photos, assemblies, plan_checks, plan_links, snapshot_meta, proposals=None):
     raw = {r['uid']: r for r in raw_items}
+    modelos, fechas = epocas.tablas(universe, {pathkey(r['class']): r['year'] for r in reversed(inventory)})
     by_path = {pathkey(c['path']): c for c in classes.values()}
     by_root = collections.defaultdict(list)
     loose = collections.Counter()
@@ -51,6 +53,7 @@ def build(inventory, raw_items, classes, universe, photos, assemblies, plan_chec
             c = classes.get(str(cid), {})
             r['mounted'].append({'name': c.get('name', 'Por identificar'), 'path': pathkey(c.get('path', '')),
                                  'slot': c.get('slot', ''), 'asset': c.get('path', '').split('/')[-1].split('.')[0]})
+        r['conjunto'] = epocas.frase(epocas.montaje(modelos.get(pathkey(r['class'])), fechas, [p['path'] for p in r['mounted']]))
         by_root[pathkey(r['class'])].append(r)
         if '/Parts/' in r['class'] and not r['damaged']:
             loose[pathkey(r['class'])] += 1
@@ -68,7 +71,8 @@ def build(inventory, raw_items, classes, universe, photos, assemblies, plan_chec
             'Estonia' if nt not in ['Por confirmar', 'Compatibilidad compartida'] else 'Por asignar'
         cat = n['asset'].split('/')[0]
         return {'nation': nt, 'display_house': house, 'section': 'Por clasificar' if nt == 'Por confirmar' else GROUPS.get(cat, 'Otros'),
-                'piece_type': GROUPS.get(cat, 'Otros'), 'family': n['name'], 'date': 'Sin fecha contrastada', 'year': None}
+                'piece_type': GROUPS.get(cat, 'Otros'), 'family': n['name'],
+                **{'date': 'Sin fecha contrastada', 'year': None, **{k: v for k, v in epocas.historia(pathkey(n['path'])).items() if k in METADATA_FIELDS}}}
 
     def aspart(p):
         return {'path': pathkey(p['path']), 'name': p['name'], 'slot': p['slot'],

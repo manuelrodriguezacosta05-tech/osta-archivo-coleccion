@@ -8,6 +8,8 @@ import json
 import diario
 import expediciones
 import gran
+import conjuntos
+import epocas
 import idioma
 import placas
 import series
@@ -213,8 +215,9 @@ def build(payload, universe):
                  # Por casa: en buen estado, incompletos y rotos. El juego cuenta en vivo la casa donde estás y suma las demás.
                  {h: [sum(r['health_group'] == k for r in own if r['origin'] == h) for k in ('good', 'incomplete', 'repair')]
                   for h in {r['origin'] for r in own}}]
+    modelos, fechas = epocas.tablas(source, {c['id']: c['year'] for c in catalogue})
     return {'rev': payload['meta']['revision'], 'objetos': spawnable(universe), 'mapas': universe.get('maps', []), 'comprar': shopping(rows, universe), 'items': items, 'piezas': dict(parts), **lists, **sets(payload['series']),
-            'regiones': diario.COUNTRY, 'nombres': named, 'propios': dict.fromkeys(idioma.sin_nombre(), 1), 'placas': placas.build(english, source, {c['id']: c['name'] for c in catalogue} | named), 'fechas': placas.years(universe), **stories(universe), **expediciones.scenes()}
+            'regiones': diario.COUNTRY, 'nombres': named, 'propios': dict.fromkeys(idioma.sin_nombre(), 1), 'placas': placas.build(english, source, {c['id']: c['name'] for c in catalogue} | named), 'fechas': fechas, 'epocas': modelos, 'conjuntos': conjuntos.tabla(source, modelos, fechas), **stories(universe), **expediciones.scenes()}
 
 
 def write(payload, universe, path=DATA / FILE):

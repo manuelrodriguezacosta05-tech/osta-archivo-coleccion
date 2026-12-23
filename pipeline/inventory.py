@@ -8,6 +8,7 @@ import collections
 import copy
 import json
 
+import epocas
 import rules
 from config import COCHE
 
@@ -114,6 +115,8 @@ def build_inventory(items, classes, ev, old, raw, reviews, chronology):
         if not historical:
             historical = copy.deepcopy(chronology.get(name, dict(year=None, end=None, date='Sin fechar', precision='Pendiente',
                                                                   date_note='Modelo todavía sin fecha contrastada.', source='')))
+        if not historical.get('year'):
+            historical.update(epocas.historia(path.split(' ', 1)[-1]))
         key = mount_key(r)
         check = ev['results'].get(key) if not c['is_part'] else None
         unchecked = cat in DISPLAY_CATS and not c['is_part'] and check is None
@@ -164,7 +167,8 @@ def build_inventory(items, classes, ev, old, raw, reviews, chronology):
             review = reviews.get(model_source['ref']) or next((reviews[x['ref']] for x in oldclass[path] if x['ref'] in reviews), {})
             row['piece_type'] = review.get('piece_type', model_source['piece_type'])
             row['section'] = rules.section(row['display_house'], row['national_family'], row, row['piece_type'])
-            if previous and previous.get('section') and previous['section'] != row['section']:
+            sin_fecha = previous and not previous.get('year') and row['year']  # su sección salió de no tener año: manda la nueva
+            if previous and previous.get('section') and previous['section'] != row['section'] and not sin_fecha:
                 # Las reglas darían otra sección: se conserva la publicada y se deja la duda.
                 doubts.append({'tipo': 'Sección por revisar', 'clave': ref, 'ref': ref,
                                'detalle': f'{ref} · {name}: está en «{previous["section"]}», pero las reglas lo '

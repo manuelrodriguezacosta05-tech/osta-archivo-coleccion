@@ -283,18 +283,35 @@ function historical(r) {
     field('Grado de identificación', r.historical_status) + field('Datos contrastados', r.confirmed_details) + field('Lo que sigue sin confirmar', r.uncertain_details) +
     '</div><ul class="part-list">' + (r.historical_sources || []).map(s => '<li><a class="link" target="_blank" rel="noopener" href="' + E(s.url) + '">' + E(s.title) + ' ' + ICON.ext + '</a></li>').join('') + '</ul>';
 }
+// Qué cambiar para que quede como cada conjunto de los que admite ese modelo. Las sueltas son las que hay en buen estado en cualquier casa.
+function setsFor(r) {
+  const path = r.class.split(' ').pop(), sets = D.conjuntos && D.conjuntos.modelos[path];
+  if (!sets) return '';
+  const name = p => D.conjuntos.piezas[p], low = s => s.charAt(0).toLowerCase() + s.slice(1);
+  const loose = p => D.inventory.filter(x => x.class.endsWith(' ' + p) && x.health_group === 'good').length;
+  const have = new Map(r.mounted.map(p => [p.path, p])), known = {};
+  sets.forEach(c => c.p.forEach(([slot, l]) => l.forEach(p => { known[p] = slot; })));
+  const items = sets.map(c => {
+    const todo = c.p.filter(([, l]) => !l.some(p => have.has(p))).map(([slot, l]) => {
+      const best = l.slice().sort((a, b) => loose(b) - loose(a))[0], now = r.mounted.find(p => known[p.path] === slot), n = loose(best);
+      return '<li>' + E(now ? 'Cambia ' + low(name(now.path) || now.name) + ' por ' + low(name(best)) : 'Pon ' + low(name(best))) + '<small>' + (n ? 'Tienes ' + num(n) + (n === 1 ? ' suelta' : ' sueltas') : 'No tienes ninguna suelta') + '</small></li>';
+    });
+    return {left: todo.length, html: '<li><b>' + E(c.n) + '</b><small>' + E((c.y ? c.y + ' · ' : '') + (todo.length ? 'lleva ' + (c.p.length - todo.length) + ' de ' + c.p.length : 'es el que lleva')) + '</small>' + (todo.length ? '<ul class="part-list" style="margin-left:18px">' + todo.join('') + '</ul>' : '') + '</li>'};
+  });
+  return '<h3>Conjuntos que admite · ' + sets.length + '</h3><ul class="part-list">' + items.sort((a, b) => a.left - b.left).map(x => x.html).join('') + '</ul>';
+}
 function openDetail(kind, key) {
   const r = kind === 'inventory' ? byRef.get(key) : kind === 'variant' ? D.variants.find(x => x.id === key) : D.catalogue.find(x => x.id === key);
   if (!r) return;
   const marks = kind === 'inventory' ? healthMark(r) : kind === 'variant' ? badge(r.state) : '';
   let h = '<div class="sheet-head" data-h="' + E(r.display_house) + '"><h2 id="detail-title">' + E(r.title || r.name) + '</h2><div class="sheet-tags">' + house(r.display_house) + tag(r.nation, 'gray') + marks + '</div></div>' +
-    '<div class="detail-grid">' + field('Categoría', r.category || r.piece_type) + field('Sección', r.section) + field('Fecha del modelo', r.date) + field('Familia', r.family) + '</div>' + historical(r);
+    '<div class="detail-grid">' + field('Categoría', r.category || r.piece_type) + field('Sección', r.section) + field('Fecha del modelo', r.date) + field('Lo que lleva montado', r.conjunto) + field('Familia', r.family) + '</div>' + historical(r);
   if (kind === 'inventory') {
     const ds = doubts().filter(d => d.ref === r.ref);
     h += ds.map(d => '<div class="callout warn"><b>' + E(d.tipo) + '.</b> ' + E(d.detalle) + '</div>').join('') +
       '<div class="detail-grid">' + field('Referencia / ubicación guardada', r.ref + ' · ' + r.origin) + field('Estado', r.status) + field('Identificación revisada', r.identification) +
       field('Originalidad', r.original === true ? 'Montaje original según el juego' : r.original === false ? 'Montaje no original' : 'No evaluada') + '</div>' +
-      '<h3>Piezas montadas · ' + r.mounted.length + '</h3><ul class="part-list">' + (r.mounted.map(p => '<li>' + E(mountedSlot(p, r)) + ' — <b>' + E(p.name) + '</b><small>' + E(p.asset) + '</small></li>').join('') || '<li>No tiene piezas montadas registradas.</li>') + '</ul>' +
+      '<h3>Piezas montadas · ' + r.mounted.length + '</h3><ul class="part-list">' + (r.mounted.map(p => '<li>' + E(mountedSlot(p, r)) + ' — <b>' + E(p.name) + '</b><small>' + E(p.asset) + '</small></li>').join('') || '<li>No tiene piezas montadas registradas.</li>') + '</ul>' + setsFor(r) +
       '<div class="detail-grid">' + field('Todos los faltantes', r.missing) + field('Para ser original', r.correction) + field('Precisión de fecha', r.date_note) + field('Revisión de fotografías', r.photo_review) + field('Criterio de clasificación', r.classification_basis) + field('Notas', r.note) + '</div>' +
       (r.source_url && !(r.historical_sources || []).length ? '<a class="link" target="_blank" rel="noopener" href="' + E(r.source_url) + '">' + E(r.source_title || 'Fuente histórica') + ' ' + ICON.ext + '</a>' : '');
   } else if (kind === 'variant') {
