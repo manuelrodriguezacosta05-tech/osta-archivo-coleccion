@@ -1,5 +1,124 @@
 [
   {
+    "id": 1798056656,
+    "map": "Sangin",
+    "total": 234,
+    "end": 1798056690,
+    "items": [
+      [
+        "/Game/Items/Receivers/MPiKM72.MPiKM72_C",
+        18000,
+        1,
+        0,
+        "4:35",
+        ""
+      ]
+    ],
+    "retos": [],
+    "letter": null,
+    "exp": null,
+    "gift": null,
+    "dia": 1,
+    "token": "70b52d15086e7438"
+  },
+  {
+    "id": 1798055565,
+    "map": "Khost",
+    "total": 225,
+    "end": 1798056604,
+    "items": [
+      [
+        "/Game/Items/UXO/ROP40.ROP40_C",
+        1350,
+        0,
+        0,
+        "21:03",
+        "nublado"
+      ],
+      [
+        "/Game/Items/UXO/762x54AmmoCan.762x54AmmoCan_C",
+        15300,
+        1,
+        0,
+        "21:04",
+        "nublado"
+      ],
+      [
+        "/Game/Items/UXO/545Clip.545Clip_C",
+        450,
+        0,
+        0,
+        "22:25",
+        "nublado"
+      ],
+      [
+        "/Game/Items/Parts/PKMBarrel.PKMBarrel_C",
+        8100,
+        0,
+        0,
+        "22:29",
+        "nublado"
+      ],
+      [
+        "/Game/Items/Receivers/MilledType56.MilledType56_C",
+        10000,
+        0,
+        1,
+        "23:52",
+        "nublado"
+      ],
+      [
+        "/Game/Items/Parts/PKStock.PKStock_C",
+        3645,
+        0,
+        0,
+        "0:22",
+        ""
+      ],
+      [
+        "/Game/Items/Helmets/SSh68.SSh68_C",
+        900,
+        0,
+        0,
+        "0:32",
+        ""
+      ],
+      [
+        "/Game/Items/UXO/PG7Rocket.PG7Rocket_C",
+        5400,
+        0,
+        0,
+        "0:43",
+        ""
+      ],
+      [
+        "/Game/Items/Parts/AKRibbedDustCover.AKRibbedDustCover_C",
+        1000,
+        0,
+        1,
+        "1:26",
+        ""
+      ],
+      [
+        "/Game/Items/Parts/AKBakelitePistolGrip.AKBakelitePistolGrip_C",
+        720,
+        0,
+        0,
+        "1:40",
+        ""
+      ]
+    ],
+    "retos": [
+      "Encuentra un arma",
+      "Encuentra un proyectil o resto"
+    ],
+    "letter": null,
+    "exp": null,
+    "gift": null,
+    "dia": 1,
+    "token": "3318924b77ef8561"
+  },
+  {
     "id": 1798046735,
     "map": "Khost",
     "total": 228,
