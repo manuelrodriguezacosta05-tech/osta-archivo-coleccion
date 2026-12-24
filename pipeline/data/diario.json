@@ -1,5 +1,27 @@
 [
   {
+    "id": 1798123322,
+    "map": "Sangin",
+    "total": 194,
+    "end": 1798123824,
+    "items": [
+      [
+        "/Game/Items/Parts/WaffleAKMagazine.WaffleAKMagazine_C",
+        3150,
+        0,
+        0,
+        "15:21",
+        "con tormenta"
+      ]
+    ],
+    "retos": [],
+    "letter": null,
+    "exp": null,
+    "gift": null,
+    "dia": 2,
+    "token": "2dc7ebf573660c04"
+  },
+  {
     "id": 1798057114,
     "map": "Sangin",
     "total": 233,
