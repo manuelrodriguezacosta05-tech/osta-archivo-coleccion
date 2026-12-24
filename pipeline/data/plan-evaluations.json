@@ -4537,6 +4537,987 @@
         "BlueprintGeneratedClass /Game/Items/Parts/AK74Stock.AK74Stock_C",
         "BlueprintGeneratedClass /Game/Items/Parts/6h4Bayonet.6h4Bayonet_C"
       ]
+    },
+    "1138:157,283,312,326,1132": {
+      "original_error": "nil",
+      "slots": [
+        {
+          "name": "Handguard",
+          "tags": [
+            "Part1",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Stock",
+          "tags": [
+            "Part2",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "DustCover",
+          "tags": [
+            "Part3",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "PistolGrip",
+          "tags": [
+            "Part4",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Magazine",
+          "tags": [
+            "Part6",
+            "Part"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Bayonet",
+          "tags": [
+            "Bayonet",
+            "Part"
+          ],
+          "has_mesh": false
+        }
+      ],
+      "original_check": true,
+      "missing_native": {},
+      "rejected": {},
+      "IsOrginal": true,
+      "attached": [
+        "BlueprintGeneratedClass /Game/Items/Parts/SlabsideAKMagazine.SlabsideAKMagazine_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/EarlyAKDustCover.EarlyAKDustCover_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AKWoodPistolGrip.AKWoodPistolGrip_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AKFlatHandguard.AKFlatHandguard_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/EarlyAKSStock.EarlyAKSStock_C"
+      ],
+      "key": "1138:157,283,312,326,1132",
+      "complete": true
+    },
+    "71:165,166,169,314,327,329": {
+      "original_error": "nil",
+      "slots": [
+        {
+          "name": "Handguard",
+          "tags": [
+            "Part1",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Stock",
+          "tags": [
+            "Part2",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "DustCover",
+          "tags": [
+            "Part3",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "PistolGrip",
+          "tags": [
+            "Part4",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Bipod",
+          "tags": [
+            "Part5",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Magazine",
+          "tags": [
+            "Part6",
+            "Part"
+          ],
+          "has_mesh": true
+        }
+      ],
+      "original_check": true,
+      "missing_native": {},
+      "rejected": {},
+      "IsOrginal": true,
+      "attached": [
+        "BlueprintGeneratedClass /Game/Items/Parts/RPKWoodHandguard.RPKWoodHandguard_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/RPKStock.RPKStock_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/RPKBipod.RPKBipod_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AKSmoothDustCover.AKSmoothDustCover_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AKDrumMagazine.AKDrumMagazine_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AKBakelitePistolGrip.AKBakelitePistolGrip_C"
+      ],
+      "key": "71:165,166,169,314,327,329",
+      "complete": true
+    },
+    "115:127,313,319,329,330,574": {
+      "original_error": "nil",
+      "slots": [
+        {
+          "name": "Handguard",
+          "tags": [
+            "Part1",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Stock",
+          "tags": [
+            "Part2",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "DustCover",
+          "tags": [
+            "Part3",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "PistolGrip",
+          "tags": [
+            "Part4",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Magazine",
+          "tags": [
+            "Part6",
+            "Part"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Underbarrel",
+          "tags": [
+            "Part7",
+            "Part"
+          ],
+          "has_mesh": false
+        },
+        {
+          "name": "Bayonet",
+          "tags": [
+            "Bayonet",
+            "Part"
+          ],
+          "has_mesh": true
+        }
+      ],
+      "original_check": true,
+      "missing_native": {},
+      "rejected": {},
+      "IsOrginal": true,
+      "attached": [
+        "BlueprintGeneratedClass /Game/Items/Parts/TulaPlumAK74Magazine.TulaPlumAK74Magazine_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AKWoodHandguard.AKWoodHandguard_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AKRibbedDustCover.AKRibbedDustCover_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AKBakelitePistolGrip.AKBakelitePistolGrip_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AK74Stock.AK74Stock_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/6h4Bayonet.6h4Bayonet_C"
+      ],
+      "key": "115:127,313,319,329,330,574",
+      "complete": true
+    },
+    "64:138,139,140,183": {
+      "original_error": "nil",
+      "slots": [
+        {
+          "name": "Handguard",
+          "tags": [
+            "Handguard",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Stock",
+          "tags": [
+            "Stock",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Scope",
+          "tags": [
+            "AKRail",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Magazine",
+          "tags": [
+            "Magazine",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Bayonet",
+          "tags": [
+            "Bayonet",
+            "Part"
+          ],
+          "has_mesh": false
+        }
+      ],
+      "original_check": true,
+      "missing_native": {},
+      "rejected": {},
+      "IsOrginal": true,
+      "attached": [
+        "BlueprintGeneratedClass /Game/Items/Parts/SVDStock.SVDStock_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/SVDMagazine.SVDMagazine_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/SVDHandguard.SVDHandguard_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/PSO1.PSO1_C"
+      ],
+      "key": "64:138,139,140,183",
+      "complete": true
+    },
+    "637:319,634,635,636,1396": {
+      "original_error": "nil",
+      "slots": [
+        {
+          "name": "Handguard",
+          "tags": [
+            "Part1",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Stock",
+          "tags": [
+            "Stock",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "DustCover",
+          "tags": [
+            "Part3",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "PistolGrip",
+          "tags": [
+            "Part4",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Magazine",
+          "tags": [
+            "Part6",
+            "Part"
+          ],
+          "has_mesh": true
+        }
+      ],
+      "original_check": true,
+      "missing_native": {},
+      "rejected": {},
+      "IsOrginal": true,
+      "attached": [
+        "BlueprintGeneratedClass /Game/Items/Parts/AKRibbedDustCover.AKRibbedDustCover_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AMD65Stock.AMD65Stock_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AMD65PistolGrip.AMD65PistolGrip_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AMD65Handguard.AMD65Handguard_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/Hungarian20RoundAKMagazine.Hungarian20RoundAKMagazine_C"
+      ],
+      "key": "637:319,634,635,636,1396",
+      "complete": true
+    },
+    "1254:624,625,631,1119,1253,1255,1259": {
+      "original_error": "nil",
+      "slots": [
+        {
+          "name": "Handguard",
+          "tags": [
+            "Handguard",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Stock",
+          "tags": [
+            "Stock",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Grip",
+          "tags": [
+            "Grip",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Magazine",
+          "tags": [
+            "Magazine",
+            "Part"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Bolt",
+          "tags": [
+            "Bolt",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Bayonet",
+          "tags": [
+            "Bayonet",
+            "Part"
+          ],
+          "has_mesh": false
+        },
+        {
+          "name": "ChargingHandle",
+          "tags": [
+            "Handle",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Optic",
+          "tags": [
+            "Optic",
+            "Part"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Muzzle",
+          "tags": [
+            "Muzzle",
+            "Part"
+          ],
+          "has_mesh": false
+        }
+      ],
+      "original_check": true,
+      "missing_native": {},
+      "rejected": {},
+      "IsOrginal": true,
+      "attached": [
+        "BlueprintGeneratedClass /Game/Items/Parts/AR15ChargingHandle.AR15ChargingHandle_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AR15Bolt.AR15Bolt_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/StanagMagazine.StanagMagazine_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/A2PistolGrip.A2PistolGrip_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/M16A2Stock.M16A2Stock_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/M16A4Handguard.M16A4Handguard_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/TA31Acog.TA31Acog_C"
+      ],
+      "key": "1254:624,625,631,1119,1253,1255,1259",
+      "complete": true
+    },
+    "1138:283,312,326,1132": {
+      "original_error": "nil",
+      "slots": [
+        {
+          "name": "Handguard",
+          "tags": [
+            "Part1",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Stock",
+          "tags": [
+            "Part2",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "DustCover",
+          "tags": [
+            "Part3",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "PistolGrip",
+          "tags": [
+            "Part4",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Magazine",
+          "tags": [
+            "Part6",
+            "Part"
+          ],
+          "has_mesh": false
+        },
+        {
+          "name": "Bayonet",
+          "tags": [
+            "Bayonet",
+            "Part"
+          ],
+          "has_mesh": false
+        }
+      ],
+      "original_check": true,
+      "missing_native": {},
+      "rejected": {},
+      "IsOrginal": true,
+      "attached": [
+        "BlueprintGeneratedClass /Game/Items/Parts/EarlyAKDustCover.EarlyAKDustCover_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AKWoodPistolGrip.AKWoodPistolGrip_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AKFlatHandguard.AKFlatHandguard_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/EarlyAKSStock.EarlyAKSStock_C"
+      ],
+      "key": "1138:283,312,326,1132",
+      "complete": true
+    },
+    "113:271,313,319,325,329": {
+      "original_error": "nil",
+      "slots": [
+        {
+          "name": "Handguard",
+          "tags": [
+            "Part1",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Stock",
+          "tags": [
+            "Part2",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "DustCover",
+          "tags": [
+            "Part3",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "PistolGrip",
+          "tags": [
+            "Part4",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Magazine",
+          "tags": [
+            "Part6",
+            "Part"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Underbarrel",
+          "tags": [
+            "Part7",
+            "Part"
+          ],
+          "has_mesh": false
+        },
+        {
+          "name": "Bayonet",
+          "tags": [
+            "Bayonet",
+            "Part"
+          ],
+          "has_mesh": false
+        }
+      ],
+      "original_check": true,
+      "missing_native": {},
+      "rejected": {},
+      "IsOrginal": true,
+      "attached": [
+        "BlueprintGeneratedClass /Game/Items/Parts/IzhmashAKMagazine.IzhmashAKMagazine_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AKWoodHandguard.AKWoodHandguard_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AKRibbedDustCover.AKRibbedDustCover_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AKMSStock.AKMSStock_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AKBakelitePistolGrip.AKBakelitePistolGrip_C"
+      ],
+      "key": "113:271,313,319,325,329",
+      "complete": true
+    },
+    "1254:624,625,1119,1186,1253,1255,1259": {
+      "original_error": "nil",
+      "slots": [
+        {
+          "name": "Handguard",
+          "tags": [
+            "Handguard",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Stock",
+          "tags": [
+            "Stock",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Grip",
+          "tags": [
+            "Grip",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Magazine",
+          "tags": [
+            "Magazine",
+            "Part"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Bolt",
+          "tags": [
+            "Bolt",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Bayonet",
+          "tags": [
+            "Bayonet",
+            "Part"
+          ],
+          "has_mesh": false
+        },
+        {
+          "name": "ChargingHandle",
+          "tags": [
+            "Handle",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Optic",
+          "tags": [
+            "Optic",
+            "Part"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Muzzle",
+          "tags": [
+            "Muzzle",
+            "Part"
+          ],
+          "has_mesh": false
+        }
+      ],
+      "original_check": true,
+      "missing_native": {},
+      "rejected": {},
+      "IsOrginal": true,
+      "attached": [
+        "BlueprintGeneratedClass /Game/Items/Parts/AR15ChargingHandle.AR15ChargingHandle_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AR15Bolt.AR15Bolt_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/A2PistolGrip.A2PistolGrip_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/FNStanagMagazine.FNStanagMagazine_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/M16A2Stock.M16A2Stock_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/M16A4Handguard.M16A4Handguard_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/TA31Acog.TA31Acog_C"
+      ],
+      "key": "1254:624,625,1119,1186,1253,1255,1259",
+      "complete": true
+    },
+    "1138:312,314,326,1132": {
+      "original_error": "nil",
+      "slots": [
+        {
+          "name": "Handguard",
+          "tags": [
+            "Part1",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Stock",
+          "tags": [
+            "Part2",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "DustCover",
+          "tags": [
+            "Part3",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "PistolGrip",
+          "tags": [
+            "Part4",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Magazine",
+          "tags": [
+            "Part6",
+            "Part"
+          ],
+          "has_mesh": false
+        },
+        {
+          "name": "Bayonet",
+          "tags": [
+            "Bayonet",
+            "Part"
+          ],
+          "has_mesh": false
+        }
+      ],
+      "original_check": true,
+      "missing_native": {},
+      "rejected": {},
+      "IsOrginal": true,
+      "attached": [
+        "BlueprintGeneratedClass /Game/Items/Parts/AKWoodPistolGrip.AKWoodPistolGrip_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AKSmoothDustCover.AKSmoothDustCover_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AKFlatHandguard.AKFlatHandguard_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/EarlyAKSStock.EarlyAKSStock_C"
+      ],
+      "key": "1138:312,314,326,1132",
+      "complete": true
+    },
+    "1138:145,283,312,326,1132": {
+      "original_error": "nil",
+      "slots": [
+        {
+          "name": "Handguard",
+          "tags": [
+            "Part1",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Stock",
+          "tags": [
+            "Part2",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "DustCover",
+          "tags": [
+            "Part3",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "PistolGrip",
+          "tags": [
+            "Part4",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Magazine",
+          "tags": [
+            "Part6",
+            "Part"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Bayonet",
+          "tags": [
+            "Bayonet",
+            "Part"
+          ],
+          "has_mesh": false
+        }
+      ],
+      "original_check": true,
+      "missing_native": {},
+      "rejected": {},
+      "IsOrginal": true,
+      "attached": [
+        "BlueprintGeneratedClass /Game/Items/Parts/SteelAKMagazine.SteelAKMagazine_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/EarlyAKDustCover.EarlyAKDustCover_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AKWoodPistolGrip.AKWoodPistolGrip_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AKFlatHandguard.AKFlatHandguard_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/EarlyAKSStock.EarlyAKSStock_C"
+      ],
+      "key": "1138:145,283,312,326,1132",
+      "complete": true
+    },
+    "114:145,313,319,324,329": {
+      "original_error": "nil",
+      "slots": [
+        {
+          "name": "Handguard",
+          "tags": [
+            "Part1",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Stock",
+          "tags": [
+            "Part2",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "DustCover",
+          "tags": [
+            "Part3",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "PistolGrip",
+          "tags": [
+            "Part4",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Magazine",
+          "tags": [
+            "Part6",
+            "Part"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Underbarrel",
+          "tags": [
+            "Part7",
+            "Part"
+          ],
+          "has_mesh": false
+        },
+        {
+          "name": "Bayonet",
+          "tags": [
+            "Bayonet",
+            "Part"
+          ],
+          "has_mesh": false
+        }
+      ],
+      "original_check": true,
+      "missing_native": {},
+      "rejected": {},
+      "IsOrginal": true,
+      "attached": [
+        "BlueprintGeneratedClass /Game/Items/Parts/SteelAKMagazine.SteelAKMagazine_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AKWoodHandguard.AKWoodHandguard_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AKRibbedDustCover.AKRibbedDustCover_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AKMStock.AKMStock_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AKBakelitePistolGrip.AKBakelitePistolGrip_C"
+      ],
+      "key": "114:145,313,319,324,329",
+      "complete": true
+    },
+    "115:129,313,319,329,330,574": {
+      "original_error": "nil",
+      "slots": [
+        {
+          "name": "Handguard",
+          "tags": [
+            "Part1",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Stock",
+          "tags": [
+            "Part2",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "DustCover",
+          "tags": [
+            "Part3",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "PistolGrip",
+          "tags": [
+            "Part4",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Magazine",
+          "tags": [
+            "Part6",
+            "Part"
+          ],
+          "has_mesh": true
+        },
+        {
+          "name": "Underbarrel",
+          "tags": [
+            "Part7",
+            "Part"
+          ],
+          "has_mesh": false
+        },
+        {
+          "name": "Bayonet",
+          "tags": [
+            "Bayonet",
+            "Part"
+          ],
+          "has_mesh": true
+        }
+      ],
+      "original_check": true,
+      "missing_native": {},
+      "rejected": {},
+      "IsOrginal": true,
+      "attached": [
+        "BlueprintGeneratedClass /Game/Items/Parts/TulaAK74Magazine.TulaAK74Magazine_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AKWoodHandguard.AKWoodHandguard_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AKRibbedDustCover.AKRibbedDustCover_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AKBakelitePistolGrip.AKBakelitePistolGrip_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/AK74Stock.AK74Stock_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/6h4Bayonet.6h4Bayonet_C"
+      ],
+      "key": "115:129,313,319,329,330,574",
+      "complete": true
     }
   },
   "templates": {},

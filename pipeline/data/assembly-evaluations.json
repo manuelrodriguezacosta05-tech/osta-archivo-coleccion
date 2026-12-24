@@ -19254,6 +19254,484 @@
       "missing_native": {},
       "original_check": true,
       "IsOrginal": true
+    },
+    "961:": {
+      "slots": {},
+      "complete": true,
+      "original_error": "nil",
+      "original_check": true,
+      "missing_native": {},
+      "IsOrginal": true,
+      "key": "961:",
+      "attached": {},
+      "rejected": {}
+    },
+    "115:": {
+      "slots": [
+        {
+          "has_mesh": false,
+          "name": "Handguard",
+          "tags": [
+            "Part1",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Stock",
+          "tags": [
+            "Part2",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "DustCover",
+          "tags": [
+            "Part3",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "PistolGrip",
+          "tags": [
+            "Part4",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Magazine",
+          "tags": [
+            "Part6",
+            "Part"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Underbarrel",
+          "tags": [
+            "Part7",
+            "Part"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Bayonet",
+          "tags": [
+            "Bayonet",
+            "Part"
+          ]
+        }
+      ],
+      "complete": false,
+      "original_error": "nil",
+      "original_check": true,
+      "missing_native": {},
+      "IsOrginal": true,
+      "key": "115:",
+      "attached": {},
+      "rejected": {}
+    },
+    "1702:": {
+      "slots": {},
+      "complete": true,
+      "original_error": "nil",
+      "original_check": true,
+      "missing_native": {},
+      "IsOrginal": true,
+      "key": "1702:",
+      "attached": {},
+      "rejected": {}
+    },
+    "1125:": {
+      "slots": [
+        {
+          "has_mesh": false,
+          "name": "Handguard",
+          "tags": [
+            "Handguard",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Grip",
+          "tags": [
+            "Grip",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Magazine",
+          "tags": [
+            "Magazine",
+            "Part"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Bolt",
+          "tags": [
+            "Bolt",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Bayonet",
+          "tags": [
+            "Bayonet",
+            "Part"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "ChargingHandle",
+          "tags": [
+            "Handle",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "StaticMesh",
+          "tags": [
+            "Optic",
+            "Part"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Stock",
+          "tags": [
+            "Stock",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Muzzle",
+          "tags": [
+            "Muzzle",
+            "Part"
+          ]
+        }
+      ],
+      "complete": false,
+      "original_error": "nil",
+      "original_check": true,
+      "missing_native": {},
+      "IsOrginal": true,
+      "key": "1125:",
+      "attached": {},
+      "rejected": {}
+    },
+    "1138:": {
+      "slots": [
+        {
+          "has_mesh": false,
+          "name": "Handguard",
+          "tags": [
+            "Part1",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Stock",
+          "tags": [
+            "Part2",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "DustCover",
+          "tags": [
+            "Part3",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "PistolGrip",
+          "tags": [
+            "Part4",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Magazine",
+          "tags": [
+            "Part6",
+            "Part"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Bayonet",
+          "tags": [
+            "Bayonet",
+            "Part"
+          ]
+        }
+      ],
+      "complete": false,
+      "original_error": "nil",
+      "original_check": true,
+      "missing_native": {},
+      "IsOrginal": true,
+      "key": "1138:",
+      "attached": {},
+      "rejected": {}
+    },
+    "92:232": {
+      "slots": [
+        {
+          "has_mesh": false,
+          "name": "Handguard",
+          "tags": [
+            "Part1",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": true,
+          "name": "Stock",
+          "tags": [
+            "Part2",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "DustCover",
+          "tags": [
+            "Part3",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "PistolGrip",
+          "tags": [
+            "Part4",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Magazine",
+          "tags": [
+            "Part6",
+            "Part"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Bayonet",
+          "tags": [
+            "Part7",
+            "Part",
+            "Required"
+          ]
+        }
+      ],
+      "complete": false,
+      "original_error": "nil",
+      "original_check": true,
+      "missing_native": {},
+      "IsOrginal": true,
+      "key": "92:232",
+      "attached": [
+        "BlueprintGeneratedClass /Game/Items/Parts/MilledType56Stock.MilledType56Stock_C"
+      ],
+      "rejected": {}
+    },
+    "7:": {
+      "slots": {},
+      "complete": true,
+      "original_error": "nil",
+      "original_check": true,
+      "missing_native": {},
+      "IsOrginal": true,
+      "key": "7:",
+      "attached": {},
+      "rejected": {}
+    },
+    "1251:": {
+      "slots": [
+        {
+          "has_mesh": false,
+          "name": "Handguard",
+          "tags": [
+            "Handguard",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Stock",
+          "tags": [
+            "Stock",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Grip",
+          "tags": [
+            "Grip",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Magazine",
+          "tags": [
+            "Magazine",
+            "Part"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Bolt",
+          "tags": [
+            "Bolt",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Bayonet",
+          "tags": [
+            "Bayonet",
+            "Part"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "ChargingHandle",
+          "tags": [
+            "Handle",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Muzzle",
+          "tags": [
+            "Muzzle",
+            "Part"
+          ]
+        }
+      ],
+      "complete": false,
+      "original_error": "nil",
+      "original_check": true,
+      "missing_native": {},
+      "IsOrginal": true,
+      "key": "1251:",
+      "attached": {},
+      "rejected": {}
+    },
+    "1355:": {
+      "slots": [
+        {
+          "has_mesh": false,
+          "name": "Handguard",
+          "tags": [
+            "Part1",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Stock",
+          "tags": [
+            "Part2",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "DustCover",
+          "tags": [
+            "Part3",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "PistolGrip",
+          "tags": [
+            "Part4",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Magazine",
+          "tags": [
+            "Part6",
+            "Part"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Underbarrel",
+          "tags": [
+            "Part7",
+            "Part"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Bayonet",
+          "tags": [
+            "Bayonet",
+            "Part"
+          ]
+        }
+      ],
+      "complete": false,
+      "original_error": "nil",
+      "original_check": true,
+      "missing_native": {},
+      "IsOrginal": true,
+      "key": "1355:",
+      "attached": {},
+      "rejected": {}
     }
   },
   "templates": {
@@ -26696,106 +27174,106 @@
       "natural": {}
     },
     "92": {
-      "path": "BlueprintGeneratedClass /Game/Items/Receivers/MilledType56.MilledType56_C",
-      "natural": [
-        {
-          "weight": 300,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKFlatHandguard.AKFlatHandguard_C",
-          "slot": "Part1",
-          "name": "AK handguard"
-        },
-        {
-          "weight": 300,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/MilledType56Stock.MilledType56Stock_C",
-          "slot": "Part2",
-          "name": "Milled Type-56 Stock"
-        },
-        {
-          "weight": 500,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/EarlyAKDustCover.EarlyAKDustCover_C",
-          "slot": "Part3",
-          "name": "Early AK dust cover"
-        },
-        {
-          "weight": 700,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKWoodPistolGrip.AKWoodPistolGrip_C",
-          "slot": "Part4",
-          "name": "AK Wood Pistol Grip"
-        },
-        {
-          "weight": 30,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/ChineseAKMagazine.ChineseAKMagazine_C",
-          "slot": "Part6",
-          "name": "Chinese AK magazine"
-        },
-        {
-          "weight": 300,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/Type56Bayonet.Type56Bayonet_C",
-          "slot": "Part7",
-          "name": "Type-56 Bayonet"
-        },
-        {
-          "weight": 0,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKSmoothDustCover.AKSmoothDustCover_C",
-          "slot": "Part3",
-          "name": "Smooth AK dust cover"
-        }
-      ],
       "slots": [
         {
+          "has_mesh": false,
           "name": "Handguard",
           "tags": [
             "Part1",
             "Part",
             "Required"
-          ],
-          "has_mesh": false
+          ]
         },
         {
+          "has_mesh": true,
           "name": "Stock",
           "tags": [
             "Part2",
             "Part",
             "Required"
-          ],
-          "has_mesh": true
+          ]
         },
         {
+          "has_mesh": false,
           "name": "DustCover",
           "tags": [
             "Part3",
             "Part",
             "Required"
-          ],
-          "has_mesh": true
+          ]
         },
         {
+          "has_mesh": false,
           "name": "PistolGrip",
           "tags": [
             "Part4",
             "Part",
             "Required"
-          ],
-          "has_mesh": false
+          ]
         },
         {
+          "has_mesh": false,
           "name": "Magazine",
           "tags": [
             "Part6",
             "Part"
-          ],
-          "has_mesh": true
+          ]
         },
         {
+          "has_mesh": false,
           "name": "Bayonet",
           "tags": [
             "Part7",
             "Part",
             "Required"
-          ],
-          "has_mesh": false
+          ]
         }
-      ]
+      ],
+      "natural": [
+        {
+          "slot": "Part1",
+          "weight": 300,
+          "name": "AK handguard",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKFlatHandguard.AKFlatHandguard_C"
+        },
+        {
+          "slot": "Part2",
+          "weight": 300,
+          "name": "Milled Type-56 Stock",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/MilledType56Stock.MilledType56Stock_C"
+        },
+        {
+          "slot": "Part3",
+          "weight": 500,
+          "name": "Early AK dust cover",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/EarlyAKDustCover.EarlyAKDustCover_C"
+        },
+        {
+          "slot": "Part4",
+          "weight": 700,
+          "name": "AK Wood Pistol Grip",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKWoodPistolGrip.AKWoodPistolGrip_C"
+        },
+        {
+          "slot": "Part6",
+          "weight": 30,
+          "name": "Chinese AK magazine",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/ChineseAKMagazine.ChineseAKMagazine_C"
+        },
+        {
+          "slot": "Part7",
+          "weight": 300,
+          "name": "Type-56 Bayonet",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/Type56Bayonet.Type56Bayonet_C"
+        },
+        {
+          "slot": "Part3",
+          "weight": 0,
+          "name": "Smooth AK dust cover",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKSmoothDustCover.AKSmoothDustCover_C"
+        }
+      ],
+      "path": "BlueprintGeneratedClass /Game/Items/Receivers/MilledType56.MilledType56_C"
     },
     "1400": {
       "slots": [
@@ -27275,186 +27753,194 @@
     "1125": {
       "slots": [
         {
+          "has_mesh": false,
           "name": "Handguard",
           "tags": [
             "Handguard",
             "Part",
             "Required"
-          ],
-          "has_mesh": true
+          ]
         },
         {
+          "has_mesh": false,
           "name": "Grip",
           "tags": [
             "Grip",
             "Part",
             "Required"
-          ],
-          "has_mesh": false
+          ]
         },
         {
+          "has_mesh": false,
           "name": "Magazine",
           "tags": [
             "Magazine",
             "Part"
-          ],
-          "has_mesh": false
+          ]
         },
         {
+          "has_mesh": false,
           "name": "Bolt",
           "tags": [
             "Bolt",
             "Part",
             "Required"
-          ],
-          "has_mesh": true
+          ]
         },
         {
+          "has_mesh": false,
           "name": "Bayonet",
           "tags": [
             "Bayonet",
             "Part"
-          ],
-          "has_mesh": false
+          ]
         },
         {
+          "has_mesh": false,
           "name": "ChargingHandle",
           "tags": [
             "Handle",
             "Part",
             "Required"
-          ],
-          "has_mesh": true
+          ]
         },
         {
+          "has_mesh": false,
           "name": "StaticMesh",
           "tags": [
             "Optic",
             "Part"
-          ],
-          "has_mesh": true
+          ]
         },
         {
+          "has_mesh": false,
           "name": "Stock",
           "tags": [
             "Stock",
             "Part",
             "Required"
-          ],
-          "has_mesh": false
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Muzzle",
+          "tags": [
+            "Muzzle",
+            "Part"
+          ]
         }
       ],
-      "path": "BlueprintGeneratedClass /Game/Items/Receivers/AR15/M4Carbine.M4Carbine_C",
       "natural": [
         {
           "slot": "Bolt",
+          "weight": 1800,
           "name": "AR-15 Bolt",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AR15Bolt.AR15Bolt_C",
-          "weight": 1800
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AR15Bolt.AR15Bolt_C"
         },
         {
           "slot": "Handle",
+          "weight": 600,
           "name": "AR15 Charging Handle",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AR15ChargingHandle.AR15ChargingHandle_C",
-          "weight": 600
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AR15ChargingHandle.AR15ChargingHandle_C"
         },
         {
           "slot": "Handguard",
+          "weight": 500,
           "name": "M4 RIS Handguard",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/M4QuadRailHandguard.M4QuadRailHandguard_C",
-          "weight": 500
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/M4QuadRailHandguard.M4QuadRailHandguard_C"
         },
         {
           "slot": "Stock",
+          "weight": 600,
           "name": "M4 Stock",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/M4Stock.M4Stock_C",
-          "weight": 600
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/M4Stock.M4Stock_C"
         },
         {
           "slot": "Grip",
+          "weight": 600,
           "name": "A2 AR15 Pistol Grip",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/A2PistolGrip.A2PistolGrip_C",
-          "weight": 600
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/A2PistolGrip.A2PistolGrip_C"
         },
         {
           "slot": "Bayonet",
+          "weight": 1,
           "name": "M7 bayonet",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/M7Bayonet.M7Bayonet_C",
-          "weight": 1
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/M7Bayonet.M7Bayonet_C"
         },
         {
           "slot": "Magazine",
+          "weight": 150,
           "name": "30rnd STANAG Magazine",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/StanagMagazine.StanagMagazine_C",
-          "weight": 150
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/StanagMagazine.StanagMagazine_C"
         },
         {
           "slot": "Optic",
+          "weight": 100,
           "name": "Comp M4",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/CompM4.CompM4_C",
-          "weight": 100
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/CompM4.CompM4_C"
         },
         {
           "slot": "Optic",
+          "weight": 600,
           "name": "AR-15 Carryhandle",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/ARDetachableCarryhandle.ARDetachableCarryhandle_C",
-          "weight": 600
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/ARDetachableCarryhandle.ARDetachableCarryhandle_C"
         },
         {
           "slot": "Handguard",
+          "weight": 5,
           "name": "M4 M203 Handguard",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/M4M203Handguard.M4M203Handguard_C",
-          "weight": 5
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/M4M203Handguard.M4M203Handguard_C"
         },
         {
           "slot": "Handguard",
+          "weight": 5,
           "name": "M4 Plum RIS Handguard",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/M4PlumQuadRailHandguard.M4PlumQuadRailHandguard_C",
-          "weight": 5
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/M4PlumQuadRailHandguard.M4PlumQuadRailHandguard_C"
         },
         {
           "slot": "Stock",
+          "weight": 20,
           "name": "CAR15 Stock",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/CAR15Stock.CAR15Stock_C",
-          "weight": 20
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/CAR15Stock.CAR15Stock_C"
         },
         {
           "slot": "Handguard",
+          "weight": 400,
           "name": "M4 Polymer Handguard",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/M4PolymerHandguard.M4PolymerHandguard_C",
-          "weight": 400
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/M4PolymerHandguard.M4PolymerHandguard_C"
         },
         {
           "slot": "Optic",
-          "name": "TA31 Acog",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/TA31Acog.TA31Acog_C",
-          "weight": 150
+          "weight": 150,
+          "name": "TA31 ACOG",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/TA31Acog.TA31Acog_C"
         },
         {
           "slot": "Optic",
+          "weight": 100,
           "name": "Comp M2",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/CompM2.CompM2_C",
-          "weight": 100
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/CompM2.CompM2_C"
         },
         {
           "slot": "Magazine",
+          "weight": 50,
           "name": "FN 30rnd AR15 Magazine",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/FNStanagMagazine.FNStanagMagazine_C",
-          "weight": 50
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/FNStanagMagazine.FNStanagMagazine_C"
         },
         {
           "slot": "Bayonet",
+          "weight": 1,
           "name": "M9 Bayonet Black",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/M9Bayonet.M9Bayonet_C",
-          "weight": 1
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/M9Bayonet.M9Bayonet_C"
         },
         {
           "slot": "Bayonet",
+          "weight": 1,
           "name": "M9 Bayonet Green",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/M9BayonetGreen.M9BayonetGreen_C",
-          "weight": 1
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/M9BayonetGreen.M9BayonetGreen_C"
         }
-      ]
+      ],
+      "path": "BlueprintGeneratedClass /Game/Items/Receivers/AR15/M4Carbine.M4Carbine_C"
     },
     "112": {
       "slots": [
@@ -27622,130 +28108,138 @@
     "1251": {
       "slots": [
         {
+          "has_mesh": false,
           "name": "Handguard",
           "tags": [
             "Handguard",
             "Part",
             "Required"
-          ],
-          "has_mesh": true
+          ]
         },
         {
+          "has_mesh": false,
           "name": "Stock",
           "tags": [
             "Stock",
             "Part",
             "Required"
-          ],
-          "has_mesh": true
+          ]
         },
         {
+          "has_mesh": false,
           "name": "Grip",
           "tags": [
             "Grip",
             "Part",
             "Required"
-          ],
-          "has_mesh": true
+          ]
         },
         {
+          "has_mesh": false,
           "name": "Magazine",
           "tags": [
             "Magazine",
             "Part"
-          ],
-          "has_mesh": true
+          ]
         },
         {
+          "has_mesh": false,
           "name": "Bolt",
           "tags": [
             "Bolt",
             "Part",
             "Required"
-          ],
-          "has_mesh": true
+          ]
         },
         {
+          "has_mesh": false,
           "name": "Bayonet",
           "tags": [
             "Bayonet",
             "Part"
-          ],
-          "has_mesh": false
+          ]
         },
         {
+          "has_mesh": false,
           "name": "ChargingHandle",
           "tags": [
             "Handle",
             "Part",
             "Required"
-          ],
-          "has_mesh": true
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Muzzle",
+          "tags": [
+            "Muzzle",
+            "Part"
+          ]
         }
       ],
-      "path": "BlueprintGeneratedClass /Game/Items/Receivers/AR15/M16A2.M16A2_C",
       "natural": [
         {
           "slot": "Bolt",
+          "weight": 1800,
           "name": "AR-15 Bolt",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AR15Bolt.AR15Bolt_C",
-          "weight": 1800
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AR15Bolt.AR15Bolt_C"
         },
         {
           "slot": "Handle",
+          "weight": 600,
           "name": "AR15 Charging Handle",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AR15ChargingHandle.AR15ChargingHandle_C",
-          "weight": 600
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AR15ChargingHandle.AR15ChargingHandle_C"
         },
         {
           "slot": "Handguard",
+          "weight": 600,
           "name": "M16A2 Handguard",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/M16A2Handguard.M16A2Handguard_C",
-          "weight": 600
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/M16A2Handguard.M16A2Handguard_C"
         },
         {
           "slot": "Stock",
+          "weight": 600,
           "name": "M16A2 Stock",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/M16A2Stock.M16A2Stock_C",
-          "weight": 600
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/M16A2Stock.M16A2Stock_C"
         },
         {
           "slot": "Grip",
+          "weight": 600,
           "name": "A2 AR15 Pistol Grip",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/A2PistolGrip.A2PistolGrip_C",
-          "weight": 600
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/A2PistolGrip.A2PistolGrip_C"
         },
         {
           "slot": "Bayonet",
+          "weight": 15,
           "name": "M7 bayonet",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/M7Bayonet.M7Bayonet_C",
-          "weight": 15
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/M7Bayonet.M7Bayonet_C"
         },
         {
           "slot": "Magazine",
+          "weight": 150,
           "name": "30rnd STANAG Magazine",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/StanagMagazine.StanagMagazine_C",
-          "weight": 150
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/StanagMagazine.StanagMagazine_C"
         },
         {
           "slot": "Magazine",
+          "weight": 50,
           "name": "FN 30rnd AR15 Magazine",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/FNStanagMagazine.FNStanagMagazine_C",
-          "weight": 50
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/FNStanagMagazine.FNStanagMagazine_C"
         },
         {
           "slot": "Bayonet",
+          "weight": 1,
           "name": "M9 Bayonet Black",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/M9Bayonet.M9Bayonet_C",
-          "weight": 1
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/M9Bayonet.M9Bayonet_C"
         },
         {
           "slot": "Bayonet",
+          "weight": 1,
           "name": "M9 Bayonet Green",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/M9BayonetGreen.M9BayonetGreen_C",
-          "weight": 1
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/M9BayonetGreen.M9BayonetGreen_C"
         }
-      ]
+      ],
+      "path": "BlueprintGeneratedClass /Game/Items/Receivers/AR15/M16A2.M16A2_C"
     },
     "73": {
       "slots": [
@@ -28538,233 +29032,233 @@
       ]
     },
     "115": {
-      "path": "BlueprintGeneratedClass /Game/Items/Receivers/AK74.AK74_C",
-      "natural": [
-        {
-          "weight": 1200,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKWoodHandguard.AKWoodHandguard_C",
-          "slot": "Part1",
-          "name": "AKM/AK74 handguard"
-        },
-        {
-          "weight": 1200,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AK74Stock.AK74Stock_C",
-          "slot": "Part2",
-          "name": "AK-74 stock"
-        },
-        {
-          "weight": 2000,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKRibbedDustCover.AKRibbedDustCover_C",
-          "slot": "Part3",
-          "name": "Ribbed AK dust cover"
-        },
-        {
-          "weight": 1400,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKBakelitePistolGrip.AKBakelitePistolGrip_C",
-          "slot": "Part4",
-          "name": "AK Pistol Grip"
-        },
-        {
-          "weight": 80,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/IzhmashBakeliteAK74Magazine.IzhmashBakeliteAK74Magazine_C",
-          "slot": "Part6",
-          "name": "Izhmash bakelite AK-74 magazine"
-        },
-        {
-          "weight": 80,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/TulaAK74Magazine.TulaAK74Magazine_C",
-          "slot": "Part6",
-          "name": "Tula bakelite AK-74 magazine"
-        },
-        {
-          "weight": 80,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/TulaPlumAK74Magazine.TulaPlumAK74Magazine_C",
-          "slot": "Part6",
-          "name": "Tula plum AK-74 magazine"
-        },
-        {
-          "weight": 20,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/MolotRPK74Magazine.MolotRPK74Magazine_C",
-          "slot": "Part6",
-          "name": "Molot RPK-74 magazine"
-        },
-        {
-          "weight": 1400,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKBlackPistolGrip.AKBlackPistolGrip_C",
-          "slot": "Part4",
-          "name": "AK black pistol grip"
-        },
-        {
-          "weight": 20,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AK74PlumStock.AK74PlumStock_C",
-          "slot": "Part2",
-          "name": "AK-74 plum stock"
-        },
-        {
-          "weight": 20,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKPlumHandguard.AKPlumHandguard_C",
-          "slot": "Part1",
-          "name": "AK plum handguard"
-        },
-        {
-          "weight": 2,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKPolymerHandguard.AKPolymerHandguard_C",
-          "slot": "Part1",
-          "name": "AK polymer handguard"
-        },
-        {
-          "weight": 40,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKPlumPistolGrip.AKPlumPistolGrip_C",
-          "slot": "Part4",
-          "name": "AK Plum Pistol Grip"
-        },
-        {
-          "weight": 20,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/GP25.GP25_C",
-          "slot": "Part7",
-          "name": "GP-25"
-        },
-        {
-          "weight": 20,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/6h4Bayonet.6h4Bayonet_C",
-          "slot": "Bayonet",
-          "name": "6H4 Bayonet"
-        },
-        {
-          "weight": 20,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/6h5Bayonet.6h5Bayonet_C",
-          "slot": "Bayonet",
-          "name": "6H5 Bayonet"
-        },
-        {
-          "weight": 1,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AK74BorderGuardGreenStock.AK74BorderGuardGreenStock_C",
-          "slot": "Part2",
-          "name": "AK-74 Border Guard Green Stock"
-        },
-        {
-          "weight": 1,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKBorderGuardlHandguard.AKBorderGuardlHandguard_C",
-          "slot": "Part1",
-          "name": "AK74 Border Guard Green Handguard"
-        },
-        {
-          "weight": 1,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKBorderGuardPistolGrip.AKBorderGuardPistolGrip_C",
-          "slot": "Part4",
-          "name": "AK-74 Border Guard Green Pistol Grip"
-        },
-        {
-          "weight": 1,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/6h5BorderGuardBayonet.6h5BorderGuardBayonet_C",
-          "slot": "Bayonet",
-          "name": "6H5 Border Guard Green Bayonet"
-        },
-        {
-          "weight": 1,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/6h4BorderGuardBayonet.6h4BorderGuardBayonet_C",
-          "slot": "Bayonet",
-          "name": "6H4 Border Guard Green Bayonet"
-        },
-        {
-          "weight": 1,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/BorderguardAK74Magazine.BorderguardAK74Magazine_C",
-          "slot": "Part6",
-          "name": "Early Borderguard AK-74 magazine"
-        },
-        {
-          "weight": 1,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/BorderguardPaintedAK74Magazine.BorderguardPaintedAK74Magazine_C",
-          "slot": "Part6",
-          "name": "Borderguard AK-74 magazine"
-        },
-        {
-          "weight": 0,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/EarlyBoderGuardAKStock.EarlyBoderGuardAKStock_C",
-          "slot": "Part2",
-          "name": "Early Border Guard Green AK Stock"
-        },
-        {
-          "weight": 0,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/EarlyBorderGuardAKHandguard.EarlyBorderGuardAKHandguard_C",
-          "slot": "Part1",
-          "name": "AK74 Border Guard Green Handguard"
-        },
-        {
-          "weight": 0,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/EarlyBorderGuardAKPistolGrip.EarlyBorderGuardAKPistolGrip_C",
-          "slot": "Part4",
-          "name": "Early Border Guard Green AK Pistol Grip"
-        },
-        {
-          "weight": 0,
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/AK74PolymerStock.AK74PolymerStock_C",
-          "slot": "Part2",
-          "name": "AK Polymer Stock"
-        }
-      ],
       "slots": [
         {
+          "has_mesh": false,
           "name": "Handguard",
           "tags": [
             "Part1",
             "Part",
             "Required"
-          ],
-          "has_mesh": false
+          ]
         },
         {
+          "has_mesh": false,
           "name": "Stock",
           "tags": [
             "Part2",
             "Part",
             "Required"
-          ],
-          "has_mesh": true
+          ]
         },
         {
+          "has_mesh": false,
           "name": "DustCover",
           "tags": [
             "Part3",
             "Part",
             "Required"
-          ],
-          "has_mesh": true
+          ]
         },
         {
+          "has_mesh": false,
           "name": "PistolGrip",
           "tags": [
             "Part4",
             "Part",
             "Required"
-          ],
-          "has_mesh": false
+          ]
         },
         {
+          "has_mesh": false,
           "name": "Magazine",
           "tags": [
             "Part6",
             "Part"
-          ],
-          "has_mesh": false
+          ]
         },
         {
+          "has_mesh": false,
           "name": "Underbarrel",
           "tags": [
             "Part7",
             "Part"
-          ],
-          "has_mesh": false
+          ]
         },
         {
+          "has_mesh": false,
           "name": "Bayonet",
           "tags": [
             "Bayonet",
             "Part"
-          ],
-          "has_mesh": false
+          ]
         }
-      ]
+      ],
+      "natural": [
+        {
+          "slot": "Part1",
+          "weight": 1200,
+          "name": "AKM/AK74 handguard",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKWoodHandguard.AKWoodHandguard_C"
+        },
+        {
+          "slot": "Part2",
+          "weight": 1200,
+          "name": "AK-74 stock",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AK74Stock.AK74Stock_C"
+        },
+        {
+          "slot": "Part3",
+          "weight": 2000,
+          "name": "Ribbed AK dust cover",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKRibbedDustCover.AKRibbedDustCover_C"
+        },
+        {
+          "slot": "Part4",
+          "weight": 1400,
+          "name": "AK Pistol Grip",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKBakelitePistolGrip.AKBakelitePistolGrip_C"
+        },
+        {
+          "slot": "Part6",
+          "weight": 80,
+          "name": "Izhmash bakelite AK-74 magazine",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/IzhmashBakeliteAK74Magazine.IzhmashBakeliteAK74Magazine_C"
+        },
+        {
+          "slot": "Part6",
+          "weight": 80,
+          "name": "Tula bakelite AK-74 magazine",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/TulaAK74Magazine.TulaAK74Magazine_C"
+        },
+        {
+          "slot": "Part6",
+          "weight": 80,
+          "name": "Tula plum AK-74 magazine",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/TulaPlumAK74Magazine.TulaPlumAK74Magazine_C"
+        },
+        {
+          "slot": "Part6",
+          "weight": 20,
+          "name": "Molot RPK-74 magazine",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/MolotRPK74Magazine.MolotRPK74Magazine_C"
+        },
+        {
+          "slot": "Part4",
+          "weight": 1400,
+          "name": "AK black pistol grip",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKBlackPistolGrip.AKBlackPistolGrip_C"
+        },
+        {
+          "slot": "Part2",
+          "weight": 20,
+          "name": "AK-74 plum stock",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AK74PlumStock.AK74PlumStock_C"
+        },
+        {
+          "slot": "Part1",
+          "weight": 20,
+          "name": "AK plum handguard",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKPlumHandguard.AKPlumHandguard_C"
+        },
+        {
+          "slot": "Part1",
+          "weight": 2,
+          "name": "AK polymer handguard",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKPolymerHandguard.AKPolymerHandguard_C"
+        },
+        {
+          "slot": "Part4",
+          "weight": 40,
+          "name": "AK Plum Pistol Grip",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKPlumPistolGrip.AKPlumPistolGrip_C"
+        },
+        {
+          "slot": "Part7",
+          "weight": 20,
+          "name": "GP-25",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/GP25.GP25_C"
+        },
+        {
+          "slot": "Bayonet",
+          "weight": 20,
+          "name": "6H4 Bayonet",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/6h4Bayonet.6h4Bayonet_C"
+        },
+        {
+          "slot": "Bayonet",
+          "weight": 20,
+          "name": "6H5 Bayonet",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/6h5Bayonet.6h5Bayonet_C"
+        },
+        {
+          "slot": "Part2",
+          "weight": 1,
+          "name": "AK-74 Border Guard Green Stock",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AK74BorderGuardGreenStock.AK74BorderGuardGreenStock_C"
+        },
+        {
+          "slot": "Part1",
+          "weight": 1,
+          "name": "AK74 Border Guard Green Handguard",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKBorderGuardlHandguard.AKBorderGuardlHandguard_C"
+        },
+        {
+          "slot": "Part4",
+          "weight": 1,
+          "name": "AK-74 Border Guard Green Pistol Grip",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKBorderGuardPistolGrip.AKBorderGuardPistolGrip_C"
+        },
+        {
+          "slot": "Bayonet",
+          "weight": 1,
+          "name": "6H5 Border Guard Green Bayonet",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/6h5BorderGuardBayonet.6h5BorderGuardBayonet_C"
+        },
+        {
+          "slot": "Bayonet",
+          "weight": 1,
+          "name": "6H4 Border Guard Green Bayonet",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/6h4BorderGuardBayonet.6h4BorderGuardBayonet_C"
+        },
+        {
+          "slot": "Part6",
+          "weight": 1,
+          "name": "Early Borderguard AK-74 magazine",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/BorderguardAK74Magazine.BorderguardAK74Magazine_C"
+        },
+        {
+          "slot": "Part6",
+          "weight": 1,
+          "name": "Borderguard AK-74 magazine",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/BorderguardPaintedAK74Magazine.BorderguardPaintedAK74Magazine_C"
+        },
+        {
+          "slot": "Part2",
+          "weight": 0,
+          "name": "Early Border Guard Green AK Stock",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/EarlyBoderGuardAKStock.EarlyBoderGuardAKStock_C"
+        },
+        {
+          "slot": "Part1",
+          "weight": 0,
+          "name": "AK74 Border Guard Green Handguard",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/EarlyBorderGuardAKHandguard.EarlyBorderGuardAKHandguard_C"
+        },
+        {
+          "slot": "Part4",
+          "weight": 0,
+          "name": "Early Border Guard Green AK Pistol Grip",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/EarlyBorderGuardAKPistolGrip.EarlyBorderGuardAKPistolGrip_C"
+        },
+        {
+          "slot": "Part2",
+          "weight": 0,
+          "name": "AK Polymer Stock",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AK74PolymerStock.AK74PolymerStock_C"
+        }
+      ],
+      "path": "BlueprintGeneratedClass /Game/Items/Receivers/AK74.AK74_C"
     },
     "78": {
       "natural": [
@@ -29335,6 +29829,243 @@
       "natural": {},
       "path": "BlueprintGeneratedClass /Game/Items/UXO/SKSClip.SKSClip_C",
       "slots": {}
+    },
+    "1702": {
+      "slots": {},
+      "natural": {},
+      "path": "BlueprintGeneratedClass /Game/Items/UXO/50BMGM8API.50BMGM8API_C"
+    },
+    "1138": {
+      "slots": [
+        {
+          "has_mesh": false,
+          "name": "Handguard",
+          "tags": [
+            "Part1",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Stock",
+          "tags": [
+            "Part2",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "DustCover",
+          "tags": [
+            "Part3",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "PistolGrip",
+          "tags": [
+            "Part4",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Magazine",
+          "tags": [
+            "Part6",
+            "Part"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Bayonet",
+          "tags": [
+            "Bayonet",
+            "Part"
+          ]
+        }
+      ],
+      "natural": [
+        {
+          "slot": "Part1",
+          "weight": 300,
+          "name": "AK handguard",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKFlatHandguard.AKFlatHandguard_C"
+        },
+        {
+          "slot": "Part2",
+          "weight": 400,
+          "name": "Early AKS stock",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/EarlyAKSStock.EarlyAKSStock_C"
+        },
+        {
+          "slot": "Part3",
+          "weight": 500,
+          "name": "Early AK dust cover",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/EarlyAKDustCover.EarlyAKDustCover_C"
+        },
+        {
+          "slot": "Part4",
+          "weight": 700,
+          "name": "AK Wood Pistol Grip",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKWoodPistolGrip.AKWoodPistolGrip_C"
+        },
+        {
+          "slot": "Part6",
+          "weight": 30,
+          "name": "Slabside AK magazine",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/SlabsideAKMagazine.SlabsideAKMagazine_C"
+        },
+        {
+          "slot": "Part3",
+          "weight": 0,
+          "name": "Smooth AK dust cover",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKSmoothDustCover.AKSmoothDustCover_C"
+        },
+        {
+          "slot": "Part6",
+          "weight": 1,
+          "name": "Sidestamp steel AK magazine",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/IzhSidestampAKMagazine.IzhSidestampAKMagazine_C"
+        },
+        {
+          "slot": "Part6",
+          "weight": 10,
+          "name": "Steel AK magazine",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/SteelAKMagazine.SteelAKMagazine_C"
+        },
+        {
+          "slot": "Bayonet",
+          "weight": 5,
+          "name": "6H2 Bayonet",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/6h2Bayonet.6h2Bayonet_C"
+        }
+      ],
+      "path": "BlueprintGeneratedClass /Game/Items/Receivers/Type3AKS.Type3AKS_C"
+    },
+    "961": {
+      "slots": {},
+      "natural": {},
+      "path": "BlueprintGeneratedClass /Game/Items/UXO/762x54AmmoCan.762x54AmmoCan_C"
+    },
+    "7": {
+      "slots": {},
+      "natural": {},
+      "path": "BlueprintGeneratedClass /Game/Items/UXO/RGD5.RGD5_C"
+    },
+    "1355": {
+      "slots": [
+        {
+          "has_mesh": false,
+          "name": "Handguard",
+          "tags": [
+            "Part1",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Stock",
+          "tags": [
+            "Part2",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "DustCover",
+          "tags": [
+            "Part3",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "PistolGrip",
+          "tags": [
+            "Part4",
+            "Part",
+            "Required"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Magazine",
+          "tags": [
+            "Part6",
+            "Part"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Underbarrel",
+          "tags": [
+            "Part7",
+            "Part"
+          ]
+        },
+        {
+          "has_mesh": false,
+          "name": "Bayonet",
+          "tags": [
+            "Bayonet",
+            "Part"
+          ]
+        }
+      ],
+      "natural": [
+        {
+          "slot": "Part1",
+          "weight": 300,
+          "name": "MPi-KM-72 Handguard",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/MPiKM72Handguard.MPiKM72Handguard_C"
+        },
+        {
+          "slot": "Part2",
+          "weight": 300,
+          "name": "MPi-KM-72 Stock",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/MPiKM72Stock.MPiKM72Stock_C"
+        },
+        {
+          "slot": "Part3",
+          "weight": 500,
+          "name": "Ribbed AK dust cover",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/AKRibbedDustCover.AKRibbedDustCover_C"
+        },
+        {
+          "slot": "Part6",
+          "weight": 30,
+          "name": "Steel AK magazine",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/SteelAKMagazine.SteelAKMagazine_C"
+        },
+        {
+          "slot": "Part4",
+          "weight": 400,
+          "name": "MPi-KM-72 Pistol Grip",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/MPiKM72PistolGrip.MPiKM72PistolGrip_C"
+        },
+        {
+          "slot": "Bayonet",
+          "weight": 10,
+          "name": "6H2 Black Grips Bayonet",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/6h2BlackBayonet.6h2BlackBayonet_C"
+        },
+        {
+          "slot": "Part2",
+          "weight": 150,
+          "name": "AK Folding Wire Stock",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/WireAKStock.WireAKStock_C"
+        }
+      ],
+      "path": "BlueprintGeneratedClass /Game/Items/Receivers/MPiKM72.MPiKM72_C"
     }
   }
 }

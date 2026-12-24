@@ -11636,5 +11636,203 @@
     "path": "BlueprintGeneratedClass /Game/Items/Parts/1P29.1P29_C",
     "natural": {},
     "name": "1P29"
+  },
+  "1396": {
+    "id": 1396,
+    "name": "Hungarian 20rnd AK Magazine",
+    "natural": {},
+    "path": "BlueprintGeneratedClass /Game/Items/Parts/Hungarian20RoundAKMagazine.Hungarian20RoundAKMagazine_C",
+    "types": [
+      "0",
+      "2",
+      "4"
+    ],
+    "slot": "Part6",
+    "is_part": true
+  },
+  "987": {
+    "id": 987,
+    "name": "Comp M4",
+    "natural": {},
+    "path": "BlueprintGeneratedClass /Game/Items/Parts/CompM4.CompM4_C",
+    "types": [
+      "0",
+      "2",
+      "4",
+      "9"
+    ],
+    "slot": "Optic",
+    "is_part": true
+  },
+  "1355": {
+    "id": 1355,
+    "name": "MPi-KM-72",
+    "natural": [
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/MPiKM72Handguard.MPiKM72Handguard_C",
+        "weight": 300
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/MPiKM72Stock.MPiKM72Stock_C",
+        "weight": 300
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/AKRibbedDustCover.AKRibbedDustCover_C",
+        "weight": 500
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/SteelAKMagazine.SteelAKMagazine_C",
+        "weight": 30
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/MPiKM72PistolGrip.MPiKM72PistolGrip_C",
+        "weight": 400
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/6h2BlackBayonet.6h2BlackBayonet_C",
+        "weight": 10
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/WireAKStock.WireAKStock_C",
+        "weight": 150
+      }
+    ],
+    "path": "BlueprintGeneratedClass /Game/Items/Receivers/MPiKM72.MPiKM72_C",
+    "types": [
+      "0",
+      "2",
+      "4",
+      "7"
+    ],
+    "slot": "None",
+    "is_part": false
+  },
+  "7": {
+    "id": 7,
+    "name": "RGD-5",
+    "natural": {},
+    "path": "BlueprintGeneratedClass /Game/Items/UXO/RGD5.RGD5_C",
+    "types": [
+      "0",
+      "4"
+    ],
+    "slot": "None",
+    "is_part": false
+  },
+  "961": {
+    "id": 961,
+    "name": "7.62x54mmR Can",
+    "natural": {},
+    "path": "BlueprintGeneratedClass /Game/Items/UXO/762x54AmmoCan.762x54AmmoCan_C",
+    "types": [
+      "0",
+      "4",
+      "6"
+    ],
+    "slot": "None",
+    "is_part": false
+  },
+  "1702": {
+    "id": 1702,
+    "name": ".50 BMG M8 API",
+    "natural": {},
+    "path": "BlueprintGeneratedClass /Game/Items/UXO/50BMGM8API.50BMGM8API_C",
+    "types": [
+      "0",
+      "4",
+      "6"
+    ],
+    "slot": "None",
+    "is_part": false
+  },
+  "1138": {
+    "id": 1138,
+    "name": "Type 3 AKS",
+    "natural": [
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/AKFlatHandguard.AKFlatHandguard_C",
+        "weight": 300
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/EarlyAKSStock.EarlyAKSStock_C",
+        "weight": 400
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/EarlyAKDustCover.EarlyAKDustCover_C",
+        "weight": 500
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/AKWoodPistolGrip.AKWoodPistolGrip_C",
+        "weight": 700
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/SlabsideAKMagazine.SlabsideAKMagazine_C",
+        "weight": 30
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/AKSmoothDustCover.AKSmoothDustCover_C",
+        "weight": 0
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/IzhSidestampAKMagazine.IzhSidestampAKMagazine_C",
+        "weight": 1
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/SteelAKMagazine.SteelAKMagazine_C",
+        "weight": 10
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/6h2Bayonet.6h2Bayonet_C",
+        "weight": 5
+      }
+    ],
+    "path": "BlueprintGeneratedClass /Game/Items/Receivers/Type3AKS.Type3AKS_C",
+    "types": [
+      "0",
+      "2",
+      "4",
+      "7"
+    ],
+    "slot": "None",
+    "is_part": false
+  },
+  "140": {
+    "id": 140,
+    "name": "SVD Handguard",
+    "natural": {},
+    "path": "BlueprintGeneratedClass /Game/Items/Parts/SVDHandguard.SVDHandguard_C",
+    "types": [
+      "0",
+      "2",
+      "4"
+    ],
+    "slot": "Handguard",
+    "is_part": true
+  },
+  "1181": {
+    "id": 1181,
+    "name": "M4 Stock",
+    "natural": {},
+    "path": "BlueprintGeneratedClass /Game/Items/Parts/M4Stock.M4Stock_C",
+    "types": [
+      "0",
+      "2",
+      "4"
+    ],
+    "slot": "Stock",
+    "is_part": true
+  },
+  "1249": {
+    "id": 1249,
+    "name": "M9 Grips",
+    "natural": {},
+    "path": "BlueprintGeneratedClass /Game/Items/Parts/M9Grips.M9Grips_C",
+    "types": [
+      "0",
+      "2",
+      "4"
+    ],
+    "slot": "Grip",
+    "is_part": true
   }
 }

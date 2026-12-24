@@ -901,13 +901,13 @@ AK-74 · Culata AK-74 ciruela;missing;URSS / Rusia;Armas y lanzadores;Afganistá
 AK-74 · Culata AK-74 verde de guardafronteras;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Stock: Culata AK-74 verde de guardafronteras
 AK-74 · Culata AK temprana verde de guardafronteras;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Stock: Culata AK temprana verde de guardafronteras
 AK-74 · Culata AK de polímero;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Stock: Culata AK de polímero
-AK-74 · Empuñadura AK;incomplete;URSS / Rusia;Armas y lanzadores;Afganistán;;Revisión de montaje: Hay un requisito adicional sin confirmar
+AK-74 · Empuñadura AK;buildable;URSS / Rusia;Armas y lanzadores;Afganistán;;
 AK-74 · Empuñadura AK negra;buildable;URSS / Rusia;Armas y lanzadores;Afganistán;;
 AK-74 · Empuñadura AK ciruela;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-31;
 AK-74 · Empuñadura AK-74 verde de guardafronteras;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;PistolGrip: Empuñadura AK-74 verde de guardafronteras
 AK-74 · Empuñadura AK temprana verde de guardafronteras;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;PistolGrip: Empuñadura AK temprana verde de guardafronteras
 AK-74 · Cargador Izhmash AK-74 de baquelita;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Magazine: Cargador Izhmash AK-74 de baquelita
-AK-74 · Cargador Tula AK-74 de baquelita;incomplete;URSS / Rusia;Armas y lanzadores;Afganistán;;Revisión de montaje: Hay un requisito adicional sin confirmar
+AK-74 · Cargador Tula AK-74 de baquelita;buildable;URSS / Rusia;Armas y lanzadores;Afganistán;;
 AK-74 · Cargador Tula AK-74 ciruela;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-31;
 AK-74 · Cargador Molot RPK-74;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Magazine: Cargador Molot RPK-74
 AK-74 · Cargador AK-74 temprano verde de guardafronteras;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Magazine: Cargador AK-74 temprano verde de guardafronteras
@@ -960,7 +960,7 @@ AKM · Guardamanos AK74 verde de guardafronteras;missing;URSS / Rusia;Armas y la
 AKM · Culata AKM;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-16;
 AKM · Culata AK temprana verde de guardafronteras;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Stock: Culata AK temprana verde de guardafronteras
 AKM · Empuñadura AK de madera;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-16;
-AKM · Empuñadura AK;incomplete;URSS / Rusia;Armas y lanzadores;Afganistán;;Revisión de montaje: Hay un requisito adicional sin confirmar
+AKM · Empuñadura AK;buildable;URSS / Rusia;Armas y lanzadores;Afganistán;;
 AKM · Empuñadura AK temprana verde de guardafronteras;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;PistolGrip: Empuñadura AK temprana verde de guardafronteras
 AKM · Cargador Izhmash AKM de baquelita;buildable;URSS / Rusia;Armas y lanzadores;Afganistán;;
 AKM · Cargador AK de acero;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-16;
@@ -990,7 +990,7 @@ AKMN · Cargador AKM verde de guardafronteras;missing;URSS / Rusia;Armas y lanza
 AKMS · Guardamanos AKM/AK74;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-47;
 AKMS · Culata AKMS;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-47;
 AKMS · Empuñadura AK de madera;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-47;
-AKMS · Empuñadura AK;incomplete;URSS / Rusia;Armas y lanzadores;Afganistán;;Revisión de montaje: Hay un requisito adicional sin confirmar
+AKMS · Empuñadura AK;buildable;URSS / Rusia;Armas y lanzadores;Afganistán;;
 AKMS · Cargador Izhmash AKM de baquelita;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-47;
 AKMS · Cargador AK de acero;buildable;URSS / Rusia;Armas y lanzadores;Afganistán;;
 AKMS · Cargador AKM de aluminio;buildable;URSS / Rusia;Armas y lanzadores;Afganistán;;
@@ -1109,7 +1109,7 @@ AMD-65 · Empuñadura AMD65;complete;Hungría;Armas y lanzadores;Estonia;EE-130;
 AMD-65 · Empuñadura AMD63;missing;Hungría;Armas y lanzadores;Estonia;;PistolGrip: Empuñadura AMD63
 AMD-65 · Empuñadura AMD63 de polímero;missing;Hungría;Armas y lanzadores;Estonia;;PistolGrip: Empuñadura AMD63 de polímero
 AMD-65 · Cargador AK de acero;complete;Hungría;Armas y lanzadores;Estonia;EE-130;
-AMD-65 · Cargador AK húngaro de 20 cartuchos;missing;Hungría;Armas y lanzadores;Estonia;;Magazine: Cargador AK húngaro de 20 cartuchos
+AMD-65 · Cargador AK húngaro de 20 cartuchos;buildable;Hungría;Armas y lanzadores;Estonia;;
 APB · Culata APB;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;"Magazine: Cargador APS; Muzzle: Silenciador APB; Stock: Culata APB"
 APS · Culata APS de baquelita;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: APS; Magazine: Cargador APS; Slide: Corredera APS; Stock: Culata APS de baquelita"
 APS · Culata APS de madera;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: APS; Magazine: Cargador APS; Slide: Corredera APS; Stock: Culata APS de madera"
@@ -1219,16 +1219,16 @@ M16A3 · Bayoneta M9 negra;missing;Estados Unidos;Armas y lanzadores;Francia;;"B
 M16A3 · Bayoneta M9 verde;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M16A3; Bayonet: Bayoneta M9 verde"
 M16A3 · Cargador STANAG de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;Base: M16A3
 M16A3 · Cargador FN AR15 de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;Base: M16A3
-M16A4 · Guardamanos M16A4;incomplete;Estados Unidos;Armas y lanzadores;Afganistán;;Revisión de montaje: Hay un requisito adicional sin confirmar
+M16A4 · Guardamanos M16A4;buildable;Estados Unidos;Armas y lanzadores;Afganistán;;
 M16A4 · Guardamanos M16A4 M203;missing;Estados Unidos;Armas y lanzadores;Afganistán;;Handguard: Guardamanos M16A4 M203
-M16A4 · Culata M16A2;incomplete;Estados Unidos;Armas y lanzadores;Afganistán;;Revisión de montaje: Hay un requisito adicional sin confirmar
+M16A4 · Culata M16A2;buildable;Estados Unidos;Armas y lanzadores;Afganistán;;
 M16A4 · Bayoneta M7;missing;Estados Unidos;Armas y lanzadores;Afganistán;;Bayonet: Bayoneta M7
 M16A4 · Bayoneta M9 negra;missing;Estados Unidos;Armas y lanzadores;Afganistán;;Bayonet: Bayoneta M9 negra
 M16A4 · Bayoneta M9 verde;missing;Estados Unidos;Armas y lanzadores;Afganistán;;Bayonet: Bayoneta M9 verde
-M16A4 · Cargador STANAG de 30 cartuchos;incomplete;Estados Unidos;Armas y lanzadores;Afganistán;;Revisión de montaje: Hay un requisito adicional sin confirmar
-M16A4 · Cargador FN AR15 de 30 cartuchos;incomplete;Estados Unidos;Armas y lanzadores;Afganistán;;Revisión de montaje: Hay un requisito adicional sin confirmar
+M16A4 · Cargador STANAG de 30 cartuchos;buildable;Estados Unidos;Armas y lanzadores;Afganistán;;
+M16A4 · Cargador FN AR15 de 30 cartuchos;buildable;Estados Unidos;Armas y lanzadores;Afganistán;;
 M16A4 · Asa de transporte AR-15;missing;Estados Unidos;Armas y lanzadores;Afganistán;;Optic: Asa de transporte AR-15
-M16A4 · TA31 ACOG;incomplete;Estados Unidos;Armas y lanzadores;Afganistán;;Revisión de montaje: Hay un requisito adicional sin confirmar
+M16A4 · TA31 ACOG;buildable;Estados Unidos;Armas y lanzadores;Afganistán;;
 M16A4 · Comp M2;missing;Estados Unidos;Armas y lanzadores;Afganistán;;Optic: Comp M2
 M16A4 · Comp M4;missing;Estados Unidos;Armas y lanzadores;Afganistán;;Optic: Comp M4
 M4A1 · Guardamanos M4 RIS;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Stock: Culata M4 / Culata SOPMOD negra"
@@ -1373,7 +1373,7 @@ Berdan No.2 · Culata Berdan No.2;complete;Rusia imperial;Armas y lanzadores;Est
 Carabina Berdan No.2 · Culata de carabina Berdan No.2;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Carabina Berdan No.2; Bolt: Cerrojo Berdan No.2"
 Berdan No.2 de caballería · Culata Berdan No.2 de caballería;complete;Rusia imperial;Armas y lanzadores;Estonia;EE-270;
 Berdan No.2 convertido en escopeta · Culata Berdan No.2 modificada;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-174;
-M9;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M9; Grips: Cachas M9; Slide: Corredera M9"
+M9;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M9; Slide: Corredera M9"
 Trabuco;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: Trabuco
 Brown Bess;complete;Reino Unido / Commonwealth;Armas y lanzadores;Francia;EE-138;
 Carabina Brown Bess;missing;Reino Unido / Commonwealth;Armas y lanzadores;Francia;;Base: Carabina Brown Bess
@@ -1660,9 +1660,9 @@ MP41R · Culata PPSh-41;complete;Alemania;Armas y lanzadores;Estonia;EE-156;
 IZh-43 · Cañón IZh-43;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-748;
 IZh-43 · Cañón IZh-43 corto;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-750;
 IZh-43 · Culata IZh-43;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-748, EE-750;
-MPi-KM-72 · Guardamanos MPi-KM-72;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MPi-KM-72; Handguard: Guardamanos MPi-KM-72; Stock: Culata MPi-KM-72 / Culata AK plegable de alambre; PistolGrip: Empuñadura MPi-KM-72"
-MPi-KM-72 · Culata MPi-KM-72;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MPi-KM-72; Handguard: Guardamanos MPi-KM-72; Stock: Culata MPi-KM-72; PistolGrip: Empuñadura MPi-KM-72"
-MPi-KM-72 · Culata AK plegable de alambre;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MPi-KM-72; Handguard: Guardamanos MPi-KM-72; Stock: Culata AK plegable de alambre; PistolGrip: Empuñadura MPi-KM-72"
+MPi-KM-72 · Guardamanos MPi-KM-72;missing;Por confirmar;Armas y lanzadores;Afganistán;;"Handguard: Guardamanos MPi-KM-72; Stock: Culata MPi-KM-72 / Culata AK plegable de alambre; PistolGrip: Empuñadura MPi-KM-72"
+MPi-KM-72 · Culata MPi-KM-72;missing;Por confirmar;Armas y lanzadores;Afganistán;;"Handguard: Guardamanos MPi-KM-72; Stock: Culata MPi-KM-72; PistolGrip: Empuñadura MPi-KM-72"
+MPi-KM-72 · Culata AK plegable de alambre;missing;Por confirmar;Armas y lanzadores;Afganistán;;"Handguard: Guardamanos MPi-KM-72; Stock: Culata AK plegable de alambre; PistolGrip: Empuñadura MPi-KM-72"
 PM;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-137;
 Pistola casera;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: Pistola casera
 Mauser Standardmodell · Cargador Gewehr 98;incomplete;Alemania;Armas y lanzadores;Estonia;;Stock: Culata Mauser Standardmodell / Culata Karabiner 98 Kurz
@@ -1674,7 +1674,7 @@ Mauser Standardmodell · Culata Karabiner 98 Kurz;missing;Alemania;Armas y lanza
 Mauser Standardmodell · Bayoneta Kar98K;missing;Alemania;Armas y lanzadores;Estonia;;"Bayonet: Bayoneta Kar98K; Stock: Culata Mauser Standardmodell / Culata Karabiner 98 Kurz"
 Mauser Standardmodell · Bayoneta G98;missing;Alemania;Armas y lanzadores;Estonia;;"Bayonet: Bayoneta G98; Stock: Culata Mauser Standardmodell / Culata Karabiner 98 Kurz"
 Type-56 fresado · Guardamanos AK;buildable;China;Armas y lanzadores;Afganistán;;
-Type-56 fresado · Culata Type-56 fresada;complete;China;Armas y lanzadores;Afganistán;AF-261;
+Type-56 fresado · Culata Type-56 fresada;buildable;China;Armas y lanzadores;Afganistán;;
 Type-56 fresado · Tapa del cajón AK temprana;buildable;China;Armas y lanzadores;Afganistán;;
 Type-56 fresado · Tapa del cajón AK lisa;buildable;China;Armas y lanzadores;Afganistán;;
 Type-56-1 fresado · Guardamanos AK;missing;China;Armas y lanzadores;Afganistán;;Base: Type-56-1 fresado
@@ -1845,7 +1845,7 @@ RPK · Culata RPK;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-8;
 RPK · Tapa del cajón AK lisa;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-8;
 RPK · Tapa del cajón AK temprana;buildable;URSS / Rusia;Armas y lanzadores;Afganistán;;
 RPK · Empuñadura AK de madera;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-8;
-RPK · Empuñadura AK;incomplete;URSS / Rusia;Armas y lanzadores;Afganistán;;Revisión de montaje: Hay un requisito adicional sin confirmar
+RPK · Empuñadura AK;buildable;URSS / Rusia;Armas y lanzadores;Afganistán;;
 RPK · Cargador RPK;buildable;URSS / Rusia;Armas y lanzadores;Afganistán;;
 RPK · Tambor RPK;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-8;
 RPK · Cargador RPK de baquelita;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Magazine: Cargador RPK de baquelita
@@ -1949,7 +1949,7 @@ STG AKMSK · Culata AK plegable de alambre;missing;URSS / Rusia;Armas y lanzador
 SV-98 · Culata SV-98;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: SV-98; Bolt: Cerrojo SV-98; Magazine: Cargador SV-98; Optic: 1P88; Stock: Culata SV-98"
 SV-98 · Culata SV-98 temprana;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: SV-98; Bolt: Cerrojo SV-98; Magazine: Cargador SV-98; Optic: 1P88; Stock: Culata SV-98 temprana"
 SV-98 · Culata IZ-180;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: SV-98; Bolt: Cerrojo SV-98; Magazine: Cargador SV-98; Optic: 1P88; Stock: Culata IZ-180"
-SVD · Guardamanos SVD;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Handguard: Guardamanos SVD
+SVD · Guardamanos SVD;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
 SVD · Guardamanos SVD de polímero;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
 SVD · Culata SVD;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
 SVD · Culata SVD de polímero;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Stock: Culata SVD de polímero
@@ -1984,7 +1984,7 @@ TT · Corredera TT temprana;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-
 Tankgewehr · Culata Tankgewehr;missing;Alemania;Armas y lanzadores;Francia;;"Base: Tankgewehr; Bolt: Cerrojo Tankgewehr"
 Tankgewehr Kurz · Culata Tankgewehr;missing;Alemania;Armas y lanzadores;Francia;;"Base: Tankgewehr Kurz; Bolt: Cerrojo Tankgewehr"
 Tigr · Guardamanos SVD de polímero;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: Tigr
-Tigr · Guardamanos SVD;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Tigr; Handguard: Guardamanos SVD"
+Tigr · Guardamanos SVD;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: Tigr
 Tigr · Culata SVD de polímero;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Tigr; Stock: Culata SVD de polímero"
 Tigr · Culata SVD;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: Tigr
 Tigr · Cargador SVD;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: Tigr
@@ -2022,13 +2022,13 @@ Type 3 AK · Tapa del cajón AK lisa;missing;URSS / Rusia;Armas y lanzadores;Est
 Type 3 AK · Cargador AK de caras planas;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Type 3 AK; Stock: Culata Type 3 AK"
 Type 3 AK · Cargador AK de acero;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Type 3 AK; Stock: Culata Type 3 AK"
 Type 3 AK · Cargador AK de acero con marca lateral;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Type 3 AK; Stock: Culata Type 3 AK; Magazine: Cargador AK de acero con marca lateral"
-Type 3 AKS · Guardamanos AK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: Type 3 AKS
-Type 3 AKS · Culata AKS temprana;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: Type 3 AKS
-Type 3 AKS · Tapa del cajón AK temprana;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: Type 3 AKS
-Type 3 AKS · Tapa del cajón AK lisa;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: Type 3 AKS
-Type 3 AKS · Cargador AK de caras planas;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: Type 3 AKS
-Type 3 AKS · Cargador AK de acero;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: Type 3 AKS
-Type 3 AKS · Cargador AK de acero con marca lateral;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Type 3 AKS; Magazine: Cargador AK de acero con marca lateral"
+Type 3 AKS · Guardamanos AK;buildable;Por confirmar;Armas y lanzadores;Afganistán;;
+Type 3 AKS · Culata AKS temprana;buildable;Por confirmar;Armas y lanzadores;Afganistán;;
+Type 3 AKS · Tapa del cajón AK temprana;buildable;Por confirmar;Armas y lanzadores;Afganistán;;
+Type 3 AKS · Tapa del cajón AK lisa;buildable;Por confirmar;Armas y lanzadores;Afganistán;;
+Type 3 AKS · Cargador AK de caras planas;buildable;Por confirmar;Armas y lanzadores;Afganistán;;
+Type 3 AKS · Cargador AK de acero;buildable;Por confirmar;Armas y lanzadores;Afganistán;;
+Type 3 AKS · Cargador AK de acero con marca lateral;missing;Por confirmar;Armas y lanzadores;Afganistán;;Magazine: Cargador AK de acero con marca lateral
 Type-56-2 · Guardamanos Type 56-2;missing;China;Armas y lanzadores;Afganistán;;"Handguard: Guardamanos Type 56-2; PistolGrip: Empuñadura Type 56-2"
 Type-56-2 · Tapa del cajón AK temprana;incomplete;China;Armas y lanzadores;Afganistán;;"Handguard: Guardamanos Type 56-2; PistolGrip: Empuñadura Type 56-2"
 Type-56-2 · Tapa del cajón AK lisa;missing;China;Armas y lanzadores;Afganistán;;"Handguard: Guardamanos Type 56-2; PistolGrip: Empuñadura Type 56-2"
@@ -2181,7 +2181,7 @@ Proyectil 40x46mm M441;missing;Por confirmar;Munición y accesorios;Por asignar;
 .50 BMG M1 incendiaria;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: .50 BMG M1 incendiaria
 .50 BMG M20 APIT;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: .50 BMG M20 APIT
 .50 BMG M2 Ball;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: .50 BMG M2 Ball
-.50 BMG M8 API;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: .50 BMG M8 API
+.50 BMG M8 API;repair;Por confirmar;Munición y accesorios;Afganistán;;Base: .50 BMG M8 API
 .50 BMG M903 SLAP;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: .50 BMG M903 SLAP
 .50 BMG M962 SLAPT;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: .50 BMG M962 SLAPT
 Granada de instrucción de 51 mm;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Granada de instrucción de 51 mm
@@ -2193,7 +2193,7 @@ Caja de munición de 7,5 mm;missing;Por confirmar;Munición y accesorios;Por asi
 Lata 7.62x25mm;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Lata 7.62x25mm
 Lata 7.62x39mm;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Lata 7.62x39mm
 Caja de munición 7.62x54mmR;complete;Por confirmar;Munición y accesorios;Estonia;EE-1718;
-Lata 7.62x54mmR;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Lata 7.62x54mmR
+Lata 7.62x54mmR;complete;Por confirmar;Munición y accesorios;Afganistán;AF-302;
 Lata de munición de tiro 7.62x54mmR;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Lata de munición de tiro 7.62x54mmR
 Caja de munición de tiro 7.62x54mmR;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-176, EE-1719;
 Lata de munición de tiro 7.62x54mmR;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Lata de munición de tiro 7.62x54mmR
@@ -2278,7 +2278,7 @@ RDG-2;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-636;
 RG-42;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-304;
 RG-60TB;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: RG-60TB
 RGD-33;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-297;
-RGD-5;missing;URSS / Rusia;Munición y accesorios;Estonia;;Base: RGD-5
+RGD-5;complete;Por confirmar;Munición y accesorios;Afganistán;AF-318;
 RGN;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-120;
 ROP-30;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-556, EE-557;
 ROP-40;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-634, AF-316;
