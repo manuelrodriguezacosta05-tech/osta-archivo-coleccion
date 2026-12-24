@@ -61,8 +61,8 @@ Caja de munición 9x18;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-11
 Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1109, EE-1110, EE-1111, EE-1112, EE-1113, EE-1114, EE-1115, EE-1116, EE-1702, EE-1703, EE-1704, FR-175, FR-176;
 Vitrina;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1088, EE-1089, FR-170;
 Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1101, EE-1100, AF-190, AF-191, FR-52, FR-53, FR-54;
-Crate Parent;complete;Por confirmar;Cajas y vitrinas;Estonia;EE-1930, EE-2059;
-Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1091, EE-1092, EE-1093, EE-1094, EE-1933, EE-2061, AF-188, AF-189, FR-63, FR-64, FR-65, FR-172, FR-173, EE-2060;
+Crate Parent;complete;Por confirmar;Cajas y vitrinas;Estonia;EE-1930, AF-327, EE-2059;
+Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1091, EE-1092, EE-1093, EE-1094, EE-1933, EE-2061, AF-188, AF-189, AF-328, AF-329, FR-63, FR-64, FR-65, FR-172, FR-173, EE-2060;
 Caja del PSH-77;missing;URSS / Rusia;Cajas y vitrinas;Estonia;;Base: Caja del PSH-77
 Caja de granadas RDG-2;missing;URSS / Rusia;Cajas y vitrinas;Estonia;;Base: Caja de granadas RDG-2
 Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1084, EE-1085, EE-1086, EE-1087, EE-1700, EE-1701, AF-187, FR-168;
@@ -725,7 +725,7 @@ Granada F1;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Granada F
 Lata;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Lata
 Lata;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Lata
 Lata;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Lata
-Lata;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Lata
+Lata;complete;Por confirmar;Objetos cotidianos;Afganistán;AF-273;
 Papel higiénico;complete;Por confirmar;Objetos cotidianos;Por asignar;EE-16;
 Granada F1;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Granada F1
 Asiento de UAZ-469;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Asiento de UAZ-469
@@ -901,13 +901,13 @@ AK-74 · Culata AK-74 ciruela;missing;URSS / Rusia;Armas y lanzadores;Afganistá
 AK-74 · Culata AK-74 verde de guardafronteras;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Stock: Culata AK-74 verde de guardafronteras
 AK-74 · Culata AK temprana verde de guardafronteras;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Stock: Culata AK temprana verde de guardafronteras
 AK-74 · Culata AK de polímero;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Stock: Culata AK de polímero
-AK-74 · Empuñadura AK;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;PistolGrip: Empuñadura AK
+AK-74 · Empuñadura AK;incomplete;URSS / Rusia;Armas y lanzadores;Afganistán;;Revisión de montaje: Hay un requisito adicional sin confirmar
 AK-74 · Empuñadura AK negra;buildable;URSS / Rusia;Armas y lanzadores;Afganistán;;
 AK-74 · Empuñadura AK ciruela;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-31;
 AK-74 · Empuñadura AK-74 verde de guardafronteras;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;PistolGrip: Empuñadura AK-74 verde de guardafronteras
 AK-74 · Empuñadura AK temprana verde de guardafronteras;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;PistolGrip: Empuñadura AK temprana verde de guardafronteras
 AK-74 · Cargador Izhmash AK-74 de baquelita;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Magazine: Cargador Izhmash AK-74 de baquelita
-AK-74 · Cargador Tula AK-74 de baquelita;buildable;URSS / Rusia;Armas y lanzadores;Afganistán;;
+AK-74 · Cargador Tula AK-74 de baquelita;incomplete;URSS / Rusia;Armas y lanzadores;Afganistán;;Revisión de montaje: Hay un requisito adicional sin confirmar
 AK-74 · Cargador Tula AK-74 ciruela;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-31;
 AK-74 · Cargador Molot RPK-74;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Magazine: Cargador Molot RPK-74
 AK-74 · Cargador AK-74 temprano verde de guardafronteras;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Magazine: Cargador AK-74 temprano verde de guardafronteras
@@ -938,7 +938,7 @@ AK-74N · Culata AK-74 ciruela;missing;Por confirmar;Armas y lanzadores;Por asig
 AK-74N · Culata AK-74 verde de guardafronteras;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Stock: Culata AK-74 verde de guardafronteras"
 AK-74N · Culata AK temprana verde de guardafronteras;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Stock: Culata AK temprana verde de guardafronteras"
 AK-74N · Culata AK de polímero;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; Stock: Culata AK de polímero"
-AK-74N · Empuñadura AK;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; PistolGrip: Empuñadura AK"
+AK-74N · Empuñadura AK;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: AK-74N
 AK-74N · Empuñadura AK negra;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: AK-74N
 AK-74N · Empuñadura AK ciruela;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; PistolGrip: Empuñadura AK ciruela"
 AK-74N · Empuñadura AK-74 verde de guardafronteras;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AK-74N; PistolGrip: Empuñadura AK-74 verde de guardafronteras"
@@ -960,7 +960,7 @@ AKM · Guardamanos AK74 verde de guardafronteras;missing;URSS / Rusia;Armas y la
 AKM · Culata AKM;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-16;
 AKM · Culata AK temprana verde de guardafronteras;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Stock: Culata AK temprana verde de guardafronteras
 AKM · Empuñadura AK de madera;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-16;
-AKM · Empuñadura AK;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;PistolGrip: Empuñadura AK
+AKM · Empuñadura AK;incomplete;URSS / Rusia;Armas y lanzadores;Afganistán;;Revisión de montaje: Hay un requisito adicional sin confirmar
 AKM · Empuñadura AK temprana verde de guardafronteras;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;PistolGrip: Empuñadura AK temprana verde de guardafronteras
 AKM · Cargador Izhmash AKM de baquelita;buildable;URSS / Rusia;Armas y lanzadores;Afganistán;;
 AKM · Cargador AK de acero;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-16;
@@ -976,7 +976,7 @@ AKMN · Guardamanos AK74 verde de guardafronteras;missing;URSS / Rusia;Armas y l
 AKMN · Culata AKM;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKMN
 AKMN · Culata AK temprana verde de guardafronteras;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMN; Stock: Culata AK temprana verde de guardafronteras"
 AKMN · Empuñadura AK de madera;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKMN
-AKMN · Empuñadura AK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMN; PistolGrip: Empuñadura AK"
+AKMN · Empuñadura AK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKMN
 AKMN · Empuñadura AK temprana verde de guardafronteras;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMN; PistolGrip: Empuñadura AK temprana verde de guardafronteras"
 AKMN · Cargador Izhmash AKM de baquelita;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKMN
 AKMN · Cargador AK de acero;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKMN
@@ -990,7 +990,7 @@ AKMN · Cargador AKM verde de guardafronteras;missing;URSS / Rusia;Armas y lanza
 AKMS · Guardamanos AKM/AK74;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-47;
 AKMS · Culata AKMS;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-47;
 AKMS · Empuñadura AK de madera;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-47;
-AKMS · Empuñadura AK;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;PistolGrip: Empuñadura AK
+AKMS · Empuñadura AK;incomplete;URSS / Rusia;Armas y lanzadores;Afganistán;;Revisión de montaje: Hay un requisito adicional sin confirmar
 AKMS · Cargador Izhmash AKM de baquelita;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-47;
 AKMS · Cargador AK de acero;buildable;URSS / Rusia;Armas y lanzadores;Afganistán;;
 AKMS · Cargador AKM de aluminio;buildable;URSS / Rusia;Armas y lanzadores;Afganistán;;
@@ -1002,7 +1002,7 @@ AKMS · Cargador Izhmash AKM jaspeado;missing;URSS / Rusia;Armas y lanzadores;Af
 AKMSN con PBS-1 · Guardamanos AKM/AK74;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKMSN con PBS-1
 AKMSN con PBS-1 · Culata AKMS;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKMSN con PBS-1
 AKMSN con PBS-1 · Empuñadura AK de madera;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKMSN con PBS-1
-AKMSN con PBS-1 · Empuñadura AK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKMSN con PBS-1; PistolGrip: Empuñadura AK"
+AKMSN con PBS-1 · Empuñadura AK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKMSN con PBS-1
 AKMSN con PBS-1 · Cargador Izhmash AKM de baquelita;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKMSN con PBS-1
 AKMSN con PBS-1 · Cargador AK de acero;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKMSN con PBS-1
 AKMSN con PBS-1 · Cargador AKM de aluminio;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKMSN con PBS-1
@@ -1017,7 +1017,7 @@ AKS-366-Lancaster-03 · Guardamanos B10U AK;missing;URSS / Rusia;Armas y lanzado
 AKS-366-Lancaster-03 · Guardamanos AK ciruela;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKS-366-Lancaster-03; Handguard: Guardamanos AK ciruela"
 AKS-366-Lancaster-03 · Culata AKS-74;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKS-366-Lancaster-03
 AKS-366-Lancaster-03 · Culata AKS-74U;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKS-366-Lancaster-03
-AKS-366-Lancaster-03 · Empuñadura AK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKS-366-Lancaster-03; PistolGrip: Empuñadura AK"
+AKS-366-Lancaster-03 · Empuñadura AK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKS-366-Lancaster-03
 AKS-366-Lancaster-03 · Empuñadura AK negra;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKS-366-Lancaster-03
 AKS-366-Lancaster-03 · Empuñadura AK ciruela;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKS-366-Lancaster-03; PistolGrip: Empuñadura AK ciruela"
 AKS-74 · Guardamanos AKM/AK74;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-41;
@@ -1054,7 +1054,7 @@ AKS-74U · Guardamanos AKS-74U;missing;URSS / Rusia;Armas y lanzadores;Estonia;;
 AKS-74U · Guardamanos AKS-74U tardío;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKS-74U
 AKS-74U · Culata AKS-74U;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKS-74U
 AKS-74U · Culata AKS-74;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKS-74U
-AKS-74U · Empuñadura AK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKS-74U; PistolGrip: Empuñadura AK"
+AKS-74U · Empuñadura AK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKS-74U
 AKS-74U · Empuñadura AK negra;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKS-74U
 AKS-74U · Empuñadura AK ciruela;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKS-74U; PistolGrip: Empuñadura AK ciruela"
 AKS-74U · Cargador Izhmash AK-74 de baquelita;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKS-74U; Magazine: Cargador Izhmash AK-74 de baquelita"
@@ -1066,7 +1066,7 @@ AKS-74UB · Guardamanos AKS-74U;missing;URSS / Rusia;Armas y lanzadores;Estonia;
 AKS-74UB · Guardamanos AKS-74U tardío;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKS-74UB; DustCover: Tapa del cajón AKS-74UB"
 AKS-74UB · Culata AKS-74U;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKS-74UB; DustCover: Tapa del cajón AKS-74UB"
 AKS-74UB · Culata AKS-74;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKS-74UB; DustCover: Tapa del cajón AKS-74UB"
-AKS-74UB · Empuñadura AK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKS-74UB; DustCover: Tapa del cajón AKS-74UB; PistolGrip: Empuñadura AK"
+AKS-74UB · Empuñadura AK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKS-74UB; DustCover: Tapa del cajón AKS-74UB"
 AKS-74UB · Empuñadura AK negra;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKS-74UB; DustCover: Tapa del cajón AKS-74UB"
 AKS-74UB · Empuñadura AK ciruela;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKS-74UB; DustCover: Tapa del cajón AKS-74UB; PistolGrip: Empuñadura AK ciruela"
 AKS-74UB · Cargador Izhmash AK-74 de baquelita;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKS-74UB; DustCover: Tapa del cajón AKS-74UB; Magazine: Cargador Izhmash AK-74 de baquelita"
@@ -1078,7 +1078,7 @@ AKS-74UN · Guardamanos AKS-74U;missing;URSS / Rusia;Armas y lanzadores;Estonia;
 AKS-74UN · Guardamanos AKS-74U tardío;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKS-74UN
 AKS-74UN · Culata AKS-74U;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKS-74UN
 AKS-74UN · Culata AKS-74;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKS-74UN
-AKS-74UN · Empuñadura AK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKS-74UN; PistolGrip: Empuñadura AK"
+AKS-74UN · Empuñadura AK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKS-74UN
 AKS-74UN · Empuñadura AK negra;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: AKS-74UN
 AKS-74UN · Empuñadura AK ciruela;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKS-74UN; PistolGrip: Empuñadura AK ciruela"
 AKS-74UN · Cargador Izhmash AK-74 de baquelita;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: AKS-74UN; Magazine: Cargador Izhmash AK-74 de baquelita"
@@ -1113,60 +1113,60 @@ AMD-65 · Cargador AK húngaro de 20 cartuchos;missing;Hungría;Armas y lanzador
 APB · Culata APB;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;"Magazine: Cargador APS; Muzzle: Silenciador APB; Stock: Culata APB"
 APS · Culata APS de baquelita;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: APS; Magazine: Cargador APS; Slide: Corredera APS; Stock: Culata APS de baquelita"
 APS · Culata APS de madera;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: APS; Magazine: Cargador APS; Slide: Corredera APS; Stock: Culata APS de madera"
-"16"" AR15 · Culata SOPMOD negra";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Stock: Culata SOPMOD negra"
-"16"" AR15 · Culata SOPMOD arena";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Stock: Culata SOPMOD arena"
-"16"" AR15 · Culata MOE";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Stock: Culata MOE"
-"16"" AR15 · Culata M4";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Stock: Culata M4"
-"16"" AR15 · CTR Stock [CTRStock]";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Stock: Culata CTR"
-"16"" AR15 · CTR Stock [CTRStockBlack]";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Stock: Culata CTR"
-"16"" AR15 · Culata MOE fija";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Stock: Culata MOE fija"
-"16"" AR15 · Empuñadura A2 AR15";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Grip: Empuñadura A2 AR15; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
+"16"" AR15 · Culata SOPMOD negra";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Stock: Culata SOPMOD negra"
+"16"" AR15 · Culata SOPMOD arena";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Stock: Culata SOPMOD arena"
+"16"" AR15 · Culata MOE";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Stock: Culata MOE"
+"16"" AR15 · Culata M4";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Stock: Culata M4"
+"16"" AR15 · CTR Stock [CTRStock]";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Stock: Culata CTR"
+"16"" AR15 · CTR Stock [CTRStockBlack]";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Stock: Culata CTR"
+"16"" AR15 · Culata MOE fija";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Stock: Culata MOE fija"
+"16"" AR15 · Empuñadura A2 AR15";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
 "16"" AR15 · Empuñadura A2 arena";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Grip: Empuñadura A2 arena; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
-"16"" AR15 · Cargador STANAG de 30 cartuchos";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
-"16"" AR15 · Cargador FN AR15 de 30 cartuchos";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
-"16"" AR15 · Cargador PMAG de 30 cartuchos";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Magazine: Cargador PMAG de 30 cartuchos; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
-"16"" AR15 · Comp M4";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Optic: Comp M4; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
-"16"" AR15 · TA31 ACOG";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
-"16"" AR15 · Comp M2";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Optic: Comp M2; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
-"16"" AR15 · Romeo 4";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Optic: Romeo 4; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
-"16"" AR15 · Pan AV";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Optic: Pan AV; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
-"16"" AR15 · Razor Gen2";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Optic: Razor Gen2; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
-"16"" AR15 · VCOG";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Optic: VCOG; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
-"16"" AR15 · MRO";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Optic: MRO; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
-"16"" AR15 · Eotech XPS";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Optic: Eotech XPS; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
-"16"" AR15 · TA648 ACOG";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Optic: TA648 ACOG; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
-"16"" AR15 · Guardamanos MK16 de 7 ranuras";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 de 7 ranuras; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
-"16"" AR15 · Guardamanos MK16 arena de 7 ranuras";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 arena de 7 ranuras; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
-"16"" AR15 · Guardamanos MK16 de 8 ranuras";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 de 8 ranuras; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
-"16"" AR15 · Guardamanos MK16 arena de 8 ranuras";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 arena de 8 ranuras; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
-"16"" AR15 · Guardamanos SWS N6";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos SWS N6; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
-"16"" AR15 · Guardamanos SWS N6 partido";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos SWS N6 partido; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
-"16"" AR15 arena · Culata SOPMOD negra";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Stock: Culata SOPMOD negra"
-"16"" AR15 arena · Culata SOPMOD arena";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Stock: Culata SOPMOD arena"
-"16"" AR15 arena · Culata MOE";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Stock: Culata MOE"
-"16"" AR15 arena · CTR Stock [CTRStock]";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Stock: Culata CTR"
-"16"" AR15 arena · Culata M4";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Stock: Culata M4"
-"16"" AR15 arena · CTR Stock [CTRStockBlack]";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Stock: Culata CTR"
-"16"" AR15 arena · Culata PRS Gen 2";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Stock: Culata PRS Gen 2"
-"16"" AR15 arena · Empuñadura A2 AR15";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Grip: Empuñadura A2 AR15; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
+"16"" AR15 · Cargador STANAG de 30 cartuchos";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
+"16"" AR15 · Cargador FN AR15 de 30 cartuchos";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
+"16"" AR15 · Cargador PMAG de 30 cartuchos";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Magazine: Cargador PMAG de 30 cartuchos; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
+"16"" AR15 · Comp M4";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Optic: Comp M4; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
+"16"" AR15 · TA31 ACOG";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
+"16"" AR15 · Comp M2";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Optic: Comp M2; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
+"16"" AR15 · Romeo 4";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Optic: Romeo 4; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
+"16"" AR15 · Pan AV";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Optic: Pan AV; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
+"16"" AR15 · Razor Gen2";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Optic: Razor Gen2; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
+"16"" AR15 · VCOG";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Optic: VCOG; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
+"16"" AR15 · MRO";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Optic: MRO; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
+"16"" AR15 · Eotech XPS";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Optic: Eotech XPS; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
+"16"" AR15 · TA648 ACOG";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Handguard: Guardamanos MK16 de 7 ranuras / Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 de 8 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos SWS N6 / Guardamanos SWS N6 partido; Optic: TA648 ACOG; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
+"16"" AR15 · Guardamanos MK16 de 7 ranuras";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Handguard: Guardamanos MK16 de 7 ranuras; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
+"16"" AR15 · Guardamanos MK16 arena de 7 ranuras";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Handguard: Guardamanos MK16 arena de 7 ranuras; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
+"16"" AR15 · Guardamanos MK16 de 8 ranuras";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Handguard: Guardamanos MK16 de 8 ranuras; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
+"16"" AR15 · Guardamanos MK16 arena de 8 ranuras";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Handguard: Guardamanos MK16 arena de 8 ranuras; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
+"16"" AR15 · Guardamanos SWS N6";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Handguard: Guardamanos SWS N6; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
+"16"" AR15 · Guardamanos SWS N6 partido";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15; Handguard: Guardamanos SWS N6 partido; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata M4 / Culata CTR / Culata CTR / Culata MOE fija"
+"16"" AR15 arena · Culata SOPMOD negra";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Stock: Culata SOPMOD negra"
+"16"" AR15 arena · Culata SOPMOD arena";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Stock: Culata SOPMOD arena"
+"16"" AR15 arena · Culata MOE";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Stock: Culata MOE"
+"16"" AR15 arena · CTR Stock [CTRStock]";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Stock: Culata CTR"
+"16"" AR15 arena · Culata M4";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Stock: Culata M4"
+"16"" AR15 arena · CTR Stock [CTRStockBlack]";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Stock: Culata CTR"
+"16"" AR15 arena · Culata PRS Gen 2";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Stock: Culata PRS Gen 2"
+"16"" AR15 arena · Empuñadura A2 AR15";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
 "16"" AR15 arena · Empuñadura A2 arena";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Grip: Empuñadura A2 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
-"16"" AR15 arena · Cargador STANAG de 30 cartuchos";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
-"16"" AR15 arena · Cargador FN AR15 de 30 cartuchos";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
-"16"" AR15 arena · Cargador PMAG de 30 cartuchos";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Magazine: Cargador PMAG de 30 cartuchos; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
-"16"" AR15 arena · Comp M4";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Optic: Comp M4; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
-"16"" AR15 arena · TA31 ACOG";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
-"16"" AR15 arena · Comp M2";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Optic: Comp M2; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
-"16"" AR15 arena · Romeo 4";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Optic: Romeo 4; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
-"16"" AR15 arena · Pan AV";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Optic: Pan AV; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
-"16"" AR15 arena · Razor Gen2";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Optic: Razor Gen2; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
-"16"" AR15 arena · VCOG";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Optic: VCOG; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
-"16"" AR15 arena · MRO";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Optic: MRO; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
-"16"" AR15 arena · Eotech XPS";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Optic: Eotech XPS; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
-"16"" AR15 arena · TA648 ACOG";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Optic: TA648 ACOG; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
-"16"" AR15 arena · Guardamanos MK16 arena de 7 ranuras";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 arena de 7 ranuras; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
-"16"" AR15 arena · Guardamanos MK16 arena de 8 ranuras";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 arena de 8 ranuras; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
-"16"" AR15 arena · Guardamanos MK16 de 7 ranuras";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 de 7 ranuras; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
-"16"" AR15 arena · Guardamanos MK16 de 8 ranuras";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Grip: Empuñadura A2 AR15 / Empuñadura A2 arena; Handguard: Guardamanos MK16 de 8 ranuras; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
+"16"" AR15 arena · Cargador STANAG de 30 cartuchos";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
+"16"" AR15 arena · Cargador FN AR15 de 30 cartuchos";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
+"16"" AR15 arena · Cargador PMAG de 30 cartuchos";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Magazine: Cargador PMAG de 30 cartuchos; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
+"16"" AR15 arena · Comp M4";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Optic: Comp M4; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
+"16"" AR15 arena · TA31 ACOG";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
+"16"" AR15 arena · Comp M2";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Optic: Comp M2; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
+"16"" AR15 arena · Romeo 4";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Optic: Romeo 4; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
+"16"" AR15 arena · Pan AV";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Optic: Pan AV; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
+"16"" AR15 arena · Razor Gen2";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Optic: Razor Gen2; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
+"16"" AR15 arena · VCOG";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Optic: VCOG; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
+"16"" AR15 arena · MRO";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Optic: MRO; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
+"16"" AR15 arena · Eotech XPS";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Optic: Eotech XPS; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
+"16"" AR15 arena · TA648 ACOG";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Handguard: Guardamanos MK16 arena de 7 ranuras / Guardamanos MK16 arena de 8 ranuras / Guardamanos MK16 de 7 ranuras / Guardamanos MK16 de 8 ranuras; Optic: TA648 ACOG; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
+"16"" AR15 arena · Guardamanos MK16 arena de 7 ranuras";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Handguard: Guardamanos MK16 arena de 7 ranuras; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
+"16"" AR15 arena · Guardamanos MK16 arena de 8 ranuras";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Handguard: Guardamanos MK16 arena de 8 ranuras; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
+"16"" AR15 arena · Guardamanos MK16 de 7 ranuras";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Handguard: Guardamanos MK16 de 7 ranuras; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
+"16"" AR15 arena · Guardamanos MK16 de 8 ranuras";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: 16"" AR15 arena; Handguard: Guardamanos MK16 de 8 ranuras; Stock: Culata SOPMOD negra / Culata SOPMOD arena / Culata MOE / Culata CTR / Culata M4 / Culata CTR / Culata PRS Gen 2"
 Colt Model 653 · Guardamanos CAR-15 tardío;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 653; Grip: Empuñadura A1 AR15; Handguard: Guardamanos CAR-15 tardío; Stock: Culata CAR15"
 Colt Model 653 · Guardamanos CAR-15 temprano;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 653; Grip: Empuñadura A1 AR15; Handguard: Guardamanos CAR-15 temprano; Stock: Culata CAR15"
 Colt Model 653 · Culata CAR15;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 653; Grip: Empuñadura A1 AR15; Handguard: Guardamanos CAR-15 tardío / Guardamanos CAR-15 temprano; Stock: Culata CAR15"
@@ -1177,22 +1177,22 @@ Colt Model 653 · Cargador AR15 de curva continua de 30 cartuchos;missing;Estado
 Colt Model 653 · Cargador AR15 verde de 25 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 653; Grip: Empuñadura A1 AR15; Handguard: Guardamanos CAR-15 tardío / Guardamanos CAR-15 temprano; Magazine: Cargador AR15 verde de 25 cartuchos; Stock: Culata CAR15"
 Colt Model 653 · Cargador AR15 de 25 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 653; Grip: Empuñadura A1 AR15; Handguard: Guardamanos CAR-15 tardío / Guardamanos CAR-15 temprano; Magazine: Cargador AR15 de 25 cartuchos; Stock: Culata CAR15"
 Colt Model 653 · Cargador FN AR15 de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 653; Grip: Empuñadura A1 AR15; Handguard: Guardamanos CAR-15 tardío / Guardamanos CAR-15 temprano; Stock: Culata CAR15"
-Colt Model 723 · Guardamanos CAR-15 temprano;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 723; Grip: Empuñadura A2 AR15; Handguard: Guardamanos CAR-15 temprano; Stock: Culata CAR15"
-Colt Model 723 · Guardamanos CAR-15 tardío;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 723; Grip: Empuñadura A2 AR15; Handguard: Guardamanos CAR-15 tardío; Stock: Culata CAR15"
-Colt Model 723 · Culata CAR15;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 723; Grip: Empuñadura A2 AR15; Handguard: Guardamanos CAR-15 temprano / Guardamanos CAR-15 tardío; Stock: Culata CAR15"
-Colt Model 723 · Cargador STANAG de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 723; Grip: Empuñadura A2 AR15; Handguard: Guardamanos CAR-15 temprano / Guardamanos CAR-15 tardío; Stock: Culata CAR15"
-Colt Model 723 · Cargador AR15 de 20 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 723; Grip: Empuñadura A2 AR15; Handguard: Guardamanos CAR-15 temprano / Guardamanos CAR-15 tardío; Stock: Culata CAR15"
-Colt Model 723 · Cargador AR15 de curva continua de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 723; Grip: Empuñadura A2 AR15; Handguard: Guardamanos CAR-15 temprano / Guardamanos CAR-15 tardío; Magazine: Cargador AR15 de curva continua de 30 cartuchos; Stock: Culata CAR15"
-Colt Model 723 · Cargador M16 de rejilla de 20 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 723; Grip: Empuñadura A2 AR15; Handguard: Guardamanos CAR-15 temprano / Guardamanos CAR-15 tardío; Magazine: Cargador M16 de rejilla de 20 cartuchos; Stock: Culata CAR15"
-Colt Model 723 · Cargador AR15 verde de 25 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 723; Grip: Empuñadura A2 AR15; Handguard: Guardamanos CAR-15 temprano / Guardamanos CAR-15 tardío; Magazine: Cargador AR15 verde de 25 cartuchos; Stock: Culata CAR15"
-Colt Model 723 · Cargador AR15 de 25 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 723; Grip: Empuñadura A2 AR15; Handguard: Guardamanos CAR-15 temprano / Guardamanos CAR-15 tardío; Magazine: Cargador AR15 de 25 cartuchos; Stock: Culata CAR15"
-Colt Model 723 · Cargador FN AR15 de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 723; Grip: Empuñadura A2 AR15; Handguard: Guardamanos CAR-15 temprano / Guardamanos CAR-15 tardío; Stock: Culata CAR15"
-Colt Model 727 · Guardamanos CAR-15 tardío;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 727; Grip: Empuñadura A2 AR15; Handguard: Guardamanos CAR-15 tardío; Stock: Culata CAR15"
-Colt Model 727 · Guardamanos CAR-15 temprano;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 727; Grip: Empuñadura A2 AR15; Handguard: Guardamanos CAR-15 temprano; Stock: Culata CAR15"
-Colt Model 727 · Culata CAR15;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 727; Grip: Empuñadura A2 AR15; Handguard: Guardamanos CAR-15 tardío / Guardamanos CAR-15 temprano; Stock: Culata CAR15"
-Colt Model 727 · Cargador STANAG de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 727; Grip: Empuñadura A2 AR15; Handguard: Guardamanos CAR-15 tardío / Guardamanos CAR-15 temprano; Stock: Culata CAR15"
-Colt Model 727 · Cargador AR15 de curva continua de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 727; Grip: Empuñadura A2 AR15; Handguard: Guardamanos CAR-15 tardío / Guardamanos CAR-15 temprano; Magazine: Cargador AR15 de curva continua de 30 cartuchos; Stock: Culata CAR15"
-Colt Model 727 · Cargador FN AR15 de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 727; Grip: Empuñadura A2 AR15; Handguard: Guardamanos CAR-15 tardío / Guardamanos CAR-15 temprano; Stock: Culata CAR15"
+Colt Model 723 · Guardamanos CAR-15 temprano;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 723; Handguard: Guardamanos CAR-15 temprano; Stock: Culata CAR15"
+Colt Model 723 · Guardamanos CAR-15 tardío;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 723; Handguard: Guardamanos CAR-15 tardío; Stock: Culata CAR15"
+Colt Model 723 · Culata CAR15;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 723; Handguard: Guardamanos CAR-15 temprano / Guardamanos CAR-15 tardío; Stock: Culata CAR15"
+Colt Model 723 · Cargador STANAG de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 723; Handguard: Guardamanos CAR-15 temprano / Guardamanos CAR-15 tardío; Stock: Culata CAR15"
+Colt Model 723 · Cargador AR15 de 20 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 723; Handguard: Guardamanos CAR-15 temprano / Guardamanos CAR-15 tardío; Stock: Culata CAR15"
+Colt Model 723 · Cargador AR15 de curva continua de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 723; Handguard: Guardamanos CAR-15 temprano / Guardamanos CAR-15 tardío; Magazine: Cargador AR15 de curva continua de 30 cartuchos; Stock: Culata CAR15"
+Colt Model 723 · Cargador M16 de rejilla de 20 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 723; Handguard: Guardamanos CAR-15 temprano / Guardamanos CAR-15 tardío; Magazine: Cargador M16 de rejilla de 20 cartuchos; Stock: Culata CAR15"
+Colt Model 723 · Cargador AR15 verde de 25 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 723; Handguard: Guardamanos CAR-15 temprano / Guardamanos CAR-15 tardío; Magazine: Cargador AR15 verde de 25 cartuchos; Stock: Culata CAR15"
+Colt Model 723 · Cargador AR15 de 25 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 723; Handguard: Guardamanos CAR-15 temprano / Guardamanos CAR-15 tardío; Magazine: Cargador AR15 de 25 cartuchos; Stock: Culata CAR15"
+Colt Model 723 · Cargador FN AR15 de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 723; Handguard: Guardamanos CAR-15 temprano / Guardamanos CAR-15 tardío; Stock: Culata CAR15"
+Colt Model 727 · Guardamanos CAR-15 tardío;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 727; Handguard: Guardamanos CAR-15 tardío; Stock: Culata CAR15"
+Colt Model 727 · Guardamanos CAR-15 temprano;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 727; Handguard: Guardamanos CAR-15 temprano; Stock: Culata CAR15"
+Colt Model 727 · Culata CAR15;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 727; Handguard: Guardamanos CAR-15 tardío / Guardamanos CAR-15 temprano; Stock: Culata CAR15"
+Colt Model 727 · Cargador STANAG de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 727; Handguard: Guardamanos CAR-15 tardío / Guardamanos CAR-15 temprano; Stock: Culata CAR15"
+Colt Model 727 · Cargador AR15 de curva continua de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 727; Handguard: Guardamanos CAR-15 tardío / Guardamanos CAR-15 temprano; Magazine: Cargador AR15 de curva continua de 30 cartuchos; Stock: Culata CAR15"
+Colt Model 727 · Cargador FN AR15 de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Colt Model 727; Handguard: Guardamanos CAR-15 tardío / Guardamanos CAR-15 temprano; Stock: Culata CAR15"
 HK416 · Guardamanos HK416;missing;Alemania;Armas y lanzadores;Afganistán;;"Grip: Empuñadura HK416; Handguard: Guardamanos HK416; Stock: Culata HK416 Slim"
 HK416 · Culata HK416 Slim;missing;Alemania;Armas y lanzadores;Afganistán;;"Grip: Empuñadura HK416; Handguard: Guardamanos HK416; Stock: Culata HK416 Slim"
 HK416 · Comp M4;missing;Alemania;Armas y lanzadores;Afganistán;;"Grip: Empuñadura HK416; Handguard: Guardamanos HK416; Optic: Comp M4; Stock: Culata HK416 Slim"
@@ -1212,84 +1212,84 @@ M16A2 · Bayoneta M9 negra;missing;Estados Unidos;Armas y lanzadores;Afganistán
 M16A2 · Bayoneta M9 verde;missing;Estados Unidos;Armas y lanzadores;Afganistán;;Bayonet: Bayoneta M9 verde
 M16A2 · Cargador STANAG de 30 cartuchos;complete;Estados Unidos;Armas y lanzadores;Afganistán;AF-23;
 M16A2 · Cargador FN AR15 de 30 cartuchos;buildable;Estados Unidos;Armas y lanzadores;Afganistán;;
-M16A3 · Guardamanos M16A2;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M16A3; Grip: Empuñadura A2 AR15; Stock: Culata M16A2"
-M16A3 · Culata M16A2;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M16A3; Grip: Empuñadura A2 AR15; Stock: Culata M16A2"
-M16A3 · Bayoneta M7;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M16A3; Bayonet: Bayoneta M7; Grip: Empuñadura A2 AR15; Stock: Culata M16A2"
-M16A3 · Bayoneta M9 negra;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M16A3; Bayonet: Bayoneta M9 negra; Grip: Empuñadura A2 AR15; Stock: Culata M16A2"
-M16A3 · Bayoneta M9 verde;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M16A3; Bayonet: Bayoneta M9 verde; Grip: Empuñadura A2 AR15; Stock: Culata M16A2"
-M16A3 · Cargador STANAG de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M16A3; Grip: Empuñadura A2 AR15; Stock: Culata M16A2"
-M16A3 · Cargador FN AR15 de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M16A3; Grip: Empuñadura A2 AR15; Stock: Culata M16A2"
-M16A4 · Guardamanos M16A4;incomplete;Estados Unidos;Armas y lanzadores;Afganistán;;Grip: Empuñadura A2 AR15
-M16A4 · Guardamanos M16A4 M203;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Grip: Empuñadura A2 AR15; Handguard: Guardamanos M16A4 M203"
-M16A4 · Culata M16A2;incomplete;Estados Unidos;Armas y lanzadores;Afganistán;;Grip: Empuñadura A2 AR15
-M16A4 · Bayoneta M7;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Bayonet: Bayoneta M7; Grip: Empuñadura A2 AR15"
-M16A4 · Bayoneta M9 negra;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Bayonet: Bayoneta M9 negra; Grip: Empuñadura A2 AR15"
-M16A4 · Bayoneta M9 verde;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Bayonet: Bayoneta M9 verde; Grip: Empuñadura A2 AR15"
-M16A4 · Cargador STANAG de 30 cartuchos;incomplete;Estados Unidos;Armas y lanzadores;Afganistán;;Grip: Empuñadura A2 AR15
-M16A4 · Cargador FN AR15 de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Afganistán;;Grip: Empuñadura A2 AR15
-M16A4 · Asa de transporte AR-15;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Grip: Empuñadura A2 AR15; Optic: Asa de transporte AR-15"
-M16A4 · TA31 ACOG;incomplete;Estados Unidos;Armas y lanzadores;Afganistán;;Grip: Empuñadura A2 AR15
-M16A4 · Comp M2;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Grip: Empuñadura A2 AR15; Optic: Comp M2"
-M16A4 · Comp M4;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Grip: Empuñadura A2 AR15; Optic: Comp M4"
-M4A1 · Guardamanos M4 RIS;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Grip: Empuñadura A2 AR15; Stock: Culata M4 / Culata SOPMOD negra"
-M4A1 · Guardamanos M4 de polímero;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Grip: Empuñadura A2 AR15; Handguard: Guardamanos M4 de polímero; Stock: Culata M4 / Culata SOPMOD negra"
-M4A1 · Guardamanos M4 M203;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Grip: Empuñadura A2 AR15; Handguard: Guardamanos M4 M203; Stock: Culata M4 / Culata SOPMOD negra"
-M4A1 · Guardamanos M4 RIS ciruela;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Grip: Empuñadura A2 AR15; Handguard: Guardamanos M4 RIS ciruela; Stock: Culata M4 / Culata SOPMOD negra"
-M4A1 · Culata M4;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Grip: Empuñadura A2 AR15; Stock: Culata M4"
-M4A1 · Culata SOPMOD negra;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Grip: Empuñadura A2 AR15; Stock: Culata SOPMOD negra"
-M4A1 · Bayoneta M7;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Bayonet: Bayoneta M7; Grip: Empuñadura A2 AR15; Stock: Culata M4 / Culata SOPMOD negra"
-M4A1 · Bayoneta M9 negra;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Bayonet: Bayoneta M9 negra; Grip: Empuñadura A2 AR15; Stock: Culata M4 / Culata SOPMOD negra"
-M4A1 · Bayoneta M9 verde;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Bayonet: Bayoneta M9 verde; Grip: Empuñadura A2 AR15; Stock: Culata M4 / Culata SOPMOD negra"
-M4A1 · Cargador STANAG de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Grip: Empuñadura A2 AR15; Stock: Culata M4 / Culata SOPMOD negra"
-M4A1 · Cargador FN AR15 de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Grip: Empuñadura A2 AR15; Stock: Culata M4 / Culata SOPMOD negra"
-M4A1 · Cargador PMAG de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Grip: Empuñadura A2 AR15; Magazine: Cargador PMAG de 30 cartuchos; Stock: Culata M4 / Culata SOPMOD negra"
-M4A1 · Asa de transporte AR-15;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Grip: Empuñadura A2 AR15; Optic: Asa de transporte AR-15; Stock: Culata M4 / Culata SOPMOD negra"
-M4A1 · Comp M4;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Grip: Empuñadura A2 AR15; Optic: Comp M4; Stock: Culata M4 / Culata SOPMOD negra"
-M4A1 · TA31 ACOG;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Grip: Empuñadura A2 AR15; Stock: Culata M4 / Culata SOPMOD negra"
-M4A1 · Comp M2;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Grip: Empuñadura A2 AR15; Optic: Comp M2; Stock: Culata M4 / Culata SOPMOD negra"
-"M4A1 URG-I 14.5"" · Guardamanos MK16 arena de 7 ranuras";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 14.5""; Grip: Empuñadura A2 AR15; Handguard: Guardamanos MK16 arena de 7 ranuras; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
-"M4A1 URG-I 14.5"" · Culata M4";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 14.5""; Grip: Empuñadura A2 AR15; Handguard: Guardamanos MK16 arena de 7 ranuras; Stock: Culata M4"
-"M4A1 URG-I 14.5"" · Culata SOPMOD arena";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 14.5""; Grip: Empuñadura A2 AR15; Handguard: Guardamanos MK16 arena de 7 ranuras; Stock: Culata SOPMOD arena"
-"M4A1 URG-I 14.5"" · Culata SOPMOD negra";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 14.5""; Grip: Empuñadura A2 AR15; Handguard: Guardamanos MK16 arena de 7 ranuras; Stock: Culata SOPMOD negra"
-"M4A1 URG-I 14.5"" · Culata CTR";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 14.5""; Grip: Empuñadura A2 AR15; Handguard: Guardamanos MK16 arena de 7 ranuras; Stock: Culata CTR"
-"M4A1 URG-I 14.5"" · Cargador STANAG de 30 cartuchos";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 14.5""; Grip: Empuñadura A2 AR15; Handguard: Guardamanos MK16 arena de 7 ranuras; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
-"M4A1 URG-I 14.5"" · Cargador PMAG de 30 cartuchos";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 14.5""; Grip: Empuñadura A2 AR15; Handguard: Guardamanos MK16 arena de 7 ranuras; Magazine: Cargador PMAG de 30 cartuchos; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
-"M4A1 URG-I 14.5"" · Cargador FN AR15 de 30 cartuchos";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 14.5""; Grip: Empuñadura A2 AR15; Handguard: Guardamanos MK16 arena de 7 ranuras; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
-"M4A1 URG-I 14.5"" · Asa de transporte AR-15";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 14.5""; Grip: Empuñadura A2 AR15; Handguard: Guardamanos MK16 arena de 7 ranuras; Optic: Asa de transporte AR-15; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
-"M4A1 URG-I 14.5"" · Comp M4";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 14.5""; Grip: Empuñadura A2 AR15; Handguard: Guardamanos MK16 arena de 7 ranuras; Optic: Comp M4; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
-"M4A1 URG-I 14.5"" · Eotech XPS";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 14.5""; Grip: Empuñadura A2 AR15; Handguard: Guardamanos MK16 arena de 7 ranuras; Optic: Eotech XPS; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
-"M4A1 URG-I 14.5"" · Razor Gen2";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 14.5""; Grip: Empuñadura A2 AR15; Handguard: Guardamanos MK16 arena de 7 ranuras; Optic: Razor Gen2; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
-"M4A1 URG-I 14.5"" · Silenciador RC2";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 14.5""; Grip: Empuñadura A2 AR15; Handguard: Guardamanos MK16 arena de 7 ranuras; Muzzle: Silenciador RC2; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
-"M4A1 URG-I 14.5"" · Silenciador NT4";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 14.5""; Grip: Empuñadura A2 AR15; Handguard: Guardamanos MK16 arena de 7 ranuras; Muzzle: Silenciador NT4; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
-"M4A1 URG-I 11.5"" · Guardamanos MK16 arena de 5 ranuras";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 11.5""; Grip: Empuñadura A2 AR15; Handguard: Guardamanos MK16 arena de 5 ranuras; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
-"M4A1 URG-I 11.5"" · Culata M4";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 11.5""; Grip: Empuñadura A2 AR15; Handguard: Guardamanos MK16 arena de 5 ranuras; Stock: Culata M4"
-"M4A1 URG-I 11.5"" · Culata SOPMOD arena";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 11.5""; Grip: Empuñadura A2 AR15; Handguard: Guardamanos MK16 arena de 5 ranuras; Stock: Culata SOPMOD arena"
-"M4A1 URG-I 11.5"" · Culata SOPMOD negra";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 11.5""; Grip: Empuñadura A2 AR15; Handguard: Guardamanos MK16 arena de 5 ranuras; Stock: Culata SOPMOD negra"
-"M4A1 URG-I 11.5"" · Culata CTR";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 11.5""; Grip: Empuñadura A2 AR15; Handguard: Guardamanos MK16 arena de 5 ranuras; Stock: Culata CTR"
-"M4A1 URG-I 11.5"" · Cargador STANAG de 30 cartuchos";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 11.5""; Grip: Empuñadura A2 AR15; Handguard: Guardamanos MK16 arena de 5 ranuras; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
-"M4A1 URG-I 11.5"" · Cargador PMAG de 30 cartuchos";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 11.5""; Grip: Empuñadura A2 AR15; Handguard: Guardamanos MK16 arena de 5 ranuras; Magazine: Cargador PMAG de 30 cartuchos; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
-"M4A1 URG-I 11.5"" · Cargador FN AR15 de 30 cartuchos";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 11.5""; Grip: Empuñadura A2 AR15; Handguard: Guardamanos MK16 arena de 5 ranuras; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
-"M4A1 URG-I 11.5"" · Asa de transporte AR-15";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 11.5""; Grip: Empuñadura A2 AR15; Handguard: Guardamanos MK16 arena de 5 ranuras; Optic: Asa de transporte AR-15; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
-"M4A1 URG-I 11.5"" · Comp M4";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 11.5""; Grip: Empuñadura A2 AR15; Handguard: Guardamanos MK16 arena de 5 ranuras; Optic: Comp M4; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
-"M4A1 URG-I 11.5"" · Eotech XPS";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 11.5""; Grip: Empuñadura A2 AR15; Handguard: Guardamanos MK16 arena de 5 ranuras; Optic: Eotech XPS; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
-"M4A1 URG-I 11.5"" · Razor Gen2";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 11.5""; Grip: Empuñadura A2 AR15; Handguard: Guardamanos MK16 arena de 5 ranuras; Optic: Razor Gen2; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
-"M4A1 URG-I 11.5"" · Silenciador RC2";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 11.5""; Grip: Empuñadura A2 AR15; Handguard: Guardamanos MK16 arena de 5 ranuras; Muzzle: Silenciador RC2; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
-"M4A1 URG-I 11.5"" · Silenciador NT4";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 11.5""; Grip: Empuñadura A2 AR15; Handguard: Guardamanos MK16 arena de 5 ranuras; Muzzle: Silenciador NT4; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
-M4 Carbine · Guardamanos M4 RIS;incomplete;Estados Unidos;Armas y lanzadores;Afganistán;;"Grip: Empuñadura A2 AR15; Stock: Culata M4 / Culata CAR15"
-M4 Carbine · Guardamanos M4 de polímero;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Grip: Empuñadura A2 AR15; Handguard: Guardamanos M4 de polímero; Stock: Culata M4 / Culata CAR15"
-M4 Carbine · Guardamanos M4 M203;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Grip: Empuñadura A2 AR15; Handguard: Guardamanos M4 M203; Stock: Culata M4 / Culata CAR15"
-M4 Carbine · Guardamanos M4 RIS ciruela;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Grip: Empuñadura A2 AR15; Handguard: Guardamanos M4 RIS ciruela; Stock: Culata M4 / Culata CAR15"
-M4 Carbine · Culata M4;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Grip: Empuñadura A2 AR15; Stock: Culata M4"
-M4 Carbine · Culata CAR15;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Grip: Empuñadura A2 AR15; Stock: Culata CAR15"
-M4 Carbine · Bayoneta M7;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Bayonet: Bayoneta M7; Grip: Empuñadura A2 AR15; Stock: Culata M4 / Culata CAR15"
-M4 Carbine · Bayoneta M9 negra;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Bayonet: Bayoneta M9 negra; Grip: Empuñadura A2 AR15; Stock: Culata M4 / Culata CAR15"
-M4 Carbine · Bayoneta M9 verde;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Bayonet: Bayoneta M9 verde; Grip: Empuñadura A2 AR15; Stock: Culata M4 / Culata CAR15"
-M4 Carbine · Cargador STANAG de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Grip: Empuñadura A2 AR15; Stock: Culata M4 / Culata CAR15"
-M4 Carbine · Cargador FN AR15 de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Grip: Empuñadura A2 AR15; Stock: Culata M4 / Culata CAR15"
-M4 Carbine · Asa de transporte AR-15;incomplete;Estados Unidos;Armas y lanzadores;Afganistán;;"Grip: Empuñadura A2 AR15; Stock: Culata M4 / Culata CAR15"
-M4 Carbine · TA31 ACOG;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Grip: Empuñadura A2 AR15; Stock: Culata M4 / Culata CAR15"
-M4 Carbine · Comp M4;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Grip: Empuñadura A2 AR15; StaticMesh: Comp M4; Stock: Culata M4 / Culata CAR15"
-M4 Carbine · Comp M2;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Grip: Empuñadura A2 AR15; StaticMesh: Comp M2; Stock: Culata M4 / Culata CAR15"
+M16A3 · Guardamanos M16A2;missing;Estados Unidos;Armas y lanzadores;Francia;;Base: M16A3
+M16A3 · Culata M16A2;missing;Estados Unidos;Armas y lanzadores;Francia;;Base: M16A3
+M16A3 · Bayoneta M7;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M16A3; Bayonet: Bayoneta M7"
+M16A3 · Bayoneta M9 negra;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M16A3; Bayonet: Bayoneta M9 negra"
+M16A3 · Bayoneta M9 verde;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M16A3; Bayonet: Bayoneta M9 verde"
+M16A3 · Cargador STANAG de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;Base: M16A3
+M16A3 · Cargador FN AR15 de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;Base: M16A3
+M16A4 · Guardamanos M16A4;incomplete;Estados Unidos;Armas y lanzadores;Afganistán;;Revisión de montaje: Hay un requisito adicional sin confirmar
+M16A4 · Guardamanos M16A4 M203;missing;Estados Unidos;Armas y lanzadores;Afganistán;;Handguard: Guardamanos M16A4 M203
+M16A4 · Culata M16A2;incomplete;Estados Unidos;Armas y lanzadores;Afganistán;;Revisión de montaje: Hay un requisito adicional sin confirmar
+M16A4 · Bayoneta M7;missing;Estados Unidos;Armas y lanzadores;Afganistán;;Bayonet: Bayoneta M7
+M16A4 · Bayoneta M9 negra;missing;Estados Unidos;Armas y lanzadores;Afganistán;;Bayonet: Bayoneta M9 negra
+M16A4 · Bayoneta M9 verde;missing;Estados Unidos;Armas y lanzadores;Afganistán;;Bayonet: Bayoneta M9 verde
+M16A4 · Cargador STANAG de 30 cartuchos;incomplete;Estados Unidos;Armas y lanzadores;Afganistán;;Revisión de montaje: Hay un requisito adicional sin confirmar
+M16A4 · Cargador FN AR15 de 30 cartuchos;incomplete;Estados Unidos;Armas y lanzadores;Afganistán;;Revisión de montaje: Hay un requisito adicional sin confirmar
+M16A4 · Asa de transporte AR-15;missing;Estados Unidos;Armas y lanzadores;Afganistán;;Optic: Asa de transporte AR-15
+M16A4 · TA31 ACOG;incomplete;Estados Unidos;Armas y lanzadores;Afganistán;;Revisión de montaje: Hay un requisito adicional sin confirmar
+M16A4 · Comp M2;missing;Estados Unidos;Armas y lanzadores;Afganistán;;Optic: Comp M2
+M16A4 · Comp M4;missing;Estados Unidos;Armas y lanzadores;Afganistán;;Optic: Comp M4
+M4A1 · Guardamanos M4 RIS;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Stock: Culata M4 / Culata SOPMOD negra"
+M4A1 · Guardamanos M4 de polímero;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Handguard: Guardamanos M4 de polímero; Stock: Culata M4 / Culata SOPMOD negra"
+M4A1 · Guardamanos M4 M203;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Handguard: Guardamanos M4 M203; Stock: Culata M4 / Culata SOPMOD negra"
+M4A1 · Guardamanos M4 RIS ciruela;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Handguard: Guardamanos M4 RIS ciruela; Stock: Culata M4 / Culata SOPMOD negra"
+M4A1 · Culata M4;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Stock: Culata M4"
+M4A1 · Culata SOPMOD negra;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Stock: Culata SOPMOD negra"
+M4A1 · Bayoneta M7;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Bayonet: Bayoneta M7; Stock: Culata M4 / Culata SOPMOD negra"
+M4A1 · Bayoneta M9 negra;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Bayonet: Bayoneta M9 negra; Stock: Culata M4 / Culata SOPMOD negra"
+M4A1 · Bayoneta M9 verde;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Bayonet: Bayoneta M9 verde; Stock: Culata M4 / Culata SOPMOD negra"
+M4A1 · Cargador STANAG de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Stock: Culata M4 / Culata SOPMOD negra"
+M4A1 · Cargador FN AR15 de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Stock: Culata M4 / Culata SOPMOD negra"
+M4A1 · Cargador PMAG de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Magazine: Cargador PMAG de 30 cartuchos; Stock: Culata M4 / Culata SOPMOD negra"
+M4A1 · Asa de transporte AR-15;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Optic: Asa de transporte AR-15; Stock: Culata M4 / Culata SOPMOD negra"
+M4A1 · Comp M4;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Optic: Comp M4; Stock: Culata M4 / Culata SOPMOD negra"
+M4A1 · TA31 ACOG;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Stock: Culata M4 / Culata SOPMOD negra"
+M4A1 · Comp M2;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1; Optic: Comp M2; Stock: Culata M4 / Culata SOPMOD negra"
+"M4A1 URG-I 14.5"" · Guardamanos MK16 arena de 7 ranuras";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 14.5""; Handguard: Guardamanos MK16 arena de 7 ranuras; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
+"M4A1 URG-I 14.5"" · Culata M4";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 14.5""; Handguard: Guardamanos MK16 arena de 7 ranuras; Stock: Culata M4"
+"M4A1 URG-I 14.5"" · Culata SOPMOD arena";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 14.5""; Handguard: Guardamanos MK16 arena de 7 ranuras; Stock: Culata SOPMOD arena"
+"M4A1 URG-I 14.5"" · Culata SOPMOD negra";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 14.5""; Handguard: Guardamanos MK16 arena de 7 ranuras; Stock: Culata SOPMOD negra"
+"M4A1 URG-I 14.5"" · Culata CTR";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 14.5""; Handguard: Guardamanos MK16 arena de 7 ranuras; Stock: Culata CTR"
+"M4A1 URG-I 14.5"" · Cargador STANAG de 30 cartuchos";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 14.5""; Handguard: Guardamanos MK16 arena de 7 ranuras; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
+"M4A1 URG-I 14.5"" · Cargador PMAG de 30 cartuchos";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 14.5""; Handguard: Guardamanos MK16 arena de 7 ranuras; Magazine: Cargador PMAG de 30 cartuchos; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
+"M4A1 URG-I 14.5"" · Cargador FN AR15 de 30 cartuchos";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 14.5""; Handguard: Guardamanos MK16 arena de 7 ranuras; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
+"M4A1 URG-I 14.5"" · Asa de transporte AR-15";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 14.5""; Handguard: Guardamanos MK16 arena de 7 ranuras; Optic: Asa de transporte AR-15; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
+"M4A1 URG-I 14.5"" · Comp M4";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 14.5""; Handguard: Guardamanos MK16 arena de 7 ranuras; Optic: Comp M4; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
+"M4A1 URG-I 14.5"" · Eotech XPS";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 14.5""; Handguard: Guardamanos MK16 arena de 7 ranuras; Optic: Eotech XPS; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
+"M4A1 URG-I 14.5"" · Razor Gen2";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 14.5""; Handguard: Guardamanos MK16 arena de 7 ranuras; Optic: Razor Gen2; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
+"M4A1 URG-I 14.5"" · Silenciador RC2";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 14.5""; Handguard: Guardamanos MK16 arena de 7 ranuras; Muzzle: Silenciador RC2; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
+"M4A1 URG-I 14.5"" · Silenciador NT4";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 14.5""; Handguard: Guardamanos MK16 arena de 7 ranuras; Muzzle: Silenciador NT4; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
+"M4A1 URG-I 11.5"" · Guardamanos MK16 arena de 5 ranuras";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 11.5""; Handguard: Guardamanos MK16 arena de 5 ranuras; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
+"M4A1 URG-I 11.5"" · Culata M4";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 11.5""; Handguard: Guardamanos MK16 arena de 5 ranuras; Stock: Culata M4"
+"M4A1 URG-I 11.5"" · Culata SOPMOD arena";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 11.5""; Handguard: Guardamanos MK16 arena de 5 ranuras; Stock: Culata SOPMOD arena"
+"M4A1 URG-I 11.5"" · Culata SOPMOD negra";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 11.5""; Handguard: Guardamanos MK16 arena de 5 ranuras; Stock: Culata SOPMOD negra"
+"M4A1 URG-I 11.5"" · Culata CTR";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 11.5""; Handguard: Guardamanos MK16 arena de 5 ranuras; Stock: Culata CTR"
+"M4A1 URG-I 11.5"" · Cargador STANAG de 30 cartuchos";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 11.5""; Handguard: Guardamanos MK16 arena de 5 ranuras; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
+"M4A1 URG-I 11.5"" · Cargador PMAG de 30 cartuchos";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 11.5""; Handguard: Guardamanos MK16 arena de 5 ranuras; Magazine: Cargador PMAG de 30 cartuchos; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
+"M4A1 URG-I 11.5"" · Cargador FN AR15 de 30 cartuchos";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 11.5""; Handguard: Guardamanos MK16 arena de 5 ranuras; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
+"M4A1 URG-I 11.5"" · Asa de transporte AR-15";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 11.5""; Handguard: Guardamanos MK16 arena de 5 ranuras; Optic: Asa de transporte AR-15; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
+"M4A1 URG-I 11.5"" · Comp M4";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 11.5""; Handguard: Guardamanos MK16 arena de 5 ranuras; Optic: Comp M4; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
+"M4A1 URG-I 11.5"" · Eotech XPS";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 11.5""; Handguard: Guardamanos MK16 arena de 5 ranuras; Optic: Eotech XPS; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
+"M4A1 URG-I 11.5"" · Razor Gen2";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 11.5""; Handguard: Guardamanos MK16 arena de 5 ranuras; Optic: Razor Gen2; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
+"M4A1 URG-I 11.5"" · Silenciador RC2";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 11.5""; Handguard: Guardamanos MK16 arena de 5 ranuras; Muzzle: Silenciador RC2; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
+"M4A1 URG-I 11.5"" · Silenciador NT4";missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M4A1 URG-I 11.5""; Handguard: Guardamanos MK16 arena de 5 ranuras; Muzzle: Silenciador NT4; Stock: Culata M4 / Culata SOPMOD arena / Culata SOPMOD negra / Culata CTR"
+M4 Carbine · Guardamanos M4 RIS;incomplete;Estados Unidos;Armas y lanzadores;Afganistán;;Stock: Culata M4 / Culata CAR15
+M4 Carbine · Guardamanos M4 de polímero;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Handguard: Guardamanos M4 de polímero; Stock: Culata M4 / Culata CAR15"
+M4 Carbine · Guardamanos M4 M203;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Handguard: Guardamanos M4 M203; Stock: Culata M4 / Culata CAR15"
+M4 Carbine · Guardamanos M4 RIS ciruela;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Handguard: Guardamanos M4 RIS ciruela; Stock: Culata M4 / Culata CAR15"
+M4 Carbine · Culata M4;missing;Estados Unidos;Armas y lanzadores;Afganistán;;Stock: Culata M4
+M4 Carbine · Culata CAR15;missing;Estados Unidos;Armas y lanzadores;Afganistán;;Stock: Culata CAR15
+M4 Carbine · Bayoneta M7;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Bayonet: Bayoneta M7; Stock: Culata M4 / Culata CAR15"
+M4 Carbine · Bayoneta M9 negra;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Bayonet: Bayoneta M9 negra; Stock: Culata M4 / Culata CAR15"
+M4 Carbine · Bayoneta M9 verde;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Bayonet: Bayoneta M9 verde; Stock: Culata M4 / Culata CAR15"
+M4 Carbine · Cargador STANAG de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Afganistán;;Stock: Culata M4 / Culata CAR15
+M4 Carbine · Cargador FN AR15 de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Afganistán;;Stock: Culata M4 / Culata CAR15
+M4 Carbine · Asa de transporte AR-15;incomplete;Estados Unidos;Armas y lanzadores;Afganistán;;Stock: Culata M4 / Culata CAR15
+M4 Carbine · TA31 ACOG;missing;Estados Unidos;Armas y lanzadores;Afganistán;;Stock: Culata M4 / Culata CAR15
+M4 Carbine · Comp M4;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"StaticMesh: Comp M4; Stock: Culata M4 / Culata CAR15"
+M4 Carbine · Comp M2;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"StaticMesh: Comp M2; Stock: Culata M4 / Culata CAR15"
 MK17 CQC · Culata FN SCAR;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK17 CQC; Bolt: Cerrojo MK17; Grip: Empuñadura A2 arena; Magazine: Cargador MK17 arena; Stock: Culata FN SCAR"
 MK17 CQC · Eotech XPS;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK17 CQC; Bolt: Cerrojo MK17; Grip: Empuñadura A2 arena; Magazine: Cargador MK17 arena; Optic: Eotech XPS; Stock: Culata FN SCAR"
 MK17 CQC · Elcan SpecterDR;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK17 CQC; Bolt: Cerrojo MK17; Grip: Empuñadura A2 arena; Magazine: Cargador MK17 arena; Optic: Elcan SpecterDR; Stock: Culata FN SCAR"
@@ -1307,38 +1307,38 @@ MK17 STD · Elcan SpecterDR;missing;Estados Unidos;Armas y lanzadores;Francia;;"
 MK17 STD · TA31 ACOG;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK17 STD; Bolt: Cerrojo MK17; Grip: Empuñadura A2 arena; Magazine: Cargador MK17 arena; Stock: Culata FN SCAR"
 MK17 STD · Razor Gen2;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK17 STD; Bolt: Cerrojo MK17; Grip: Empuñadura A2 arena; Magazine: Cargador MK17 arena; Optic: Razor Gen2; Stock: Culata FN SCAR"
 MK17 STD · VCOG;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK17 STD; Bolt: Cerrojo MK17; Grip: Empuñadura A2 arena; Magazine: Cargador MK17 arena; Optic: VCOG; Stock: Culata FN SCAR"
-MK18 Mod 0 · Guardamanos M4 RIS;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 0; Grip: Empuñadura A2 AR15; Stock: Culata SOPMOD negra / Culata M4 / Culata CAR15"
-MK18 Mod 0 · Guardamanos M4 M203;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 0; Grip: Empuñadura A2 AR15; Handguard: Guardamanos M4 M203; Stock: Culata SOPMOD negra / Culata M4 / Culata CAR15"
-MK18 Mod 0 · Guardamanos M4 RIS ciruela;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 0; Grip: Empuñadura A2 AR15; Handguard: Guardamanos M4 RIS ciruela; Stock: Culata SOPMOD negra / Culata M4 / Culata CAR15"
-MK18 Mod 0 · Culata SOPMOD negra;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 0; Grip: Empuñadura A2 AR15; Stock: Culata SOPMOD negra"
-MK18 Mod 0 · Culata M4;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 0; Grip: Empuñadura A2 AR15; Stock: Culata M4"
-MK18 Mod 0 · Culata CAR15;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 0; Grip: Empuñadura A2 AR15; Stock: Culata CAR15"
-MK18 Mod 0 · Cargador STANAG de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 0; Grip: Empuñadura A2 AR15; Stock: Culata SOPMOD negra / Culata M4 / Culata CAR15"
-MK18 Mod 0 · Cargador FN AR15 de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 0; Grip: Empuñadura A2 AR15; Stock: Culata SOPMOD negra / Culata M4 / Culata CAR15"
-MK18 Mod 0 · Cargador PMAG de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 0; Grip: Empuñadura A2 AR15; Magazine: Cargador PMAG de 30 cartuchos; Stock: Culata SOPMOD negra / Culata M4 / Culata CAR15"
-MK18 Mod 0 · Comp M2;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 0; Grip: Empuñadura A2 AR15; Optic: Comp M2; Stock: Culata SOPMOD negra / Culata M4 / Culata CAR15"
-MK18 Mod 0 · Comp M4;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 0; Grip: Empuñadura A2 AR15; Optic: Comp M4; Stock: Culata SOPMOD negra / Culata M4 / Culata CAR15"
-MK18 Mod 0 · Asa de transporte AR-15;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 0; Grip: Empuñadura A2 AR15; Optic: Asa de transporte AR-15; Stock: Culata SOPMOD negra / Culata M4 / Culata CAR15"
-MK18 Mod 1 · Guardamanos RIS II;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 1; Grip: Empuñadura A2 AR15; Handguard: Guardamanos RIS II; Stock: Culata SOPMOD negra / Culata SOPMOD arena"
-MK18 Mod 1 · Cargador STANAG de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 1; Grip: Empuñadura A2 AR15; Handguard: Guardamanos RIS II; Stock: Culata SOPMOD negra / Culata SOPMOD arena"
-MK18 Mod 1 · Cargador PMAG de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 1; Grip: Empuñadura A2 AR15; Handguard: Guardamanos RIS II; Magazine: Cargador PMAG de 30 cartuchos; Stock: Culata SOPMOD negra / Culata SOPMOD arena"
-MK18 Mod 1 · Cargador FN AR15 de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 1; Grip: Empuñadura A2 AR15; Handguard: Guardamanos RIS II; Stock: Culata SOPMOD negra / Culata SOPMOD arena"
-MK18 Mod 1 · Eotech XPS;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 1; Grip: Empuñadura A2 AR15; Handguard: Guardamanos RIS II; Optic: Eotech XPS; Stock: Culata SOPMOD negra / Culata SOPMOD arena"
-MK18 Mod 1 · Elcan SpecterDR;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 1; Grip: Empuñadura A2 AR15; Handguard: Guardamanos RIS II; Optic: Elcan SpecterDR; Stock: Culata SOPMOD negra / Culata SOPMOD arena"
-MK18 Mod 1 · Comp M4;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 1; Grip: Empuñadura A2 AR15; Handguard: Guardamanos RIS II; Optic: Comp M4; Stock: Culata SOPMOD negra / Culata SOPMOD arena"
-MK18 Mod 1 · Culata SOPMOD negra;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 1; Grip: Empuñadura A2 AR15; Handguard: Guardamanos RIS II; Stock: Culata SOPMOD negra"
-MK18 Mod 1 · Culata SOPMOD arena;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 1; Grip: Empuñadura A2 AR15; Handguard: Guardamanos RIS II; Stock: Culata SOPMOD arena"
-MK18 Mod 1 · Silenciador NT4;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 1; Grip: Empuñadura A2 AR15; Handguard: Guardamanos RIS II; Muzzle: Silenciador NT4; Stock: Culata SOPMOD negra / Culata SOPMOD arena"
-MK18 Mod 1 · Silenciador RC2;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 1; Grip: Empuñadura A2 AR15; Handguard: Guardamanos RIS II; Muzzle: Silenciador RC2; Stock: Culata SOPMOD negra / Culata SOPMOD arena"
-Mk47 · Guardamanos CMMG;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Mk47; Bolt: Pieza requerida · opción exacta por confirmar; Grip: Empuñadura A2 AR15; Handguard: Guardamanos CMMG; Stock: Culata CMMG"
-Mk47 · Culata CMMG;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Mk47; Bolt: Pieza requerida · opción exacta por confirmar; Grip: Empuñadura A2 AR15; Handguard: Guardamanos CMMG; Stock: Culata CMMG"
-Mk47 · Cargador PMAG 7.62 AK;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Mk47; Bolt: Pieza requerida · opción exacta por confirmar; Grip: Empuñadura A2 AR15; Handguard: Guardamanos CMMG; Magazine: Cargador PMAG 7.62 AK; Stock: Culata CMMG"
-Mk47 · Cargador Izhmash AKM de baquelita;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Mk47; Bolt: Pieza requerida · opción exacta por confirmar; Grip: Empuñadura A2 AR15; Handguard: Guardamanos CMMG; Stock: Culata CMMG"
-Mk47 · Cargador AKM de aluminio;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Mk47; Bolt: Pieza requerida · opción exacta por confirmar; Grip: Empuñadura A2 AR15; Handguard: Guardamanos CMMG; Stock: Culata CMMG"
-Mk47 · Romeo 4;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Mk47; Bolt: Pieza requerida · opción exacta por confirmar; Grip: Empuñadura A2 AR15; Handguard: Guardamanos CMMG; Optic: Romeo 4; Stock: Culata CMMG"
-Mk47 · Comp M4;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Mk47; Bolt: Pieza requerida · opción exacta por confirmar; Grip: Empuñadura A2 AR15; Handguard: Guardamanos CMMG; Optic: Comp M4; Stock: Culata CMMG"
-Mk47 · Comp M2;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Mk47; Bolt: Pieza requerida · opción exacta por confirmar; Grip: Empuñadura A2 AR15; Handguard: Guardamanos CMMG; Optic: Comp M2; Stock: Culata CMMG"
-Mk47 · Eotech XPS;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Mk47; Bolt: Pieza requerida · opción exacta por confirmar; Grip: Empuñadura A2 AR15; Handguard: Guardamanos CMMG; Optic: Eotech XPS; Stock: Culata CMMG"
+MK18 Mod 0 · Guardamanos M4 RIS;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 0; Stock: Culata SOPMOD negra / Culata M4 / Culata CAR15"
+MK18 Mod 0 · Guardamanos M4 M203;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 0; Handguard: Guardamanos M4 M203; Stock: Culata SOPMOD negra / Culata M4 / Culata CAR15"
+MK18 Mod 0 · Guardamanos M4 RIS ciruela;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 0; Handguard: Guardamanos M4 RIS ciruela; Stock: Culata SOPMOD negra / Culata M4 / Culata CAR15"
+MK18 Mod 0 · Culata SOPMOD negra;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 0; Stock: Culata SOPMOD negra"
+MK18 Mod 0 · Culata M4;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 0; Stock: Culata M4"
+MK18 Mod 0 · Culata CAR15;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 0; Stock: Culata CAR15"
+MK18 Mod 0 · Cargador STANAG de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 0; Stock: Culata SOPMOD negra / Culata M4 / Culata CAR15"
+MK18 Mod 0 · Cargador FN AR15 de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 0; Stock: Culata SOPMOD negra / Culata M4 / Culata CAR15"
+MK18 Mod 0 · Cargador PMAG de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 0; Magazine: Cargador PMAG de 30 cartuchos; Stock: Culata SOPMOD negra / Culata M4 / Culata CAR15"
+MK18 Mod 0 · Comp M2;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 0; Optic: Comp M2; Stock: Culata SOPMOD negra / Culata M4 / Culata CAR15"
+MK18 Mod 0 · Comp M4;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 0; Optic: Comp M4; Stock: Culata SOPMOD negra / Culata M4 / Culata CAR15"
+MK18 Mod 0 · Asa de transporte AR-15;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 0; Optic: Asa de transporte AR-15; Stock: Culata SOPMOD negra / Culata M4 / Culata CAR15"
+MK18 Mod 1 · Guardamanos RIS II;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 1; Handguard: Guardamanos RIS II; Stock: Culata SOPMOD negra / Culata SOPMOD arena"
+MK18 Mod 1 · Cargador STANAG de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 1; Handguard: Guardamanos RIS II; Stock: Culata SOPMOD negra / Culata SOPMOD arena"
+MK18 Mod 1 · Cargador PMAG de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 1; Handguard: Guardamanos RIS II; Magazine: Cargador PMAG de 30 cartuchos; Stock: Culata SOPMOD negra / Culata SOPMOD arena"
+MK18 Mod 1 · Cargador FN AR15 de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 1; Handguard: Guardamanos RIS II; Stock: Culata SOPMOD negra / Culata SOPMOD arena"
+MK18 Mod 1 · Eotech XPS;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 1; Handguard: Guardamanos RIS II; Optic: Eotech XPS; Stock: Culata SOPMOD negra / Culata SOPMOD arena"
+MK18 Mod 1 · Elcan SpecterDR;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 1; Handguard: Guardamanos RIS II; Optic: Elcan SpecterDR; Stock: Culata SOPMOD negra / Culata SOPMOD arena"
+MK18 Mod 1 · Comp M4;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 1; Handguard: Guardamanos RIS II; Optic: Comp M4; Stock: Culata SOPMOD negra / Culata SOPMOD arena"
+MK18 Mod 1 · Culata SOPMOD negra;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 1; Handguard: Guardamanos RIS II; Stock: Culata SOPMOD negra"
+MK18 Mod 1 · Culata SOPMOD arena;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 1; Handguard: Guardamanos RIS II; Stock: Culata SOPMOD arena"
+MK18 Mod 1 · Silenciador NT4;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 1; Handguard: Guardamanos RIS II; Muzzle: Silenciador NT4; Stock: Culata SOPMOD negra / Culata SOPMOD arena"
+MK18 Mod 1 · Silenciador RC2;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: MK18 Mod 1; Handguard: Guardamanos RIS II; Muzzle: Silenciador RC2; Stock: Culata SOPMOD negra / Culata SOPMOD arena"
+Mk47 · Guardamanos CMMG;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Mk47; Bolt: Pieza requerida · opción exacta por confirmar; Handguard: Guardamanos CMMG; Stock: Culata CMMG"
+Mk47 · Culata CMMG;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Mk47; Bolt: Pieza requerida · opción exacta por confirmar; Handguard: Guardamanos CMMG; Stock: Culata CMMG"
+Mk47 · Cargador PMAG 7.62 AK;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Mk47; Bolt: Pieza requerida · opción exacta por confirmar; Handguard: Guardamanos CMMG; Magazine: Cargador PMAG 7.62 AK; Stock: Culata CMMG"
+Mk47 · Cargador Izhmash AKM de baquelita;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Mk47; Bolt: Pieza requerida · opción exacta por confirmar; Handguard: Guardamanos CMMG; Stock: Culata CMMG"
+Mk47 · Cargador AKM de aluminio;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Mk47; Bolt: Pieza requerida · opción exacta por confirmar; Handguard: Guardamanos CMMG; Stock: Culata CMMG"
+Mk47 · Romeo 4;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Mk47; Bolt: Pieza requerida · opción exacta por confirmar; Handguard: Guardamanos CMMG; Optic: Romeo 4; Stock: Culata CMMG"
+Mk47 · Comp M4;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Mk47; Bolt: Pieza requerida · opción exacta por confirmar; Handguard: Guardamanos CMMG; Optic: Comp M4; Stock: Culata CMMG"
+Mk47 · Comp M2;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Mk47; Bolt: Pieza requerida · opción exacta por confirmar; Handguard: Guardamanos CMMG; Optic: Comp M2; Stock: Culata CMMG"
+Mk47 · Eotech XPS;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Mk47; Bolt: Pieza requerida · opción exacta por confirmar; Handguard: Guardamanos CMMG; Optic: Eotech XPS; Stock: Culata CMMG"
 Norinco CQ · Guardamanos Norinco CQ;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Norinco CQ; Grip: Empuñadura Norinco CQ; Handguard: Guardamanos Norinco CQ; Stock: Culata Norinco CQ"
 Norinco CQ · Cargador AR15 de 20 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Norinco CQ; Grip: Empuñadura Norinco CQ; Handguard: Guardamanos Norinco CQ; Stock: Culata Norinco CQ"
 Norinco CQ · Cargador STANAG de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Norinco CQ; Grip: Empuñadura Norinco CQ; Handguard: Guardamanos Norinco CQ; Stock: Culata Norinco CQ"
@@ -1347,7 +1347,7 @@ AS VAL · Cargador AS VAL de 20 cartuchos;missing;Por confirmar;Armas y lanzador
 AS VAL · Cargador AS VAL de 30 cartuchos;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AS VAL; Bolt: Cerrojo VSS; Handguard: Guardamanos VSS; Magazine: Cargador AS VAL de 30 cartuchos; PistolGrip: Empuñadura AS VAL; Stock: Culata AS VAL; Suppressor: Silenciador VSS/AS VAL"
 AS VAL · Guardamanos VSS;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AS VAL; Bolt: Cerrojo VSS; Handguard: Guardamanos VSS; Magazine: Cargador AS VAL de 20 cartuchos / Cargador AS VAL de 30 cartuchos; PistolGrip: Empuñadura AS VAL; Stock: Culata AS VAL; Suppressor: Silenciador VSS/AS VAL"
 AS VAL · Culata AS VAL;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AS VAL; Bolt: Cerrojo VSS; Handguard: Guardamanos VSS; Magazine: Cargador AS VAL de 20 cartuchos / Cargador AS VAL de 30 cartuchos; PistolGrip: Empuñadura AS VAL; Stock: Culata AS VAL; Suppressor: Silenciador VSS/AS VAL"
-AT-4;complete;Suecia;Armas y lanzadores;Afganistán;AF-68;
+AT-4;complete;Suecia;Armas y lanzadores;Afganistán;AF-68, AF-278;
 AVT-40 · Culata SVT-40;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AVT-40; Magazine: Cargador AVT-40 / Cargador SVT-40"
 AVT-40 · Cargador AVT-40;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AVT-40; Magazine: Cargador AVT-40"
 AVT-40 · Cargador SVT-40;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AVT-40; Magazine: Cargador SVT-40"
@@ -1464,7 +1464,7 @@ HK243 · Comp M2;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: HK
 HK243 · Comp M4;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: HK243; Bolt: Cerrojo G36; FCG: Conjunto de disparo HK243; Optic: Comp M4; Stock: Culata HK243"
 HK243 · Eotech XPS;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: HK243; Bolt: Cerrojo G36; FCG: Conjunto de disparo HK243; Optic: Eotech XPS; Stock: Culata HK243"
 HK243 · VCOG;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: HK243; Bolt: Cerrojo G36; FCG: Conjunto de disparo HK243; Optic: VCOG; Stock: Culata HK243"
-Cachimba otomana;complete;Por confirmar;Objetos decorativos regionales;Afganistán;AF-51;
+Cachimba otomana;complete;Por confirmar;Objetos decorativos regionales;Afganistán;AF-51, AF-268;
 Jezail;complete;Afganistán / región;Armas y lanzadores;Afganistán;EE-213;
 K-50M;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: K-50M; Upper: Cajón K-50M"
 KS-23 · Guardamanos KS-23;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: KS-23; Stock: Culata KS-23"
@@ -1510,14 +1510,14 @@ M1928 Thompson tardío · Cargador M1 Thompson de 20 cartuchos;missing;Estados U
 M1928 Thompson tardío · Cargador Thompson de 50 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M1928 Thompson tardío; Handguard: Guardamanos M1 Thompson; PistolGrip: Empuñadura Thompson"
 M1928 Thompson tardío · Cargador M1 Thompson de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M1928 Thompson tardío; Handguard: Guardamanos M1 Thompson; Magazine: Cargador M1 Thompson de 30 cartuchos; PistolGrip: Empuñadura Thompson"
 M1928 Thompson tardío · Cargador Thompson de 100 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M1928 Thompson tardío; Handguard: Guardamanos M1 Thompson; Magazine: Cargador Thompson de 100 cartuchos; PistolGrip: Empuñadura Thompson"
-Later PPSh-41 · Cajón PPSh-41;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Later PPSh-41; Stock: Culata PPSh-41"
-Later PPSh-41 · Cajón PPSh-41 temprano;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Later PPSh-41; Stock: Culata PPSh-41"
-Later PPSh-41 · Cargador PPSh-41;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Later PPSh-41; Stock: Culata PPSh-41"
-Later PPSh-41 · Tambor PPSh-41;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Later PPSh-41; Stock: Culata PPSh-41"
-Later PPSh-41 · Cargador PPSh-41 temprano sencillo;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Later PPSh-41; Magazine: Cargador PPSh-41 temprano sencillo; Stock: Culata PPSh-41"
-Later PPSh-41 · Cargador PPSh-41 estriado temprano;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Later PPSh-41; Magazine: Cargador PPSh-41 estriado temprano; Stock: Culata PPSh-41"
-Later PPSh-41 · Cargador PPSh-41 estriado tardío;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Later PPSh-41; Magazine: Cargador PPSh-41 estriado tardío; Stock: Culata PPSh-41"
-Later PPSh-41 · Culata PPSh-41;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Later PPSh-41; Stock: Culata PPSh-41"
+Later PPSh-41 · Cajón PPSh-41;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: Later PPSh-41
+Later PPSh-41 · Cajón PPSh-41 temprano;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: Later PPSh-41
+Later PPSh-41 · Cargador PPSh-41;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: Later PPSh-41
+Later PPSh-41 · Tambor PPSh-41;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: Later PPSh-41
+Later PPSh-41 · Cargador PPSh-41 temprano sencillo;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Later PPSh-41; Magazine: Cargador PPSh-41 temprano sencillo"
+Later PPSh-41 · Cargador PPSh-41 estriado temprano;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Later PPSh-41; Magazine: Cargador PPSh-41 estriado temprano"
+Later PPSh-41 · Cargador PPSh-41 estriado tardío;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Later PPSh-41; Magazine: Cargador PPSh-41 estriado tardío"
+Later PPSh-41 · Culata PPSh-41;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: Later PPSh-41
 Mle 1886 M93 · Culata Mle 1886;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Mle 1886 M93; Bolt: Cerrojo Mle 1886 M93; Handguard: Guardamanos Mle 1886 M93; Stock: Culata Mle 1886"
 Mle 1886 M93 · Guardamanos Mle 1886 M93;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Mle 1886 M93; Bolt: Cerrojo Mle 1886 M93; Handguard: Guardamanos Mle 1886 M93; Stock: Culata Mle 1886"
 Mle 1886 M93 · Bayoneta Mle 1886;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Mle 1886 M93; Bayonet: Bayoneta Mle 1886; Bolt: Cerrojo Mle 1886 M93; Handguard: Guardamanos Mle 1886 M93; Stock: Culata Mle 1886"
@@ -1611,17 +1611,17 @@ M76 · Guardamanos M76;complete;Yugoslavia / Serbia;Armas y lanzadores;Estonia;E
 M76 · Culata M76;complete;Yugoslavia / Serbia;Armas y lanzadores;Estonia;EE-134;
 M82A1 · Cañón M82A1;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M82A1; Barrel: Cañón M82A1; Bipod: Bípode M82; Bolt: Cerrojo M82A1; Grip: Empuñadura M82; Magazine: Cargador M82 de 10 cartuchos; Optic: Visor Mk4"
 M82A1 · Cañón M82A1CQ;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M82A1; Barrel: Cañón M82A1CQ; Bipod: Bípode M82; Bolt: Cerrojo M82A1; Grip: Empuñadura M82; Magazine: Cargador M82 de 10 cartuchos; Optic: Visor Mk4"
-M82A1M · Cañón M82A1;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Barrel: Cañón M82A1; Bipod: Bípode M82; Bolt: Cerrojo M82A1; Grip: Empuñadura A2 AR15 / Empuñadura M82; Magazine: Cargador M82 de 10 cartuchos; Optic: Visor Mk4"
-M82A1M · Cañón M82A1CQ;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Barrel: Cañón M82A1CQ; Bipod: Bípode M82; Bolt: Cerrojo M82A1; Grip: Empuñadura A2 AR15 / Empuñadura M82; Magazine: Cargador M82 de 10 cartuchos; Optic: Visor Mk4"
-M82A1M · Empuñadura A2 AR15;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Barrel: Cañón M82A1 / Cañón M82A1CQ; Bipod: Bípode M82; Bolt: Cerrojo M82A1; Grip: Empuñadura A2 AR15; Magazine: Cargador M82 de 10 cartuchos; Optic: Visor Mk4"
+M82A1M · Cañón M82A1;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Barrel: Cañón M82A1; Bipod: Bípode M82; Bolt: Cerrojo M82A1; Magazine: Cargador M82 de 10 cartuchos; Optic: Visor Mk4"
+M82A1M · Cañón M82A1CQ;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Barrel: Cañón M82A1CQ; Bipod: Bípode M82; Bolt: Cerrojo M82A1; Magazine: Cargador M82 de 10 cartuchos; Optic: Visor Mk4"
+M82A1M · Empuñadura A2 AR15;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Barrel: Cañón M82A1 / Cañón M82A1CQ; Bipod: Bípode M82; Bolt: Cerrojo M82A1; Magazine: Cargador M82 de 10 cartuchos; Optic: Visor Mk4"
 M82A1M · Empuñadura M82;missing;Estados Unidos;Armas y lanzadores;Afganistán;;"Barrel: Cañón M82A1 / Cañón M82A1CQ; Bipod: Bípode M82; Bolt: Cerrojo M82A1; Grip: Empuñadura M82; Magazine: Cargador M82 de 10 cartuchos; Optic: Visor Mk4"
 MAT-49;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MAT-49; Magazine: Cargador MAT-49"
 MG-1 · Culata MG-1 de polímero;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MG-1; Barrel: Cañón MG-1; Stock: Culata MG-1 de polímero; Bolt: Cerrojo PK; Bipod: Bípode PK"
-MG-1 · Tapa del cajón PK;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MG-1; Barrel: Cañón MG-1; Stock: Culata MG-1 de polímero; DustCover: Tapa del cajón PK; Bolt: Cerrojo PK; Bipod: Bípode PK"
+MG-1 · Tapa del cajón PK;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MG-1; Barrel: Cañón MG-1; Stock: Culata MG-1 de polímero; Bolt: Cerrojo PK; Bipod: Bípode PK"
 MG-1 · Tapa del cajón PKM;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MG-1; Barrel: Cañón MG-1; Stock: Culata MG-1 de polímero; Bolt: Cerrojo PK; Bipod: Bípode PK"
 MG-1M · Culata MG-1M;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MG-1M; Barrel: Cañón MG-1M; Stock: Culata MG-1M; Bolt: Cerrojo PK; Bipod: Bípode PK"
 MG-1M · Tapa del cajón PKM;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MG-1M; Barrel: Cañón MG-1M; Stock: Culata MG-1M; Bolt: Cerrojo PK; Bipod: Bípode PK"
-MG-1M · Tapa del cajón PK;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MG-1M; Barrel: Cañón MG-1M; Stock: Culata MG-1M; DustCover: Tapa del cajón PK; Bolt: Cerrojo PK; Bipod: Bípode PK"
+MG-1M · Tapa del cajón PK;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MG-1M; Barrel: Cañón MG-1M; Stock: Culata MG-1M; Bolt: Cerrojo PK; Bipod: Bípode PK"
 MG3 · Culata MG3 negra;missing;Alemania;Armas y lanzadores;Francia;;Stock: Culata MG3 negra
 MG3 · Culata MG42;complete;Alemania;Armas y lanzadores;Francia;EE-150;
 MG3 · Culata MG42 de madera;buildable;Alemania;Armas y lanzadores;Francia;;
@@ -1634,7 +1634,7 @@ MG34 Panzerlauf · Culata MG34 de madera;missing;Alemania;Armas y lanzadores;Fra
 MG42 · Culata MG42 de madera;complete;Alemania;Armas y lanzadores;Estonia;EE-909, EE-910;
 MG42 · Culata MG42;buildable;Alemania;Armas y lanzadores;Estonia;;
 MG-M1 · Culata MG-M1;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MG-M1; Barrel: Cañón MG-M1; Stock: Culata MG-M1; Bolt: Cerrojo PK; Bipod: Bípode PK"
-MG-M1 · Tapa del cajón PK;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MG-M1; Barrel: Cañón MG-M1; Stock: Culata MG-M1; DustCover: Tapa del cajón PK; Bolt: Cerrojo PK; Bipod: Bípode PK"
+MG-M1 · Tapa del cajón PK;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MG-M1; Barrel: Cañón MG-M1; Stock: Culata MG-M1; Bolt: Cerrojo PK; Bipod: Bípode PK"
 MG-M1 · Tapa del cajón PKM;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MG-M1; Barrel: Cañón MG-M1; Stock: Culata MG-M1; Bolt: Cerrojo PK; Bipod: Bípode PK"
 MP-133 · Guardamanos MP-133 de madera;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-837;
 MP-133 · Guardamanos MP-133 de polímero;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-833, EE-840;
@@ -1674,7 +1674,7 @@ Mauser Standardmodell · Culata Karabiner 98 Kurz;missing;Alemania;Armas y lanza
 Mauser Standardmodell · Bayoneta Kar98K;missing;Alemania;Armas y lanzadores;Estonia;;"Bayonet: Bayoneta Kar98K; Stock: Culata Mauser Standardmodell / Culata Karabiner 98 Kurz"
 Mauser Standardmodell · Bayoneta G98;missing;Alemania;Armas y lanzadores;Estonia;;"Bayonet: Bayoneta G98; Stock: Culata Mauser Standardmodell / Culata Karabiner 98 Kurz"
 Type-56 fresado · Guardamanos AK;buildable;China;Armas y lanzadores;Afganistán;;
-Type-56 fresado · Culata Type-56 fresada;buildable;China;Armas y lanzadores;Afganistán;;
+Type-56 fresado · Culata Type-56 fresada;complete;China;Armas y lanzadores;Afganistán;AF-261;
 Type-56 fresado · Tapa del cajón AK temprana;buildable;China;Armas y lanzadores;Afganistán;;
 Type-56 fresado · Tapa del cajón AK lisa;buildable;China;Armas y lanzadores;Afganistán;;
 Type-56-1 fresado · Guardamanos AK;missing;China;Armas y lanzadores;Afganistán;;Base: Type-56-1 fresado
@@ -1761,24 +1761,24 @@ Mosin Sako de caza · Culata Sako Mosin de caza;complete;Finlandia;Armas y lanza
 Fusil Nock;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: Fusil Nock
 P08;complete;Alemania;Armas y lanzadores;Francia;EE-211;
 P38;complete;Alemania;Armas y lanzadores;Francia;EE-85;
-PA md.86 · Guardamanos PA md. 86;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PA md.86; Handguard: Guardamanos PA md. 86; Stock: Culata AK rumana de alambre; PistolGrip: Empuñadura AK / Empuñadura AK ciruela"
-PA md.86 · Culata AK rumana de alambre;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PA md.86; Handguard: Guardamanos PA md. 86; Stock: Culata AK rumana de alambre; PistolGrip: Empuñadura AK / Empuñadura AK ciruela"
-PA md.86 · Empuñadura AK;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PA md.86; Handguard: Guardamanos PA md. 86; Stock: Culata AK rumana de alambre; PistolGrip: Empuñadura AK"
+PA md.86 · Guardamanos PA md. 86;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PA md.86; Handguard: Guardamanos PA md. 86; Stock: Culata AK rumana de alambre"
+PA md.86 · Culata AK rumana de alambre;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PA md.86; Handguard: Guardamanos PA md. 86; Stock: Culata AK rumana de alambre"
+PA md.86 · Empuñadura AK;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PA md.86; Handguard: Guardamanos PA md. 86; Stock: Culata AK rumana de alambre"
 PA md.86 · Empuñadura AK ciruela;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PA md.86; Handguard: Guardamanos PA md. 86; Stock: Culata AK rumana de alambre; PistolGrip: Empuñadura AK ciruela"
-PA md.86 · Cargador 5.45 AK de acero;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PA md.86; Handguard: Guardamanos PA md. 86; Stock: Culata AK rumana de alambre; PistolGrip: Empuñadura AK / Empuñadura AK ciruela; Magazine: Cargador 5.45 AK de acero"
-PA md.86 · Cargador 5.45 AK rumano de 40 cartuchos;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PA md.86; Handguard: Guardamanos PA md. 86; Stock: Culata AK rumana de alambre; PistolGrip: Empuñadura AK / Empuñadura AK ciruela; Magazine: Cargador 5.45 AK rumano de 40 cartuchos"
+PA md.86 · Cargador 5.45 AK de acero;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PA md.86; Handguard: Guardamanos PA md. 86; Stock: Culata AK rumana de alambre; Magazine: Cargador 5.45 AK de acero"
+PA md.86 · Cargador 5.45 AK rumano de 40 cartuchos;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PA md.86; Handguard: Guardamanos PA md. 86; Stock: Culata AK rumana de alambre; Magazine: Cargador 5.45 AK rumano de 40 cartuchos"
 PB;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PB; Muzzle: Silenciador PB; Slide: Corredera PB"
 PK · Culata PK;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PK; Bolt: Cerrojo PK; Bipod: Bípode PK"
-PK · Tapa del cajón PK;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PK; DustCover: Tapa del cajón PK; Bolt: Cerrojo PK; Bipod: Bípode PK"
+PK · Tapa del cajón PK;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PK; Bolt: Cerrojo PK; Bipod: Bípode PK"
 PK · Tapa del cajón PKM;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PK; Bolt: Cerrojo PK; Bipod: Bípode PK"
 PKM · Cañón PKM;incomplete;URSS / Rusia;Armas y lanzadores;Afganistán;;"Stock: Culata PKM; Bipod: Bípode PK"
 PKM · Cañón PK;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;"Stock: Culata PKM; Bipod: Bípode PK"
 PKM · Culata PKM;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;"Stock: Culata PKM; Bipod: Bípode PK"
 PKM · Tapa del cajón PKM;incomplete;URSS / Rusia;Armas y lanzadores;Afganistán;;"Stock: Culata PKM; Bipod: Bípode PK"
-PKM · Tapa del cajón PK;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;"Stock: Culata PKM; DustCover: Tapa del cajón PK; Bipod: Bípode PK"
+PKM · Tapa del cajón PK;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;"Stock: Culata PKM; Bipod: Bípode PK"
 PKP · Culata PKP;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PKP; Barrel: Cañón PKP; Stock: Culata PKP; Bolt: Cerrojo PK"
 PKP · Tapa del cajón PKM;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PKP; Barrel: Cañón PKP; Stock: Culata PKP; Bolt: Cerrojo PK"
-PKP · Tapa del cajón PK;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PKP; Barrel: Cañón PKP; Stock: Culata PKP; DustCover: Tapa del cajón PK; Bolt: Cerrojo PK"
+PKP · Tapa del cajón PK;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PKP; Barrel: Cañón PKP; Stock: Culata PKP; Bolt: Cerrojo PK"
 PKP · 1P78;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PKP; Scope: 1P78; Barrel: Cañón PKP; Stock: Culata PKP; Bolt: Cerrojo PK"
 PKP · 1P29;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PKP; Barrel: Cañón PKP; Stock: Culata PKP; Bolt: Cerrojo PK"
 PM md. 65 · Guardamanos Dong invertido rumano;missing;Rumanía;Armas y lanzadores;Estonia;;Handguard: Guardamanos Dong invertido rumano
@@ -1808,7 +1808,7 @@ PPSh-41 · Cajón PPSh-41;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-29
 PPSh-41 · Cajón PPSh-41 temprano;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
 PPSh-41 · Cargador PPSh-41;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
 PPSh-41 · Tambor PPSh-41;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-293;
-PPSh-41 · Cargador PPSh-41 temprano sencillo;incomplete;URSS / Rusia;Armas y lanzadores;Estonia;;Magazine: Cargador PPSh-41 temprano sencillo
+PPSh-41 · Cargador PPSh-41 temprano sencillo;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
 PPSh-41 · Cargador PPSh-41 estriado temprano;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Magazine: Cargador PPSh-41 estriado temprano
 PPSh-41 · Cargador PPSh-41 estriado tardío;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Magazine: Cargador PPSh-41 estriado tardío
 PPSh-41 · Culata PPSh-41;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-293;
@@ -1823,8 +1823,8 @@ P53 Enfield;complete;Reino Unido / Commonwealth;Armas y lanzadores;Francia;EE-17
 PM md. 63 · Guardamanos Dong AK rumano;buildable;Por confirmar;Armas y lanzadores;Estonia;;
 PM md. 63 · Culata AKM;buildable;Por confirmar;Armas y lanzadores;Estonia;;
 PM md. 63 · Culata AK rumana de alambre;missing;Por confirmar;Armas y lanzadores;Estonia;;Stock: Culata AK rumana de alambre
-PM md. 90 · Guardamanos Dong AK rumano;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PM md. 90; Stock: Culata AK rumana de alambre; PistolGrip: Empuñadura AK"
-PM md. 90 · Culata AK rumana de alambre;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PM md. 90; Stock: Culata AK rumana de alambre; PistolGrip: Empuñadura AK"
+PM md. 90 · Guardamanos Dong AK rumano;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PM md. 90; Stock: Culata AK rumana de alambre"
+PM md. 90 · Culata AK rumana de alambre;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PM md. 90; Stock: Culata AK rumana de alambre"
 R20 · Culata SLK;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: R20; Grip: Empuñadura R20; ChargingHandle: Palanca de montar LMT AR-15; Stock: Culata SLK"
 R20L · Culata SL;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: R20L; Grip: Empuñadura R20; Stock: Culata SL"
 R20S · Culata SLK;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: R20S; Grip: Empuñadura R20; ChargingHandle: Palanca de montar LMT AR-15; Stock: Culata SLK"
@@ -1845,7 +1845,7 @@ RPK · Culata RPK;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-8;
 RPK · Tapa del cajón AK lisa;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-8;
 RPK · Tapa del cajón AK temprana;buildable;URSS / Rusia;Armas y lanzadores;Afganistán;;
 RPK · Empuñadura AK de madera;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-8;
-RPK · Empuñadura AK;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;PistolGrip: Empuñadura AK
+RPK · Empuñadura AK;incomplete;URSS / Rusia;Armas y lanzadores;Afganistán;;Revisión de montaje: Hay un requisito adicional sin confirmar
 RPK · Cargador RPK;buildable;URSS / Rusia;Armas y lanzadores;Afganistán;;
 RPK · Tambor RPK;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-8;
 RPK · Cargador RPK de baquelita;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Magazine: Cargador RPK de baquelita
@@ -1868,33 +1868,33 @@ RPK-74 · Cargador Tula AK-74 ciruela;missing;URSS / Rusia;Armas y lanzadores;Af
 RPK-74 · Cargador Izhmash RPK-74 jaspeado;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Magazine: Cargador Izhmash RPK-74 jaspeado
 RPK-74 · Cargador Izhmash AG4S RPK-74 oscuro;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Magazine: Cargador Izhmash AG4S RPK-74 oscuro
 RPK-74 · Cargador Molot RPK-74 estriado;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Magazine: Cargador Molot RPK-74 estriado
-RPK-74N · Guardamanos RPK de madera;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; Stock: Culata RPK / Culata RPK ciruela / Culata RPK de polímero"
-RPK-74N · Guardamanos RPK ciruela;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; Handguard: Guardamanos RPK ciruela; Stock: Culata RPK / Culata RPK ciruela / Culata RPK de polímero"
-RPK-74N · Guardamanos RPK de polímero;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; Handguard: Guardamanos RPK de polímero; Stock: Culata RPK / Culata RPK ciruela / Culata RPK de polímero"
-RPK-74N · Culata RPK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; Stock: Culata RPK"
+RPK-74N · Guardamanos RPK de madera;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: RPK-74N
+RPK-74N · Guardamanos RPK ciruela;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; Handguard: Guardamanos RPK ciruela"
+RPK-74N · Guardamanos RPK de polímero;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; Handguard: Guardamanos RPK de polímero"
+RPK-74N · Culata RPK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: RPK-74N
 RPK-74N · Culata RPK ciruela;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; Stock: Culata RPK ciruela"
 RPK-74N · Culata RPK de polímero;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; Stock: Culata RPK de polímero"
-RPK-74N · Tapa del cajón AK lisa;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; Stock: Culata RPK / Culata RPK ciruela / Culata RPK de polímero"
-RPK-74N · Tapa del cajón AK temprana;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; Stock: Culata RPK / Culata RPK ciruela / Culata RPK de polímero"
-RPK-74N · Empuñadura AK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; Stock: Culata RPK / Culata RPK ciruela / Culata RPK de polímero; PistolGrip: Empuñadura AK"
-RPK-74N · Empuñadura AK negra;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; Stock: Culata RPK / Culata RPK ciruela / Culata RPK de polímero"
-RPK-74N · Empuñadura AK de madera;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; Stock: Culata RPK / Culata RPK ciruela / Culata RPK de polímero"
-RPK-74N · Cargador Molot RPK-74;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; Stock: Culata RPK / Culata RPK ciruela / Culata RPK de polímero; Magazine: Cargador Molot RPK-74"
-RPK-74N · Cargador Izhmash RPK-74;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; Stock: Culata RPK / Culata RPK ciruela / Culata RPK de polímero; Magazine: Cargador Izhmash RPK-74"
-RPK-74N · Cargador Izhmash AK-74 de baquelita;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; Stock: Culata RPK / Culata RPK ciruela / Culata RPK de polímero; Magazine: Cargador Izhmash AK-74 de baquelita"
-RPK-74N · Cargador Tula AK-74 de baquelita;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; Stock: Culata RPK / Culata RPK ciruela / Culata RPK de polímero; Magazine: Cargador Tula AK-74 de baquelita"
-RPK-74N · Cargador Tula AK-74 ciruela;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; Stock: Culata RPK / Culata RPK ciruela / Culata RPK de polímero; Magazine: Cargador Tula AK-74 ciruela"
-RPK-74N · Cargador Izhmash RPK-74 jaspeado;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; Stock: Culata RPK / Culata RPK ciruela / Culata RPK de polímero; Magazine: Cargador Izhmash RPK-74 jaspeado"
-RPK-74N · Cargador Izhmash AG4S RPK-74 oscuro;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; Stock: Culata RPK / Culata RPK ciruela / Culata RPK de polímero; Magazine: Cargador Izhmash AG4S RPK-74 oscuro"
-RPK-74N · Cargador Molot RPK-74 estriado;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; Stock: Culata RPK / Culata RPK ciruela / Culata RPK de polímero; Magazine: Cargador Molot RPK-74 estriado"
-RPK-74N · Visor PGO-7;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; AKRail: Visor PGO-7; Stock: Culata RPK / Culata RPK ciruela / Culata RPK de polímero"
-RPK-74N · 1P29;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; Stock: Culata RPK / Culata RPK ciruela / Culata RPK de polímero"
+RPK-74N · Tapa del cajón AK lisa;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: RPK-74N
+RPK-74N · Tapa del cajón AK temprana;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: RPK-74N
+RPK-74N · Empuñadura AK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: RPK-74N
+RPK-74N · Empuñadura AK negra;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: RPK-74N
+RPK-74N · Empuñadura AK de madera;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: RPK-74N
+RPK-74N · Cargador Molot RPK-74;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; Magazine: Cargador Molot RPK-74"
+RPK-74N · Cargador Izhmash RPK-74;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; Magazine: Cargador Izhmash RPK-74"
+RPK-74N · Cargador Izhmash AK-74 de baquelita;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; Magazine: Cargador Izhmash AK-74 de baquelita"
+RPK-74N · Cargador Tula AK-74 de baquelita;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; Magazine: Cargador Tula AK-74 de baquelita"
+RPK-74N · Cargador Tula AK-74 ciruela;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; Magazine: Cargador Tula AK-74 ciruela"
+RPK-74N · Cargador Izhmash RPK-74 jaspeado;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; Magazine: Cargador Izhmash RPK-74 jaspeado"
+RPK-74N · Cargador Izhmash AG4S RPK-74 oscuro;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; Magazine: Cargador Izhmash AG4S RPK-74 oscuro"
+RPK-74N · Cargador Molot RPK-74 estriado;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; Magazine: Cargador Molot RPK-74 estriado"
+RPK-74N · Visor PGO-7;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPK-74N; AKRail: Visor PGO-7"
+RPK-74N · 1P29;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: RPK-74N
 RPKS · Guardamanos RPK de madera;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPKS; Stock: Culata RPKS"
 RPKS · Culata RPKS;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPKS; Stock: Culata RPKS"
 RPKS · Tapa del cajón AK lisa;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPKS; Stock: Culata RPKS"
 RPKS · Tapa del cajón AK temprana;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPKS; Stock: Culata RPKS"
 RPKS · Empuñadura AK de madera;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPKS; Stock: Culata RPKS"
-RPKS · Empuñadura AK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPKS; Stock: Culata RPKS; PistolGrip: Empuñadura AK"
+RPKS · Empuñadura AK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPKS; Stock: Culata RPKS"
 RPKS · Cargador RPK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPKS; Stock: Culata RPKS"
 RPKS · Tambor RPK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPKS; Stock: Culata RPKS"
 RPKS · Cargador RPK de baquelita;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPKS; Stock: Culata RPKS; Magazine: Cargador RPK de baquelita"
@@ -1902,7 +1902,7 @@ RPKS-74 · Guardamanos RPK de madera;incomplete;URSS / Rusia;Armas y lanzadores;
 RPKS-74 · Culata RPKS;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Stock: Culata RPKS
 RPKS-74 · Tapa del cajón AK lisa;incomplete;URSS / Rusia;Armas y lanzadores;Afganistán;;Stock: Culata RPKS
 RPKS-74 · Tapa del cajón AK temprana;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Stock: Culata RPKS
-RPKS-74 · Empuñadura AK;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;"Stock: Culata RPKS; PistolGrip: Empuñadura AK"
+RPKS-74 · Empuñadura AK;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Stock: Culata RPKS
 RPKS-74 · Empuñadura AK negra;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Stock: Culata RPKS
 RPKS-74 · Empuñadura AK de madera;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;Stock: Culata RPKS
 RPKS-74 · Cargador Molot RPK-74;incomplete;URSS / Rusia;Armas y lanzadores;Afganistán;;Stock: Culata RPKS
@@ -1919,7 +1919,7 @@ RPKS-74N · Culata RPKSN;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base:
 RPKS-74N · Culata RPK-74M;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPKS-74N; Stock: Culata RPK-74M"
 RPKS-74N · Tapa del cajón AK lisa;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPKS-74N; Stock: Culata RPKSN / Culata RPK-74M"
 RPKS-74N · Tapa del cajón AK temprana;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPKS-74N; Stock: Culata RPKSN / Culata RPK-74M"
-RPKS-74N · Empuñadura AK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPKS-74N; Stock: Culata RPKSN / Culata RPK-74M; PistolGrip: Empuñadura AK"
+RPKS-74N · Empuñadura AK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPKS-74N; Stock: Culata RPKSN / Culata RPK-74M"
 RPKS-74N · Empuñadura AK negra;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPKS-74N; Stock: Culata RPKSN / Culata RPK-74M"
 RPKS-74N · Empuñadura AK de madera;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPKS-74N; Stock: Culata RPKSN / Culata RPK-74M"
 RPKS-74N · Cargador Molot RPK-74;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RPKS-74N; Stock: Culata RPKSN / Culata RPK-74M; Magazine: Cargador Molot RPK-74"
@@ -1942,10 +1942,10 @@ SMLE Mk III · Bayoneta P1903 SMLE;missing;Reino Unido / Commonwealth;Armas y la
 SMLE Mk III · Bayoneta P1907 SMLE con gancho;missing;Reino Unido / Commonwealth;Armas y lanzadores;Francia;;Bayonet: Bayoneta P1907 SMLE con gancho
 SMLE Mk III · Bayoneta P1907 MkII SMLE;missing;Reino Unido / Commonwealth;Armas y lanzadores;Francia;;Bayonet: Bayoneta P1907 MkII SMLE
 SP-81;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: SP-81; Barrel: Cañón SP-81"
-STG AKMSK · Guardamanos MPi-KM-72;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: STG AKMSK; Handguard: Guardamanos MPi-KM-72; Stock: Culata AK plegable de alambre; PistolGrip: Empuñadura MPi-KM-72 / Empuñadura AK"
+STG AKMSK · Guardamanos MPi-KM-72;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: STG AKMSK; Handguard: Guardamanos MPi-KM-72; Stock: Culata AK plegable de alambre"
 STG AKMSK · Empuñadura MPi-KM-72;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: STG AKMSK; Handguard: Guardamanos MPi-KM-72; Stock: Culata AK plegable de alambre; PistolGrip: Empuñadura MPi-KM-72"
-STG AKMSK · Empuñadura AK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: STG AKMSK; Handguard: Guardamanos MPi-KM-72; Stock: Culata AK plegable de alambre; PistolGrip: Empuñadura AK"
-STG AKMSK · Culata AK plegable de alambre;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: STG AKMSK; Handguard: Guardamanos MPi-KM-72; Stock: Culata AK plegable de alambre; PistolGrip: Empuñadura MPi-KM-72 / Empuñadura AK"
+STG AKMSK · Empuñadura AK;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: STG AKMSK; Handguard: Guardamanos MPi-KM-72; Stock: Culata AK plegable de alambre"
+STG AKMSK · Culata AK plegable de alambre;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: STG AKMSK; Handguard: Guardamanos MPi-KM-72; Stock: Culata AK plegable de alambre"
 SV-98 · Culata SV-98;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: SV-98; Bolt: Cerrojo SV-98; Magazine: Cargador SV-98; Optic: 1P88; Stock: Culata SV-98"
 SV-98 · Culata SV-98 temprana;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: SV-98; Bolt: Cerrojo SV-98; Magazine: Cargador SV-98; Optic: 1P88; Stock: Culata SV-98 temprana"
 SV-98 · Culata IZ-180;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: SV-98; Bolt: Cerrojo SV-98; Magazine: Cargador SV-98; Optic: 1P88; Stock: Culata IZ-180"
@@ -1975,7 +1975,7 @@ StG44 · Culata StG44;complete;Alemania;Armas y lanzadores;Francia;EE-731;
 Sten MKII · Culata Sten MKII;incomplete;Reino Unido / Commonwealth;Armas y lanzadores;Francia;;Bolt: Cerrojo Sten
 Sten MKII · Culata Sten MKII mejorada;incomplete;Reino Unido / Commonwealth;Armas y lanzadores;Francia;;Bolt: Cerrojo Sten
 PPD-40 con silenciador (prototipo) · Culata PPD-40;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: PPD-40 con silenciador (prototipo); Magazine: Tambor 7,62x25 subsónico; Bolt: Cerrojo PPD-40"
-PPSh-41 con silenciador (prototipo) · Culata PPSh-41;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: PPSh-41 con silenciador (prototipo); Magazine: Tambor 7,62x25 subsónico; Stock: Culata PPSh-41"
+PPSh-41 con silenciador (prototipo) · Culata PPSh-41;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: PPSh-41 con silenciador (prototipo); Magazine: Tambor 7,62x25 subsónico"
 TOZ-123 · Guardamanos TOZ-123;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-678;
 TOZ-123 · Culata TOZ-123;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-678;
 TOZ-34 · Culata TOZ-34;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-771;
@@ -2115,7 +2115,7 @@ M92 · Cargador Zastava AK;complete;Yugoslavia / Serbia;Armas y lanzadores;Eston
 M92 · Cargador AK bosnio de un nervio;missing;Yugoslavia / Serbia;Armas y lanzadores;Estonia;;Magazine: Cargador AK bosnio de un nervio
 M92 · Cargador AK bosnio de dos nervios;buildable;Yugoslavia / Serbia;Armas y lanzadores;Estonia;;
 M92 · Cargador AK bosnio con lirio;buildable;Yugoslavia / Serbia;Armas y lanzadores;Estonia;;
-wz. 88 Tantal · Empuñadura AK;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: wz. 88 Tantal; Stock: Culata AK plegable de alambre; PistolGrip: Empuñadura AK"
+wz. 88 Tantal · Empuñadura AK;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: wz. 88 Tantal; Stock: Culata AK plegable de alambre"
 wz. 88 Tantal · Empuñadura AK ciruela;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: wz. 88 Tantal; Stock: Culata AK plegable de alambre; PistolGrip: Empuñadura AK ciruela"
 wz. 88 Tantal · Empuñadura AK de madera;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: wz. 88 Tantal; Stock: Culata AK plegable de alambre"
 wz. 88 Tantal · Empuñadura AK negra;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: wz. 88 Tantal; Stock: Culata AK plegable de alambre"
@@ -2135,7 +2135,7 @@ Linterna;complete;Por confirmar;Herramientas;Por asignar;EE-379;
 IMP-1;missing;Por confirmar;Herramientas;Por asignar;;Base: IMP-1
 Aceite de linaza;complete;Por confirmar;Herramientas;Por asignar;EE-1256, EE-1257, EE-1616, AF-257, FR-66, EE-2072;
 Metal Detector Parent;missing;Por confirmar;Herramientas;Por asignar;;Base: Metal Detector Parent
-Metal Restore Tool Parent;complete;Por confirmar;Herramientas;Por asignar;EE-1254, EE-2070, EE-2071;
+Metal Restore Tool Parent;complete;Por confirmar;Herramientas;Por asignar;EE-1254, EE-2071, EE-2070;
 Metal Detector Parent;missing;Por confirmar;Herramientas;Por asignar;;Base: Metal Detector Parent
 Aceite penetrante;complete;Por confirmar;Herramientas;Estonia;EE-2069;
 Metal Restore Tool Parent;complete;Por confirmar;Herramientas;Por asignar;EE-1252, EE-1253;
@@ -2144,10 +2144,10 @@ Linterna de bolsillo;missing;Por confirmar;Herramientas;Por asignar;;Base: Linte
 Activador de óxido;missing;Por confirmar;Herramientas;Por asignar;;Base: Activador de óxido
 Pala;missing;Por confirmar;Herramientas;Por asignar;;Base: Pala
 MPL-50;complete;Por confirmar;Herramientas;Por asignar;EE-1245;
-Pala;missing;Por confirmar;Herramientas;Por asignar;;Base: Pala
+Pala;complete;Por confirmar;Herramientas;Estonia;EE-2090;
 Pala;complete;Por confirmar;Herramientas;Estonia;EE-2074;
 Pala;missing;Por confirmar;Herramientas;Por asignar;;Base: Pala
-Pala;complete;Por confirmar;Herramientas;Estonia;EE-2075;
+Pala;complete;Por confirmar;Herramientas;Estonia;EE-2075, EE-2091;
 Pala alemana de la Primera Guerra Mundial;missing;Alemania;Herramientas;Francia;;Base: Pala alemana de la Primera Guerra Mundial
 Pala alemana de la Segunda Guerra Mundial;complete;Alemania;Herramientas;Por asignar;EE-1249;
 Pala;missing;Por confirmar;Herramientas;Por asignar;;Base: Pala
@@ -2185,7 +2185,7 @@ Proyectil 40x46mm M441;missing;Por confirmar;Munición y accesorios;Por asignar;
 .50 BMG M903 SLAP;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: .50 BMG M903 SLAP
 .50 BMG M962 SLAPT;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: .50 BMG M962 SLAPT
 Granada de instrucción de 51 mm;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Granada de instrucción de 51 mm
-Peine 5.45x39;complete;URSS / Rusia;Munición y accesorios;Afganistán;AF-100;
+Peine 5.45x39;complete;URSS / Rusia;Munición y accesorios;Afganistán;AF-100, AF-296, AF-297;
 Lata 5.45x39mm PS;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Lata 5.45x39mm PS
 Lata 5.45x39mm PP;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Lata 5.45x39mm PP
 Granada de mortero de 5 cm;complete;Por confirmar;Munición y accesorios;Por asignar;EE-473;
@@ -2198,7 +2198,7 @@ Lata de munición de tiro 7.62x54mmR;missing;Por confirmar;Munición y accesorio
 Caja de munición de tiro 7.62x54mmR;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-176, EE-1719;
 Lata de munición de tiro 7.62x54mmR;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Lata de munición de tiro 7.62x54mmR
 Lata 7.62x54mmR PS 7N1;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Lata 7.62x54mmR PS 7N1
-Granada de mortero de 82 mm;complete;Por confirmar;Munición y accesorios;Estonia;EE-501;
+Granada de mortero de 82 mm;complete;Por confirmar;Munición y accesorios;Estonia;EE-501, AF-284;
 Granada de mortero de 8 cm;complete;Por confirmar;Munición y accesorios;Por asignar;EE-409;
 Lata 9x39mm;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Lata 9x39mm
 AB-23;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: AB-23
@@ -2222,7 +2222,7 @@ Vaina alemana de 88 mm · Proyectil alemán de 88 mm;complete;Alemania;Munición
 Vaina rusa de 76 mm · Proyectil ruso de 76 mm;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-258;
 Caja checa de 7.62x39 SV43 trazadora;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Caja checa de 7.62x39 SV43 trazadora
 Caja de munición DShK;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-637, EE-1529;
-F1 soviética;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-496;
+F1 soviética;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-496, AF-279, AF-280, AF-281, AF-282;
 F1 de cerámica;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: F1 de cerámica
 F1 con espoleta Koveshnikov;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-349;
 Granada F1 de instrucción;complete;Por confirmar;Munición y accesorios;Estonia;EE-1723;
@@ -2241,7 +2241,7 @@ Granada M43;complete;Por confirmar;Munición y accesorios;Por asignar;EE-406, EE
 M43 81mm;complete;Estados Unidos;Munición y accesorios;Francia;EE-45;
 M49A2 60mm;complete;Estados Unidos;Munición y accesorios;Francia;EE-34;
 M56 81mm;complete;Por confirmar;Munición y accesorios;Por asignar;EE-48;
-M67;complete;Estados Unidos;Munición y accesorios;Afganistán;AF-4;
+M67;complete;Estados Unidos;Munición y accesorios;Afganistán;AF-4, AF-305;
 Cohete M6A1;complete;Estados Unidos;Munición y accesorios;Francia;EE-171;
 M75;complete;Yugoslavia / Serbia;Munición y accesorios;Estonia;EE-633;
 Cohete de prácticas M7A1;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Cohete de prácticas M7A1
@@ -2281,7 +2281,7 @@ RGD-33;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-297;
 RGD-5;missing;URSS / Rusia;Munición y accesorios;Estonia;;Base: RGD-5
 RGN;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-120;
 ROP-30;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-556, EE-557;
-ROP-40;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-634;
+ROP-40;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-634, AF-316;
 RPG-40;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-303;
 RPG-43;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-643;
 Lata rumana de 7.62x39mm;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Lata rumana de 7.62x39mm
