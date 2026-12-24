@@ -1,5 +1,5 @@
--- 2026-12-24 08:46:15 · botes y herramientas de verdad, con su etiqueta (menú 1.51) d71182315cd9d639
-return {["rev"]="2026-12-24 08:46:15 · botes y herramientas de verdad, con su etiqueta (menú 1.51)",
+-- 2026-12-24 09:34:15 · 36 libros, cada uno de su editorial (menú 1.52) 68a2a11af8676170
+return {["rev"]="2026-12-24 09:34:15 · 36 libros, cada uno de su editorial (menú 1.52)",
 ["objetos"]={"AllItemsBook",
 "AllItemsTeleporter",
 "Armor/6B1",
