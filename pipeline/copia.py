@@ -19,7 +19,7 @@ WIN64 = Path('Osta/Binaries/Win64')
 MODS = WIN64 / 'ue4ss/Mods'
 # Lo que escriben los mods al jugar: la versión más reciente vale para las dos carpetas.
 STATE = ('OstaCheatMenu/config.json', 'OstaAutoIdentify/config.json', 'OstaCheatMenu/diario.tsv', 'OstaCheatMenu/cuentas.tsv',
-         'OstaCheatMenu/mapas-visitas.lua')
+         'OstaCheatMenu/tratos.tsv', 'OstaCheatMenu/mapas-visitas.lua')
 
 
 def build():

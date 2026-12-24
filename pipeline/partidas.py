@@ -26,7 +26,7 @@ def copies(dest=DEST):
 
 
 PROGRESS = ('OstaCheatMenu/config.json', 'OstaCheatMenu/diario.tsv',
-            'OstaCheatMenu/mapas-visitas.lua', 'OstaAutoIdentify/config.json')
+            'OstaCheatMenu/tratos.tsv', 'OstaCheatMenu/mapas-visitas.lua', 'OstaAutoIdentify/config.json')
 
 
 def progress(mods):
