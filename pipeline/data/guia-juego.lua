@@ -1,5 +1,5 @@
--- 2026-12-25 00:46:30 · matrículas, notas en cajas, placas, expedientes y tablón (menú 1.65) 15dea20662371872
-return {["rev"]="2026-12-25 00:46:30 · matrículas, notas en cajas, placas, expedientes y tablón (menú 1.65)",
+-- 2026-12-25 01:18:39 · repaso de modelos, mercados, préstamos y móvil (menú 1.66) dbb47eb6d410b4f1
+return {["rev"]="2026-12-25 01:18:39 · repaso de modelos, mercados, préstamos y móvil (menú 1.66)",
 ["objetos"]={"AllItemsBook",
 "AllItemsTeleporter",
 "Armor/6B1",
