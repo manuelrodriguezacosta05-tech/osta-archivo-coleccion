@@ -48,6 +48,7 @@ def log_errors(text):
     """Errores que los propios mods escriben en el registro de UE4SS. En el menú principal aún no hay partida: es normal."""
     out = []
     for line in text.splitlines():
+        if 'prueba-ajustes.json' in line: continue  # la avería que provoca la propia prueba
         hit = re.search(r'\[Lua\] (?:\[Osta\w+\] )?(.*(?:\.lua:\d+:|[Ee]rror|no disponible).*)', line)
         if not hit:
             hit = re.search(r'(Error loading script.*|\[Osta\w+\] (?:Ajustes|Tiempo|Rendimiento|Mapas|Escenas|Retos|Expediciones|Placas|Hojas|Lamparas|Diario|Idioma|Reloj|Luciernagas|Lluvia|Sonido|Tormenta|Carteles|Panel|Letras|Estufa|Interruptores|Radio|Usar|Colocar|Buzon|Portadas|Rueda|Navidad|Mascotas|Coche|Cabezas|Marcos|Cuentas|Fiestas|Piezas de fiesta|Aviso de fiesta|Mercado|Menu): .*)', line)
