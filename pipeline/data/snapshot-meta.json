@@ -1,5 +1,5 @@
 {
-  "revision": "2026-12-25 12:27:02 · medidas reales, casa de Kabul y arreglos (menú 1.75)",
+  "revision": "2026-12-25 16:57:58 · casa de Zora en Livno y ventanas con vida (menú 1.76)",
   "build": "27512893",
   "snapshot_dates": {
     "Estonia": "2026-12-22",
@@ -10,7 +10,7 @@
   "update_method": "Se actualiza sola al abrir y al cerrar Osta en cualquiera de los dos ordenadores: lee las partidas guardadas y publica una revisión nueva si los datos cambian. No necesita ChatGPT ni Claude. Los cambios sin guardar todavía no aparecen.",
   "autosync": {
     "trigger": "Al abrir y al cerrar el juego",
-    "last_scan": "2026-12-25T12:27:02+01:00"
+    "last_scan": "2026-12-25T16:57:58+01:00"
   },
   "catalogue_build": "27512893",
   "snapshot_times": {
