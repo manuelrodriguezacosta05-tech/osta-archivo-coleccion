@@ -121,7 +121,13 @@
       "Serbian Navy M59",
       "Serbian Police M59"
     ],
-    "refs": [],
+    "refs": [
+      "BA-2",
+      "BA-4",
+      "BA-6",
+      "BA-7",
+      "BA-8"
+    ],
     "why": "Distinguir los emblemas y acabados yugoslavos/serbios posteriores del origen del casco base.",
     "views": "Una frontal de cada variante, con el emblema visible. Puedes ponerlas juntas y señalar el orden.",
     "priority": 2,
