@@ -1001,12 +1001,12 @@
       "health_label": "En buen estado"
     },
     {
-      "date": "1915 · casco base",
-      "date_note": "Acabado de nieve sin fechar.",
-      "end": 1915,
-      "precision": "Modelo base",
-      "source": "adrian",
       "year": 1915,
+      "end": 1915,
+      "date": "1915 · casco base",
+      "precision": "Modelo base",
+      "date_note": "Acabado de nieve sin fechar.",
+      "source": "adrian",
       "ref": "EE-2130",
       "name": "Snow Camo French M15 Adrian",
       "class": "BlueprintGeneratedClass /Game/Items/Helmets/SnowCamoM15Adrian.SnowCamoM15Adrian_C",
