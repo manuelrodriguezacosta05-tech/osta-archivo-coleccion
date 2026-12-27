@@ -32,6 +32,7 @@ def web(visits):
            'Cartas antiguas': 40 * sum(bool(v.get('letter') and v['letter'][0]) for v in visits), 'Expediciones': 60 * sum(bool(v.get('exp')) for v in visits),
            'Gran expedición': 75 * sum(bool(v.get('gran')) for v in visits), 'Entregas a familias': 100 * sum(bool(v.get('gift')) for v in visits),
            'Conjuntos': 35 * sum(len(v.get('conjuntos', [])) for v in visits),
+           'Archivos': 30 * sum(len(v.get('averiguadas', [])) for v in visits), 'Fiestas': 25 * sum(len(v.get('fiestas', [])) for v in visits),
            'Historias': 30 * sum(k for v in visits for *_, k in v.get('historias', []))}
     xp = sum(por.values())
     n, have = nivel(xp)

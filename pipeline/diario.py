@@ -8,6 +8,7 @@ from pathlib import Path
 from config import DATA, mods_dir
 
 FILE = DATA / 'diario.json'
+LISTAS = ('items', 'retos', 'averiguadas', 'fiestas')
 COUNTRY = {'Pine': 'Estonia', 'Birch': 'Estonia', 'Aspen': 'Estonia', 'Ardennes': 'Francia', 'Livno': 'Balcanes',
            'Khost': 'Afganistán', 'Sangin': 'Afganistán'}
 
@@ -35,6 +36,10 @@ def read(path):
                 visits[vid] = {'id': vid, 'map': a[0], 'total': int(a[1]), 'end': at, 'items': [], 'retos': [], 'letter': None, 'exp': None, 'gift': None, 'dia': dia}
                 if len(a) >= 3:
                     visits[vid]['token'] = a[2]
+            elif kind in ('averigua', 'fiesta'):  # pasan sin visita en curso: se le suman a la última en la que salió algo
+                con = [v for v in visits.values() if v['items']]
+                if con:
+                    con[-1].setdefault('averiguadas' if kind == 'averigua' else 'fiestas', []).append(a[-1])
             elif vid in visits:
                 v = visits[vid]
                 if kind == 'objeto':
@@ -72,11 +77,11 @@ def merged(old, path=None):
             visits[vid] = incoming
             continue
         row = visits[vid]
-        for field in ('map', 'total', 'token', 'exp', 'gran', 'gift', 'letter', 'items', 'retos', 'dia'):
+        for field in ('map', 'total', 'token', 'exp', 'gran', 'gift', 'letter', 'items', 'retos', 'averiguadas', 'fiestas', 'dia'):
             a, b = row.get(field), incoming.get(field)
             if b is None or a == b:
                 continue
-            if field in ('items', 'retos') and a is not None:
+            if field in LISTAS and a is not None:
                 if a[:len(b)] == b:
                     continue
                 if b[:len(a)] == a:
@@ -85,7 +90,7 @@ def merged(old, path=None):
             if a is not None:  # nunca frena la web: gana la lista más larga y, si no, lo ya publicado
                 if field != 'dia':
                     warnings.warn(f'Visita {vid}: no coincide {field} con lo publicado')
-                if field not in ('items', 'retos') or len(b) <= len(a):
+                if field not in LISTAS or len(b) <= len(a):
                     continue
             row[field] = b
         row['end'] = max(row['end'], incoming['end'])
