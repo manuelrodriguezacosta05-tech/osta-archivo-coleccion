@@ -121,13 +121,7 @@
       "Serbian Navy M59",
       "Serbian Police M59"
     ],
-    "refs": [
-      "EE-59",
-      "EE-68",
-      "EE-70",
-      "EE-71",
-      "EE-72"
-    ],
+    "refs": [],
     "why": "Distinguir los emblemas y acabados yugoslavos/serbios posteriores del origen del casco base.",
     "views": "Una frontal de cada variante, con el emblema visible. Puedes ponerlas juntas y señalar el orden.",
     "priority": 2,
@@ -140,8 +134,8 @@
       "Soviet TIG PSH-77"
     ],
     "refs": [
-      "EE-639",
-      "EE-640"
+      "EE-640",
+      "EE-639"
     ],
     "why": "Afinar representación del casco y distinguirla del visor Altyn que sabemos que lleva montado.",
     "views": "Frente y lateral; una con visor levantado si puedes hacerlo en el juego.",
@@ -189,11 +183,11 @@
     ],
     "refs": [
       "EE-669",
-      "EE-676",
+      "EE-670",
       "EE-675",
       "EE-674",
       "EE-671",
-      "EE-670",
+      "EE-676",
       "EE-1267"
     ],
     "why": "Describir la conversión concreta en vez de dar un único año a todas las Frolovka.",
@@ -226,8 +220,8 @@
     "refs": [
       "EE-24",
       "EE-29",
-      "EE-406",
       "EE-407",
+      "EE-406",
       "FR-1"
     ],
     "why": "Aquí la forma puede cambiar la atribución de modelo o país. Son las primeras municiones que conviene ver.",
@@ -248,8 +242,8 @@
       "EE-409",
       "EE-473",
       "EE-476",
-      "EE-501",
       "EE-1495",
+      "EE-501",
       "AF-284"
     ],
     "why": "No atribuir modelo y país únicamente por el calibre que muestra el juego. Ya revisado: 12cm Mortar Shell (familia soviética OF-843 probable).",
@@ -264,8 +258,8 @@
       "M56 81mm"
     ],
     "refs": [
-      "EE-48",
-      "EE-2128"
+      "EE-2128",
+      "EE-48"
     ],
     "why": "Confirmar la representación y variante. La fecha de un ejemplar no sale sólo de su designación. Ya revisado en esta tanda: M43 81mm, M49A2 60mm. Pendientes: M56 81mm.",
     "views": "Foto completa de un ejemplar de cada tipo y detalle de las marcas, si existen en la textura.",
@@ -307,27 +301,27 @@
       "EE-402",
       "EE-1637",
       "EE-457",
-      "EE-1644",
       "EE-458",
+      "EE-1644",
       "EE-487",
-      "EE-1649",
       "EE-492",
-      "EE-488",
       "EE-490",
       "EE-493",
+      "EE-1649",
+      "EE-488",
       "AF-271",
       "AF-62",
       "AF-61",
       "AF-60",
-      "FR-3",
       "FR-2",
+      "FR-3",
       "FR-4",
       "FR-26",
+      "FR-228",
       "FR-90",
       "FR-25",
-      "FR-229",
-      "FR-228",
       "FR-27",
+      "FR-229",
       "FR-92"
     ],
     "why": "Precisar forma y, si existen, marcajes. Sin marcas legibles algunas seguirán sin año exacto; los duplicados pueden compartir modelo y diferir en fecha. Ya revisado en esta tanda: German 77mm Casing, German 88mm Casing, French 75mm Casing. Pendientes: 10.5cm Casing, 105mm Howitzer Casing, 122mm Casing, 152mm Casing, Russian 76mm Casing, 50x289R Casing, 50x420R Casing.",
@@ -343,8 +337,8 @@
       "20x99mmR ShVAK Cartridge"
     ],
     "refs": [
-      "EE-315",
       "EE-2137",
+      "EE-315",
       "EE-323"
     ],
     "why": "El calibre/sistema ya figura en el guardado. La duda es el proyectil y acabado concretos, y si la textura aporta marcajes. Ya revisado en esta tanda: 30mm MK108, 37x149mmR French Cartridge, 37x94mmR French Cartridge, 25x194mmR French Hotchkiss Cartridge. Pendientes: 14.5x114mm API, 20x99mmR ShVAK Cartridge.",
@@ -365,8 +359,8 @@
     ],
     "refs": [
       "EE-1647",
-      "EE-556",
       "EE-557",
+      "EE-556",
       "EE-634",
       "EE-637",
       "EE-1529",
@@ -390,10 +384,10 @@
       "Blokadnik Bayonet"
     ],
     "refs": [
+      "EE-932",
       "EE-897",
       "EE-898",
-      "EE-901",
-      "EE-932"
+      "EE-901"
     ],
     "why": "Afinar el patrón de hoja, empuñadura y fijación de los nombres más amplios.",
     "views": "Una de perfil completo por tipo y detalle de empuñadura/guarda. No hace falta repetir ejemplares iguales.",
