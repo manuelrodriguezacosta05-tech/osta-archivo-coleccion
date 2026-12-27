@@ -50,6 +50,8 @@ def read(path):
                     v['exp'] = [a[0], int(a[1]), a[2]]  # historia, capítulo, pieza
                 elif kind == 'historia':
                     v.setdefault('historias', []).append([a[0], a[1], int(a[2])])  # clave, quién era y con cuántas piezas
+                elif kind == 'conjunto':
+                    v.setdefault('conjuntos', []).append([a[0], a[1], int(a[2])])  # clave, qué era y con cuántas piezas
                 elif kind == 'gran':
                     v['gran'] = [int(a[0]), a[1]]  # capítulo de la gran expedición y pieza
                 elif kind == 'entrega':
