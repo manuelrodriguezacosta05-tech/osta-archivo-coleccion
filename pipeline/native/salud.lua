@@ -313,6 +313,17 @@ local steps={
  [81]=function()
     try('entrar en '..dig,function() assert(map()==dig,map()) end)
     try('contador del mapa',function() local c=Maps.state();assert(Maps.hud_spec() and c and c.items and #c.items>20,'no cuenta lo enterrado') end)
+    try('el campo: hoyos, tierra y conjuntos',function() local C,D,T,Ma=require('campo'),require('tierra_datos'),require('campo_textos'),require('mallas')
+        for v=1,C.VAR do for n=1,4 do assert(Ma.lista('T_hoyo_'..n..'_'..v),'sin hoyo '..n..' '..v) end end;for v=1,C.TAP do assert(Ma.lista('T_tapado_'..v),'sin tapado') end
+        for m,r in pairs(T.REGION) do assert(D[m] and T.SITIO[m] and T.VOCES[r],m);for c=1,35 do assert(C.capa(m,c) and C.capa(m,c,true),m..' '..c) end end
+        for _,x in ipairs(T.CONJ) do local libre;for _,d in ipairs(x.dice) do libre=libre or type(d)=='string' end;assert(libre,'sin frase para todo: '..x.id);assert(#T.RUMOR[x.id]>0,x.id) end
+        for r,l in pairs(T.VOCES) do for _,v in ipairs(l) do assert(require('papeles').de(v[1]):find('^v_')==nil,'sin papel propio '..v[1]) end end
+        local a=C.aqui();assert(a,'el mapa no se reconoce');local cur=Maps.state();assert(#a.hu>5,'sin huella');for _,c in ipairs(a.c) do assert(#c.q>=3 and #C.frase(c)>10 and not C.frase(c):find('[{}]'),c.id) end
+        local p=H.GetPlayer():K2_GetActorLocation();local g=require('hitos').ground(p.X+150,p.Y,p.Z);assert(g,'sin suelo');local n=#a.h;local h=C.palada(p.X+150,p.Y,g,cur.map);assert(#a.h==n+1 and h.n==1);local v=C._().vivos[h];assert(v and v:IsValid() and v.StaticMeshComponent:GetCollisionEnabled()==0,'no se ve')
+        for i=0,v.StaticMeshComponent:GetNumMaterials()-1 do local m=v.StaticMeshComponent:GetMaterial(i);assert(m:IsValid() and not m:GetFName():ToString():find('WorldGrid'),'sin material') end;h.t=true;C._().monta(h,cur.map);assert(v.StaticMeshComponent.StaticMesh:GetFName():ToString():find('tapado'),'no se tapa');v:K2_DestroyActor();table.remove(a.h);a.hoyos=a.hoyos-1 end)
+    try('cuaderno de campo y rumores',function() local C,Cu,Pa,Q=require('campo'),require('cuaderno'),require('papel'),require('cuentas');local s=C.casilla();local n0,nr,d0=#s.rum,s.nr,s.dichos;s.dichos={}
+        for _,r in ipairs({'est','fra','bal','afg'}) do for _=1,4 do local x=C.inventa(r);assert(x and not x.texto:find('[{}]') and not x.texto:find(' de el ') and #x.texto<330,x and x.texto);C.leido(x.n) end end
+        Cu.abre();assert(Pa.viva() and Q.leyendo and Q.pasa,'no se abre');local P=Cu.paginas();for _=1,math.min(6,#P-1) do assert(Q.pasa('derecha') and Pa.viva(),'no pasa la hoja') end;Q.cierra();assert(not Pa.viva() and not Q.pasa,'no se cierra');while #s.rum>n0 do table.remove(s.rum) end;s.nr,s.dichos=nr,d0 end)
     try('objetos enterrados',function() assert(#(FindAllOf('BuriedItemSpawner_C') or {})>0,'no encuentro el generador') end)
     try('panel en el mapa',panels);require('tiempo').forzar={h=7.5,clima='claro'}
  end,
