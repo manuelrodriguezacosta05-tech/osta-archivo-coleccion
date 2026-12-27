@@ -18,7 +18,7 @@ import native
 import logros
 import oficio
 import series
-from config import COCHE, DATA, DOCS, HOMES, SAVES, TRANSIT, WORK, game_build, game_running
+from config import COCHE, DATA, DOCS, ENVIO, HOMES, OTRAS, SAVES, TRANSIT, WORK, game_build, game_running, mods_dir
 from inventory import build_inventory
 from read_save import parse_items
 
@@ -39,11 +39,48 @@ def dump(path, value, compact=False):
     tmp.replace(path)
 
 
+def en_camino(path, classes):
+    """Lo que va por correo de una casa a otra: ya no está en ninguna partida, lo tiene apuntado el mod (envios.lua).
+    `fresco`: el juego aún no ha guardado, así que sigue contando en la casa de donde sale."""
+    try:
+        slot = (json.loads(path.read_text(encoding='utf-8-sig')).get('envios') or {}).get('1') or {}
+    except (OSError, ValueError, AttributeError):
+        return []
+    ids = {c['path'].split(' ')[-1]: c['id'] for c in classes.values()}
+    lista = lambda x: x if isinstance(x, list) else []
+    rows = []
+
+    def add(p, parts, metal, wood, durability, broken, inside):
+        if p in ids:
+            rows.append({'index': len(rows) + 1, 'ID': ids[p], 'Transform': {}, 'SellingPrice': 0, 'IsForSale': False,
+                         'MetalsRestored': metal is not False, 'WoodRestored': wood is not False, 'Toggled': False,
+                         'Durability': durability or 1, 'AttachedParts': [ids[x] for x in lista(parts) if x in ids],
+                         'SimulatesPhysics': False, 'IsInMuseumSlot': False, 'ItemInBox': ids.get(inside, 0),
+                         'BeyondRepair': broken is True, 'DisablePriceTag': False, 'ExtraVariables': {'serialized_bytes': 8}})
+
+    def crate(o):
+        add(o.get('p'), o.get('z'), o.get('m'), o.get('w'), o.get('d'), o.get('b'), o.get('c'))
+        for x in lista(o.get('l')):
+            crate(x)
+
+    pending = [c for o in lista(slot.get('l')) if o.get('mio') and not o.get('fresco') and o.get('e') in ('camino', 'aduana') for c in lista(o.get('c'))]
+    pending += [p for p in lista(slot.get('p')) if p.get('mio') and (p.get('e') in ('listo', 'suelto') or p.get('e') == 'puesto' and not p.get('fijo'))]
+    for c in pending:
+        if c.get('j'):
+            crate(c['j'])
+        else:
+            k = c.get('k') or {}
+            add(c.get('p'), k.get('piezas'), k.get('metal'), k.get('madera'), k.get('dur'), False, None)
+    return rows
+
+
 def read_saves(saves=SAVES, min_age=10, log=print):
     """Copia estable de los tres guardados. Espera si alguno se está escribiendo."""
     items, hashes, dates = [], {}, {}
-    for filename, (origin, prefix) in HOMES.items():
+    for filename, (origin, prefix) in (HOMES | OTRAS).items():
         source = saves / filename
+        if not source.exists() and filename in OTRAS:
+            continue
         if not source.exists():
             raise SyncError(f'Falta el guardado {filename}; no se publica un inventario parcial.')
         for attempt in range(12):
@@ -82,6 +119,10 @@ def read_saves(saves=SAVES, min_age=10, log=print):
             for row in cargo:
                 row.update(origin=COCHE, uid=f'{filename[5:-4]}-{row["index"]}')
                 items.append(row)
+    if saves == SAVES and (mods := mods_dir()):
+        for row in en_camino(mods / 'OstaCheatMenu/config.json', load('classes.json')):
+            row.update(origin=ENVIO, uid=f'Correo-{row["index"]}')
+            items.append(row)
     for filename, digest in hashes.items():
         if hashlib.sha256((saves / filename).read_bytes()).hexdigest() != digest:
             raise SyncError('Un guardado cambió durante la lectura; se reintentará.')
@@ -119,7 +160,7 @@ def generate(items, dates, reason, base_inventory=None, base_raw=None, use_nativ
     meta.update(revision=now.strftime('%Y-%m-%d %H:%M:%S') + ' · ' + reason,
                 snapshot_times=dates,
                 snapshot_dates={k: v[:10] for k, v in dates.items()},
-                scope='Inventarios guardados de Estonia, Francia y Afganistán. Casa recomendada indica la propuesta de exposición; ubicación guardada indica dónde está el objeto.',
+                scope='Inventarios guardados de Estonia, Francia, Afganistán y los Balcanes. Casa recomendada indica la propuesta de exposición; ubicación guardada indica dónde está el objeto.',
                 update_method='Se actualiza sola al abrir y al cerrar Osta en cualquiera de los dos ordenadores: lee las partidas guardadas y publica una revisión nueva si los datos cambian. No necesita ChatGPT ni Claude. Los cambios sin guardar todavía no aparecen.',
                 autosync={'trigger': 'Al abrir y al cerrar el juego', 'last_scan': now.isoformat(timespec='seconds')})
     files = {'inventory.json': {'items': rows}, 'raw-items.json': items, 'classes.json': classes,

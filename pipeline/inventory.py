@@ -10,13 +10,13 @@ import json
 
 import epocas
 import rules
-from config import COCHE
+from config import COCHE, ENVIO
 
 HISTORY = ['year', 'end', 'date', 'precision', 'date_note', 'source', 'source_title', 'source_url', 'identification',
            'historical_origin', 'date_basis', 'historical_status', 'confirmed_details', 'uncertain_details',
            'historical_sources', 'photo_review', 'photo_representative_ref', 'photo_batch', 'photo_numbers']
 DISPLAY_CATS = ('Receivers', 'Helmets', 'UXO', 'Misc')
-PREFIX = {'Estonia': 'EE', 'Afganistán': 'AF', 'Francia': 'FR', COCHE: 'EE'}
+PREFIX = {'Estonia': 'EE', 'Afganistán': 'AF', 'Francia': 'FR', 'Balcanes': 'BA', COCHE: 'EE', ENVIO: 'EE'}
 
 
 def mount_key(item):

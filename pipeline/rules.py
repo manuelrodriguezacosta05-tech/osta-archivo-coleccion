@@ -7,7 +7,7 @@ plantillas nativas actuales.
 """
 import json
 import re
-from config import COCHE, DATA
+from config import COCHE, DATA, ENVIO
 
 country = {}
 family = {}
@@ -153,7 +153,7 @@ def classify(r):
             c = next(iter(countries)) if len(countries) == 1 else 'Compatibilidad compartida'
             basis = 'Compatibilidad del juego: ' + ', '.join(par)
         # Los repuestos occidentales viajan con la colección; los compartidos se quedan en origen.
-        base = 'Estonia' if r['origin'] == COCHE else r['origin']
+        base = 'Estonia' if r['origin'] in (COCHE, ENVIO) else r['origin']
         if base == 'Estonia' and c in ('Alemania', 'Estados Unidos', 'Reino Unido / Commonwealth', 'Francia', 'Bélgica'):
             h = 'Francia'
         else:

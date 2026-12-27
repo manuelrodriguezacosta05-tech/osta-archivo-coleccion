@@ -16,7 +16,8 @@ const SLOTS = {Liner: 'Interior', Stock: 'Culata', Magazine: 'Cargador', Bolt: '
 const HOUSES = [
   ['Estonia', 'Rusia imperial, URSS, Báltico y bloque oriental; caza y transformaciones civiles aparte.'],
   ['Francia', 'Alemania, Reino Unido, Estados Unidos, Francia y Bélgica, por tipo y año del modelo.'],
-  ['Afganistán', 'Guerra Fría oriental, material occidental moderno y tradición regional.']];
+  ['Afganistán', 'Guerra Fría oriental, material occidental moderno y tradición regional.'],
+  ['Balcanes', 'Lo de Yugoslavia, en la casa de Livno.']];
 // Revisiones fotográficas ya hechas (capturas de la partida en media/).
 const REVIEWED = [
   ['pickelhaube-1891', 'M1891 Pickelhaube', 'Configuración visible de 1897 o posterior por la escarapela imperial. Nombre del juego conservado.', 'EE-1030'],
@@ -114,7 +115,7 @@ function renderOverview() {
     '<div class="overview-head"><h1>La colección,<br>sala por sala</h1><div class="revision"><span>Revisión ' + E(last ? fmtDateTime(last) : m.revision) + '</span>' +
     (ds ? '<button class="row-title" data-go="photos">' + stamp(ds === 1 ? '1 duda abierta' : ds + ' dudas abiertas') + '</button>' : stamp('Sin dudas', 'green')) + '</div></div>' +
     '<div class="figures">' +
-    figure(num(m.inventory_count), (D.inventory.some(r => r.origin === 'En el coche') ? 'objetos entre las casas y el coche' : 'objetos en las tres casas'), 'Inventario', 'collection') +
+    figure(num(m.inventory_count), (D.inventory.some(r => r.origin === 'En camino por correo') ? 'objetos entre las casas y los que van por correo' : D.inventory.some(r => r.origin === 'En el coche') ? 'objetos entre las casas y el coche' : 'objetos en las cuatro casas'), 'Inventario', 'collection') +
     figure(num(m.display_count), 'en buen estado y seleccionados', 'En exposición', 'collection') +
     figure(num(achieved) + '<small> / ' + num(orig.length) + '</small>', 'opciones originales completas', 'Objetivos cubiertos', 'missing') +
     figure(num(build.length), 'con tus repuestos sueltos', 'Puedes montar', 'buildable') +
