@@ -19732,6 +19732,254 @@
       "key": "1355:",
       "attached": {},
       "rejected": {}
+    },
+    "1547:1551": {
+      "slots": [
+        {
+          "tags": [
+            "AASight",
+            "Part"
+          ],
+          "has_mesh": false,
+          "name": "AASight"
+        },
+        {
+          "tags": [
+            "Stock",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": false,
+          "name": "Stock"
+        },
+        {
+          "tags": [
+            "Grip",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true,
+          "name": "Grip"
+        },
+        {
+          "tags": [
+            "Bipod",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": false,
+          "name": "Bipod"
+        }
+      ],
+      "complete": false,
+      "IsOrginal": true,
+      "attached": [
+        "BlueprintGeneratedClass /Game/Items/Parts/MG34PistolGrip.MG34PistolGrip_C"
+      ],
+      "original_error": "nil",
+      "key": "1547:1551",
+      "rejected": {},
+      "missing_native": {},
+      "original_check": true
+    },
+    "95:230": {
+      "slots": [
+        {
+          "tags": [
+            "Part1",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true,
+          "name": "Magazine"
+        },
+        {
+          "tags": [
+            "Part2",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": false,
+          "name": "Stock"
+        },
+        {
+          "tags": [
+            "Part3",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": false,
+          "name": "Bolt"
+        },
+        {
+          "tags": [
+            "Part4",
+            "Part"
+          ],
+          "has_mesh": false,
+          "name": "Muzzle"
+        }
+      ],
+      "complete": false,
+      "IsOrginal": true,
+      "attached": [
+        "BlueprintGeneratedClass /Game/Items/Parts/MosinMagazine.MosinMagazine_C"
+      ],
+      "original_error": "nil",
+      "key": "95:230",
+      "rejected": {},
+      "missing_native": {},
+      "original_check": true
+    },
+    "107:": {
+      "slots": [
+        {
+          "tags": [
+            "Part1",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": false,
+          "name": "Magazine"
+        },
+        {
+          "tags": [
+            "Part2",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": false,
+          "name": "Stock"
+        },
+        {
+          "tags": [
+            "Part3",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": false,
+          "name": "Bolt"
+        },
+        {
+          "tags": [
+            "Part4",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": false,
+          "name": "Bipod"
+        }
+      ],
+      "complete": false,
+      "IsOrginal": true,
+      "attached": {},
+      "original_error": "nil",
+      "key": "107:",
+      "rejected": {},
+      "missing_native": {},
+      "original_check": true
+    },
+    "1645:": {
+      "slots": {},
+      "complete": true,
+      "IsOrginal": true,
+      "attached": {},
+      "original_error": "nil",
+      "key": "1645:",
+      "rejected": {},
+      "missing_native": {},
+      "original_check": true
+    },
+    "1491:": {
+      "slots": [
+        {
+          "tags": [
+            "Part1",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": false,
+          "name": "Magazine"
+        },
+        {
+          "tags": [
+            "Part2",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": false,
+          "name": "Stock"
+        },
+        {
+          "tags": [
+            "Part3",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": false,
+          "name": "Bolt"
+        },
+        {
+          "tags": [
+            "Upper",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": false,
+          "name": "Upper"
+        }
+      ],
+      "complete": false,
+      "IsOrginal": true,
+      "attached": {},
+      "original_error": "nil",
+      "key": "1491:",
+      "rejected": {},
+      "missing_native": {},
+      "original_check": true
+    },
+    "1647:": {
+      "slots": {},
+      "complete": true,
+      "IsOrginal": true,
+      "attached": {},
+      "original_error": "nil",
+      "key": "1647:",
+      "rejected": {},
+      "missing_native": {},
+      "original_check": true
+    },
+    "1646:": {
+      "slots": {},
+      "complete": true,
+      "IsOrginal": true,
+      "attached": {},
+      "original_error": "nil",
+      "key": "1646:",
+      "rejected": {},
+      "missing_native": {},
+      "original_check": true
+    },
+    "1619:": {
+      "slots": [
+        {
+          "tags": [
+            "Part",
+            "Shell",
+            "Required"
+          ],
+          "has_mesh": false,
+          "name": "Shell"
+        }
+      ],
+      "complete": false,
+      "IsOrginal": true,
+      "attached": {},
+      "original_error": "nil",
+      "key": "1619:",
+      "rejected": {},
+      "missing_native": {},
+      "original_check": true
     }
   },
   "templates": {
@@ -24486,66 +24734,66 @@
     "107": {
       "natural": [
         {
-          "name": "DP-27 Bipod",
-          "slot": "Part4",
           "weight": 700,
+          "slot": "Part4",
+          "name": "DP-27 Bipod",
           "path": "BlueprintGeneratedClass /Game/Items/Parts/DP27Bipod.DP27Bipod_C"
         },
         {
-          "name": "DP-27 Bolt",
-          "slot": "Part3",
           "weight": 1000,
+          "slot": "Part3",
+          "name": "DP-27 Bolt",
           "path": "BlueprintGeneratedClass /Game/Items/Parts/DP27Bolt.DP27Bolt_C"
         },
         {
-          "name": "DP-27 Magazine",
-          "slot": "Part1",
           "weight": 250,
+          "slot": "Part1",
+          "name": "DP-27 Magazine",
           "path": "BlueprintGeneratedClass /Game/Items/Parts/DP27Magazine.DP27Magazine_C"
         },
         {
-          "name": "DP-27 Stock",
-          "slot": "Part2",
           "weight": 400,
+          "slot": "Part2",
+          "name": "DP-27 Stock",
           "path": "BlueprintGeneratedClass /Game/Items/Parts/DP27Stock.DP27Stock_C"
         }
       ],
       "slots": [
         {
-          "name": "Magazine",
-          "has_mesh": true,
           "tags": [
             "Part1",
             "Part",
             "Required"
-          ]
+          ],
+          "has_mesh": false,
+          "name": "Magazine"
         },
         {
-          "name": "Stock",
-          "has_mesh": false,
           "tags": [
             "Part2",
             "Part",
             "Required"
-          ]
+          ],
+          "has_mesh": false,
+          "name": "Stock"
         },
         {
-          "name": "Bolt",
-          "has_mesh": false,
           "tags": [
             "Part3",
             "Part",
             "Required"
-          ]
+          ],
+          "has_mesh": false,
+          "name": "Bolt"
         },
         {
-          "name": "Bipod",
-          "has_mesh": true,
           "tags": [
             "Part4",
             "Part",
             "Required"
-          ]
+          ],
+          "has_mesh": false,
+          "name": "Bipod"
         }
       ],
       "path": "BlueprintGeneratedClass /Game/Items/Receivers/DP27.DP27_C"
@@ -25358,49 +25606,48 @@
       ]
     },
     "95": {
-      "path": "BlueprintGeneratedClass /Game/Items/Receivers/Mosins/M9130.M9130_C",
       "natural": [
         {
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/MosinMagazine.MosinMagazine_C",
           "weight": 1000,
           "slot": "Part1",
-          "name": "Mosin Magazine"
+          "name": "Mosin Magazine",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/MosinMagazine.MosinMagazine_C"
         },
         {
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/M9130Bolt.M9130Bolt_C",
           "weight": 700,
           "slot": "Part3",
-          "name": "M91/30 Bolt"
+          "name": "M91/30 Bolt",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/M9130Bolt.M9130Bolt_C"
         },
         {
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/M9130Stock.M9130Stock_C",
           "weight": 500,
           "slot": "Part2",
-          "name": "M91/30 Stock"
+          "name": "M91/30 Stock",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/M9130Stock.M9130Stock_C"
         },
         {
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/M9130Bayonet.M9130Bayonet_C",
           "weight": 400,
           "slot": "Part4",
-          "name": "M91/30 Bayonet"
+          "name": "M91/30 Bayonet",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/M9130Bayonet.M9130Bayonet_C"
         },
         {
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/BlokadnikK98Bayonet.BlokadnikK98Bayonet_C",
           "weight": 100,
           "slot": "Part4",
-          "name": "Blokadnik Bayonet"
+          "name": "Blokadnik Bayonet",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/BlokadnikK98Bayonet.BlokadnikK98Bayonet_C"
         },
         {
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/M91Bolt.M91Bolt_C",
           "weight": 50,
           "slot": "Part3",
-          "name": "M1891 Bolt"
+          "name": "M1891 Bolt",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/M91Bolt.M91Bolt_C"
         },
         {
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/BramitDevice.BramitDevice_C",
           "weight": 5,
           "slot": "Part4",
-          "name": "Bramit Mosin Suppressor"
+          "name": "Bramit Mosin Suppressor",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/BramitDevice.BramitDevice_C"
         }
       ],
       "slots": [
@@ -25419,7 +25666,7 @@
             "Part",
             "Required"
           ],
-          "has_mesh": true,
+          "has_mesh": false,
           "name": "Stock"
         },
         {
@@ -25439,7 +25686,8 @@
           "has_mesh": false,
           "name": "Muzzle"
         }
-      ]
+      ],
+      "path": "BlueprintGeneratedClass /Game/Items/Receivers/Mosins/M9130.M9130_C"
     },
     "1443": {
       "slots": [
@@ -29668,39 +29916,39 @@
     "1619": {
       "natural": [
         {
-          "name": "BR-365K Shell",
-          "slot": "Shell",
           "weight": 45,
+          "slot": "Shell",
+          "name": "BR-365K Shell",
           "path": "BlueprintGeneratedClass /Game/Items/UXO/BR365KShell.BR365KShell_C"
         },
         {
-          "name": "BR-365P Shell",
-          "slot": "Shell",
           "weight": 10,
+          "slot": "Shell",
+          "name": "BR-365P Shell",
           "path": "BlueprintGeneratedClass /Game/Items/UXO/BR365PShell.BR365PShell_C"
         },
         {
-          "name": "BR-365 Shell",
-          "slot": "Shell",
           "weight": 45,
+          "slot": "Shell",
+          "name": "BR-365 Shell",
           "path": "BlueprintGeneratedClass /Game/Items/UXO/BR365Shell.BR365Shell_C"
         },
         {
-          "name": "O-365K Shell",
-          "slot": "Shell",
           "weight": 150,
+          "slot": "Shell",
+          "name": "O-365K Shell",
           "path": "BlueprintGeneratedClass /Game/Items/UXO/O365KShell.O365KShell_C"
         }
       ],
       "slots": [
         {
-          "name": "Shell",
-          "has_mesh": true,
           "tags": [
             "Part",
             "Shell",
             "Required"
-          ]
+          ],
+          "has_mesh": false,
+          "name": "Shell"
         }
       ],
       "path": "BlueprintGeneratedClass /Game/Items/UXO/Casings/85x629mmCasing.85x629mmCasing_C"
@@ -30066,6 +30314,190 @@
         }
       ],
       "path": "BlueprintGeneratedClass /Game/Items/Receivers/MPiKM72.MPiKM72_C"
+    },
+    "1491": {
+      "natural": [
+        {
+          "weight": 1000,
+          "slot": "Upper",
+          "name": "PPSh-41 Upper Receiver",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/PPSh41Upper.PPSh41Upper_C"
+        },
+        {
+          "weight": 900,
+          "slot": "Part3",
+          "name": "PPSh-41 Bolt",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/PPSh41Bolt.PPSh41Bolt_C"
+        },
+        {
+          "weight": 500,
+          "slot": "Part1",
+          "name": "PPSh-41 Magazine",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/PPSh41StickMagazine.PPSh41StickMagazine_C"
+        },
+        {
+          "weight": 300,
+          "slot": "Part1",
+          "name": "PPSh-41 Drum Magazine",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/PPSh41DrumMagazine.PPSh41DrumMagazine_C"
+        },
+        {
+          "weight": 700,
+          "slot": "Part2",
+          "name": "PPSh-41 Stock",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/PPSh41Stock.PPSh41Stock_C"
+        },
+        {
+          "weight": 0,
+          "slot": "Upper",
+          "name": "PPSh-41 Early Upper Receiver",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/PPSh41EarlyUpper.PPSh41EarlyUpper_C"
+        },
+        {
+          "weight": 1,
+          "slot": "Part1",
+          "name": "Early Simple PPSh-41 Magazine",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/EarlyPPSh41StickMagazine.EarlyPPSh41StickMagazine_C"
+        },
+        {
+          "weight": 1,
+          "slot": "Part1",
+          "name": "Early Ribbed PPSh-41 Magazine",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/EarlyRibbedPPSh41StickMagazine.EarlyRibbedPPSh41StickMagazine_C"
+        },
+        {
+          "weight": 1,
+          "slot": "Part1",
+          "name": "Later Ribbed PPSh-41 Magazine",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/LaterRibbedPPSh41StickMagazine.LaterRibbedPPSh41StickMagazine_C"
+        }
+      ],
+      "slots": [
+        {
+          "tags": [
+            "Part1",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": false,
+          "name": "Magazine"
+        },
+        {
+          "tags": [
+            "Part2",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": false,
+          "name": "Stock"
+        },
+        {
+          "tags": [
+            "Part3",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": false,
+          "name": "Bolt"
+        },
+        {
+          "tags": [
+            "Upper",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": false,
+          "name": "Upper"
+        }
+      ],
+      "path": "BlueprintGeneratedClass /Game/Items/Receivers/LaterPPSh41.LaterPPSh41_C"
+    },
+    "1647": {
+      "natural": {},
+      "slots": {},
+      "path": "BlueprintGeneratedClass /Game/Items/Misc/TallDeathCap.TallDeathCap_C"
+    },
+    "1547": {
+      "natural": [
+        {
+          "weight": 50,
+          "slot": "Bipod",
+          "name": "MG34 Bipod",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/MG34Bipod.MG34Bipod_C"
+        },
+        {
+          "weight": 100,
+          "slot": "Grip",
+          "name": "MG34 Pistol Grip",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/MG34PistolGrip.MG34PistolGrip_C"
+        },
+        {
+          "weight": 30,
+          "slot": "Stock",
+          "name": "MG34 Bakelite Stock",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/MG34BakeliteStock.MG34BakeliteStock_C"
+        },
+        {
+          "weight": 30,
+          "slot": "Stock",
+          "name": "MG34 Wood Stock",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/MG34Stock.MG34Stock_C"
+        },
+        {
+          "weight": 5,
+          "slot": "AASight",
+          "name": "MG34 Anti Aircraft Sight",
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/MG34AntiAirSight.MG34AntiAirSight_C"
+        }
+      ],
+      "slots": [
+        {
+          "tags": [
+            "AASight",
+            "Part"
+          ],
+          "has_mesh": false,
+          "name": "AASight"
+        },
+        {
+          "tags": [
+            "Stock",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": false,
+          "name": "Stock"
+        },
+        {
+          "tags": [
+            "Grip",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true,
+          "name": "Grip"
+        },
+        {
+          "tags": [
+            "Bipod",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": false,
+          "name": "Bipod"
+        }
+      ],
+      "path": "BlueprintGeneratedClass /Game/Items/Receivers/MG34.MG34_C"
+    },
+    "1645": {
+      "natural": {},
+      "slots": {},
+      "path": "BlueprintGeneratedClass /Game/Items/Misc/SmallDeathCap.SmallDeathCap_C"
+    },
+    "1646": {
+      "natural": {},
+      "slots": {},
+      "path": "BlueprintGeneratedClass /Game/Items/Misc/MediumDeathCap.MediumDeathCap_C"
     }
   }
 }

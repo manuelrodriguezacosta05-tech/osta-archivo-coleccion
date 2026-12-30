@@ -61,16 +61,16 @@ Caja de munición 9x18;missing;Por confirmar;Cajas y vitrinas;Por asignar;;Base:
 Crate Parent;complete;Por confirmar;Cajas y vitrinas;Estonia;EE-2125;
 Vitrina;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1089, EE-1088, FR-170;
 Crate Parent;complete;Por confirmar;Cajas y vitrinas;Por asignar;EE-1101, EE-1100, AF-347;
-Crate Parent;complete;Por confirmar;Cajas y vitrinas;Estonia;EE-1930, EE-2212, AF-327;
-Crate Parent;complete;Por confirmar;Cajas y vitrinas;Estonia;EE-2094, EE-1093, EE-1933, EE-1094, EE-2096, EE-2103, EE-1092, EE-2102, EE-2061, EE-2101, AF-343, AF-189, AF-346, AF-345, AF-344, AF-329, AF-188, AF-342, AF-328, EE-2093, EE-2100, EE-2095, FR-63, FR-64, FR-173, FR-65, FR-172, FR-353, FR-352, EE-2124, EE-2092, EE-2097, EE-2104, EE-1091, EE-2099, EE-2213, EE-2098, EE-2106, EE-2110, EE-2108, EE-2122, EE-2109, EE-2105, EE-2115, EE-2123, EE-2112, EE-2121, EE-2107, EE-2116, EE-2114, EE-2119, BA-65, BA-66, BA-67, BA-68, BA-69;
+Crate Parent;complete;Por confirmar;Cajas y vitrinas;Estonia;EE-1930, EE-2301, EE-2212, AF-327;
+Crate Parent;complete;Por confirmar;Cajas y vitrinas;Estonia;EE-2094, EE-1093, EE-1933, EE-1094, EE-2096, EE-2103, EE-1092, EE-2102, EE-2061, EE-2101, EE-2302, AF-343, AF-189, AF-346, AF-345, AF-344, AF-329, AF-188, AF-342, AF-328, EE-2093, EE-2100, EE-2095, FR-63, FR-64, FR-173, FR-65, FR-172, FR-353, FR-352, EE-2124, EE-2092, EE-2097, EE-2104, EE-1091, EE-2099, EE-2213, EE-2098, EE-2106, EE-2110, EE-2108, EE-2122, EE-2109, EE-2105, EE-2115, EE-2123, EE-2112, EE-2121, EE-2107, EE-2116, EE-2114, EE-2119, BA-65, BA-66, BA-67, BA-68, BA-69;
 Caja del PSH-77;missing;URSS / Rusia;Cajas y vitrinas;Estonia;;Base: Caja del PSH-77
 Caja de granadas RDG-2;missing;URSS / Rusia;Cajas y vitrinas;Estonia;;Base: Caja de granadas RDG-2
 Crate Parent;complete;Por confirmar;Cajas y vitrinas;Estonia;EE-1700, EE-1086, EE-1701, EE-1085, EE-1087, EE-1084;
 Vitrina;complete;Por confirmar;Cajas y vitrinas;Francia;FR-331;
 ItemParent;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: ItemParent
 ItemParent;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: ItemParent
-Rebozuelo;missing;Alemania;Alimentos;Francia;;Base: Rebozuelo
-Parasol;missing;Por confirmar;Alimentos;Por asignar;;Base: Parasol
+Rebozuelo;complete;Alemania;Alimentos;Estonia;EE-2283;
+Parasol;complete;Por confirmar;Alimentos;Estonia;EE-2295;
 Rebozuelo;missing;Alemania;Alimentos;Francia;;Base: Rebozuelo
 Baguette;missing;Por confirmar;Alimentos;Por asignar;;Base: Baguette
 Agua grande;missing;Por confirmar;Alimentos;Por asignar;;Base: Agua grande
@@ -95,10 +95,10 @@ Kéfir;missing;Por confirmar;Alimentos;Por asignar;;Base: Kéfir
 Boletus;missing;Por confirmar;Alimentos;Por asignar;;Base: Boletus
 Limonada;missing;Por confirmar;Alimentos;Por asignar;;Base: Limonada
 Sopa de albóndigas;missing;Por confirmar;Alimentos;Por asignar;;Base: Sopa de albóndigas
-Parasol;missing;Por confirmar;Alimentos;Por asignar;;Base: Parasol
-Rebozuelo;missing;Alemania;Alimentos;Francia;;Base: Rebozuelo
-Parasol;missing;Por confirmar;Alimentos;Por asignar;;Base: Parasol
-Boletus;missing;Por confirmar;Alimentos;Por asignar;;Base: Boletus
+Parasol;complete;Por confirmar;Alimentos;Estonia;EE-2288, EE-2289;
+Rebozuelo;complete;Alemania;Alimentos;Estonia;EE-2280, EE-2281, EE-2282;
+Parasol;complete;Por confirmar;Alimentos;Estonia;EE-2292, EE-2293, EE-2294;
+Boletus;complete;Por confirmar;Alimentos;Estonia;EE-2297, EE-2298, EE-2299, EE-2300;
 Leche;missing;Por confirmar;Alimentos;Por asignar;;Base: Leche
 Agua mineral;missing;Por confirmar;Alimentos;Por asignar;;Base: Agua mineral
 Mulgipuder;missing;Por confirmar;Alimentos;Por asignar;;Base: Mulgipuder
@@ -107,19 +107,19 @@ Arroz pilaf;missing;Por confirmar;Alimentos;Por asignar;;Base: Arroz pilaf
 Gambas;missing;Por confirmar;Alimentos;Por asignar;;Base: Gambas
 Calabaza;missing;Por confirmar;Alimentos;Por asignar;;Base: Calabaza
 Sándwich;missing;Por confirmar;Alimentos;Por asignar;;Base: Sándwich
-Parasol;missing;Por confirmar;Alimentos;Por asignar;;Base: Parasol
+Parasol;complete;Por confirmar;Alimentos;Estonia;EE-2287;
 Rebozuelo;missing;Alemania;Alimentos;Francia;;Base: Rebozuelo
-Boletus;missing;Por confirmar;Alimentos;Por asignar;;Base: Boletus
+Boletus;complete;Por confirmar;Alimentos;Estonia;EE-2296;
 Muslo de pollo;missing;Por confirmar;Alimentos;Por asignar;;Base: Muslo de pollo
 Solyanka;missing;Por confirmar;Alimentos;Por asignar;;Base: Solyanka
 Chuletón;missing;URSS / Rusia;Alimentos;Estonia;;Base: Chuletón
-Parasol;missing;Por confirmar;Alimentos;Por asignar;;Base: Parasol
+Parasol;complete;Por confirmar;Alimentos;Estonia;EE-2284, EE-2285, EE-2286;
 Tarkhuna;missing;Por confirmar;Alimentos;Por asignar;;Base: Tarkhuna
 Agua;missing;Por confirmar;Alimentos;Por asignar;;Base: Agua
 Sandía;missing;Por confirmar;Alimentos;Por asignar;;Base: Sandía
 Trufa blanca;missing;Por confirmar;Alimentos;Por asignar;;Base: Trufa blanca
 Pan;missing;Por confirmar;Alimentos;Por asignar;;Base: Pan
-Parasol;missing;Por confirmar;Alimentos;Por asignar;;Base: Parasol
+Parasol;complete;Por confirmar;Alimentos;Estonia;EE-2290, EE-2291;
 Cartel del AKMS;missing;URSS / Rusia;Mobiliario;Estonia;;Base: Cartel del AKMS
 Cartel de la agresión soviética;missing;URSS / Rusia;Mobiliario;Estonia;;Base: Cartel de la agresión soviética
 Cartel afgano de la tierra;missing;Por confirmar;Mobiliario;Por asignar;;Base: Cartel afgano de la tierra
@@ -384,7 +384,7 @@ M35 SS croata · Interior M35;missing;Por confirmar;Cascos y protección;Por asi
 M35 de la Legión Estonia · Interior M35;missing;Estonia;Cascos y protección;Estonia;;"Base: M35 de la Legión Estonia; Liner: Interior M35"
 Heer M35 verde manzana · Interior M35;complete;Alemania;Cascos y protección;Francia;EE-1003;
 Luftschutz M35 · Interior M35;complete;Alemania;Cascos y protección;Francia;EE-1019;
-Luftwaffe M35 · Interior M35;complete;Alemania;Cascos y protección;Francia;EE-1001;
+Luftwaffe M35 · Interior M35;complete;Alemania;Cascos y protección;Estonia;EE-1001;
 M35 de camuflaje mediterráneo · Interior M35;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: M35 de camuflaje mediterráneo; Liner: Interior M35"
 M35 de camuflaje de Normandía · Interior M35;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: M35 de camuflaje de Normandía; Liner: Interior M35"
 Polizei M35 · Interior M35;missing;Alemania;Cascos y protección;Francia;;"Base: Polizei M35; Liner: Interior M35"
@@ -713,7 +713,7 @@ Vela redonda de Navidad;missing;Por confirmar;Objetos cotidianos;Por asignar;;Ba
 Hoja de sierra;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Hoja de sierra
 Cráneo de oveja;complete;Por confirmar;Objetos cotidianos;Por asignar;EE-52;
 Hoz;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Hoz
-Arbolito de Navidad;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Arbolito de Navidad
+Arbolito de Navidad;complete;Por confirmar;Objetos cotidianos;Estonia;EE-2279;
 Arbolito de Navidad blanco;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Arbolito de Navidad blanco
 Duende de tela verde;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Duende de tela verde
 Duende de tela morado;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Duende de tela morado
@@ -797,7 +797,7 @@ Cruz de Caballero de la Cruz de Hierro;missing;Alemania;Equipo y objetos de cole
 Cuchillo Lebed;missing;Por confirmar;Equipo y objetos de colección;Por asignar;;Base: Cuchillo Lebed
 Medalla por la defensa de Leningrado;missing;Por confirmar;Equipo y objetos de colección;Por asignar;;Base: Medalla por la defensa de Leningrado
 Cuchillo M1916;missing;Por confirmar;Equipo y objetos de colección;Por asignar;;Base: Cuchillo M1916
-Oronja verde;missing;Por confirmar;Equipo y objetos de colección;Por asignar;;Base: Oronja verde
+Oronja verde;complete;Por confirmar;Equipo y objetos de colección;Estonia;EE-2234, EE-2235;
 Oronja blanca;missing;Por confirmar;Equipo y objetos de colección;Por asignar;;Base: Oronja blanca
 Matamoscas;missing;Por confirmar;Equipo y objetos de colección;Por asignar;;Base: Matamoscas
 Medalla por la defensa de Moscú;missing;Por confirmar;Equipo y objetos de colección;Por asignar;;Base: Medalla por la defensa de Moscú
@@ -815,11 +815,11 @@ Peonía;complete;Por confirmar;Equipo y objetos de colección;Estonia;EE-1696;
 Machete de tropa del RAD;missing;Por confirmar;Equipo y objetos de colección;Por asignar;;Base: Machete de tropa del RAD
 Daga SA;missing;Por confirmar;Equipo y objetos de colección;Por asignar;;Base: Daga SA
 Daga SS;missing;Por confirmar;Equipo y objetos de colección;Por asignar;;Base: Daga SS
-Oronja verde;missing;Por confirmar;Equipo y objetos de colección;Por asignar;;Base: Oronja verde
+Oronja verde;complete;Por confirmar;Equipo y objetos de colección;Estonia;EE-2227, EE-2228, EE-2229, EE-2230, EE-2231, EE-2232, EE-2233;
 Medalla soviética al Valor;missing;URSS / Rusia;Equipo y objetos de colección;Estonia;;Base: Medalla soviética al Valor
 Torniquete soviético;complete;URSS / Rusia;Equipo y objetos de colección;Estonia;EE-589;
 Torniquete soviético temprano;missing;URSS / Rusia;Equipo y objetos de colección;Estonia;;Base: Torniquete soviético temprano
-Oronja verde;missing;Por confirmar;Equipo y objetos de colección;Por asignar;;Base: Oronja verde
+Oronja verde;complete;Por confirmar;Equipo y objetos de colección;Estonia;EE-2226;
 Oronja blanca;missing;Por confirmar;Equipo y objetos de colección;Por asignar;;Base: Oronja blanca
 Garrote de trinchera;incomplete;Por confirmar;Equipo y objetos de colección;Francia;;Scabbard: Pieza requerida · opción exacta por confirmar
 Maza de trinchera;missing;Por confirmar;Equipo y objetos de colección;Por asignar;;Base: Maza de trinchera
@@ -1444,19 +1444,19 @@ Karabiner 98 · Cargador Gewehr 98;missing;Alemania;Armas y lanzadores;Francia;;
 Karabiner 98 · Culata Karabiner 98;missing;Alemania;Armas y lanzadores;Francia;;"Base: Karabiner 98; Stock: Culata Karabiner 98; Bolt: Cerrojo Karabiner 98"
 Karabiner 98 · Bayoneta G98;missing;Alemania;Armas y lanzadores;Francia;;"Base: Karabiner 98; Bayonet: Bayoneta G98; Stock: Culata Karabiner 98; Bolt: Cerrojo Karabiner 98"
 Karabiner 98 · Bayoneta S98;missing;Alemania;Armas y lanzadores;Francia;;"Base: Karabiner 98; Stock: Culata Karabiner 98; Bolt: Cerrojo Karabiner 98"
-Gewehr 98M · Cargador Gewehr 98;missing;Alemania;Armas y lanzadores;Francia;;Stock: Culata Gewehr 98M / Culata Gewehr 98 / Culata Karabiner 98B
-Gewehr 98M · Cargador Karabiner 98;missing;Alemania;Armas y lanzadores;Francia;;Stock: Culata Gewehr 98M / Culata Gewehr 98 / Culata Karabiner 98B
-Gewehr 98M · Cerrojo Gewehr 98;missing;Alemania;Armas y lanzadores;Francia;;"Stock: Culata Gewehr 98M / Culata Gewehr 98 / Culata Karabiner 98B; Bolt: Cerrojo Gewehr 98"
-Gewehr 98M · Cerrojo Karabiner 98 Kurz;missing;Alemania;Armas y lanzadores;Francia;;Stock: Culata Gewehr 98M / Culata Gewehr 98 / Culata Karabiner 98B
-Gewehr 98M · Culata Gewehr 98M;missing;Alemania;Armas y lanzadores;Francia;;Stock: Culata Gewehr 98M
-Gewehr 98M · Culata Gewehr 98;missing;Alemania;Armas y lanzadores;Francia;;Stock: Culata Gewehr 98
-Gewehr 98M · Culata Karabiner 98B;missing;Alemania;Armas y lanzadores;Francia;;Stock: Culata Karabiner 98B
-Gewehr 98M · Bayoneta S98/05;missing;Alemania;Armas y lanzadores;Francia;;Stock: Culata Gewehr 98M / Culata Gewehr 98 / Culata Karabiner 98B
-Gewehr 98M · Bayoneta Ersatz;missing;Alemania;Armas y lanzadores;Francia;;Stock: Culata Gewehr 98M / Culata Gewehr 98 / Culata Karabiner 98B
-Gewehr 98M · Bayoneta S98;missing;Alemania;Armas y lanzadores;Francia;;Stock: Culata Gewehr 98M / Culata Gewehr 98 / Culata Karabiner 98B
-Gewehr 98M · Bayoneta G98;missing;Alemania;Armas y lanzadores;Francia;;"Bayonet: Bayoneta G98; Stock: Culata Gewehr 98M / Culata Gewehr 98 / Culata Karabiner 98B"
-Gewehr 98M · Bayoneta S98 de gala;missing;Alemania;Armas y lanzadores;Francia;;"Bayonet: Bayoneta S98 de gala; Stock: Culata Gewehr 98M / Culata Gewehr 98 / Culata Karabiner 98B"
-Gewehr 98M · Bayoneta Kar98K;missing;Alemania;Armas y lanzadores;Francia;;"Bayonet: Bayoneta Kar98K; Stock: Culata Gewehr 98M / Culata Gewehr 98 / Culata Karabiner 98B"
+Gewehr 98M · Cargador Gewehr 98;missing;Alemania;Armas y lanzadores;Estonia;;Stock: Culata Gewehr 98M / Culata Gewehr 98 / Culata Karabiner 98B
+Gewehr 98M · Cargador Karabiner 98;missing;Alemania;Armas y lanzadores;Estonia;;Stock: Culata Gewehr 98M / Culata Gewehr 98 / Culata Karabiner 98B
+Gewehr 98M · Cerrojo Gewehr 98;missing;Alemania;Armas y lanzadores;Estonia;;"Stock: Culata Gewehr 98M / Culata Gewehr 98 / Culata Karabiner 98B; Bolt: Cerrojo Gewehr 98"
+Gewehr 98M · Cerrojo Karabiner 98 Kurz;missing;Alemania;Armas y lanzadores;Estonia;;Stock: Culata Gewehr 98M / Culata Gewehr 98 / Culata Karabiner 98B
+Gewehr 98M · Culata Gewehr 98M;missing;Alemania;Armas y lanzadores;Estonia;;Stock: Culata Gewehr 98M
+Gewehr 98M · Culata Gewehr 98;missing;Alemania;Armas y lanzadores;Estonia;;Stock: Culata Gewehr 98
+Gewehr 98M · Culata Karabiner 98B;missing;Alemania;Armas y lanzadores;Estonia;;Stock: Culata Karabiner 98B
+Gewehr 98M · Bayoneta S98/05;missing;Alemania;Armas y lanzadores;Estonia;;Stock: Culata Gewehr 98M / Culata Gewehr 98 / Culata Karabiner 98B
+Gewehr 98M · Bayoneta Ersatz;missing;Alemania;Armas y lanzadores;Estonia;;Stock: Culata Gewehr 98M / Culata Gewehr 98 / Culata Karabiner 98B
+Gewehr 98M · Bayoneta S98;missing;Alemania;Armas y lanzadores;Estonia;;Stock: Culata Gewehr 98M / Culata Gewehr 98 / Culata Karabiner 98B
+Gewehr 98M · Bayoneta G98;missing;Alemania;Armas y lanzadores;Estonia;;"Bayonet: Bayoneta G98; Stock: Culata Gewehr 98M / Culata Gewehr 98 / Culata Karabiner 98B"
+Gewehr 98M · Bayoneta S98 de gala;missing;Alemania;Armas y lanzadores;Estonia;;"Bayonet: Bayoneta S98 de gala; Stock: Culata Gewehr 98M / Culata Gewehr 98 / Culata Karabiner 98B"
+Gewehr 98M · Bayoneta Kar98K;missing;Alemania;Armas y lanzadores;Estonia;;"Bayonet: Bayoneta Kar98K; Stock: Culata Gewehr 98M / Culata Gewehr 98 / Culata Karabiner 98B"
 HK243 · Cargador G36 de 10 cartuchos;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: HK243; Bolt: Cerrojo G36; FCG: Conjunto de disparo HK243; Magazine: Cargador G36 de 10 cartuchos; Stock: Culata HK243"
 HK243 · Cargador G36;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: HK243; Bolt: Cerrojo G36; FCG: Conjunto de disparo HK243; Magazine: Cargador G36; Stock: Culata HK243"
 HK243 · Culata HK243;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: HK243; Bolt: Cerrojo G36; FCG: Conjunto de disparo HK243; Stock: Culata HK243"
@@ -1510,14 +1510,14 @@ M1928 Thompson tardío · Cargador M1 Thompson de 20 cartuchos;missing;Estados U
 M1928 Thompson tardío · Cargador Thompson de 50 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M1928 Thompson tardío; Handguard: Guardamanos M1 Thompson; PistolGrip: Empuñadura Thompson"
 M1928 Thompson tardío · Cargador M1 Thompson de 30 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M1928 Thompson tardío; Handguard: Guardamanos M1 Thompson; Magazine: Cargador M1 Thompson de 30 cartuchos; PistolGrip: Empuñadura Thompson"
 M1928 Thompson tardío · Cargador Thompson de 100 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M1928 Thompson tardío; Handguard: Guardamanos M1 Thompson; Magazine: Cargador Thompson de 100 cartuchos; PistolGrip: Empuñadura Thompson"
-Later PPSh-41 · Cajón PPSh-41;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: Later PPSh-41
-Later PPSh-41 · Cajón PPSh-41 temprano;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: Later PPSh-41
-Later PPSh-41 · Cargador PPSh-41;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: Later PPSh-41
-Later PPSh-41 · Tambor PPSh-41;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: Later PPSh-41
-Later PPSh-41 · Cargador PPSh-41 temprano sencillo;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Later PPSh-41; Magazine: Cargador PPSh-41 temprano sencillo"
-Later PPSh-41 · Cargador PPSh-41 estriado temprano;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Later PPSh-41; Magazine: Cargador PPSh-41 estriado temprano"
-Later PPSh-41 · Cargador PPSh-41 estriado tardío;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Later PPSh-41; Magazine: Cargador PPSh-41 estriado tardío"
-Later PPSh-41 · Culata PPSh-41;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: Later PPSh-41
+Later PPSh-41 · Cajón PPSh-41;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
+Later PPSh-41 · Cajón PPSh-41 temprano;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
+Later PPSh-41 · Cargador PPSh-41;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
+Later PPSh-41 · Tambor PPSh-41;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
+Later PPSh-41 · Cargador PPSh-41 temprano sencillo;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Magazine: Cargador PPSh-41 temprano sencillo
+Later PPSh-41 · Cargador PPSh-41 estriado temprano;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Magazine: Cargador PPSh-41 estriado temprano
+Later PPSh-41 · Cargador PPSh-41 estriado tardío;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Magazine: Cargador PPSh-41 estriado tardío
+Later PPSh-41 · Culata PPSh-41;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
 Mle 1886 M93 · Culata Mle 1886;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Mle 1886 M93; Bolt: Cerrojo Mle 1886 M93; Handguard: Guardamanos Mle 1886 M93; Stock: Culata Mle 1886"
 Mle 1886 M93 · Guardamanos Mle 1886 M93;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Mle 1886 M93; Bolt: Cerrojo Mle 1886 M93; Handguard: Guardamanos Mle 1886 M93; Stock: Culata Mle 1886"
 Mle 1886 M93 · Bayoneta Mle 1886;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Mle 1886 M93; Bayonet: Bayoneta Mle 1886; Bolt: Cerrojo Mle 1886 M93; Handguard: Guardamanos Mle 1886 M93; Stock: Culata Mle 1886"
@@ -1595,7 +1595,7 @@ M3;complete;Estados Unidos;Armas y lanzadores;Estonia;EE-1082;
 M44 · Cerrojo M91/30;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-693;
 M44 · Cerrojo M1891;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Bolt: Cerrojo M1891
 M44 · Culata M44;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-693;
-M44 · Culata M38;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Stock: Culata M38
+M44 · Culata M38;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
 M48 de francotirador · Cargador Karabiner 98;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: M48 de francotirador
 M48 de francotirador · Cargador Gewehr 98;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: M48 de francotirador
 M48 de francotirador · Cerrojo Mauser sin pavonar;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: M48 de francotirador
@@ -1625,8 +1625,8 @@ MG-1M · Tapa del cajón PK;missing;Por confirmar;Armas y lanzadores;Por asignar
 MG3 · Culata MG3 negra;missing;Alemania;Armas y lanzadores;Francia;;Stock: Culata MG3 negra
 MG3 · Culata MG42;complete;Alemania;Armas y lanzadores;Francia;EE-150;
 MG3 · Culata MG42 de madera;buildable;Alemania;Armas y lanzadores;Francia;;
-MG34 · Culata MG34 de baquelita;missing;Alemania;Armas y lanzadores;Francia;;"Base: MG34; Bipod: Bípode MG34; Grip: Empuñadura MG34; Stock: Culata MG34 de baquelita"
-MG34 · Culata MG34 de madera;missing;Alemania;Armas y lanzadores;Francia;;"Base: MG34; Bipod: Bípode MG34; Grip: Empuñadura MG34; Stock: Culata MG34 de madera"
+MG34 · Culata MG34 de baquelita;missing;Alemania;Armas y lanzadores;Estonia;;"Base: MG34; Bipod: Bípode MG34; Grip: Empuñadura MG34; Stock: Culata MG34 de baquelita"
+MG34 · Culata MG34 de madera;missing;Alemania;Armas y lanzadores;Estonia;;"Base: MG34; Bipod: Bípode MG34; Grip: Empuñadura MG34; Stock: Culata MG34 de madera"
 MG34/41 · Culata MG34 de baquelita;missing;Alemania;Armas y lanzadores;Francia;;"Base: MG34/41; Bipod: Bípode MG34; Grip: Empuñadura MG34; Stock: Culata MG34 de baquelita"
 MG34/41 · Culata MG34 de madera;missing;Alemania;Armas y lanzadores;Francia;;"Base: MG34/41; Bipod: Bípode MG34; Grip: Empuñadura MG34; Stock: Culata MG34 de madera"
 MG34 Panzerlauf · Culata MG34 de baquelita;missing;Alemania;Armas y lanzadores;Francia;;"Base: MG34 Panzerlauf; Grip: Empuñadura MG34; Stock: Culata MG34 de baquelita"
@@ -1652,7 +1652,7 @@ MP-3008 · Cargador MP40;missing;Por confirmar;Armas y lanzadores;Por asignar;;"
 MP-3008 · Cargador Sten;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MP-3008; Muzzle: Cañón Sten; Bolt: Cerrojo Sten; Stock: Culata MP-3008"
 MP-3008 · Culata MP-3008;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MP-3008; Muzzle: Cañón Sten; Bolt: Cerrojo Sten; Stock: Culata MP-3008"
 MP38;complete;Alemania;Armas y lanzadores;Francia;EE-153;
-MP40;complete;Alemania;Armas y lanzadores;Francia;EE-158;
+MP40;complete;Alemania;Armas y lanzadores;Estonia;EE-158;
 MP41;complete;Alemania;Armas y lanzadores;Francia;EE-151;
 MP41R · Cajón PPSh-41;complete;Alemania;Armas y lanzadores;Estonia;EE-156;
 MP41R · Cajón PPSh-41 temprano;buildable;Alemania;Armas y lanzadores;Estonia;;
@@ -1691,19 +1691,19 @@ Frolovka · Cerrojo Frolovka;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE
 Frolovka · Cerrojo M91/30;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Bolt: Cerrojo M91/30
 Frolovka · Cerrojo M1891;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Bolt: Cerrojo M1891
 Frolovka · Culata Frolovka;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-669;
-M1891 de dragones · Cargador Mosin;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 de dragones; Magazine: Cargador Mosin; Stock: Culata M1891 de dragones; Bolt: Cerrojo M1891 / Cerrojo M91/30"
+M1891 de dragones · Cargador Mosin;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 de dragones; Stock: Culata M1891 de dragones; Bolt: Cerrojo M1891 / Cerrojo M91/30"
 M1891 de dragones · Cargador Mosin con anilla para correa;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 de dragones; Magazine: Cargador Mosin con anilla para correa; Stock: Culata M1891 de dragones; Bolt: Cerrojo M1891 / Cerrojo M91/30"
-M1891 de dragones · Cerrojo M1891;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 de dragones; Magazine: Cargador Mosin / Cargador Mosin con anilla para correa; Stock: Culata M1891 de dragones; Bolt: Cerrojo M1891"
-M1891 de dragones · Cerrojo M91/30;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 de dragones; Magazine: Cargador Mosin / Cargador Mosin con anilla para correa; Stock: Culata M1891 de dragones; Bolt: Cerrojo M91/30"
-M1891 de dragones · Culata M1891 de dragones;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 de dragones; Magazine: Cargador Mosin / Cargador Mosin con anilla para correa; Stock: Culata M1891 de dragones; Bolt: Cerrojo M1891 / Cerrojo M91/30"
-Carabina Mosin M1907 · Cargador Mosin;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Carabina Mosin M1907; Magazine: Cargador Mosin; Bolt: Cerrojo M1891 / Cerrojo M91/30"
+M1891 de dragones · Cerrojo M1891;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 de dragones; Stock: Culata M1891 de dragones; Bolt: Cerrojo M1891"
+M1891 de dragones · Cerrojo M91/30;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 de dragones; Stock: Culata M1891 de dragones; Bolt: Cerrojo M91/30"
+M1891 de dragones · Culata M1891 de dragones;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 de dragones; Stock: Culata M1891 de dragones; Bolt: Cerrojo M1891 / Cerrojo M91/30"
+Carabina Mosin M1907 · Cargador Mosin;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Carabina Mosin M1907; Bolt: Cerrojo M1891 / Cerrojo M91/30"
 Carabina Mosin M1907 · Cargador Mosin con anilla para correa;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Carabina Mosin M1907; Magazine: Cargador Mosin con anilla para correa; Bolt: Cerrojo M1891 / Cerrojo M91/30"
-Carabina Mosin M1907 · Cerrojo M1891;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Carabina Mosin M1907; Magazine: Cargador Mosin / Cargador Mosin con anilla para correa; Bolt: Cerrojo M1891"
-Carabina Mosin M1907 · Cerrojo M91/30;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Carabina Mosin M1907; Magazine: Cargador Mosin / Cargador Mosin con anilla para correa; Bolt: Cerrojo M91/30"
-Carabina Mosin M1907 · Culata de carabina Mosin M1907;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Carabina Mosin M1907; Magazine: Cargador Mosin / Cargador Mosin con anilla para correa; Bolt: Cerrojo M1891 / Cerrojo M91/30"
-M1935 · Cerrojo M91/30;missing;Por confirmar;Armas y lanzadores;Estonia;;"Magazine: Cargador Mosin; Stock: Culata M1935; Bolt: Cerrojo M91/30"
-M1935 · Cerrojo M1891;missing;Por confirmar;Armas y lanzadores;Estonia;;"Magazine: Cargador Mosin; Stock: Culata M1935; Bolt: Cerrojo M1891"
-M1935 · Culata M1935;missing;Por confirmar;Armas y lanzadores;Estonia;;"Magazine: Cargador Mosin; Stock: Culata M1935; Bolt: Cerrojo M91/30 / Cerrojo M1891"
+Carabina Mosin M1907 · Cerrojo M1891;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Carabina Mosin M1907; Bolt: Cerrojo M1891"
+Carabina Mosin M1907 · Cerrojo M91/30;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Carabina Mosin M1907; Bolt: Cerrojo M91/30"
+Carabina Mosin M1907 · Culata de carabina Mosin M1907;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Carabina Mosin M1907; Bolt: Cerrojo M1891 / Cerrojo M91/30"
+M1935 · Cerrojo M91/30;missing;Por confirmar;Armas y lanzadores;Estonia;;"Stock: Culata M1935; Bolt: Cerrojo M91/30"
+M1935 · Cerrojo M1891;missing;Por confirmar;Armas y lanzadores;Estonia;;"Stock: Culata M1935; Bolt: Cerrojo M1891"
+M1935 · Culata M1935;missing;Por confirmar;Armas y lanzadores;Estonia;;"Stock: Culata M1935; Bolt: Cerrojo M91/30 / Cerrojo M1891"
 M/27 Mosin · Culata M/27 Mosin;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/27 Mosin; Magazine: Pieza requerida · opción exacta por confirmar; Stock: Culata M/27 Mosin; Bolt: Cerrojo M1891 / Cerrojo M91/30"
 M/27 Mosin · Culata M91/30;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/27 Mosin; Magazine: Pieza requerida · opción exacta por confirmar; Bolt: Cerrojo M1891 / Cerrojo M91/30"
 M/27 Mosin · Cerrojo M1891;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/27 Mosin; Magazine: Pieza requerida · opción exacta por confirmar; Bolt: Cerrojo M1891"
@@ -1729,17 +1729,17 @@ M91/30 · Culata M91/30;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-818;
 M91/30 · Bayoneta M91/30;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-818;
 M91/30 · Bayoneta Blokadnik;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
 M91/30 · Silenciador Bramit Mosin;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Muzzle: Silenciador Bramit Mosin
-M91/30 de cajón hexagonal · Cerrojo M91/30;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M91/30 de cajón hexagonal; Magazine: Cargador Mosin; Bolt: Cerrojo M91/30"
-M91/30 de cajón hexagonal · Cerrojo M1891;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M91/30 de cajón hexagonal; Magazine: Cargador Mosin; Bolt: Cerrojo M1891"
-M91/30 de cajón hexagonal · Culata M91/30;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M91/30 de cajón hexagonal; Magazine: Cargador Mosin; Bolt: Cerrojo M91/30 / Cerrojo M1891"
-M91/30 de cajón hexagonal · Bayoneta M91/30;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M91/30 de cajón hexagonal; Magazine: Cargador Mosin; Bolt: Cerrojo M91/30 / Cerrojo M1891"
-M91/30 de cajón hexagonal · Bayoneta Blokadnik;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M91/30 de cajón hexagonal; Magazine: Cargador Mosin; Bolt: Cerrojo M91/30 / Cerrojo M1891"
-M91/30 de cajón hexagonal · Silenciador Bramit Mosin;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M91/30 de cajón hexagonal; Magazine: Cargador Mosin; Bolt: Cerrojo M91/30 / Cerrojo M1891; Muzzle: Silenciador Bramit Mosin"
-M1891 recortado · Cerrojo M1891;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 recortado; Magazine: Cargador Mosin; Bolt: Cerrojo M1891"
-M1891 recortado · Cerrojo M91/30;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 recortado; Magazine: Cargador Mosin; Bolt: Cerrojo M91/30"
-M1891 recortado · Cerrojo Frolovka;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 recortado; Magazine: Cargador Mosin"
-M1891 recortado · Culata M1891 recortada;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 recortado; Magazine: Cargador Mosin"
-M1891 recortado · Culata Frolovka;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 recortado; Magazine: Cargador Mosin; Stock: Culata Frolovka"
+M91/30 de cajón hexagonal · Cerrojo M91/30;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M91/30 de cajón hexagonal; Bolt: Cerrojo M91/30"
+M91/30 de cajón hexagonal · Cerrojo M1891;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M91/30 de cajón hexagonal; Bolt: Cerrojo M1891"
+M91/30 de cajón hexagonal · Culata M91/30;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M91/30 de cajón hexagonal; Bolt: Cerrojo M91/30 / Cerrojo M1891"
+M91/30 de cajón hexagonal · Bayoneta M91/30;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M91/30 de cajón hexagonal; Bolt: Cerrojo M91/30 / Cerrojo M1891"
+M91/30 de cajón hexagonal · Bayoneta Blokadnik;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M91/30 de cajón hexagonal; Bolt: Cerrojo M91/30 / Cerrojo M1891"
+M91/30 de cajón hexagonal · Silenciador Bramit Mosin;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M91/30 de cajón hexagonal; Bolt: Cerrojo M91/30 / Cerrojo M1891; Muzzle: Silenciador Bramit Mosin"
+M1891 recortado · Cerrojo M1891;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 recortado; Bolt: Cerrojo M1891"
+M1891 recortado · Cerrojo M91/30;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 recortado; Bolt: Cerrojo M91/30"
+M1891 recortado · Cerrojo Frolovka;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: M1891 recortado
+M1891 recortado · Culata M1891 recortada;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: M1891 recortado
+M1891 recortado · Culata Frolovka;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M1891 recortado; Stock: Culata Frolovka"
 PEM de francotirador · Culata PEM de francotirador;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-817;
 PEM de francotirador · Bayoneta M91/30;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-817;
 PEM de francotirador · Bayoneta Blokadnik;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
@@ -1748,12 +1748,12 @@ PE de francotirador · Culata M91/30;complete;URSS / Rusia;Armas y lanzadores;Es
 PE de francotirador · Bayoneta M91/30;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
 PE de francotirador · Bayoneta Blokadnik;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
 PE de francotirador · Silenciador Bramit Mosin;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Muzzle: Silenciador Bramit Mosin
-PU43 de francotirador · Culata PU-43 de francotirador;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: PU43 de francotirador; Magazine: Cargador Mosin"
-PU43 de francotirador · Bayoneta M91/30;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: PU43 de francotirador; Magazine: Cargador Mosin"
-PU43 de francotirador · Bayoneta Blokadnik;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: PU43 de francotirador; Magazine: Cargador Mosin"
-PU43 de francotirador · Silenciador Bramit Mosin;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: PU43 de francotirador; Magazine: Cargador Mosin; Muzzle: Silenciador Bramit Mosin"
-RMN-50 · Cerrojo M91/30;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RMN-50; Magazine: Cargador Mosin; Bolt: Cerrojo M91/30"
-RMN-50 · Cerrojo M1891;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RMN-50; Magazine: Cargador Mosin; Bolt: Cerrojo M1891"
+PU43 de francotirador · Culata PU-43 de francotirador;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: PU43 de francotirador
+PU43 de francotirador · Bayoneta M91/30;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: PU43 de francotirador
+PU43 de francotirador · Bayoneta Blokadnik;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: PU43 de francotirador
+PU43 de francotirador · Silenciador Bramit Mosin;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: PU43 de francotirador; Muzzle: Silenciador Bramit Mosin"
+RMN-50 · Cerrojo M91/30;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RMN-50; Bolt: Cerrojo M91/30"
+RMN-50 · Cerrojo M1891;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: RMN-50; Bolt: Cerrojo M1891"
 Mosin Sako de caza · Cerrojo Mosin a medida;missing;Finlandia;Armas y lanzadores;Estonia;;Bolt: Cerrojo Mosin a medida
 Mosin Sako de caza · Cerrojo Mosin con pomo de plástico;complete;Finlandia;Armas y lanzadores;Estonia;EE-1;
 Mosin Sako de caza · Cerrojo Frolovka;buildable;Finlandia;Armas y lanzadores;Estonia;;
@@ -1802,7 +1802,7 @@ PPD-34/38 · Culata PPD-34;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Bas
 PPD-40 · Guardamanos PPD-40;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: PPD-40; Bolt: Cerrojo PPD-40"
 PPD-40 · Guardamanos Vladivostok PPD-40;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: PPD-40; Bolt: Cerrojo PPD-40"
 PPD-40 · Culata PPD-40;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: PPD-40; Bolt: Cerrojo PPD-40"
-PPS-42 · Culata PPS;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PPS-42; Stock: Culata PPS"
+PPS-42 · Culata PPS;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: PPS-42
 PPS-43 · Culata PPS;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-320;
 PPSh-41 · Cajón PPSh-41;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-293;
 PPSh-41 · Cajón PPSh-41 temprano;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
@@ -2143,7 +2143,7 @@ Metal Restore Tool Parent;missing;Por confirmar;Herramientas;Por asignar;;Base: 
 Linterna de bolsillo;missing;Por confirmar;Herramientas;Por asignar;;Base: Linterna de bolsillo
 Activador de óxido;missing;Por confirmar;Herramientas;Por asignar;;Base: Activador de óxido
 Pala;missing;Por confirmar;Herramientas;Por asignar;;Base: Pala
-MPL-50;complete;Por confirmar;Herramientas;Por asignar;EE-1245;
+MPL-50;complete;Por confirmar;Herramientas;Por asignar;EE-1245, EE-2308;
 Pala;complete;Por confirmar;Herramientas;Estonia;EE-2090;
 Pala;complete;Por confirmar;Herramientas;Estonia;EE-2220;
 Pala;missing;Por confirmar;Herramientas;Por asignar;;Base: Pala
@@ -2162,7 +2162,7 @@ Caja soviética del calibre 12;complete;URSS / Rusia;Munición y accesorios;Esto
 Granada de mortero de 12 cm;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-483, FR-239;
 Carga de demolición alemana de 1 kg;complete;Alemania;Munición y accesorios;Francia;EE-9;
 Caja de munición 7.62x39 de 20 cartuchos;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Caja de munición 7.62x39 de 20 cartuchos
-Cartucho 20x99mmR ShVAK;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-2137, EE-315;
+Cartucho 20x99mmR ShVAK;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-315, EE-2137;
 Cartucho francés 25x194mmR Hotchkiss;complete;Francia;Munición y accesorios;Francia;EE-1080;
 Cartucho 25x218 SR UBR-132;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Cartucho 25x218 SR UBR-132
 Cartucho 25x218 SR ORZ-132;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Cartucho 25x218 SR ORZ-132
@@ -2205,9 +2205,9 @@ AB-23;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: AB-23
 Caja de munición de 6,5 mm Arisaka;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Caja de munición de 6,5 mm Arisaka
 Explosivo de 84 mm;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Explosivo de 84 mm
 Vaina de 10,5 cm · Proyectil de 10,5 cm;complete;Por confirmar;Munición y accesorios;Por asignar;EE-402;
-Vaina de 10,5 cm · Proyectil de 10,5 cm SKC 32M;complete;Por confirmar;Munición y accesorios;Por asignar;EE-401;
+Vaina de 10,5 cm · Proyectil de 10,5 cm SKC 32M;complete;Por confirmar;Munición y accesorios;Por asignar;EE-401, EE-2249;
 Vaina de obús de 105 mm · Proyectil explosivo de obús de 105 mm;repair;Por confirmar;Munición y accesorios;Francia;;Proyectil: Proyectil explosivo de obús de 105 mm
-Vaina de 122 mm · Proyectil de 122 mm;complete;Por confirmar;Munición y accesorios;Estonia;EE-347, AF-62, AF-61, AF-60;
+Vaina de 122 mm · Proyectil de 122 mm;complete;Por confirmar;Munición y accesorios;Estonia;EE-347, EE-2245, AF-62, AF-61, AF-60;
 Vaina de 152 mm · Proyectil de 152 mm;complete;Por confirmar;Munición y accesorios;Estonia;EE-324;
 Vaina 50x289R · Proyectil alemán 50x289R;complete;Por confirmar;Munición y accesorios;Por asignar;EE-457;
 Vaina 50x420R · Proyectil alemán 50x420R;complete;Por confirmar;Munición y accesorios;Por asignar;EE-487;
@@ -2219,10 +2219,10 @@ Vaina 85x629mmR · Proyectil BR-365;missing;Por confirmar;Munición y accesorios
 Vaina 85x629mmR · Proyectil BR-365P;complete;Por confirmar;Munición y accesorios;Estonia;EE-1697;
 Vaina francesa de 75 mm · Proyectil francés de 75 mm;complete;Francia;Munición y accesorios;Francia;EE-54;
 Vaina alemana de 88 mm · Proyectil alemán de 88 mm;complete;Alemania;Munición y accesorios;Francia;EE-178;
-Vaina rusa de 76 mm · Proyectil ruso de 76 mm;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-258;
+Vaina rusa de 76 mm · Proyectil ruso de 76 mm;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-258, EE-2241;
 Caja checa de 7.62x39 SV43 trazadora;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Caja checa de 7.62x39 SV43 trazadora
 Caja de munición DShK;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-637, EE-1529;
-F1 soviética;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-496, AF-280, AF-282, AF-283, AF-281;
+F1 soviética;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-496, EE-2255, EE-2256, AF-280, AF-282, AF-283, AF-281;
 F1 de cerámica;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: F1 de cerámica
 F1 con espoleta Koveshnikov;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-349;
 Granada F1 de instrucción;complete;Por confirmar;Munición y accesorios;Estonia;EE-1723;
@@ -2280,7 +2280,7 @@ RG-60TB;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: RG-60TB
 RGD-33;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-297;
 RGD-5;complete;Por confirmar;Munición y accesorios;Afganistán;AF-318;
 RGN;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-120;
-ROP-30;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-557, EE-556;
+ROP-30;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-556, EE-557;
 ROP-40;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-634, AF-316;
 RPG-40;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-303;
 RPG-43;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-643;
@@ -2289,7 +2289,7 @@ Granada rusa M1914;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-245;
 Bomba SD15;repair;Alemania;Munición y accesorios;Francia;;Base: Bomba SD15
 SD70;complete;Alemania;Munición y accesorios;Estonia;EE-23;
 Peine SKS;complete;Por confirmar;Munición y accesorios;Estonia;EE-2079;
-S-Mine;complete;Alemania;Munición y accesorios;Francia;EE-478;
+S-Mine;complete;Alemania;Munición y accesorios;Estonia;EE-2253, EE-478;
 Caja alemana de 7.62x51;missing;Alemania;Munición y accesorios;Francia;;Base: Caja alemana de 7.62x51
 Caja de munición soviética de Maxim;missing;URSS / Rusia;Munición y accesorios;Estonia;;Base: Caja de munición soviética de Maxim
 Betonmine 43;complete;Alemania;Munición y accesorios;Francia;EE-486;

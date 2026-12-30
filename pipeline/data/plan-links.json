@@ -88,5 +88,11 @@
   "/Game/Items/Receivers/Type3AKS.Type3AKS_C|/Game/Items/Parts/EarlyAKDustCover.EarlyAKDustCover_C": "1138:283,312,326,1132",
   "/Game/Items/Receivers/Type3AKS.Type3AKS_C|/Game/Items/Parts/AKSmoothDustCover.AKSmoothDustCover_C": "1138:312,314,326,1132",
   "/Game/Items/Receivers/Type3AKS.Type3AKS_C|/Game/Items/Parts/SlabsideAKMagazine.SlabsideAKMagazine_C": "1138:157,283,312,326,1132",
-  "/Game/Items/Receivers/Type3AKS.Type3AKS_C|/Game/Items/Parts/SteelAKMagazine.SteelAKMagazine_C": "1138:145,283,312,326,1132"
+  "/Game/Items/Receivers/Type3AKS.Type3AKS_C|/Game/Items/Parts/SteelAKMagazine.SteelAKMagazine_C": "1138:145,283,312,326,1132",
+  "/Game/Items/Receivers/LaterPPSh41.LaterPPSh41_C|/Game/Items/Parts/PPSh41Upper.PPSh41Upper_C": "1491:187,188,189,192",
+  "/Game/Items/Receivers/LaterPPSh41.LaterPPSh41_C|/Game/Items/Parts/PPSh41EarlyUpper.PPSh41EarlyUpper_C": "1491:188,189,190,192",
+  "/Game/Items/Receivers/LaterPPSh41.LaterPPSh41_C|/Game/Items/Parts/PPSh41StickMagazine.PPSh41StickMagazine_C": "1491:187,188,189,192",
+  "/Game/Items/Receivers/LaterPPSh41.LaterPPSh41_C|/Game/Items/Parts/PPSh41DrumMagazine.PPSh41DrumMagazine_C": "1491:187,188,191,192",
+  "/Game/Items/Receivers/LaterPPSh41.LaterPPSh41_C|/Game/Items/Parts/PPSh41Stock.PPSh41Stock_C": "1491:187,188,189,192",
+  "/Game/Items/Receivers/M44.M44_C|/Game/Items/Parts/M38Stock.M38Stock_C": "97:230,246,249,250"
 }

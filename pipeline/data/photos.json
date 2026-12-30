@@ -190,11 +190,11 @@
     "refs": [
       "EE-669",
       "EE-670",
-      "EE-675",
+      "EE-1267",
       "EE-674",
       "EE-671",
       "EE-676",
-      "EE-1267"
+      "EE-675"
     ],
     "why": "Describir la conversión concreta en vez de dar un único año a todas las Frolovka.",
     "views": "Perfil, receptor y boca/longitud del cañón en la vista completa.",
@@ -300,12 +300,15 @@
     ],
     "refs": [
       "EE-258",
+      "EE-2241",
       "EE-324",
       "EE-347",
       "EE-348",
+      "EE-2245",
       "EE-401",
       "EE-402",
       "EE-1637",
+      "EE-2249",
       "EE-457",
       "EE-458",
       "EE-1644",
@@ -315,6 +318,7 @@
       "EE-493",
       "EE-1649",
       "EE-488",
+      "EE-2254",
       "AF-271",
       "AF-62",
       "AF-61",
@@ -343,8 +347,9 @@
       "20x99mmR ShVAK Cartridge"
     ],
     "refs": [
-      "EE-2137",
       "EE-315",
+      "EE-2137",
+      "EE-2244",
       "EE-323"
     ],
     "why": "El calibre/sistema ya figura en el guardado. La duda es el proyectil y acabado concretos, y si la textura aporta marcajes. Ya revisado en esta tanda: 30mm MK108, 37x149mmR French Cartridge, 37x94mmR French Cartridge, 25x194mmR French Hotchkiss Cartridge. Pendientes: 14.5x114mm API, 20x99mmR ShVAK Cartridge.",
@@ -365,8 +370,8 @@
     ],
     "refs": [
       "EE-1647",
-      "EE-557",
       "EE-556",
+      "EE-557",
       "EE-634",
       "EE-637",
       "EE-1529",

@@ -11834,5 +11834,269 @@
     ],
     "slot": "Grip",
     "is_part": true
+  },
+  "1634": {
+    "path": "BlueprintGeneratedClass /Game/Items/Food/MediumParasol.MediumParasol_C",
+    "is_part": false,
+    "name": "Parasol",
+    "id": 1634,
+    "types": [
+      "0"
+    ],
+    "slot": "None",
+    "natural": {}
+  },
+  "1633": {
+    "path": "BlueprintGeneratedClass /Game/Items/Food/YoungParasol.YoungParasol_C",
+    "is_part": false,
+    "name": "Parasol",
+    "id": 1633,
+    "types": [
+      "0"
+    ],
+    "slot": "None",
+    "natural": {}
+  },
+  "1645": {
+    "path": "BlueprintGeneratedClass /Game/Items/Misc/SmallDeathCap.SmallDeathCap_C",
+    "is_part": false,
+    "name": "Death Cap",
+    "id": 1645,
+    "types": [
+      "0"
+    ],
+    "slot": "None",
+    "natural": {}
+  },
+  "1547": {
+    "path": "BlueprintGeneratedClass /Game/Items/Receivers/MG34.MG34_C",
+    "is_part": false,
+    "name": "MG34",
+    "id": 1547,
+    "types": [
+      "0",
+      "2",
+      "4"
+    ],
+    "slot": "None",
+    "natural": [
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/MG34Bipod.MG34Bipod_C",
+        "weight": 50
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/MG34PistolGrip.MG34PistolGrip_C",
+        "weight": 100
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/MG34BakeliteStock.MG34BakeliteStock_C",
+        "weight": 30
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/MG34Stock.MG34Stock_C",
+        "weight": 30
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/MG34AntiAirSight.MG34AntiAirSight_C",
+        "weight": 5
+      }
+    ]
+  },
+  "1642": {
+    "path": "BlueprintGeneratedClass /Game/Items/Food/AdultChanterelle.AdultChanterelle_C",
+    "is_part": false,
+    "name": "Chanterelle",
+    "id": 1642,
+    "types": [
+      "0"
+    ],
+    "slot": "None",
+    "natural": {}
+  },
+  "1729": {
+    "path": "BlueprintGeneratedClass /Game/Items/Junk/SmallChristmasTree.SmallChristmasTree_C",
+    "is_part": false,
+    "name": "Small Christmas Tree",
+    "id": 1729,
+    "types": [
+      "0"
+    ],
+    "slot": "None",
+    "natural": {}
+  },
+  "1629": {
+    "path": "BlueprintGeneratedClass /Game/Items/Food/SmallPorcini.SmallPorcini_C",
+    "is_part": false,
+    "name": "Porcini",
+    "id": 1629,
+    "types": [
+      "0"
+    ],
+    "slot": "None",
+    "natural": {}
+  },
+  "1491": {
+    "path": "BlueprintGeneratedClass /Game/Items/Receivers/LaterPPSh41.LaterPPSh41_C",
+    "is_part": false,
+    "name": "Later PPSh-41",
+    "id": 1491,
+    "types": [
+      "0",
+      "2",
+      "4"
+    ],
+    "slot": "None",
+    "natural": [
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/PPSh41Upper.PPSh41Upper_C",
+        "weight": 1000
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/PPSh41Bolt.PPSh41Bolt_C",
+        "weight": 900
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/PPSh41StickMagazine.PPSh41StickMagazine_C",
+        "weight": 500
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/PPSh41DrumMagazine.PPSh41DrumMagazine_C",
+        "weight": 300
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/PPSh41Stock.PPSh41Stock_C",
+        "weight": 700
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/PPSh41EarlyUpper.PPSh41EarlyUpper_C",
+        "weight": 0
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/EarlyPPSh41StickMagazine.EarlyPPSh41StickMagazine_C",
+        "weight": 1
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/EarlyRibbedPPSh41StickMagazine.EarlyRibbedPPSh41StickMagazine_C",
+        "weight": 1
+      },
+      {
+        "path": "BlueprintGeneratedClass /Game/Items/Parts/LaterRibbedPPSh41StickMagazine.LaterRibbedPPSh41StickMagazine_C",
+        "weight": 1
+      }
+    ]
+  },
+  "1641": {
+    "path": "BlueprintGeneratedClass /Game/Items/Food/MediumChanterelle.MediumChanterelle_C",
+    "is_part": false,
+    "name": "Chanterelle",
+    "id": 1641,
+    "types": [
+      "0"
+    ],
+    "slot": "None",
+    "natural": {}
+  },
+  "1646": {
+    "path": "BlueprintGeneratedClass /Game/Items/Misc/MediumDeathCap.MediumDeathCap_C",
+    "is_part": false,
+    "name": "Death Cap",
+    "id": 1646,
+    "types": [
+      "0"
+    ],
+    "slot": "None",
+    "natural": {}
+  },
+  "1647": {
+    "path": "BlueprintGeneratedClass /Game/Items/Misc/TallDeathCap.TallDeathCap_C",
+    "is_part": false,
+    "name": "Death Cap",
+    "id": 1647,
+    "types": [
+      "0"
+    ],
+    "slot": "None",
+    "natural": {}
+  },
+  "1632": {
+    "path": "BlueprintGeneratedClass /Game/Items/Food/TallBulbParasol.TallBulbParasol_C",
+    "is_part": false,
+    "name": "Parasol",
+    "id": 1632,
+    "types": [
+      "0"
+    ],
+    "slot": "None",
+    "natural": {}
+  },
+  "1628": {
+    "path": "BlueprintGeneratedClass /Game/Items/Food/MediumPorcini.MediumPorcini_C",
+    "is_part": false,
+    "name": "Porcini",
+    "id": 1628,
+    "types": [
+      "0"
+    ],
+    "slot": "None",
+    "natural": {}
+  },
+  "1630": {
+    "path": "BlueprintGeneratedClass /Game/Items/Food/SmallBulbParasol.SmallBulbParasol_C",
+    "is_part": false,
+    "name": "Parasol",
+    "id": 1630,
+    "types": [
+      "0"
+    ],
+    "slot": "None",
+    "natural": {}
+  },
+  "1631": {
+    "path": "BlueprintGeneratedClass /Game/Items/Food/MediumBulbParasol.MediumBulbParasol_C",
+    "is_part": false,
+    "name": "Parasol",
+    "id": 1631,
+    "types": [
+      "0"
+    ],
+    "slot": "None",
+    "natural": {}
+  },
+  "1550": {
+    "path": "BlueprintGeneratedClass /Game/Items/Parts/MG34Bipod.MG34Bipod_C",
+    "is_part": true,
+    "name": "MG34 Bipod",
+    "id": 1550,
+    "types": [
+      "0",
+      "2",
+      "4"
+    ],
+    "slot": "Bipod",
+    "natural": {}
+  },
+  "1551": {
+    "path": "BlueprintGeneratedClass /Game/Items/Parts/MG34PistolGrip.MG34PistolGrip_C",
+    "is_part": true,
+    "name": "MG34 Pistol Grip",
+    "id": 1551,
+    "types": [
+      "0",
+      "2",
+      "4"
+    ],
+    "slot": "Grip",
+    "natural": {}
+  },
+  "1635": {
+    "path": "BlueprintGeneratedClass /Game/Items/Food/AdultParasol.AdultParasol_C",
+    "is_part": false,
+    "name": "Parasol",
+    "id": 1635,
+    "types": [
+      "0"
+    ],
+    "slot": "None",
+    "natural": {}
   }
 }
