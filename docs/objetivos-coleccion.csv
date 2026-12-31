@@ -27,7 +27,7 @@ Libro del AR15;complete;Por confirmar;Biblioteca;Por asignar;EE-1143;
 Libro del casco Adrian;complete;Por confirmar;Biblioteca;Por asignar;EE-1141;
 Libro del Altyn;missing;Por confirmar;Biblioteca;Por asignar;;Base: Libro del Altyn
 Libro de los Balcanes;complete;Por confirmar;Biblioteca;Por asignar;EE-1135, EE-1136;
-Libro de armas blancas;complete;Por confirmar;Biblioteca;Por asignar;EE-1138, EE-1137;
+Libro de armas blancas;complete;Por confirmar;Biblioteca;Por asignar;EE-1138;
 Book Parent;complete;Por confirmar;Biblioteca;Por asignar;EE-1146;
 Book Parent;complete;Por confirmar;Biblioteca;Por asignar;EE-1145;
 Libro del Altyn;missing;Por confirmar;Biblioteca;Por asignar;;Base: Libro del Altyn
@@ -683,13 +683,13 @@ Neumático de GAZ;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Ne
 Vela verde;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Vela verde
 Martillo;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Martillo
 Martillo;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Martillo
-Herradura;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Herradura
+Herradura;complete;Por confirmar;Objetos cotidianos;Estonia;EE-2310;
 Cráneo humano;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Cráneo humano
 Teclado;complete;Por confirmar;Objetos cotidianos;Por asignar;EE-13;
 Koala de peluche;complete;Por confirmar;Objetos cotidianos;Por asignar;EE-12;
 LRR-104;complete;Por confirmar;Objetos cotidianos;Por asignar;EE-626;
 ItemParent;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: ItemParent
-Candado;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Candado
+Candado;complete;Por confirmar;Objetos cotidianos;Estonia;EE-2309;
 Monocular MP2;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Monocular MP2
 ItemParent;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: ItemParent
 Cráneo de mamut;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Cráneo de mamut
@@ -2217,7 +2217,7 @@ Vaina 85x629mmR · Proyectil BR-365K;missing;Por confirmar;Munición y accesorio
 Vaina 85x629mmR · Proyectil BR-365;missing;Por confirmar;Munición y accesorios;Estonia;;Proyectil: Proyectil BR-365
 Vaina 85x629mmR · Proyectil BR-365P;complete;Por confirmar;Munición y accesorios;Estonia;EE-1697;
 Vaina francesa de 75 mm · Proyectil francés de 75 mm;complete;Francia;Munición y accesorios;Francia;EE-54;
-Vaina alemana de 88 mm · Proyectil alemán de 88 mm;complete;Alemania;Munición y accesorios;Francia;EE-178;
+Vaina alemana de 88 mm · Proyectil alemán de 88 mm;complete;Alemania;Munición y accesorios;Estonia;EE-2239, EE-178;
 Vaina rusa de 76 mm · Proyectil ruso de 76 mm;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-258, EE-2241;
 Caja checa de 7.62x39 SV43 trazadora;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Caja checa de 7.62x39 SV43 trazadora
 Caja de munición DShK;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-637, EE-1529;
@@ -2276,7 +2276,7 @@ Peine PTRS-41;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Pe
 RDG-2;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-636;
 RG-42;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-304;
 RG-60TB;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: RG-60TB
-RGD-33;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-297;
+RGD-33;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-297, EE-2311;
 RGD-5;complete;Por confirmar;Munición y accesorios;Afganistán;AF-318;
 RGN;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-120;
 ROP-30;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-556, EE-557;

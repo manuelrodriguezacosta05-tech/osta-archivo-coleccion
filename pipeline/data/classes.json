@@ -12098,5 +12098,16 @@
     "slot": "None",
     "id": 1371,
     "is_part": false
+  },
+  "365": {
+    "slot": "None",
+    "natural": {},
+    "types": [
+      "0"
+    ],
+    "name": "Horseshoe",
+    "is_part": false,
+    "path": "BlueprintGeneratedClass /Game/Items/Junk/Horseshoe.Horseshoe_C",
+    "id": 365
   }
 }
