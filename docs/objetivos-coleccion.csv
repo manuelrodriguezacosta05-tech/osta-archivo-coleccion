@@ -12,6 +12,7 @@ Book Parent;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Book Par
 6B5 Berezka;missing;Por confirmar;Chalecos y protección corporal;Por asignar;;Base: 6B5 Berezka
 6B5 Butan;missing;Por confirmar;Chalecos y protección corporal;Por asignar;;Base: 6B5 Butan
 6B5 Flora;missing;Por confirmar;Chalecos y protección corporal;Por asignar;;Base: 6B5 Flora
+6B5 caqui;missing;Por confirmar;Chalecos y protección corporal;Por asignar;;Base: 6B5 caqui
 6B5 VSR-93;missing;Por confirmar;Chalecos y protección corporal;Por asignar;;Base: 6B5 VSR-93
 BZT-75;missing;Por confirmar;Chalecos y protección corporal;Por asignar;;Base: BZT-75
 BZT-75S;missing;Por confirmar;Chalecos y protección corporal;Por asignar;;Base: BZT-75S
@@ -74,7 +75,6 @@ Parasol;complete;Por confirmar;Alimentos;Estonia;EE-2295;
 Rebozuelo;missing;Alemania;Alimentos;Francia;;Base: Rebozuelo
 Baguette;missing;Por confirmar;Alimentos;Por asignar;;Base: Baguette
 Agua grande;missing;Por confirmar;Alimentos;Por asignar;;Base: Agua grande
-Trufa negra;missing;Por confirmar;Alimentos;Por asignar;;Base: Trufa negra
 Muslo de pollo;missing;Por confirmar;Alimentos;Por asignar;;Base: Muslo de pollo
 Borscht;missing;Por confirmar;Alimentos;Por asignar;;Base: Borscht
 Pan;missing;Por confirmar;Alimentos;Por asignar;;Base: Pan
@@ -87,7 +87,6 @@ Botella de cola;missing;Por confirmar;Alimentos;Por asignar;;Base: Botella de co
 Lata de cola;missing;Por confirmar;Alimentos;Por asignar;;Base: Lata de cola
 Croissant;missing;Por confirmar;Alimentos;Por asignar;;Base: Croissant
 Pedo de lobo gigante;missing;Por confirmar;Alimentos;Por asignar;;Base: Pedo de lobo gigante
-Pan de jengibre;missing;Por confirmar;Alimentos;Por asignar;;Base: Pan de jengibre
 Pan de jengibre;missing;Por confirmar;Alimentos;Por asignar;;Base: Pan de jengibre
 Gouda entero;missing;Por confirmar;Alimentos;Por asignar;;Base: Gouda entero
 Gouda entero;missing;Por confirmar;Alimentos;Por asignar;;Base: Gouda entero
@@ -117,7 +116,6 @@ Parasol;complete;Por confirmar;Alimentos;Estonia;EE-2284, EE-2285, EE-2286;
 Tarkhuna;missing;Por confirmar;Alimentos;Por asignar;;Base: Tarkhuna
 Agua;missing;Por confirmar;Alimentos;Por asignar;;Base: Agua
 Sandía;missing;Por confirmar;Alimentos;Por asignar;;Base: Sandía
-Trufa blanca;missing;Por confirmar;Alimentos;Por asignar;;Base: Trufa blanca
 Pan;missing;Por confirmar;Alimentos;Por asignar;;Base: Pan
 Parasol;complete;Por confirmar;Alimentos;Estonia;EE-2290, EE-2291;
 Cartel del AKMS;missing;URSS / Rusia;Mobiliario;Estonia;;Base: Cartel del AKMS
@@ -156,8 +154,6 @@ Proyectil explosivo de obús de 105 mm;complete;Por confirmar;Mobiliario;Por asi
 Item Rack Parent;missing;Por confirmar;Mobiliario;Por asignar;;Base: Item Rack Parent
 M38 Luftschutzhelm de tercer tipo · Interior M35;missing;Alemania;Cascos y protección;Francia;;"Base: M38 Luftschutzhelm de tercer tipo; Liner: Interior M35"
 6B47;missing;Por confirmar;Cascos y protección;Por asignar;;Base: 6B47
-6B47 desértico;missing;Por confirmar;Cascos y protección;Por asignar;;Base: 6B47 desértico
-6B6;missing;Por confirmar;Cascos y protección;Por asignar;;Base: 6B6
 6B6-2 · Visera K6-3;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: 6B6-2; Visor: Visera K6-3"
 6B6-2 · Visera 6B6-3R;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: 6B6-2; Visor: Visera 6B6-3R"
 6B6-2 · Visera 6B6-3R pintada;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: 6B6-2; Visor: Visera 6B6-3R pintada"
@@ -207,6 +203,7 @@ M38 Luftschutzhelm de tercer tipo · Interior M35;missing;Alemania;Cascos y prot
 6B6-2 negro · Visera PSH-77 estrecha;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: 6B6-2 negro; Visor: Visera PSH-77 estrecha"
 6B6-2 negro · Visera PSH-77 ancha;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: 6B6-2 negro; Visor: Visera PSH-77 ancha"
 6B6-2 negro · Visera PSH-77 yugoslava;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: 6B6-2 negro; Visor: Visera PSH-77 yugoslava"
+6B6;missing;Por confirmar;Cascos y protección;Por asignar;;Base: 6B6
 Altyn · Visera Altyn R1;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: Altyn; Visor: Visera Altyn R1"
 Altyn · Visera Altyn R2;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: Altyn; Visor: Visera Altyn R2"
 Altyn · Visera Altyn R2 amarilla;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: Altyn; Visor: Visera Altyn R2 amarilla"
@@ -379,6 +376,8 @@ M23 Adrian dorado · Interior Adrian;missing;Por confirmar;Cascos y protección;
 M26 Adrian francés · Interior Adrian;complete;Francia;Cascos y protección;Francia;EE-4;
 Heer M35 · Interior M35;complete;Alemania;Cascos y protección;Francia;EE-1050;
 M35 afgano · Interior M35;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: M35 afgano; Liner: Interior M35"
+Croatian Legion M35 · Interior M35;missing;Alemania;Cascos y protección;Francia;;"Base: Croatian Legion M35; Liner: Interior M35"
+Croatian Polizei M35 verde manzana · Interior M35;missing;Alemania;Cascos y protección;Francia;;"Base: Croatian Polizei M35 verde manzana; Liner: Interior M35"
 M35 Polizei croata · Interior M35;missing;Alemania;Cascos y protección;Francia;;"Base: M35 Polizei croata; Liner: Interior M35"
 M35 SS croata · Interior M35;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: M35 SS croata; Liner: Interior M35"
 M35 de la Legión Estonia · Interior M35;missing;Estonia;Cascos y protección;Estonia;;"Base: M35 de la Legión Estonia; Liner: Interior M35"
@@ -1392,11 +1391,11 @@ Dragunov MA · Cargador Izhmash AK-74 de polímero;missing;Por confirmar;Armas y
 Dragunov MA · Cargador TsNIITochMash AK-74;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Dragunov MA; Magazine: Cargador TsNIITochMash AK-74"
 Dragunov MA · Cargador Molot RPK-74;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Dragunov MA; Magazine: Cargador Molot RPK-74"
 Dragunov MA · Cargador Izhmash AK-74 de baquelita;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Dragunov MA; Magazine: Cargador Izhmash AK-74 de baquelita"
+MP40 temprano;missing;Alemania;Armas y lanzadores;Francia;;"Base: MP40 temprano; Bolt: Cerrojo MP40; Magazine: Cargador MP40"
 MKb 42(H) temprano · Culata StG44;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MKb 42(H) temprano; Handguard: Guardamanos StG44; Stock: Culata StG44"
 MKb 42(H) temprano · Bayoneta Kar98K;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MKb 42(H) temprano; Bayonet: Bayoneta Kar98K; Handguard: Guardamanos StG44; Stock: Culata StG44"
 MKb 42(H) temprano · Bayoneta G98;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MKb 42(H) temprano; Bayonet: Bayoneta G98; Handguard: Guardamanos StG44; Stock: Culata StG44"
 MKb 42(H) temprano · Guardamanos StG44;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MKb 42(H) temprano; Handguard: Guardamanos StG44; Stock: Culata StG44"
-MP40 temprano;missing;Alemania;Armas y lanzadores;Francia;;"Base: MP40 temprano; Bolt: Cerrojo MP40; Magazine: Cargador MP40"
 SKS temprano · Culata SKS temprana;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: SKS temprano; Bayonet: Bayoneta SKS temprana de púa; Bolt: Cerrojo SKS; DustCover: Tapa del cajón SKS; GasTube: Tubo de gases SKS; Stock: Culata SKS temprana"
 FIM92 Stinger;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: FIM92 Stinger
 FM-AK47-11 · Tapa del cajón AK lisa;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: FM-AK47-11; Handguard: Guardamanos RPK de polímero / Guardamanos RPK ciruela; Stock: Culata AK de polímero / Culata AK-74 ciruela"
@@ -1502,8 +1501,8 @@ LA-3 · Cargador Izhmash AKM de baquelita;missing;Por confirmar;Armas y lanzador
 LA-3 · Cargador Izhmash AG4S AKM oscuro;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: LA-3; Magazine: Cargador Izhmash AG4S AKM oscuro"
 LA-3 · Cargador Izhmash AKM jaspeado;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: LA-3; Magazine: Cargador Izhmash AKM jaspeado"
 LA-3 · Cargador AK de acero con marca lateral;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: LA-3; Magazine: Cargador AK de acero con marca lateral"
-Lanchester MkI* · Culata Lanchester Mk.1;missing;Reino Unido / Commonwealth;Armas y lanzadores;Francia;;"Base: Lanchester MkI*; Magazine: Cargador Lanchester Mk.1; Stock: Culata Lanchester Mk.1"
 Lanchester MkI · Culata Lanchester Mk.1;complete;Reino Unido / Commonwealth;Armas y lanzadores;Francia;FR-327;
+Lanchester MkI* · Culata Lanchester Mk.1;missing;Reino Unido / Commonwealth;Armas y lanzadores;Francia;;"Base: Lanchester MkI*; Magazine: Cargador Lanchester Mk.1; Stock: Culata Lanchester Mk.1"
 M1928 Thompson tardío · Guardamanos M1 Thompson;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M1928 Thompson tardío; Handguard: Guardamanos M1 Thompson; PistolGrip: Empuñadura Thompson"
 M1928 Thompson tardío · Culata Thompson temprana;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M1928 Thompson tardío; Handguard: Guardamanos M1 Thompson; PistolGrip: Empuñadura Thompson"
 M1928 Thompson tardío · Cargador M1 Thompson de 20 cartuchos;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: M1928 Thompson tardío; Handguard: Guardamanos M1 Thompson; PistolGrip: Empuñadura Thompson"
@@ -1636,6 +1635,8 @@ MG42 · Culata MG42;buildable;Alemania;Armas y lanzadores;Estonia;;
 MG-M1 · Culata MG-M1;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MG-M1; Barrel: Cañón MG-M1; Stock: Culata MG-M1; Bolt: Cerrojo PK; Bipod: Bípode PK"
 MG-M1 · Tapa del cajón PK;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MG-M1; Barrel: Cañón MG-M1; Stock: Culata MG-M1; Bolt: Cerrojo PK; Bipod: Bípode PK"
 MG-M1 · Tapa del cajón PKM;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MG-M1; Barrel: Cañón MG-M1; Stock: Culata MG-M1; Bolt: Cerrojo PK; Bipod: Bípode PK"
+MKb 42(H) · Culata StG44;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MKb 42(H); Handguard: Guardamanos StG44; Stock: Culata StG44"
+MKb 42(H) · Guardamanos StG44;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MKb 42(H); Handguard: Guardamanos StG44; Stock: Culata StG44"
 MP-133 · Guardamanos MP-133 de madera;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-837;
 MP-133 · Guardamanos MP-133 de polímero;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-833, EE-840;
 MP-133 · Culata MP-133/153 de madera;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Stock: Culata MP-133/153 de madera
@@ -1681,8 +1682,6 @@ Type-56-1 fresado · Guardamanos AK;missing;China;Armas y lanzadores;Afganistán
 Type-56-1 fresado · Culata AKS temprana;missing;China;Armas y lanzadores;Afganistán;;Base: Type-56-1 fresado
 Type-56-1 fresado · Tapa del cajón AK temprana;missing;China;Armas y lanzadores;Afganistán;;Base: Type-56-1 fresado
 Type-56-1 fresado · Tapa del cajón AK lisa;missing;China;Armas y lanzadores;Afganistán;;Base: Type-56-1 fresado
-MKb 42(H) · Culata StG44;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MKb 42(H); Handguard: Guardamanos StG44; Stock: Culata StG44"
-MKb 42(H) · Guardamanos StG44;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: MKb 42(H); Handguard: Guardamanos StG44; Stock: Culata StG44"
 Mle 1895;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: Mle 1895; Drum: Tambor Mle 1892; Grips: Cachas Mle 1892"
 M1891 temprano · Cerrojo M1891;incomplete;URSS / Rusia;Armas y lanzadores;Estonia;;"Magazine: Cargador Mosin con anilla para correa; Stock: Culata M1891 temprana"
 M1891 temprano · Cerrojo M91/30;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Magazine: Cargador Mosin con anilla para correa; Stock: Culata M1891 temprana; Bolt: Cerrojo M91/30"
@@ -1781,8 +1780,9 @@ PKP · Tapa del cajón PKM;missing;Por confirmar;Armas y lanzadores;Por asignar;
 PKP · Tapa del cajón PK;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PKP; Barrel: Cañón PKP; Stock: Culata PKP; Bolt: Cerrojo PK"
 PKP · 1P78;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PKP; Scope: 1P78; Barrel: Cañón PKP; Stock: Culata PKP; Bolt: Cerrojo PK"
 PKP · 1P29;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PKP; Barrel: Cañón PKP; Stock: Culata PKP; Bolt: Cerrojo PK"
-PM md. 65 · Guardamanos Dong invertido rumano;missing;Rumanía;Armas y lanzadores;Estonia;;Handguard: Guardamanos Dong invertido rumano
-PM md. 65 · Culata AKMS;complete;Rumanía;Armas y lanzadores;Estonia;EE-127;Handguard: Guardamanos Dong invertido rumano
+PM md. 63 · Guardamanos Dong AK rumano;buildable;Por confirmar;Armas y lanzadores;Estonia;;
+PM md. 63 · Culata AKM;buildable;Por confirmar;Armas y lanzadores;Estonia;;
+PM md. 63 · Culata AK rumana de alambre;missing;Por confirmar;Armas y lanzadores;Estonia;;Stock: Culata AK rumana de alambre
 Walther PP;complete;Alemania;Armas y lanzadores;Francia;EE-21;
 PP-19-01 Vityaz · Culata AKS-74U;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PP-19-01 Vityaz; Bolt: Cerrojo PP-19-01; Magazine: Cargador PP-19-01; Handguard: Guardamanos AK de polímero; PistolGrip: Empuñadura PP-19-01"
 PP-19-01 Vityaz · Culata AKS-74;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PP-19-01 Vityaz; Bolt: Cerrojo PP-19-01; Magazine: Cargador PP-19-01; Handguard: Guardamanos AK de polímero; PistolGrip: Empuñadura PP-19-01"
@@ -1820,9 +1820,8 @@ PTRS-41 · Culata PTRS-41;missing;Por confirmar;Armas y lanzadores;Por asignar;;
 Panzerfaust 30;complete;Alemania;Armas y lanzadores;Francia;EE-172;
 Panzerfaust 30 Klein;complete;Alemania;Armas y lanzadores;Francia;EE-170;
 P53 Enfield;complete;Reino Unido / Commonwealth;Armas y lanzadores;Francia;EE-177;
-PM md. 63 · Guardamanos Dong AK rumano;buildable;Por confirmar;Armas y lanzadores;Estonia;;
-PM md. 63 · Culata AKM;buildable;Por confirmar;Armas y lanzadores;Estonia;;
-PM md. 63 · Culata AK rumana de alambre;missing;Por confirmar;Armas y lanzadores;Estonia;;Stock: Culata AK rumana de alambre
+PM md. 65 · Guardamanos Dong invertido rumano;missing;Rumanía;Armas y lanzadores;Estonia;;Handguard: Guardamanos Dong invertido rumano
+PM md. 65 · Culata AKMS;complete;Rumanía;Armas y lanzadores;Estonia;EE-127;Handguard: Guardamanos Dong invertido rumano
 PM md. 90 · Guardamanos Dong AK rumano;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PM md. 90; Stock: Culata AK rumana de alambre"
 PM md. 90 · Culata AK rumana de alambre;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: PM md. 90; Stock: Culata AK rumana de alambre"
 R20 · Culata SLK;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: R20; Grip: Empuñadura R20; ChargingHandle: Palanca de montar LMT AR-15; Stock: Culata SLK"
@@ -1835,11 +1834,11 @@ RPG-26;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Base: RPG-26
 RPG-7D · Cohete PG-7;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;"Scope: Visor PGO-7; HeatShield: Tramo trasero de RPG-7D; Rocket: Cohete PG-7"
 RPG-7D · Cohete PG-7VL;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;"Scope: Visor PGO-7; HeatShield: Tramo trasero de RPG-7D; Rocket: Cohete PG-7VL"
 RPG-7D · Cohete PG-7R;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;"Scope: Visor PGO-7; HeatShield: Tramo trasero de RPG-7D; Rocket: Cohete PG-7R"
-RPG-7D · Cohete TBG-7;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;"Scope: Visor PGO-7; HeatShield: Tramo trasero de RPG-7D; Rocket: Cohete TBG-7"
+RPG-7D · Cohete TBG-7V;missing;URSS / Rusia;Armas y lanzadores;Afganistán;;"Scope: Visor PGO-7; HeatShield: Tramo trasero de RPG-7D; Rocket: Cohete TBG-7V"
 RPG-7V · Cohete PG-7;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Scope: Visor PGO-7; HeatShield: Protector térmico RPG-7; Rocket: Cohete PG-7"
 RPG-7V · Cohete PG-7VL;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Scope: Visor PGO-7; HeatShield: Protector térmico RPG-7; Rocket: Cohete PG-7VL"
 RPG-7V · Cohete PG-7R;incomplete;URSS / Rusia;Armas y lanzadores;Estonia;;"Scope: Visor PGO-7; HeatShield: Protector térmico RPG-7"
-RPG-7V · Cohete TBG-7;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Scope: Visor PGO-7; HeatShield: Protector térmico RPG-7; Rocket: Cohete TBG-7"
+RPG-7V · Cohete TBG-7V;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Scope: Visor PGO-7; HeatShield: Protector térmico RPG-7; Rocket: Cohete TBG-7V"
 RPK · Guardamanos RPK de madera;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-8;
 RPK · Culata RPK;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-8;
 RPK · Tapa del cajón AK lisa;complete;URSS / Rusia;Armas y lanzadores;Afganistán;AF-8;
