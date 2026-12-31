@@ -1,5 +1,5 @@
 {
-  "revision": "2026-12-31 16:28:07 · al cerrar el juego",
+  "revision": "2026-12-31 16:45:01 · al cerrar el juego",
   "build": "27807673",
   "snapshot_dates": {
     "Estonia": "2026-12-31",
@@ -11,11 +11,11 @@
   "update_method": "Se actualiza sola al abrir y al cerrar Osta en cualquiera de los dos ordenadores: lee las partidas guardadas y publica una revisión nueva si los datos cambian. No necesita ChatGPT ni Claude. Los cambios sin guardar todavía no aparecen.",
   "autosync": {
     "trigger": "Al abrir y al cerrar el juego",
-    "last_scan": "2026-12-31T16:28:07+01:00"
+    "last_scan": "2026-12-31T16:45:01+01:00"
   },
   "catalogue_build": "27807673",
   "snapshot_times": {
-    "Estonia": "2026-12-31T16:26:13+01:00",
+    "Estonia": "2026-12-31T16:44:22+01:00",
     "Afganistán": "2026-12-27T14:08:25+01:00",
     "Francia": "2026-12-27T14:08:25+01:00",
     "Balcanes": "2026-12-27T14:08:25+01:00"
