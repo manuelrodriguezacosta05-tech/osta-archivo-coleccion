@@ -95,9 +95,9 @@ Boletus;missing;Por confirmar;Alimentos;Por asignar;;Base: Boletus
 Limonada;missing;Por confirmar;Alimentos;Por asignar;;Base: Limonada
 Sopa de albóndigas;missing;Por confirmar;Alimentos;Por asignar;;Base: Sopa de albóndigas
 Parasol;complete;Por confirmar;Alimentos;Estonia;EE-2288, EE-2289;
-Rebozuelo;complete;Alemania;Alimentos;Estonia;EE-2280, EE-2282, EE-2281;
-Parasol;complete;Por confirmar;Alimentos;Estonia;EE-2294, EE-2293, EE-2292;
-Boletus;complete;Por confirmar;Alimentos;Estonia;EE-2297, EE-2299, EE-2298, EE-2300;
+Rebozuelo;complete;Alemania;Alimentos;Estonia;EE-2282, EE-2280, EE-2281;
+Parasol;complete;Por confirmar;Alimentos;Estonia;EE-2294, EE-2292, EE-2293;
+Boletus;complete;Por confirmar;Alimentos;Estonia;EE-2300, EE-2297, EE-2299, EE-2298;
 Leche;missing;Por confirmar;Alimentos;Por asignar;;Base: Leche
 Agua mineral;missing;Por confirmar;Alimentos;Por asignar;;Base: Agua mineral
 Mulgipuder;missing;Por confirmar;Alimentos;Por asignar;;Base: Mulgipuder
@@ -112,7 +112,7 @@ Boletus;complete;Por confirmar;Alimentos;Estonia;EE-2296;
 Muslo de pollo;missing;Por confirmar;Alimentos;Por asignar;;Base: Muslo de pollo
 Solyanka;missing;Por confirmar;Alimentos;Por asignar;;Base: Solyanka
 Chuletón;missing;URSS / Rusia;Alimentos;Estonia;;Base: Chuletón
-Parasol;complete;Por confirmar;Alimentos;Estonia;EE-2284, EE-2286, EE-2285;
+Parasol;complete;Por confirmar;Alimentos;Estonia;EE-2285, EE-2286, EE-2284;
 Tarkhuna;missing;Por confirmar;Alimentos;Por asignar;;Base: Tarkhuna
 Agua;missing;Por confirmar;Alimentos;Por asignar;;Base: Agua
 Sandía;missing;Por confirmar;Alimentos;Por asignar;;Base: Sandía
@@ -351,9 +351,9 @@ LShZ-1 verde;missing;Por confirmar;Cascos y protección;Por asignar;;Base: LShZ-
 LShZ-1 negro;missing;Por confirmar;Cascos y protección;Por asignar;;Base: LShZ-1 negro
 Luftschutz Adrian · Interior Adrian;missing;Por confirmar;Cascos y protección;Por asignar;;"Base: Luftschutz Adrian; Liner: Interior Adrian"
 M15 Adrian francés · Interior Adrian;missing;Francia;Cascos y protección;Francia;;"Base: M15 Adrian francés; Liner: Interior Adrian"
-M16/M17 · Interior M17;missing;Alemania;Cascos y protección;Estonia;;Liner: Interior M17
-M16/M17 · Interior M16;complete;Alemania;Cascos y protección;Estonia;EE-1038;
-M16/M17 · Placa frontal Stirnpanzer;missing;Alemania;Cascos y protección;Estonia;;Browplate: Placa frontal Stirnpanzer
+M16/M17 · Interior M17;missing;Alemania;Cascos y protección;Francia;;Liner: Interior M17
+M16/M17 · Interior M16;complete;Alemania;Cascos y protección;Francia;EE-1038;
+M16/M17 · Placa frontal Stirnpanzer;missing;Alemania;Cascos y protección;Francia;;Browplate: Placa frontal Stirnpanzer
 M16/M17 afgano · Interior M17;missing;Estados Unidos;Cascos y protección;Francia;;"Base: M16/M17 afgano; Liner: Interior M17"
 M16/M17 afgano · Interior M16;missing;Estados Unidos;Cascos y protección;Francia;;"Base: M16/M17 afgano; Liner: Interior M16"
 M16/M17 afgano · Placa frontal Stirnpanzer;missing;Estados Unidos;Cascos y protección;Francia;;"Base: M16/M17 afgano; Liner: Interior M17 / Interior M16; Browplate: Placa frontal Stirnpanzer"
@@ -814,7 +814,7 @@ Peonía;complete;Por confirmar;Equipo y objetos de colección;Estonia;EE-1696;
 Machete de tropa del RAD;missing;Por confirmar;Equipo y objetos de colección;Por asignar;;Base: Machete de tropa del RAD
 Daga SA;missing;Por confirmar;Equipo y objetos de colección;Por asignar;;Base: Daga SA
 Daga SS;missing;Por confirmar;Equipo y objetos de colección;Por asignar;;Base: Daga SS
-Oronja verde;complete;Por confirmar;Equipo y objetos de colección;Estonia;EE-2231, EE-2228, EE-2233, EE-2230, EE-2227, EE-2232, EE-2229;
+Oronja verde;complete;Por confirmar;Equipo y objetos de colección;Estonia;EE-2227, EE-2231, EE-2228, EE-2230, EE-2232, EE-2229, EE-2233;
 Medalla soviética al Valor;missing;URSS / Rusia;Equipo y objetos de colección;Estonia;;Base: Medalla soviética al Valor
 Torniquete soviético;complete;URSS / Rusia;Equipo y objetos de colección;Estonia;EE-589;
 Torniquete soviético temprano;missing;URSS / Rusia;Equipo y objetos de colección;Estonia;;Base: Torniquete soviético temprano
@@ -1346,7 +1346,7 @@ AS VAL · Cargador AS VAL de 20 cartuchos;missing;Por confirmar;Armas y lanzador
 AS VAL · Cargador AS VAL de 30 cartuchos;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AS VAL; Bolt: Cerrojo VSS; Handguard: Guardamanos VSS; Magazine: Cargador AS VAL de 30 cartuchos; PistolGrip: Empuñadura AS VAL; Stock: Culata AS VAL; Suppressor: Silenciador VSS/AS VAL"
 AS VAL · Guardamanos VSS;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AS VAL; Bolt: Cerrojo VSS; Handguard: Guardamanos VSS; Magazine: Cargador AS VAL de 20 cartuchos / Cargador AS VAL de 30 cartuchos; PistolGrip: Empuñadura AS VAL; Stock: Culata AS VAL; Suppressor: Silenciador VSS/AS VAL"
 AS VAL · Culata AS VAL;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AS VAL; Bolt: Cerrojo VSS; Handguard: Guardamanos VSS; Magazine: Cargador AS VAL de 20 cartuchos / Cargador AS VAL de 30 cartuchos; PistolGrip: Empuñadura AS VAL; Stock: Culata AS VAL; Suppressor: Silenciador VSS/AS VAL"
-AT-4;complete;Suecia;Armas y lanzadores;Afganistán;AF-68, AF-278;
+AT-4;complete;Suecia;Armas y lanzadores;Afganistán;AF-278, AF-68;
 AVT-40 · Culata SVT-40;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AVT-40; Magazine: Cargador AVT-40 / Cargador SVT-40"
 AVT-40 · Cargador AVT-40;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AVT-40; Magazine: Cargador AVT-40"
 AVT-40 · Cargador SVT-40;missing;Por confirmar;Armas y lanzadores;Por asignar;;"Base: AVT-40; Magazine: Cargador SVT-40"
@@ -2132,7 +2132,7 @@ Beyond Repair Tool Parent;missing;Por confirmar;Herramientas;Por asignar;;Base: 
 Embalador;complete;Por confirmar;Herramientas;Por asignar;EE-381;
 Linterna;complete;Por confirmar;Herramientas;Por asignar;EE-379;
 IMP-1;missing;Por confirmar;Herramientas;Por asignar;;Base: IMP-1
-Aceite de linaza;complete;Por confirmar;Herramientas;Por asignar;EE-1256, EE-1257, EE-1616, AF-257, FR-66;
+Aceite de linaza;complete;Por confirmar;Herramientas;Estonia;EE-1616, EE-1256, EE-1257, AF-257, FR-66;
 Metal Detector Parent;missing;Por confirmar;Herramientas;Por asignar;;Base: Metal Detector Parent
 Metal Restore Tool Parent;complete;Por confirmar;Herramientas;Por asignar;EE-1254, EE-2223;
 Metal Detector Parent;missing;Por confirmar;Herramientas;Por asignar;;Base: Metal Detector Parent
@@ -2151,7 +2151,7 @@ Pala alemana de la Primera Guerra Mundial;missing;Alemania;Herramientas;Francia;
 Pala alemana de la Segunda Guerra Mundial;complete;Alemania;Herramientas;Por asignar;EE-1249;
 Pala;missing;Por confirmar;Herramientas;Por asignar;;Base: Pala
 Beyond Repair Tool Parent;missing;Por confirmar;Herramientas;Por asignar;;Base: Beyond Repair Tool Parent
-Disassembly Tool Parent;complete;Por confirmar;Herramientas;Por asignar;EE-1251, EE-1250, AF-252;
+Disassembly Tool Parent;complete;Por confirmar;Herramientas;Por asignar;EE-1250, EE-1251, AF-252;
 Wood Aging Parent;complete;Por confirmar;Herramientas;Por asignar;EE-1255;
 Wall Mountable Parent;missing;Por confirmar;Mobiliario;Por asignar;;Base: Wall Mountable Parent
 Caja de munición 9x39;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Caja de munición 9x39
@@ -2206,7 +2206,7 @@ Explosivo de 84 mm;missing;Por confirmar;Munición y accesorios;Por asignar;;Bas
 Vaina de 10,5 cm · Proyectil de 10,5 cm;complete;Por confirmar;Munición y accesorios;Por asignar;EE-402;
 Vaina de 10,5 cm · Proyectil de 10,5 cm SKC 32M;complete;Por confirmar;Munición y accesorios;Por asignar;EE-401, EE-2249;
 Vaina de obús de 105 mm · Proyectil explosivo de obús de 105 mm;repair;Por confirmar;Munición y accesorios;Francia;;Proyectil: Proyectil explosivo de obús de 105 mm
-Vaina de 122 mm · Proyectil de 122 mm;complete;Por confirmar;Munición y accesorios;Estonia;EE-347, EE-2245, AF-62, AF-61, AF-60;
+Vaina de 122 mm · Proyectil de 122 mm;complete;Por confirmar;Munición y accesorios;Estonia;EE-347, EE-2245, AF-62, AF-60, AF-61;
 Vaina de 152 mm · Proyectil de 152 mm;complete;Por confirmar;Munición y accesorios;Estonia;EE-324;
 Vaina 50x289R · Proyectil alemán 50x289R;complete;Por confirmar;Munición y accesorios;Por asignar;EE-457;
 Vaina 50x420R · Proyectil alemán 50x420R;complete;Por confirmar;Munición y accesorios;Por asignar;EE-487;
@@ -2221,11 +2221,11 @@ Vaina alemana de 88 mm · Proyectil alemán de 88 mm;complete;Alemania;Munición
 Vaina rusa de 76 mm · Proyectil ruso de 76 mm;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-258, EE-2241;
 Caja checa de 7.62x39 SV43 trazadora;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Caja checa de 7.62x39 SV43 trazadora
 Caja de munición DShK;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-637, EE-1529;
-F1 soviética;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-496, EE-2256, EE-2255, AF-280, AF-282, AF-283, AF-281;
+F1 soviética;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-496, EE-2256, EE-2255, AF-282, AF-281, AF-279, AF-283;
 F1 de cerámica;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: F1 de cerámica
 F1 con espoleta Koveshnikov;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-349;
 Granada F1 de instrucción;complete;Por confirmar;Munición y accesorios;Estonia;EE-1723;
-Granada F1 francesa;complete;Francia;Munición y accesorios;Francia;FR-221;
+Granada F1 francesa;complete;Francia;Munición y accesorios;Francia;EE-285;
 Caja de munición rusa de Maxim;missing;URSS / Rusia;Munición y accesorios;Estonia;;Base: Caja de munición rusa de Maxim
 Granada de fusil Kar98K;complete;Alemania;Munición y accesorios;Francia;EE-400;
 Cohete Katiusha de 132 mm;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-305;
@@ -2235,12 +2235,12 @@ Humo M04;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Humo M0
 M17 Eierhandgranate;complete;Alemania;Munición y accesorios;Francia;EE-479;
 Granada M24;repair;Estados Unidos;Munición y accesorios;Estonia;;Base: Granada M24
 Granada M24 agrupada;complete;Alemania;Munición y accesorios;Francia;EE-413;
-M39 Eihandgranate;complete;Alemania;Munición y accesorios;Francia;FR-30, EE-442;
+M39 Eihandgranate;complete;Alemania;Munición y accesorios;Francia;EE-442, FR-30;
 Granada M43;complete;Por confirmar;Munición y accesorios;Por asignar;EE-407, EE-406;
 M43 81mm;complete;Estados Unidos;Munición y accesorios;Estonia;FR-7;
 M49A2 60mm;complete;Estados Unidos;Munición y accesorios;Francia;EE-34;
 M56 81mm;complete;Por confirmar;Munición y accesorios;Estonia;EE-2128;
-M67;complete;Estados Unidos;Munición y accesorios;Afganistán;AF-305, AF-4;
+M67;complete;Estados Unidos;Munición y accesorios;Afganistán;AF-4, AF-305;
 Cohete M6A1;complete;Estados Unidos;Munición y accesorios;Francia;EE-171;
 M75;complete;Yugoslavia / Serbia;Munición y accesorios;Balcanes;BA-24;
 Cohete de prácticas M7A1;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Cohete de prácticas M7A1
@@ -2250,18 +2250,18 @@ Lata de munición de MG-42 gris;complete;Alemania;Munición y accesorios;Estonia
 Lata de munición de MG-42 verde;complete;Alemania;Munición y accesorios;Francia;EE-472;
 Lata de munición de MG-42 sanitaria;complete;Alemania;Munición y accesorios;Francia;EE-475;
 Lata de munición de MG-42 amarillenta;missing;Alemania;Munición y accesorios;Francia;;Base: Lata de munición de MG-42 amarillenta
-30mm MK108;complete;Alemania;Munición y accesorios;Francia;FR-187, EE-22;
+30mm MK108;complete;Alemania;Munición y accesorios;Francia;EE-22, FR-187;
 Granada MK1;complete;Por confirmar;Munición y accesorios;Por asignar;EE-29;
-Granada MK2;complete;Estados Unidos;Munición y accesorios;Francia;FR-6;
+Granada MK2;complete;Estados Unidos;Munición y accesorios;Francia;EE-43;
 Granada MK3A1;complete;Estados Unidos;Munición y accesorios;Estonia;EE-38;
 Granada MK3A2;complete;Estados Unidos;Munición y accesorios;Francia;EE-47;
 Bomba MKIII;complete;Por confirmar;Munición y accesorios;Por asignar;EE-24;
-Peine 7.92x57mm;complete;Compatibilidad compartida;Munición y accesorios;Francia;EE-462;
+Peine 7.92x57mm;complete;Compatibilidad compartida;Munición y accesorios;Francia;EE-461;
 Mina naval británica Mark II;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Mina naval británica Mark II
 Peine 7.62x54mmR;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-537;
 Caja de munición 7.62×38mmR;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Caja de munición 7.62×38mmR
 Cohete de Nebelwerfer;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Cohete de Nebelwerfer
-Granada de fusil anticarro No.68;complete;Reino Unido / Commonwealth;Munición y accesorios;Francia;EE-169;
+Granada de fusil anticarro No.68;complete;Reino Unido / Commonwealth;Munición y accesorios;Francia;FR-16;
 Granada No.69;complete;Reino Unido / Commonwealth;Munición y accesorios;Francia;EE-1072;
 PFM-1;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: PFM-1
 Cohete PG-18;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Cohete PG-18
