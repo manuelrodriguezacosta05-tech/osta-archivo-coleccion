@@ -23,35 +23,35 @@ ZhZT-71M azul;missing;Por confirmar;Chalecos y protección corporal;Por asignar;
 ZhZT-71M verde;missing;Por confirmar;Chalecos y protección corporal;Por asignar;;Base: ZhZT-71M verde
 Libro del AK;complete;Por confirmar;Biblioteca;Afganistán;AF-195;
 Libro de cargadores de AK;complete;Por confirmar;Biblioteca;Afganistán;AF-194;
-Libro del AR15;complete;Por confirmar;Biblioteca;Por asignar;EE-1143;
-Libro del casco Adrian;complete;Por confirmar;Biblioteca;Por asignar;EE-1141;
+Libro del AR15;missing;Estados Unidos;Biblioteca;Francia;;Base: Libro del AR15
+Libro del casco Adrian;missing;Por confirmar;Biblioteca;Por asignar;;Base: Libro del casco Adrian
 Libro del Altyn;missing;Por confirmar;Biblioteca;Por asignar;;Base: Libro del Altyn
-Libro de los Balcanes;complete;Por confirmar;Biblioteca;Por asignar;EE-1135, EE-1136;
-Libro de armas blancas;complete;Por confirmar;Biblioteca;Por asignar;EE-1138;
-Book Parent;complete;Por confirmar;Biblioteca;Por asignar;EE-1146;
+Libro de los Balcanes;missing;Por confirmar;Biblioteca;Por asignar;;Base: Libro de los Balcanes
+Libro de armas blancas;missing;Por confirmar;Biblioteca;Por asignar;;Base: Libro de armas blancas
+Book Parent;missing;Por confirmar;Biblioteca;Por asignar;;Base: Book Parent
 Book Parent;complete;Por confirmar;Biblioteca;Por asignar;EE-1145;
 Libro del Altyn;missing;Por confirmar;Biblioteca;Por asignar;;Base: Libro del Altyn
-Book Parent;complete;Por confirmar;Biblioteca;Por asignar;EE-1123;
-Book Parent;complete;Por confirmar;Biblioteca;Por asignar;EE-1120;
-Book Parent;complete;Por confirmar;Biblioteca;Por asignar;EE-1142;
-Book Parent;complete;Por confirmar;Biblioteca;Por asignar;EE-1130;
-Book Parent;complete;Por confirmar;Biblioteca;Por asignar;EE-1127;
+Book Parent;missing;Por confirmar;Biblioteca;Por asignar;;Base: Book Parent
+Book Parent;missing;Alemania;Biblioteca;Francia;;Base: Book Parent
+Book Parent;missing;Por confirmar;Biblioteca;Por asignar;;Base: Book Parent
+Book Parent;missing;Por confirmar;Biblioteca;Por asignar;;Base: Book Parent
+Book Parent;missing;Por confirmar;Biblioteca;Por asignar;;Base: Book Parent
 Libro del Altyn;missing;Por confirmar;Biblioteca;Por asignar;;Base: Libro del Altyn
-Book Parent;complete;Por confirmar;Biblioteca;Por asignar;EE-1126;
 Book Parent;missing;URSS / Rusia;Biblioteca;Estonia;;Base: Book Parent
-Book Parent;complete;Por confirmar;Biblioteca;Por asignar;EE-1133;
-Libro del SVT;complete;Por confirmar;Biblioteca;Por asignar;EE-1131;
-Book Parent;complete;Por confirmar;Biblioteca;Por asignar;EE-1125;
-Libro de cascos;complete;Por confirmar;Biblioteca;Por asignar;EE-1128;
+Book Parent;missing;URSS / Rusia;Biblioteca;Estonia;;Base: Book Parent
+Book Parent;missing;URSS / Rusia;Biblioteca;Estonia;;Base: Book Parent
+Libro del SVT;missing;URSS / Rusia;Biblioteca;Estonia;;Base: Libro del SVT
+Book Parent;missing;Por confirmar;Biblioteca;Por asignar;;Base: Book Parent
+Libro de cascos;missing;URSS / Rusia;Biblioteca;Estonia;;Base: Libro de cascos
 Book Parent;complete;Por confirmar;Biblioteca;Afganistán;AF-196;
-Book Parent;complete;Por confirmar;Biblioteca;Por asignar;EE-1139, EE-1140;
-Libro de cascos;complete;Por confirmar;Biblioteca;Por asignar;EE-1119;
-Book Parent;complete;Por confirmar;Biblioteca;Por asignar;EE-1132;
-Book Parent;complete;Por confirmar;Biblioteca;Por asignar;EE-1121;
-Book Parent;complete;Por confirmar;Biblioteca;Por asignar;EE-1124;
-Book Parent;complete;Por confirmar;Biblioteca;Por asignar;EE-1122;
-Book Parent;complete;Por confirmar;Biblioteca;Por asignar;EE-1129;
-Book Parent;complete;Por confirmar;Biblioteca;Por asignar;EE-1134;
+Book Parent;missing;URSS / Rusia;Biblioteca;Estonia;;Base: Book Parent
+Libro de cascos;missing;Por confirmar;Biblioteca;Por asignar;;Base: Libro de cascos
+Book Parent;missing;Por confirmar;Biblioteca;Por asignar;;Base: Book Parent
+Book Parent;missing;Por confirmar;Biblioteca;Por asignar;;Base: Book Parent
+Book Parent;missing;Por confirmar;Biblioteca;Por asignar;;Base: Book Parent
+Book Parent;missing;Por confirmar;Biblioteca;Por asignar;;Base: Book Parent
+Book Parent;missing;Por confirmar;Biblioteca;Por asignar;;Base: Book Parent
+Book Parent;missing;Por confirmar;Biblioteca;Por asignar;;Base: Book Parent
 Caja de munición 12.7x108 BZT-44;missing;Por confirmar;Cajas y vitrinas;Por asignar;;Base: Caja de munición 12.7x108 BZT-44
 Caja de munición 5.45x39 PS;missing;Por confirmar;Cajas y vitrinas;Por asignar;;Base: Caja de munición 5.45x39 PS
 Caja de munición 5.45x39 PP;missing;Por confirmar;Cajas y vitrinas;Por asignar;;Base: Caja de munición 5.45x39 PP
@@ -683,13 +683,13 @@ Neumático de GAZ;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Ne
 Vela verde;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Vela verde
 Martillo;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Martillo
 Martillo;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Martillo
-Herradura;complete;Por confirmar;Objetos cotidianos;Estonia;EE-2310;
+Herradura;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Herradura
 Cráneo humano;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Cráneo humano
 Teclado;complete;Por confirmar;Objetos cotidianos;Por asignar;EE-13;
 Koala de peluche;complete;Por confirmar;Objetos cotidianos;Por asignar;EE-12;
 LRR-104;complete;Por confirmar;Objetos cotidianos;Por asignar;EE-626;
 ItemParent;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: ItemParent
-Candado;complete;Por confirmar;Objetos cotidianos;Estonia;EE-2309;
+Candado;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Candado
 Monocular MP2;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Monocular MP2
 ItemParent;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: ItemParent
 Cráneo de mamut;missing;Por confirmar;Objetos cotidianos;Por asignar;;Base: Cráneo de mamut
@@ -1368,7 +1368,7 @@ Benelli M4 Entry · Comp M4;missing;Estados Unidos;Armas y lanzadores;Francia;;"
 Benelli M4 Entry · Comp M2;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Benelli M4 Entry; Handguard: Guardamanos Benelli M4; Optic: Comp M2; Stock: Culata Benelli M4 extensible"
 Benelli M4 Entry · Eotech XPS;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Benelli M4 Entry; Handguard: Guardamanos Benelli M4; Optic: Eotech XPS; Stock: Culata Benelli M4 extensible"
 Benelli M4 Entry · Guardamanos Benelli M4;missing;Estados Unidos;Armas y lanzadores;Francia;;"Base: Benelli M4 Entry; Handguard: Guardamanos Benelli M4; Stock: Culata Benelli M4 extensible"
-Berdan No.2 · Culata Berdan No.2;complete;Rusia imperial;Armas y lanzadores;Estonia;EE-268;
+Berdan No.2 · Culata Berdan No.2;complete;Rusia imperial;Armas y lanzadores;Estonia;EE-268, EE-1669;
 Carabina Berdan No.2 · Culata de carabina Berdan No.2;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: Carabina Berdan No.2; Bolt: Cerrojo Berdan No.2"
 Berdan No.2 de caballería · Culata Berdan No.2 de caballería;complete;Rusia imperial;Armas y lanzadores;Estonia;EE-270;
 Berdan No.2 convertido en escopeta · Culata Berdan No.2 modificada;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-174;
@@ -1594,7 +1594,7 @@ M3;complete;Estados Unidos;Armas y lanzadores;Estonia;EE-1082;
 M44 · Cerrojo M91/30;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-693;
 M44 · Cerrojo M1891;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Bolt: Cerrojo M1891
 M44 · Culata M44;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-693;
-M44 · Culata M38;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
+M44 · Culata M38;missing;URSS / Rusia;Armas y lanzadores;Estonia;;Stock: Culata M38
 M48 de francotirador · Cargador Karabiner 98;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: M48 de francotirador
 M48 de francotirador · Cargador Gewehr 98;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: M48 de francotirador
 M48 de francotirador · Cerrojo Mauser sin pavonar;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: M48 de francotirador
@@ -1658,9 +1658,9 @@ MP41;complete;Alemania;Armas y lanzadores;Francia;EE-151;
 MP41R · Cajón PPSh-41;complete;Alemania;Armas y lanzadores;Estonia;EE-156;
 MP41R · Cajón PPSh-41 temprano;buildable;Alemania;Armas y lanzadores;Estonia;;
 MP41R · Culata PPSh-41;complete;Alemania;Armas y lanzadores;Estonia;EE-156;
-IZh-43 · Cañón IZh-43;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-748;
-IZh-43 · Cañón IZh-43 corto;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-750;
-IZh-43 · Culata IZh-43;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-748, EE-750;
+IZh-43 · Cañón IZh-43;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-748, EE-2202;
+IZh-43 · Cañón IZh-43 corto;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-750, EE-751;
+IZh-43 · Culata IZh-43;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-748, EE-750, EE-751, EE-2202;
 MPi-KM-72 · Guardamanos MPi-KM-72;missing;Por confirmar;Armas y lanzadores;Afganistán;;"Handguard: Guardamanos MPi-KM-72; Stock: Culata MPi-KM-72 / Culata AK plegable de alambre; PistolGrip: Empuñadura MPi-KM-72"
 MPi-KM-72 · Culata MPi-KM-72;missing;Por confirmar;Armas y lanzadores;Afganistán;;"Handguard: Guardamanos MPi-KM-72; Stock: Culata MPi-KM-72; PistolGrip: Empuñadura MPi-KM-72"
 MPi-KM-72 · Culata AK plegable de alambre;missing;Por confirmar;Armas y lanzadores;Afganistán;;"Handguard: Guardamanos MPi-KM-72; Stock: Culata AK plegable de alambre; PistolGrip: Empuñadura MPi-KM-72"
@@ -1715,11 +1715,11 @@ M/39 Mosin · Culata M/27 Mosin;missing;URSS / Rusia;Armas y lanzadores;Estonia;
 M/39 Mosin · Culata M91/30;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/39 Mosin; Magazine: Pieza requerida · opción exacta por confirmar; Bolt: Cerrojo M1891 / Cerrojo M91/30"
 M/39 Mosin · Cerrojo M1891;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/39 Mosin; Magazine: Pieza requerida · opción exacta por confirmar; Bolt: Cerrojo M1891"
 M/39 Mosin · Cerrojo M91/30;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: M/39 Mosin; Magazine: Pieza requerida · opción exacta por confirmar; Bolt: Cerrojo M91/30"
-M1891 · Cargador Mosin;complete;Rusia imperial;Armas y lanzadores;Estonia;EE-947;
+M1891 · Cargador Mosin;complete;Rusia imperial;Armas y lanzadores;Estonia;EE-947, EE-974;
 M1891 · Cargador Mosin con anilla para correa;missing;Rusia imperial;Armas y lanzadores;Estonia;;Magazine: Cargador Mosin con anilla para correa
-M1891 · Cerrojo M1891;complete;Rusia imperial;Armas y lanzadores;Estonia;EE-947;
+M1891 · Cerrojo M1891;complete;Rusia imperial;Armas y lanzadores;Estonia;EE-947, EE-974;
 M1891 · Cerrojo M91/30;missing;Rusia imperial;Armas y lanzadores;Estonia;;Bolt: Cerrojo M91/30
-M1891 · M1891 Stock [M91Stock];complete;Rusia imperial;Armas y lanzadores;Estonia;EE-947;
+M1891 · M1891 Stock [M91Stock];complete;Rusia imperial;Armas y lanzadores;Estonia;EE-947, EE-974;
 M1891 · M1891 Stock [M91StockWithoutUpper];buildable;Rusia imperial;Armas y lanzadores;Estonia;;
 M1891 · Culata M1891 temprana;missing;Rusia imperial;Armas y lanzadores;Estonia;;Stock: Culata M1891 temprana
 M91/30 · Cerrojo M91/30;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-818;
@@ -1803,7 +1803,7 @@ PPD-40 · Guardamanos PPD-40;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"B
 PPD-40 · Guardamanos Vladivostok PPD-40;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: PPD-40; Bolt: Cerrojo PPD-40"
 PPD-40 · Culata PPD-40;missing;URSS / Rusia;Armas y lanzadores;Estonia;;"Base: PPD-40; Bolt: Cerrojo PPD-40"
 PPS-42 · Culata PPS;missing;Por confirmar;Armas y lanzadores;Por asignar;;Base: PPS-42
-PPS-43 · Culata PPS;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-320;
+PPS-43 · Culata PPS;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-320, EE-1672;
 PPSh-41 · Cajón PPSh-41;complete;URSS / Rusia;Armas y lanzadores;Estonia;EE-293;
 PPSh-41 · Cajón PPSh-41 temprano;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
 PPSh-41 · Cargador PPSh-41;buildable;URSS / Rusia;Armas y lanzadores;Estonia;;
@@ -2132,12 +2132,12 @@ Beyond Repair Tool Parent;missing;Por confirmar;Herramientas;Por asignar;;Base: 
 Embalador;complete;Por confirmar;Herramientas;Por asignar;EE-381;
 Linterna;complete;Por confirmar;Herramientas;Por asignar;EE-379;
 IMP-1;missing;Por confirmar;Herramientas;Por asignar;;Base: IMP-1
-Aceite de linaza;complete;Por confirmar;Herramientas;Estonia;EE-1616, EE-1256, EE-1257, AF-257, FR-66;
+Aceite de linaza;complete;Por confirmar;Herramientas;Por asignar;EE-1257, EE-1256, EE-1616, AF-257, FR-66;
 Metal Detector Parent;missing;Por confirmar;Herramientas;Por asignar;;Base: Metal Detector Parent
 Metal Restore Tool Parent;complete;Por confirmar;Herramientas;Por asignar;EE-1254, EE-2223;
 Metal Detector Parent;missing;Por confirmar;Herramientas;Por asignar;;Base: Metal Detector Parent
 Aceite penetrante;complete;Por confirmar;Herramientas;Estonia;EE-2222;
-Metal Restore Tool Parent;complete;Por confirmar;Herramientas;Por asignar;EE-1252, EE-1253;
+Metal Restore Tool Parent;complete;Por confirmar;Herramientas;Por asignar;EE-1253;
 Metal Restore Tool Parent;missing;Por confirmar;Herramientas;Por asignar;;Base: Metal Restore Tool Parent
 Linterna de bolsillo;missing;Por confirmar;Herramientas;Por asignar;;Base: Linterna de bolsillo
 Activador de óxido;missing;Por confirmar;Herramientas;Por asignar;;Base: Activador de óxido
@@ -2276,7 +2276,7 @@ Peine PTRS-41;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Pe
 RDG-2;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-636;
 RG-42;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-304;
 RG-60TB;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: RG-60TB
-RGD-33;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-297, EE-2311;
+RGD-33;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-297;
 RGD-5;complete;Por confirmar;Munición y accesorios;Afganistán;AF-318;
 RGN;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-120;
 ROP-30;complete;URSS / Rusia;Munición y accesorios;Estonia;EE-556, EE-557;

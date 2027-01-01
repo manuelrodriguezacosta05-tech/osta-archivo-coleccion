@@ -19980,6 +19980,48 @@
       "rejected": {},
       "missing_native": {},
       "original_check": true
+    },
+    "98:246,250": {
+      "rejected": {},
+      "slots": [
+        {
+          "tags": [
+            "Part1",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": false,
+          "name": "Magazine"
+        },
+        {
+          "tags": [
+            "Part2",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true,
+          "name": "Stock"
+        },
+        {
+          "tags": [
+            "Part3",
+            "Part",
+            "Required"
+          ],
+          "has_mesh": true,
+          "name": "Bolt"
+        }
+      ],
+      "missing_native": {},
+      "complete": false,
+      "original_error": "nil",
+      "attached": [
+        "BlueprintGeneratedClass /Game/Items/Parts/M9130Bolt.M9130Bolt_C",
+        "BlueprintGeneratedClass /Game/Items/Parts/M38Stock.M38Stock_C"
+      ],
+      "IsOrginal": true,
+      "original_check": true,
+      "key": "98:246,250"
     }
   },
   "templates": {
@@ -21009,66 +21051,66 @@
     "98": {
       "slots": [
         {
-          "has_mesh": true,
-          "name": "Magazine",
           "tags": [
             "Part1",
             "Part",
             "Required"
-          ]
+          ],
+          "has_mesh": false,
+          "name": "Magazine"
         },
         {
-          "has_mesh": true,
-          "name": "Stock",
           "tags": [
             "Part2",
             "Part",
             "Required"
-          ]
+          ],
+          "has_mesh": true,
+          "name": "Stock"
         },
         {
-          "has_mesh": true,
-          "name": "Bolt",
           "tags": [
             "Part3",
             "Part",
             "Required"
-          ]
+          ],
+          "has_mesh": true,
+          "name": "Bolt"
         }
       ],
-      "path": "BlueprintGeneratedClass /Game/Items/Receivers/Mosins/M38.M38_C",
       "natural": [
         {
           "slot": "Part1",
+          "weight": 1000,
           "name": "Mosin Magazine",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/MosinMagazine.MosinMagazine_C",
-          "weight": 1000
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/MosinMagazine.MosinMagazine_C"
         },
         {
           "slot": "Part3",
+          "weight": 5,
           "name": "M1891 Bolt",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/M91Bolt.M91Bolt_C",
-          "weight": 5
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/M91Bolt.M91Bolt_C"
         },
         {
           "slot": "Part2",
+          "weight": 500,
           "name": "M38 Stock",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/M38Stock.M38Stock_C",
-          "weight": 500
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/M38Stock.M38Stock_C"
         },
         {
           "slot": "Part3",
+          "weight": 700,
           "name": "M91/30 Bolt",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/M9130Bolt.M9130Bolt_C",
-          "weight": 700
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/M9130Bolt.M9130Bolt_C"
         },
         {
           "slot": "Part2",
+          "weight": 5,
           "name": "M44 Stock",
-          "path": "BlueprintGeneratedClass /Game/Items/Parts/M44Stock.M44Stock_C",
-          "weight": 5
+          "path": "BlueprintGeneratedClass /Game/Items/Parts/M44Stock.M44Stock_C"
         }
-      ]
+      ],
+      "path": "BlueprintGeneratedClass /Game/Items/Receivers/Mosins/M38.M38_C"
     },
     "68": {
       "slots": [
