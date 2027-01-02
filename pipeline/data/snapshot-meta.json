@@ -1,5 +1,5 @@
 {
-  "revision": "2027-01-02 16:25:44 · Menús de sala de museo, baldas llenas de libros, carteles y atriles de munición, y los paneles de armas ya no se caen (menú 1.92)",
+  "revision": "2027-01-02 18:01:14 · Obras en casa en Estonia, cajas de libros que se miran y se conservan, y el monte repasado (menú 1.93)",
   "build": "27807673",
   "snapshot_dates": {
     "Estonia": "2027-01-01",
@@ -11,7 +11,7 @@
   "update_method": "Se actualiza sola al abrir y al cerrar Osta en cualquiera de los dos ordenadores: lee las partidas guardadas y publica una revisión nueva si los datos cambian. No necesita ChatGPT ni Claude. Los cambios sin guardar todavía no aparecen.",
   "autosync": {
     "trigger": "Al abrir y al cerrar el juego",
-    "last_scan": "2027-01-02T16:25:44+01:00"
+    "last_scan": "2027-01-02T18:01:14+01:00"
   },
   "catalogue_build": "27807673",
   "snapshot_times": {
