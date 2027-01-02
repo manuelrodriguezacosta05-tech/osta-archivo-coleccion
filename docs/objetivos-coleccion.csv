@@ -2132,9 +2132,9 @@ Beyond Repair Tool Parent;missing;Por confirmar;Herramientas;Por asignar;;Base: 
 Embalador;complete;Por confirmar;Herramientas;Por asignar;EE-381;
 Linterna;complete;Por confirmar;Herramientas;Por asignar;EE-379;
 IMP-1;missing;Por confirmar;Herramientas;Por asignar;;Base: IMP-1
-Aceite de linaza;complete;Por confirmar;Herramientas;Por asignar;EE-1257, EE-1256, EE-1616, AF-257, FR-66;
+Aceite de linaza;complete;Por confirmar;Herramientas;Estonia;EE-1616, EE-1256, EE-1257, AF-257, FR-66;
 Metal Detector Parent;missing;Por confirmar;Herramientas;Por asignar;;Base: Metal Detector Parent
-Metal Restore Tool Parent;complete;Por confirmar;Herramientas;Por asignar;EE-1254, EE-2223;
+Metal Restore Tool Parent;complete;Por confirmar;Herramientas;Estonia;EE-2223, EE-1254;
 Metal Detector Parent;missing;Por confirmar;Herramientas;Por asignar;;Base: Metal Detector Parent
 Aceite penetrante;complete;Por confirmar;Herramientas;Estonia;EE-2222;
 Metal Restore Tool Parent;complete;Por confirmar;Herramientas;Por asignar;EE-1253;
@@ -2151,7 +2151,7 @@ Pala alemana de la Primera Guerra Mundial;missing;Alemania;Herramientas;Francia;
 Pala alemana de la Segunda Guerra Mundial;complete;Alemania;Herramientas;Por asignar;EE-1249;
 Pala;missing;Por confirmar;Herramientas;Por asignar;;Base: Pala
 Beyond Repair Tool Parent;missing;Por confirmar;Herramientas;Por asignar;;Base: Beyond Repair Tool Parent
-Disassembly Tool Parent;complete;Por confirmar;Herramientas;Por asignar;EE-1250, EE-1251, AF-252;
+Disassembly Tool Parent;complete;Por confirmar;Herramientas;Por asignar;EE-1251, EE-1250, AF-252;
 Wood Aging Parent;complete;Por confirmar;Herramientas;Por asignar;EE-1255;
 Wall Mountable Parent;missing;Por confirmar;Mobiliario;Por asignar;;Base: Wall Mountable Parent
 Caja de munición 9x39;missing;Por confirmar;Munición y accesorios;Por asignar;;Base: Caja de munición 9x39
