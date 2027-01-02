@@ -1,5 +1,5 @@
--- 2027-01-02 18:01:14 · Obras en casa en Estonia, cajas de libros que se miran y se conservan, y el monte repasado (menú 1.93) ebbce89ccb3e9de3
-return {["rev"]="2027-01-02 18:01:14 · Obras en casa en Estonia, cajas de libros que se miran y se conservan, y el monte repasado (menú 1.93)",
+-- 2027-01-02 19:17:15 · Obras también en Francia, Kabul y Livno, con materiales de cada país, y mejor luz en los acabados (menú 1.94) 472c548ae2b751ea
+return {["rev"]="2027-01-02 19:17:15 · Obras también en Francia, Kabul y Livno, con materiales de cada país, y mejor luz en los acabados (menú 1.94)",
 ["objetos"]={"AllItemsBook",
 "AllItemsTeleporter",
 "Armor/6B1",
